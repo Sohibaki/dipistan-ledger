@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dipistan.com/schemas/entity.schema.json",
+  "title": "Dipistan Canonical Entity",
+  "description": "Payload of ledger/entities.jsonl: one canonical graph node with multilingual labels and aliases.",
+  "$comment": "Enforced by the Go engine: entity_id equals DIP-ENT- plus the first 12 hex chars of SHA256(node_type:canonical_ref.scheme:canonical_ref.code); alias uniqueness across entities.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "entity_id",
+    "node_type",
+    "canonical_ref",
+    "labels",
+    "aliases",
+    "domains",
+    "status"
+  ],
+  "properties": {
+    "entity_id": {
+      "type": "string",
+      "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+    },
+    "node_type": {
+      "enum": [
+        "Concept",
+        "Technology",
+        "Person",
+        "Organization",
+        "Paper",
+        "Patent",
+        "Book",
+        "WebSource",
+        "Event",
+        "Product"
+      ]
+    },
+    "canonical_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scheme",
+        "code"
+      ],
+      "properties": {
+        "scheme": {
+          "enum": [
+            "MESH",
+            "GO",
+            "NCBI_GENE",
+            "HGNC",
+            "ORCID",
+            "ROR",
+            "DOI",
+            "PMID",
+            "ARXIV",
+            "ISBN",
+            "PATENT_ID",
+            "IPC_CPC",
+            "URL_ARCHIVED",
+            "DIP_INTERNAL"
+          ]
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en"
+      ],
+      "patternProperties": {
+        "^[a-z]{2,3}$": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
+    },
+    "aliases": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en"
+      ],
+      "patternProperties": {
+        "^[a-z]{2,3}$": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "status": {
+      "enum": [
+        "active",
+        "retired"
+      ]
+    }
+  }
+}

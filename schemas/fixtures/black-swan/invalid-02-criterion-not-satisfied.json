@@ -1,0 +1,29 @@
+{
+  "record_type": "black_swan",
+  "black_swan_id": "DIP-SWN-f6a8122e57ae",
+  "domain_id": "DIP-DOM-GENOMICS",
+  "title_en": "Fixture scenario: abrupt regulatory moratorium on a delivery platform",
+  "criteria": {
+    "low_probability": true,
+    "high_impact": false,
+    "retrospective_explainability": true
+  },
+  "tier1_source_ids": [
+    "DIP-SRC-3531c4971fd4"
+  ],
+  "supporting_claim_ids": [
+    "DIP-CLM-b22d3fd6685a"
+  ],
+  "trigger_signs": [
+    "Fixture sign: clinical holds issued across multiple trials",
+    "Fixture sign: regulator opens a formal safety review"
+  ],
+  "impact_estimate": {
+    "min": 12,
+    "max": 36,
+    "unit": "months of clinical programme delay"
+  },
+  "narrative_survival_score": 0.4,
+  "last_reviewed_at": "2026-12-05T03:42:10Z",
+  "next_review_at": "2027-01-04T03:42:10Z"
+}

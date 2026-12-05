@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dipistan.com/schemas/graveyard.schema.json",
+  "title": "Dipistan Graveyard Record",
+  "description": "Payload of ledger/specials.jsonl for View 06: a declined, retracted or contested technology and its lesson.",
+  "$comment": "Enforced by the Go engine: decline_year >= peak_year; analytical_link_edge_id resolves to an ANALYTICAL_LINK edge; retraction_source_ids carry a confirmed Crossref / Retraction Watch retraction.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "domain_id",
+    "entity_id",
+    "graveyard_state",
+    "peak_year",
+    "decline_year",
+    "primary_cause",
+    "lesson_claim_id",
+    "analytical_link_edge_id",
+    "source_ids",
+    "retraction_source_ids"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "graveyard"
+    },
+    "domain_id": {
+      "type": "string",
+      "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+    },
+    "entity_id": {
+      "type": "string",
+      "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+    },
+    "graveyard_state": {
+      "enum": [
+        "extinct",
+        "dormant_revived",
+        "niche_branch",
+        "retracted",
+        "contested"
+      ]
+    },
+    "peak_year": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 2100
+    },
+    "decline_year": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 2100
+    },
+    "primary_cause": {
+      "enum": [
+        "technical",
+        "economic",
+        "regulatory",
+        "competitive",
+        "ethical"
+      ]
+    },
+    "lesson_claim_id": {
+      "type": "string",
+      "pattern": "^DIP-CLM-[0-9a-f]{12}$"
+    },
+    "analytical_link_edge_id": {
+      "type": "string",
+      "pattern": "^DIP-EDG-[0-9a-f]{12}$"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-SRC-[0-9a-f]{12}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "retraction_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-SRC-[0-9a-f]{12}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "graveyard_state": {
+            "const": "retracted"
+          }
+        },
+        "required": [
+          "graveyard_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "retraction_source_ids": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

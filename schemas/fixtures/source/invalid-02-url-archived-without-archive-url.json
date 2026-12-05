@@ -1,0 +1,30 @@
+{
+  "source_id": "DIP-SRC-3531c4971fd4",
+  "tier": 1,
+  "source_type": "peer_reviewed_paper",
+  "canonical_scheme": "URL_ARCHIVED",
+  "canonical_id": "https://example.org/fixture-report",
+  "title": "Fixture paper: programmable nuclease activity at a selected locus",
+  "publisher": "Fixture Society for Test Data",
+  "pub_year": 2012,
+  "language": "en",
+  "country": "US",
+  "credibility_rubric": {
+    "doc_index_score": 28,
+    "publisher_neutrality": 18,
+    "methodology_quality": 18,
+    "reproducibility": 13,
+    "recency": 15
+  },
+  "credibility_score": 92,
+  "access_type": "open_access",
+  "document_hash": "sha256:b50db986ad9d6e1ee85f21f621b46012915c489b46221ee070b446370b4aa6f9",
+  "archive_url": null,
+  "retraction_check": {
+    "checked_at": "2026-12-05T03:30:00Z",
+    "authority": "Crossref + Retraction Watch",
+    "is_retracted": false,
+    "retraction_doi": null
+  },
+  "status": "active"
+}

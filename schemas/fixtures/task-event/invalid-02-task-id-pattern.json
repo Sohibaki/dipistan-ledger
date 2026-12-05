@@ -1,0 +1,22 @@
+{
+  "task_id": "BUILD-001",
+  "domain_id": "DIP-DOM-GENOMICS",
+  "agent_role": "extractor",
+  "status": "COMPLETED",
+  "scope": "Fixture: extract claims from one registered source",
+  "started_at": "2026-12-05T03:30:00Z",
+  "completed_at": "2026-12-05T03:42:10Z",
+  "metrics": {
+    "input_tokens": 18250,
+    "output_tokens": 2140,
+    "duration_ms": 730000,
+    "estimated_cost_usd": 0.0871
+  },
+  "created_artifact_ids": [
+    "DIP-CLM-b22d3fd6685a",
+    "DIP-EDG-0a158e80d29a"
+  ],
+  "retry_counter": 0,
+  "blocker_reason": null,
+  "git_commit": "700d155"
+}

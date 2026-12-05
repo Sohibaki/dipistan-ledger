@@ -1,0 +1,44 @@
+{
+  "domain_id": "DIP-DOM-GENOMICS",
+  "locale": "en",
+  "section_slug": "03-discoveries-inventions",
+  "title": "Fixture section: discoveries and inventions",
+  "ttl_days": null,
+  "last_reviewed_at": "2026-12-05T03:42:10Z",
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "sentence_id": "s0001",
+          "layer": "illustrative",
+          "text": "Picture a pair of molecular scissors guided by a handwritten address label.",
+          "claim_ids": [],
+          "glossary_terms": [],
+          "cross_lingual_entailment": null
+        },
+        {
+          "sentence_id": "s0002",
+          "layer": "connective",
+          "text": "The laboratory record is more precise.",
+          "claim_ids": [],
+          "glossary_terms": [],
+          "cross_lingual_entailment": null
+        },
+        {
+          "sentence_id": "s0003",
+          "layer": "factual",
+          "text": "In the fixture study, the programmable nuclease induced a targeted double-strand break at the selected locus.",
+          "claim_ids": [
+            "DIP-CLM-b22d3fd6685a"
+          ],
+          "glossary_terms": [
+            "double_strand_break"
+          ],
+          "cross_lingual_entailment": null
+        }
+      ]
+    }
+  ]
+}

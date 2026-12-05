@@ -1,0 +1,21 @@
+{
+  "entity_id": "DIP-ENT-0dd3589a7116",
+  "node_type": "Technology",
+  "canonical_ref": {
+    "scheme": "MESH",
+    "code": "D064113"
+  },
+  "labels": {
+    "en": "CRISPR-Cas Systems"
+  },
+  "aliases": {
+    "en": [
+      "CRISPR",
+      "CRISPR-Cas9"
+    ]
+  },
+  "domains": [
+    "DIP-DOM-GENOMICS"
+  ],
+  "status": "active"
+}

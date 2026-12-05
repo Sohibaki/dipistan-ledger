@@ -16,7 +16,7 @@
       "repo": "dipistan-ledger",
       "title": "Author all 9 strict JSON Schema Draft 2020-12 files with additionalProperties: false and test fixtures",
       "verification_cmd": "ls schemas/*.schema.json | wc -l | grep -q 9",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-003",

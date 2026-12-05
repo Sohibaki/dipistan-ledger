@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dipistan.com/schemas/claim.schema.json",
+  "title": "Dipistan Verified Claim",
+  "description": "Payload of ledger/claims.jsonl (SPEC-01 section 4.2): an atomic English claim anchored to exact character spans.",
+  "$comment": "Enforced by the Go engine because they need the source record or arithmetic: exact_quote matches the RAM buffer at start_char..end_char and end_char > start_char; Paywall Numeric Ban; Two-Source Rule; Future Claim Rule (>= 1 Tier 1 anchor, Tier 3/4 anchors carry role market_signal); risk_score formula and routing threshold; claim_id hash.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claim_id",
+    "domains",
+    "claim_category",
+    "statement_en",
+    "contains_numeric_or_historical_fact",
+    "is_future_claim",
+    "evidence_anchors",
+    "subject_entity_id",
+    "object_entity_ids",
+    "verification",
+    "triage",
+    "importance_score",
+    "ttl_days",
+    "last_reviewed_at",
+    "status"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "pattern": "^DIP-CLM-[0-9a-f]{12}$"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "claim_category": {
+      "enum": [
+        "numeric_benchmark",
+        "historical_milestone",
+        "black_swan_signal",
+        "future_roadmap",
+        "scientific_mechanism"
+      ]
+    },
+    "statement_en": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 600
+    },
+    "contains_numeric_or_historical_fact": {
+      "type": "boolean"
+    },
+    "is_future_claim": {
+      "type": "boolean"
+    },
+    "evidence_anchors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "document_hash",
+          "section_locator",
+          "start_char",
+          "end_char",
+          "exact_quote",
+          "char_match_verified",
+          "role"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^DIP-SRC-[0-9a-f]{12}$"
+          },
+          "document_hash": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "section_locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_char": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "exact_quote": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "char_match_verified": {
+            "const": true
+          },
+          "role": {
+            "enum": [
+              "evidence",
+              "market_signal"
+            ]
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "subject_entity_id": {
+      "type": "string",
+      "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+    },
+    "object_entity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nli_model_id",
+        "nli_entailment_score",
+        "nli_contradiction_score",
+        "verified_at"
+      ],
+      "properties": {
+        "nli_model_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "nli_entailment_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "nli_contradiction_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        }
+      }
+    },
+    "triage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "impact_weight",
+        "uncertainty_weight",
+        "contradiction_flag",
+        "risk_score",
+        "lane"
+      ],
+      "properties": {
+        "impact_weight": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "uncertainty_weight": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "contradiction_flag": {
+          "type": "boolean"
+        },
+        "risk_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "lane": {
+          "enum": [
+            "GREEN_AUTO",
+            "RED_HUMAN_GATE2"
+          ]
+        }
+      }
+    },
+    "importance_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "ttl_days": {
+      "enum": [
+        null,
+        30,
+        90
+      ]
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "verified_auto",
+        "verified_human",
+        "contested",
+        "stale",
+        "retired"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "triage": {
+            "properties": {
+              "lane": {
+                "const": "RED_HUMAN_GATE2"
+              }
+            },
+            "required": [
+              "lane"
+            ]
+          }
+        },
+        "required": [
+          "triage"
+        ]
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "enum": [
+              "draft",
+              "verified_human",
+              "contested",
+              "stale",
+              "retired"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "triage": {
+            "properties": {
+              "contradiction_flag": {
+                "const": true
+              }
+            },
+            "required": [
+              "contradiction_flag"
+            ]
+          }
+        },
+        "required": [
+          "triage"
+        ]
+      },
+      "then": {
+        "properties": {
+          "triage": {
+            "properties": {
+              "lane": {
+                "const": "RED_HUMAN_GATE2"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

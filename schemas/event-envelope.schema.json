@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dipistan.com/schemas/event-envelope.schema.json",
+  "title": "Dipistan Ledger Event Envelope",
+  "description": "Wrapper required around every line appended to /ledger/*.jsonl (SPEC-01 section 4).",
+  "$comment": "payload is validated separately against the record schema of the target ledger file.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "recorded_at",
+    "task_id",
+    "actor",
+    "operation",
+    "payload"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^evt_[0-9]{8}T[0-9]{6}Z_[0-9a-f]{6}$"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^DIP-TSK-[0-9]{8}-[0-9]{4}$"
+    },
+    "actor": {
+      "type": "string",
+      "pattern": "^(mcp:[a-z0-9][a-z0-9-]{0,31}|human:gate[1-4]|system:[a-z][a-z0-9-]{0,31})$"
+    },
+    "operation": {
+      "enum": [
+        "REGISTER",
+        "UPDATE_STATUS",
+        "RETRACT_CASCADE"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dipistan.com/schemas/black-swan.schema.json",
+  "title": "Dipistan Black Swan Record",
+  "description": "Payload of ledger/specials.jsonl for View 07: a documented low-probability, high-impact scenario.",
+  "$comment": "Enforced by the Go engine: tier1_source_ids resolve to Tier 1 sources; next_review_at <= last_reviewed_at + 30 days; impact_estimate.max >= impact_estimate.min; black_swan_id hash.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "black_swan_id",
+    "domain_id",
+    "title_en",
+    "criteria",
+    "tier1_source_ids",
+    "supporting_claim_ids",
+    "trigger_signs",
+    "impact_estimate",
+    "narrative_survival_score",
+    "last_reviewed_at",
+    "next_review_at"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "black_swan"
+    },
+    "black_swan_id": {
+      "type": "string",
+      "pattern": "^DIP-SWN-[0-9a-f]{12}$"
+    },
+    "domain_id": {
+      "type": "string",
+      "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200
+    },
+    "criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "low_probability",
+        "high_impact",
+        "retrospective_explainability"
+      ],
+      "properties": {
+        "low_probability": {
+          "const": true
+        },
+        "high_impact": {
+          "const": true
+        },
+        "retrospective_explainability": {
+          "const": true
+        }
+      }
+    },
+    "tier1_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-SRC-[0-9a-f]{12}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "supporting_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-CLM-[0-9a-f]{12}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "trigger_signs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 10,
+        "maxLength": 300
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "impact_estimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max",
+        "unit"
+      ],
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      }
+    },
+    "narrative_survival_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "next_review_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event_id": "evt_20261205T033000Z_9f8e7d",
+  "recorded_at": "2026-12-05T03:30:00Z",
+  "task_id": "DIP-TSK-20261205-0001",
+  "actor": "mcp:claude-code",
+  "operation": "REGISTER",
+  "payload": {}
+}

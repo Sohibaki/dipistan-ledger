@@ -1,0 +1,14 @@
+{
+  "edge_id": "DIP-EDG-0a158e80d29a",
+  "from_entity_id": "DIP-ENT-0dd3589a7116",
+  "to_entity_id": "DIP-ENT-c7f48985c2bc",
+  "relation_type": "ANALYTICAL_LINK",
+  "is_analytical_only": false,
+  "supporting_claim_ids": [],
+  "source_refs": [],
+  "valid_from": "2012",
+  "valid_to": null,
+  "recorded_at": "2026-12-05T03:42:10Z",
+  "confidence": 0.95,
+  "status": "active"
+}

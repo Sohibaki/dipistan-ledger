@@ -1,0 +1,15 @@
+{
+  "record_type": "graveyard",
+  "domain_id": "DIP-DOM-GENOMICS",
+  "entity_id": "DIP-ENT-0dd3589a7116",
+  "graveyard_state": "extinct",
+  "peak_year": 2009,
+  "decline_year": 2014,
+  "primary_cause": "political",
+  "lesson_claim_id": "DIP-CLM-b22d3fd6685a",
+  "analytical_link_edge_id": "DIP-EDG-cf63c5c5aedb",
+  "source_ids": [
+    "DIP-SRC-3531c4971fd4"
+  ],
+  "retraction_source_ids": []
+}
