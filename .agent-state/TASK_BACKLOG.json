@@ -151,7 +151,7 @@
       "milestone": "M4",
       "repo": "dipistan-engine",
       "title": "Implement the three publication guards (hedge loss, reverse entailment, green contradiction ceiling) and the held-for-human band",
-      "verification_cmd": "go test -race ./internal/triage/... ./internal/mcpserver/... && ./bin/dipistan eval-golden --dataset ../dipistan-ledger/benchmarks/genomics-golden-v1.jsonl --max-hallucination 1 --max-auto-published 0",
+      "verification_cmd": "go test -race ./internal/triage/... ./internal/mcpserver/... && ./bin/dipistan eval-golden --dataset ../dipistan-ledger/benchmarks/genomics-golden-v1.jsonl --max-hallucination 1 --max-auto-published 0; grep -q '\"auto_published_false_accepts\": 0' .tmp/golden_eval.json",
       "status": "COMPLETED"
     }
   ]
