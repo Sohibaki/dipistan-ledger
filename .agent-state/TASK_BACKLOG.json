@@ -8,7 +8,7 @@
       "repo": "dipistan-ledger",
       "title": "Bootstrap dipistan-ledger directory tree, .gitignore, dual licenses, and GitHub Issue challenge template",
       "verification_cmd": "test -f AGENTS.md && test -f CLAUDE.md && test -f LICENSE-DATA.md && test -f LICENSE-BENCHMARK.md",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-002",
