@@ -64,7 +64,7 @@
       "repo": "dipistan-engine",
       "title": "Implement local quantized DeBERTa-v3-mnli ONNX NLI runner, Colab batch JSONL fallback, and deterministic Risk Triage engine",
       "verification_cmd": "go test -race ./internal/nli/... ./internal/triage/...",
-      "status": "PENDING"
+      "status": "PARTIAL_AWAITING_DECISION"
     },
     {
       "task_id": "BUILD-009",
