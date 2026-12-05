@@ -1,0 +1,222 @@
+{
+  "groups": [
+    {
+      "canonical": "single-guide RNA",
+      "abbreviations": [
+        "sgRNA",
+        "sgRNAs"
+      ]
+    },
+    {
+      "canonical": "guide RNA",
+      "abbreviations": [
+        "gRNA",
+        "gRNAs"
+      ]
+    },
+    {
+      "canonical": "base editor",
+      "abbreviations": [
+        "BE",
+        "BEs"
+      ]
+    },
+    {
+      "canonical": "prime editor",
+      "abbreviations": [
+        "PE",
+        "PEs"
+      ]
+    },
+    {
+      "canonical": "adenine base editor",
+      "abbreviations": [
+        "ABE",
+        "ABEs"
+      ]
+    },
+    {
+      "canonical": "cytosine base editor",
+      "abbreviations": [
+        "CBE",
+        "CBEs"
+      ]
+    },
+    {
+      "canonical": "ribonucleoprotein",
+      "abbreviations": [
+        "RNP",
+        "RNPs"
+      ]
+    },
+    {
+      "canonical": "CRISPR interference",
+      "abbreviations": [
+        "CRISPRi"
+      ]
+    },
+    {
+      "canonical": "CRISPR-associated protein 9",
+      "abbreviations": [
+        "Cas9"
+      ]
+    },
+    {
+      "canonical": "double-strand break",
+      "abbreviations": [
+        "DSB",
+        "DSBs"
+      ]
+    },
+    {
+      "canonical": "homology-directed repair",
+      "abbreviations": [
+        "HDR"
+      ]
+    },
+    {
+      "canonical": "non-homologous end joining",
+      "abbreviations": [
+        "NHEJ"
+      ]
+    },
+    {
+      "canonical": "protospacer adjacent motif",
+      "abbreviations": [
+        "PAM",
+        "PAMs"
+      ]
+    },
+    {
+      "canonical": "adeno-associated virus",
+      "abbreviations": [
+        "AAV",
+        "AAVs"
+      ]
+    },
+    {
+      "canonical": "next-generation sequencing",
+      "abbreviations": [
+        "NGS"
+      ]
+    },
+    {
+      "canonical": "single-cell RNA sequencing",
+      "abbreviations": [
+        "scRNA-seq"
+      ]
+    },
+    {
+      "canonical": "CpG island",
+      "abbreviations": [
+        "CGI",
+        "CGIs"
+      ]
+    },
+    {
+      "canonical": "mesenchymal stem cell",
+      "abbreviations": [
+        "MSC",
+        "MSCs"
+      ]
+    },
+    {
+      "canonical": "genome-wide association",
+      "abbreviations": [
+        "GWA",
+        "GWAS"
+      ]
+    },
+    {
+      "canonical": "ventral nerve cord",
+      "abbreviations": [
+        "VNC"
+      ]
+    },
+    {
+      "canonical": "methyltransferase",
+      "abbreviations": [
+        "MTase",
+        "MTases"
+      ]
+    },
+    {
+      "canonical": "untranslated region",
+      "abbreviations": [
+        "UTR",
+        "UTRs"
+      ]
+    },
+    {
+      "canonical": "human induced pluripotent stem cell",
+      "abbreviations": [
+        "hiPSC",
+        "hiPSCs"
+      ]
+    },
+    {
+      "canonical": "human pluripotent stem cell",
+      "abbreviations": [
+        "hPSC",
+        "hPSCs"
+      ]
+    },
+    {
+      "canonical": "quantitative trait locus",
+      "abbreviations": [
+        "QTL",
+        "QTLs"
+      ]
+    },
+    {
+      "canonical": "single-nucleotide polymorphism",
+      "abbreviations": [
+        "SNP",
+        "SNPs"
+      ]
+    },
+    {
+      "canonical": "linkage disequilibrium",
+      "abbreviations": [
+        "LD"
+      ]
+    },
+    {
+      "canonical": "tumour",
+      "spellings": [
+        "tumor"
+      ]
+    },
+    {
+      "canonical": "tumour model",
+      "spellings": [
+        "tumor model"
+      ]
+    },
+    {
+      "canonical": "haematopoietic",
+      "spellings": [
+        "hematopoietic"
+      ]
+    },
+    {
+      "canonical": "interferon-beta",
+      "abbreviations": [
+        "IFN-beta"
+      ],
+      "spellings": [
+        "interferon-β",
+        "IFN-β"
+      ]
+    },
+    {
+      "canonical": "AAV-interferon-beta",
+      "abbreviations": [
+        "AAV-IFN-beta"
+      ],
+      "spellings": [
+        "AAV-IFN-β"
+      ]
+    }
+  ]
+}

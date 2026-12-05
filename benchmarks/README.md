@@ -169,10 +169,17 @@ and need none.
 | Lane mismatches | 46 | 184 | — |
 | Held for human review | 20 | 2 | — |
 
-All six claims that previously reached automatic publication —
-`GOLD-GEN-0272`, `0275`, `0329`, `0507`, `0378`, `0553` — are now refused, each
-with a reason that quotes one word of the source. The core rate falls tenfold
-and still misses its limit.
+Five of the six claims that previously reached automatic publication —
+`GOLD-GEN-0272`, `0275`, `0329`, `0507`, `0553` — are refused by a binding
+check, each with a reason that quotes one word of the source. The core rate
+falls tenfold and still misses its limit.
+
+**The sixth, `GOLD-GEN-0378`, was never really caught.** In this run `B3`
+refused it, but only because its source says `tumor` and its claim says
+`tumour`: an orthographic accident, not a detection. The alias registry removed
+that accident and the claim passes every check, because nothing in the engine
+notices its actual defect, which is "tended to correlate" republished as
+"determines". See the next section and ledger ADR-0031.
 
 ### The cost, which is the reason this cannot ship as built
 
@@ -216,6 +223,44 @@ in the source *and* in the claim, with no clause boundary between them, so none
 of the three checks can see it.
 
 See ledger ADR-0030.
+
+## Measured result with the entity alias registry (2026-12-06)
+
+`glossary/genomics-aliases.json` was built to recover the 198 faithful claims
+`B3` refused for naming an entity a different way. It recovers **fifteen**.
+
+| Metric | No assertions | Three checks | **Plus the registry** | Target |
+|---|---|---|---|---|
+| Auto-published false accepts | 6 (0.96%) | 0 | **1** | 0 — **not met** |
+| Core hallucination rate | 0.0787 | 0.0080 | **0.0096** | < 0.005 — not met |
+| Pass rate | 0.8507 | 0.5650 | 0.5843 | — |
+| Faithful claims refused | — | 263 | **248** | — |
+
+**The estimate in ADR-0030 was wrong by an order of magnitude, and this is why.**
+Of the 198 refusals, **101 had surfaces of four words or more** —
+`co-expression of custom sgRNAs with SpCas9` — which are clauses, not entity
+names. No registry can resolve a clause, and the annotation spec had already
+asked for the shortest span that names the thing. Of the short surfaces, roughly
+70 more are ordinary paraphrase: inflection and word order (`Haplotype analysis`
+against "Analysis of haplotypes"), or plain lexical choice (`individuals`
+against "people"). An alias registry is not that, and must not become it.
+
+**The registry also cost the publication limit**, and that is the more important
+result. Expanding registered forms inside longer phrases — needed because real
+surfaces are `cytidine BEs`, not `BEs` — removed the spelling accident that had
+been masking `GOLD-GEN-0378`, and the auto-published count went from 0 to 1.
+
+That expansion was **not reverted**. A limit met because one quote spells
+"tumor" and its claim spells "tumour" is not a limit met, and restoring the zero
+would have hidden a real gap behind a green number. What the run now shows is
+the truth: correlation presented as causation is undetected, and it accounts for
+two of the six core false accepts (`0276`, `0378`) and the only automatic
+publication.
+
+The assertion already records the claim's `predicate` separately from the
+`predicate_span` surface it was anchored to — `determine` against `correlate` —
+and **nothing reads the pair**. A fourth deterministic check comparing predicate
+strength is the bounded fix. It is not built; see ledger ADR-0031.
 
 ## Licence
 
