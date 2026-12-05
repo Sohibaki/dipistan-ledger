@@ -1,0 +1,780 @@
+{
+ "batch": 4,
+ "cases": [
+  {
+   "case_id": "GOLD-GEN-0469",
+   "source_snippet": "We also show that genotype imputation can be used to boost the power of many chips up to the level obtained from a hypothetical \"complete\" chip containing all the SNPs in HapMap.",
+   "candidate_claim": "Genotype imputation can lift the power of many chips to the level a hypothetical complete chip carrying every HapMap SNP would give."
+  },
+  {
+   "case_id": "GOLD-GEN-0470",
+   "source_snippet": "Our results have been encapsulated into an R software package that allows users to design future association studies and our methods provide a framework with which new chip sets can be evaluated.",
+   "candidate_claim": "The results are packaged as R software with which users can design future association studies, and the methods give a framework for evaluating new chip sets."
+  },
+  {
+   "case_id": "GOLD-GEN-0471",
+   "source_snippet": "A main conclusion of this study is that marked differences in genome coverage may not translate into appreciable differences in power and that, when taking budgetary considerations into account, the most powerful design may not always correspond to the chip with the highest coverage.",
+   "candidate_claim": "Marked differences in genome coverage do not translate into appreciable differences in power, and once budget is taken into account the most powerful design is not the chip with the highest coverage."
+  },
+  {
+   "case_id": "GOLD-GEN-0472",
+   "source_snippet": "Because of the complicated pattern of linkage disequilibrium (LD) in the human genome, power cannot be calculated analytically and must instead be assessed by simulation.",
+   "candidate_claim": "Despite the complicated pattern of linkage disequilibrium in the human genome, power can be calculated analytically rather than by simulation."
+  },
+  {
+   "case_id": "GOLD-GEN-0473",
+   "source_snippet": "To enable broad exploration of these findings, we provide an interactive website to probe intra-cell and extra-cell population differences within and between donors and reference markers for cellular classification and cellular trajectories through associated progenitor states.",
+   "candidate_claim": "An interactive website is provided so these findings can be explored widely, probing differences within and between cell populations and donors together with reference markers for classifying cells and tracing trajectories through progenitor states."
+  },
+  {
+   "case_id": "GOLD-GEN-0474",
+   "source_snippet": "Using the first data release from the HCA bone marrow tissue project, we resolved common, rare, and potentially transitional cell populations from over 100,000 hematopoietic cells spanning 35 transcriptionally coherent groups across eight healthy donors using emerging new computational approaches.",
+   "candidate_claim": "New computational approaches applied to the first HCA bone marrow data release resolved common, rare and potentially transitional populations among over 100,000 haematopoietic cells, covering 35 transcriptionally coherent groups from eight healthy donors."
+  },
+  {
+   "case_id": "GOLD-GEN-0475",
+   "source_snippet": "Using the first data release from the HCA bone marrow tissue project, we resolved common, rare, and potentially transitional cell populations from over 100,000 hematopoietic cells spanning 35 transcriptionally coherent groups across eight healthy donors using emerging new computational approaches.",
+   "candidate_claim": "The first HCA bone marrow data release yielded 85 transcriptionally coherent groups across over 100,000 haematopoietic cells from eight healthy donors."
+  },
+  {
+   "case_id": "GOLD-GEN-0476",
+   "source_snippet": "Our analyses suggest significant variation in cell-type composition and gene expression among donors, including biological processes affected by donor age.",
+   "candidate_claim": "There is significant variation in cell-type composition and gene expression between donors, including biological processes shaped by donor age."
+  },
+  {
+   "case_id": "GOLD-GEN-0477",
+   "source_snippet": "Establishing a single-cell transcriptome atlas of the larval brain provides a powerful tool to explore cell diversity and assess genetic profiles from developmental, functional and behavioral perspectives.",
+   "candidate_claim": "A single-cell transcriptome atlas of the larval brain gives a powerful tool for exploring cell diversity and examining genetic profiles from developmental, functional and behavioural angles."
+  },
+  {
+   "case_id": "GOLD-GEN-0478",
+   "source_snippet": "All major classes were further subdivided into multiple subtypes, revealing biological features of various cell-types.",
+   "candidate_claim": "Each major class was broken down further into several subtypes, which exposed biological features of the different cell types."
+  },
+  {
+   "case_id": "GOLD-GEN-0479",
+   "source_snippet": "While after starvation the composition of the brain remains unaffected, transcriptional profile of several cell clusters changed.",
+   "candidate_claim": "Starvation left the composition of the brain unchanged, while the transcriptional profile of several cell clusters shifted."
+  },
+  {
+   "case_id": "GOLD-GEN-0480",
+   "source_snippet": "We first assigned cell-type identity based on known marker genes, distinguishing five major groups: neural progenitors, differentiated neurons, glia, undifferentiated neurons and non-neural cells.",
+   "candidate_claim": "Known marker genes were used first to assign cell-type identity, separating five major groups: neural progenitors, differentiated neurons, glia, undifferentiated neurons and non-neural cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0481",
+   "source_snippet": "Therefore, when regulators of APP metabolism are modulated, luciferase expression is altered. Results To validate this experimental approach we modulated alpha-, beta-, and gamma-secretase levels and activities.",
+   "candidate_claim": "Altering regulators of APP metabolism therefore changes luciferase expression, and to validate the approach the levels and activities of the alpha-, beta- and gamma-secretases were modulated."
+  },
+  {
+   "case_id": "GOLD-GEN-0482",
+   "source_snippet": "Changes in AICD-Gal4 levels as measured by Western blot analysis were strongly and significantly correlated to the observed changes in AICD-Gal4 mediated luciferase activity.",
+   "candidate_claim": "The changes in AICD-Gal4 levels seen on Western blot were what drove the changes in AICD-Gal4 mediated luciferase activity."
+  },
+  {
+   "case_id": "GOLD-GEN-0483",
+   "source_snippet": "To determine if a known regulator of APP trafficking/maturation and Presenilin1 endoproteolysis could be detected using the AICD-Gal4 mediated luciferase assay, we knocked-down Ubiquilin 1 and observed decreased luciferase activity.",
+   "candidate_claim": "Knocking down Ubiquilin 1 raised luciferase activity in the AICD-Gal4 assay."
+  },
+  {
+   "case_id": "GOLD-GEN-0484",
+   "source_snippet": "We demonstrate for the first time that Ubiquilin 1 regulates APP metabolism in the human neuroblastoma cell line, SH-SY5Y.",
+   "candidate_claim": "Ubiquilin 1 governs APP metabolism throughout the human brain and is therefore a regulator of amyloid production in Alzheimer's disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0485",
+   "source_snippet": "Using this screening strategy we could isolate both genes with previously known function in stress tolerance as well as novel sequences with yet unknown function in salt stress tolerance from J. curcas.",
+   "candidate_claim": "The screening strategy could recover from J. curcas both genes already known to act in stress tolerance and novel sequences whose role in salt tolerance is still unknown."
+  },
+  {
+   "case_id": "GOLD-GEN-0486",
+   "source_snippet": "As a part of this screen, we optimized conditions for salt stress in J. curcas, defined parameters for salt stress in yeast, as well as isolated three salt hypersensitive yeast strains shs-2, shs-6 and shs-8 generated through a process of random mutagenesis, and exhibited growth retardation beyond 750 mM NaCl.",
+   "candidate_claim": "The screen also fixed salt stress conditions for J. curcas and for yeast and yielded three salt hypersensitive yeast strains, shs-2, shs-6 and shs-8, made by random mutagenesis, whose growth was retarded beyond 750 mM NaCl."
+  },
+  {
+   "case_id": "GOLD-GEN-0487",
+   "source_snippet": "From the screen we obtained 32 full length genes from J. curcas [GenBank accession numbers FJ489601-FJ489611, FJ619041-FJ619057 and FJ623457-FJ623460] that can confer abiotic stress tolerance.",
+   "candidate_claim": "The screen recovered 132 full-length genes from J. curcas able to confer abiotic stress tolerance."
+  },
+  {
+   "case_id": "GOLD-GEN-0488",
+   "source_snippet": "Total hip replacement was necessary in 94 hips (evolution to collapse) among the 534 hips operated before collapse (Stages I and II).",
+   "candidate_claim": "Of the 534 hips operated on before collapse at stages I and II, 94 went on to collapse and needed total hip replacement."
+  },
+  {
+   "case_id": "GOLD-GEN-0489",
+   "source_snippet": "Sixty-nine hips with stage I osteonecrosis of the femoral head at the time of surgery demonstrated total resolution of osteonecrosis based on preoperative and postoperative MRI studies; these hips did not show any changes on plain radiographs.",
+   "candidate_claim": "On MRI before and after surgery, sixty-nine hips that had stage I femoral head osteonecrosis showed complete resolution, with no change visible on plain radiographs."
+  },
+  {
+   "case_id": "GOLD-GEN-0490",
+   "source_snippet": "Patients who had the greater number of progenitor cells transplanted in their hips had better outcomes.",
+   "candidate_claim": "Outcomes were better in the patients whose hips received the greater number of progenitor cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0491",
+   "source_snippet": "Therefore in selected patients, even more advanced disease can be considered for core decompression.",
+   "candidate_claim": "Core decompression therefore remains worth considering in selected patients whose disease has advanced further."
+  },
+  {
+   "case_id": "GOLD-GEN-0492",
+   "source_snippet": "The percentage of hips affected by osteonecrosis in this series of 534 hips was 19% in patients taking corticosteroids, 28% in patients with excessive alcohol intake, and 31% in patients with sickle cell disease.",
+   "candidate_claim": "In this series of 534 hips, 31% of the hips in patients taking corticosteroids were affected by osteonecrosis."
+  },
+  {
+   "case_id": "GOLD-GEN-0493",
+   "source_snippet": "For the 371 other hips without collapse at the most recent follow up (average 12 years), the mean preoperative volume of the osteonecrosis was 26 cm(3) (minimum 12, maximum 30 cm(3)).",
+   "candidate_claim": "Among the 371 hips still free of collapse after an average of 12 years, the mean preoperative volume of the osteonecrosis was 46 cm(3)."
+  },
+  {
+   "case_id": "GOLD-GEN-0494",
+   "source_snippet": "2347 citations were reviewed and 36 studies met inclusion criteria.",
+   "candidate_claim": "Screening of 2347 citations left 36 studies that satisfied the inclusion criteria."
+  },
+  {
+   "case_id": "GOLD-GEN-0495",
+   "source_snippet": "Eight studies were randomized control trials (RCTs) and enrolled 321 participants.",
+   "candidate_claim": "Randomised controlled trials numbered eight among the included studies, and 321 participants were enrolled between them."
+  },
+  {
+   "case_id": "GOLD-GEN-0496",
+   "source_snippet": "However, further larger scale controlled clinical trials with rigorous reporting of adverse events are required to further define the safety profile of MSCs.",
+   "candidate_claim": "Larger controlled clinical trials that report adverse events rigorously are still needed to define the safety profile of MSCs more fully."
+  },
+  {
+   "case_id": "GOLD-GEN-0497",
+   "source_snippet": "A total of 1012 participants with clinical conditions of ischemic stroke, Crohn's disease, cardiomyopathy, myocardial infarction, graft versus host disease, and healthy volunteers were included.",
+   "candidate_claim": "The 1012 participants included people with multiple sclerosis, Crohn's disease, cardiomyopathy, myocardial infarction and graft versus host disease, along with healthy volunteers."
+  },
+  {
+   "case_id": "GOLD-GEN-0498",
+   "source_snippet": "Meta-analysis of the RCTs did not detect an association between acute infusional toxicity, organ system complications, infection, death or malignancy.",
+   "candidate_claim": "Meta-analysis of the randomised trials establishes that mesenchymal stromal cell infusion causes no acute toxicity, organ complications, infection, death or malignancy in any patient group."
+  },
+  {
+   "case_id": "GOLD-GEN-0499",
+   "source_snippet": "CD45RA(+) Tregs highly express α4β7 integrin, CD62L and CC motif receptor 7 (CCR7).",
+   "candidate_claim": "High levels of alpha4beta7 integrin, CD62L and CC motif receptor 7 are expressed by CD45RA(+) Tregs."
+  },
+  {
+   "case_id": "GOLD-GEN-0500",
+   "source_snippet": "Tregs can be expanded from patient blood and were safely used in recent phase 1 studies in graft versus host disease and type 1 diabetes.",
+   "candidate_claim": "Tregs can be grown from the blood of patients and were used safely in recent phase 1 trials in graft versus host disease and type 1 diabetes."
+  },
+  {
+   "case_id": "GOLD-GEN-0501",
+   "source_snippet": "Mucosal T cells are resistant to Treg-mediated suppression in active CD.",
+   "candidate_claim": "In active Crohn's disease, mucosal T cells resist suppression by Tregs."
+  },
+  {
+   "case_id": "GOLD-GEN-0502",
+   "source_snippet": "Expanded CD45RA(+) Tregs have an epigenetically stable FOXP3 locus and do not convert to a Th17 phenotype in vitro, in contrast to CD45RA(-) Tregs.",
+   "candidate_claim": "Expanded CD45RA(+) Tregs carry an epigenetically stable FOXP3 locus and readily convert to a Th17 phenotype in vitro, just as CD45RA(-) Tregs do."
+  },
+  {
+   "case_id": "GOLD-GEN-0503",
+   "source_snippet": "CD45RA(+) Tregs also home to human small bowel in a C.B-17 severe combined immune deficiency (SCID) xenotransplant model.",
+   "candidate_claim": "Infused CD45RA(+) Tregs home to the inflamed small bowel of patients with Crohn's disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0504",
+   "source_snippet": "Variant surface antigens (VSAs) are typically organized into large subtelomeric gene families that play critical roles in virulence and immune evasion.",
+   "candidate_claim": "Variant surface antigens are usually arranged in large subtelomeric gene families that are critical to virulence and to evasion of the immune system."
+  },
+  {
+   "case_id": "GOLD-GEN-0505",
+   "source_snippet": "Many important aspects of VSA function and evolution remain obscure, impeding our understanding of virulence mechanisms and vaccine development.",
+   "candidate_claim": "Much about how variant surface antigens function and evolve is still obscure, which holds back understanding of virulence mechanisms and vaccine development."
+  },
+  {
+   "case_id": "GOLD-GEN-0506",
+   "source_snippet": "To gain further insights into VSA function and evolution, we comparatively classified and examined known VSA gene families across seven Plasmodium species. Results We identified a set of ultra-conserved orthologs within the largest Plasmodium gene family pir, which should be considered as high-priority targets for experimental functional characterization and vaccine development.",
+   "candidate_claim": "Known VSA gene families were classified and compared across seven Plasmodium species, and a set of ultra-conserved orthologues was found within pir, the largest Plasmodium gene family, which should be treated as high-priority targets for functional characterisation and vaccine development."
+  },
+  {
+   "case_id": "GOLD-GEN-0507",
+   "source_snippet": "Finally, we present new conclusive evidence that the major Plasmodium VSAs PfEMP1, SICAvar, and SURFIN are evolutionarily linked through a modular and structurally conserved intracellular domain. Conclusion Our comparative analysis of Plasmodium VSA gene families revealed important functional and evolutionary insights, which can now serve as starting points for further experimental studies.",
+   "candidate_claim": "Every variant surface antigen family of Plasmodium descends from a single ancestor, linked by a conserved modular intracellular domain."
+  },
+  {
+   "case_id": "GOLD-GEN-0508",
+   "source_snippet": "In the patient's but not the parents' DNA we found a c.743 G>A, p.Arg248Gln (CCDS11118.1) TP53 mutation in 3-20% of sequencing reads, a level that would not generally be detectable by Sanger sequencing.",
+   "candidate_claim": "A c.743 G>A, p.Arg248Gln TP53 mutation was present in 3-20% of sequencing reads in the patient's DNA but in neither parent's, a level that Sanger sequencing would generally miss."
+  },
+  {
+   "case_id": "GOLD-GEN-0509",
+   "source_snippet": "Homozygosity for this mutation was detected in all tumor samples analyzed, and germline mosaicism was demonstrated by analysis of the child's newborn blood spot DNA.",
+   "candidate_claim": "Every tumour sample examined was homozygous for the mutation, and DNA from the child's newborn blood spot demonstrated germline mosaicism."
+  },
+  {
+   "case_id": "GOLD-GEN-0510",
+   "source_snippet": "Our data clearly demonstrate age- and exposure-related differences in tissue-specific methylation and significant age-associated methylation patterns which are CpG island context-dependent.",
+   "candidate_claim": "The data clearly show differences in tissue-specific methylation tied to age and exposure, and significant age-related methylation patterns that depend on CpG island context."
+  },
+  {
+   "case_id": "GOLD-GEN-0511",
+   "source_snippet": "This work provides novel insight into the role of aging and the environment in susceptibility to diseases such as cancer and critically informs the field of epigenomics by providing evidence of epigenetic dysregulation by age-related methylation alterations.",
+   "candidate_claim": "The work gives new insight into how ageing and the environment bear on susceptibility to diseases such as cancer, and informs epigenomics by evidencing epigenetic dysregulation through age-related changes in methylation."
+  },
+  {
+   "case_id": "GOLD-GEN-0512",
+   "source_snippet": "We analyzed 217 non-pathologic human tissues from 10 anatomic sites at 1,413 autosomal CpG loci associated with 773 genes to investigate tissue-specific differences in DNA methylation and to discern how aging and exposures contribute to normal variation in methylation.",
+   "candidate_claim": "To examine tissue-specific differences in DNA methylation and how ageing and exposures contribute to normal variation, 217 non-pathologic human tissues from 10 anatomic sites were analysed at 1,413 autosomal CpG loci associated with 773 genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0513",
+   "source_snippet": "In solid tissues (n = 119) we found striking, highly significant CpG island-dependent correlations between age and methylation; loci in CpG islands gained methylation with age, loci not in CpG islands lost methylation with age (P<0.001), and this pattern was consistent across tissues and in an analysis of blood-derived DNA.",
+   "candidate_claim": "Ageing causes loci inside CpG islands to gain methylation and loci outside them to lose it, across solid tissues and in blood-derived DNA alike."
+  },
+  {
+   "case_id": "GOLD-GEN-0514",
+   "source_snippet": "Several plant viruses have been shown to encode proteins which can counteract PTGS.",
+   "candidate_claim": "Proteins able to counteract post-transcriptional gene silencing have been shown to be encoded by several plant viruses."
+  },
+  {
+   "case_id": "GOLD-GEN-0515",
+   "source_snippet": "P15 is a small cysteine-rich protein with no sequence similarity to previously described PTGS-suppressor proteins which has several novel properties.",
+   "candidate_claim": "The small cysteine-rich protein shares no sequence similarity with suppressors of PTGS described earlier and has several novel properties."
+  },
+  {
+   "case_id": "GOLD-GEN-0516",
+   "source_snippet": "It possesses four C-terminal proximal heptad repeats that can potentially mediate a coiled-coil interaction and is targeted to peroxisomes via a C-terminal SKL motif.",
+   "candidate_claim": "Heptad repeats sit near the protein's C-terminus and could potentially mediate a coiled-coil interaction, while a C-terminal SKL motif sends the protein to peroxisomes."
+  },
+  {
+   "case_id": "GOLD-GEN-0517",
+   "source_snippet": "It possesses four C-terminal proximal heptad repeats that can potentially mediate a coiled-coil interaction and is targeted to peroxisomes via a C-terminal SKL motif.",
+   "candidate_claim": "The protein carries four heptad repeats proximal to its C-terminus that can potentially mediate a coiled-coil interaction, and a C-terminal SKL motif targets it to peroxisomes."
+  },
+  {
+   "case_id": "GOLD-GEN-0518",
+   "source_snippet": "However, the utility of the system is limited because the ectopic protein expression ceases after 2-3 days.",
+   "candidate_claim": "The system's usefulness is limited because ectopic expression of the protein stops after a few days."
+  },
+  {
+   "case_id": "GOLD-GEN-0519",
+   "source_snippet": "We describe a system based on co-expression of a viral-encoded suppressor of gene silencing, the p19 protein of tomato bushy stunt virus (TBSV), that prevents the onset of PTGS in the infiltrated tissues and allows high level of transient expression.",
+   "candidate_claim": "A system is described in which a virus-encoded suppressor of gene silencing is co-expressed, preventing post-transcriptional gene silencing from starting in the infiltrated tissues and allowing high-level transient expression."
+  },
+  {
+   "case_id": "GOLD-GEN-0520",
+   "source_snippet": "Expression of a range of proteins was enhanced 50-folds or more in the presence of p19 so that protein purification could be achieved from as little as 100 mg of infiltrated leaf material.",
+   "candidate_claim": "With the suppressor present, a range of proteins was expressed at least 50-fold more strongly, so that protein purification could be achieved from as little as 100 mg of infiltrated leaf material."
+  },
+  {
+   "case_id": "GOLD-GEN-0521",
+   "source_snippet": "The effect of p19 was not saturated in cells that had received up to four individual T-DNAs and persisted until leaf senescence.",
+   "candidate_claim": "In cells that had taken up as many as four separate T-DNAs the effect was still not saturated, and it lasted until the leaves senesced."
+  },
+  {
+   "case_id": "GOLD-GEN-0522",
+   "source_snippet": "Duchenne muscular dystrophy (DMD) is a devastating disease affecting about 1 out of 5000 male births and caused by mutations in the dystrophin gene.",
+   "candidate_claim": "Duchenne muscular dystrophy, which arises from mutations in the dystrophin gene, is a devastating disease affecting roughly 1 out of 5000 male births."
+  },
+  {
+   "case_id": "GOLD-GEN-0523",
+   "source_snippet": "In this study, adeno-associated virus was used to deliver the clustered regularly interspaced short palindromic repeats (CRISPR)-Cas9 system to the mdx mouse model of DMD to remove the mutated exon 23 from the dystrophin gene.",
+   "candidate_claim": "In this study the CRISPR-Cas9 system was carried into the mdx mouse model of DMD by adeno-associated virus in order to excise the mutated exon 23 of the dystrophin gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0524",
+   "source_snippet": "Exon 23 deletion by CRISPR-Cas9 resulted in expression of the modified dystrophin gene, partial recovery of functional dystrophin protein in skeletal myofibers and cardiac muscle, improvement of muscle biochemistry, and significant enhancement of muscle force.",
+   "candidate_claim": "Deleting exon 23 with CRISPR-Cas9 produced expression of the modified dystrophin gene, partial recovery of functional dystrophin in skeletal myofibres and cardiac muscle, better muscle biochemistry and a significant gain in muscle force."
+  },
+  {
+   "case_id": "GOLD-GEN-0525",
+   "source_snippet": "This work establishes CRISPR-Cas9-based genome editing as a potential therapy to treat DMD.",
+   "candidate_claim": "This work establishes genome editing based on CRISPR-Cas9 as a potential therapy for Duchenne muscular dystrophy."
+  },
+  {
+   "case_id": "GOLD-GEN-0526",
+   "source_snippet": "Here, we report a programmable \"base editing\" system to induce precise base conversion with high efficiency in zebrafish.",
+   "candidate_claim": "A programmable base editing system induces precise base conversions with high efficiency in every vertebrate tested, from zebrafish to human embryos."
+  },
+  {
+   "case_id": "GOLD-GEN-0527",
+   "source_snippet": "We observe cell type-specific effects of aging, uncovering increased cholesterol biosynthesis in type-2 pneumocytes and lipofibroblasts and altered relative frequency of airway epithelial cells as hallmarks of lung aging.",
+   "candidate_claim": "Aging raises cholesterol biosynthesis in every cell type of the lung and shifts the frequency of all lung epithelial populations."
+  },
+  {
+   "case_id": "GOLD-GEN-0528",
+   "source_snippet": "Our results demonstrate that primitive UCB-MSCs have biological advantages in comparison to adult sources, making UCB-MSCs a useful model for clinical applications of cell therapy.",
+   "candidate_claim": "Cord blood mesenchymal stem cells are superior to all adult sources and are already an approved cell therapy for incurable diseases."
+  },
+  {
+   "case_id": "GOLD-GEN-0529",
+   "source_snippet": "Our study demonstrated that PDLSCs possess low immunogenicity and marked immunosuppression via PGE2-induced T-cell anergy.",
+   "candidate_claim": "Periodontal ligament stem cells are non-immunogenic and can therefore be transplanted between unrelated human patients without any immunosuppressive drugs."
+  },
+  {
+   "case_id": "GOLD-GEN-0530",
+   "source_snippet": "Delivery of the CHM cDNA to affected cells restores REP1 enzymatic activity and also restores proper protein trafficking.",
+   "candidate_claim": "Delivering the CHM cDNA to affected cells restored enzymatic activity and protein trafficking, and so halted retinal degeneration in patients with choroideremia."
+  },
+  {
+   "case_id": "GOLD-GEN-0531",
+   "source_snippet": "Poretools operates directly on the native FAST5 (an application of the HDF5 standard) file format produced by ONT and provides a wealth of format conversion utilities and data exploration and visualization tools. Availability and implementation Poretools is an open-source software and is written in Python as both a suite of command line utilities and a Python application programming interface.",
+   "candidate_claim": "Poretools reads the native output of every nanopore sequencing platform and provides a complete pipeline from raw signal through to a finished genome assembly."
+  },
+  {
+   "case_id": "GOLD-GEN-0532",
+   "source_snippet": "Here we describe and benchmark VAAST 2.0, which uses a novel conservation-controlled AAS matrix (CASM), to incorporate information about phylogenetic conservation.",
+   "candidate_claim": "The conservation-controlled substitution matrix lets the tool pinpoint the causal variant in any personal genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0533",
+   "source_snippet": "Co-delivery of the B2L gene with an influenza gene-vaccine significantly improved protection in mice.",
+   "candidate_claim": "Co-delivering the B2L gene with a gene vaccine significantly improves protection against influenza in humans."
+  },
+  {
+   "case_id": "GOLD-GEN-0534",
+   "source_snippet": "Using cytidine deaminase fused to Cas9 nickase, up to 28% of site-specific single-base mutations are achieved in multiple gene loci.",
+   "candidate_claim": "Fusing cytidine deaminase to Cas9 nickase achieved site-specific single-base mutations at up to 82% of target sites in multiple gene loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0535",
+   "source_snippet": "Here we achieve A-to-G conversion in vivo at frequencies up to 100% by microinjection of ABE mRNA together with sgRNAs.",
+   "candidate_claim": "Microinjection of ABE mRNA with sgRNAs achieved A-to-G conversion in vivo at frequencies of up to 45%."
+  },
+  {
+   "case_id": "GOLD-GEN-0536",
+   "source_snippet": "Finally, we describe and validate simple strategies that improve the targeting range of RGNs from 1 in every 128 basepairs (bps) of random DNA sequence to 1 in every 8 bps.",
+   "candidate_claim": "Simple strategies improved the targeting range of the nucleases from one site in every 128 basepairs of random DNA to one site in every 2 basepairs."
+  },
+  {
+   "case_id": "GOLD-GEN-0537",
+   "source_snippet": "We found associations of frequent single nucleotide polymorphisms (SNPs) with considerable differences in the metabolic homeostasis of the human body, explaining up to 12% of the observed variance.",
+   "candidate_claim": "Frequent single nucleotide polymorphisms were associated with considerable differences in metabolic homeostasis, explaining up to 42% of the observed variance."
+  },
+  {
+   "case_id": "GOLD-GEN-0538",
+   "source_snippet": "We also find that imputation accuracy can be greatly enhanced by expanding the reference panel to contain thousands of chromosomes and that IMPUTE v2 outperforms other methods in this setting at both rare and common SNPs, with overall error rates that are 15%-20% lower than those of the closest competing method.",
+   "candidate_claim": "Expanding the reference panel to thousands of chromosomes greatly improved imputation accuracy, and IMPUTE v2 reached overall error rates 50%-60% lower than the closest competing method."
+  },
+  {
+   "case_id": "GOLD-GEN-0539",
+   "source_snippet": "The largest scaffold in the new assembly incorporates 95 initial-assembly scaffolds.",
+   "candidate_claim": "The largest scaffold of the new assembly absorbs 59 scaffolds of the initial assembly."
+  },
+  {
+   "case_id": "GOLD-GEN-0540",
+   "source_snippet": "In this study, we have analyzed DNA methylation changes upon long-term culture of MSC by using the HumanMethylation27 BeadChip microarray assessing 27,578 unique CpG sites.",
+   "candidate_claim": "DNA methylation changes over long-term culture were analysed with a BeadChip microarray covering 275,780 unique CpG sites."
+  },
+  {
+   "case_id": "GOLD-GEN-0541",
+   "source_snippet": "A recently developed adenine base editor (ABE) efficiently converts A to G and is potentially useful for clinical applications.",
+   "candidate_claim": "The recently developed adenine base editor converts A to G efficiently and is useful for clinical applications."
+  },
+  {
+   "case_id": "GOLD-GEN-0542",
+   "source_snippet": "Taken together, ABE is highly efficient and precise in vivo, making it feasible to model and potentially cure relevant genetic diseases.",
+   "candidate_claim": "The adenine base editor is highly efficient and precise in vivo, and it cures the genetic diseases that it is used to model."
+  },
+  {
+   "case_id": "GOLD-GEN-0543",
+   "source_snippet": "The gene transfer is efficient and the preliminary safety data are encouraging.",
+   "candidate_claim": "The gene transfer is efficient and the safety data show that the treatment is safe."
+  },
+  {
+   "case_id": "GOLD-GEN-0544",
+   "source_snippet": "Recently several reports suggest that they also contribute to the inflammatory response in adult animals.",
+   "candidate_claim": "Several reports have established that these proteins also contribute to the inflammatory response in adult animals."
+  },
+  {
+   "case_id": "GOLD-GEN-0545",
+   "source_snippet": "Our results suggest that common genetic polymorphisms induce major differentiations in the metabolic make-up of the human population.",
+   "candidate_claim": "Common genetic polymorphisms induce major differentiations in the metabolic make-up of the human population."
+  },
+  {
+   "case_id": "GOLD-GEN-0546",
+   "source_snippet": "Administration of B2 may provide the opportunity to significantly impact host immunity while being itself only weakly recognized.",
+   "candidate_claim": "Administering B2 significantly impacts host immunity while B2 itself is only weakly recognized."
+  },
+  {
+   "case_id": "GOLD-GEN-0547",
+   "source_snippet": "Haplotype analysis showed a common haplotype in all six families. Conclusions We conclude that the MLH1 variant is a pathogenic mutation and genealogy and haplotype analysis results strongly suggest that it is a Dutch founder mutation.",
+   "candidate_claim": "Haplotype analysis found a common haplotype in all six families, and the genealogy and haplotype results prove that the MLH1 variant is a Dutch founder mutation."
+  },
+  {
+   "case_id": "GOLD-GEN-0548",
+   "source_snippet": "Our analyses reveal that GC bias only lowers assembly completeness when the degree of GC bias is above a threshold.",
+   "candidate_claim": "GC bias lowers assembly completeness at every level of bias, with no threshold below which it leaves completeness untouched."
+  },
+  {
+   "case_id": "GOLD-GEN-0549",
+   "source_snippet": "Increasing the total amount of NGS data thus rescues the assembly fragmentation because of GC bias.",
+   "candidate_claim": "Raising the total amount of sequencing data does not rescue the assembly fragmentation caused by GC bias."
+  },
+  {
+   "case_id": "GOLD-GEN-0550",
+   "source_snippet": "In addition, lack of immunological rejections in the animals that received the allogeneic PDLSCs transplantation was observed.",
+   "candidate_claim": "The animals that received the allogeneic stem cell transplants showed immunological rejection."
+  },
+  {
+   "case_id": "GOLD-GEN-0551",
+   "source_snippet": "However, lack of cell type-specific tools have limited our ability to study the origin of individual cell types and stem cell units.",
+   "candidate_claim": "Cell type-specific tools were plentiful and placed no limit on the study of the origin of individual cell types and stem cell units."
+  },
+  {
+   "case_id": "GOLD-GEN-0552",
+   "source_snippet": "Overall, methylation patterns were maintained throughout both long-term culture and aging but highly significant differences were observed at specific CpG sites.",
+   "candidate_claim": "Methylation patterns were globally disrupted by both long-term culture and aging, and no significant differences were seen at individual CpG sites."
+  },
+  {
+   "case_id": "GOLD-GEN-0553",
+   "source_snippet": "The initial step of evaluating safety of the treatment was carried out by evaluating for acute retinal histopathologic effects in normal-sighted mice and no obvious toxicity was identified.",
+   "candidate_claim": "Evaluation of acute retinal histopathology in normal-sighted mice identified obvious toxicity from the treatment."
+  },
+  {
+   "case_id": "GOLD-GEN-0554",
+   "source_snippet": "The new assembly (115.2 Mb) is similar in length to the initial assembly (116.7 Mb) but contains 1,272 (approximately 50%) fewer scaffolds.",
+   "candidate_claim": "The initial assembly measures 115.2 Mb, while the new assembly is 116.7 Mb long."
+  },
+  {
+   "case_id": "GOLD-GEN-0555",
+   "source_snippet": "The total gene number (15,254) is similar to that of the initial set (15,582), but the new set includes 3,330 models at genomic sites where none were present in the initial set, and 1,779 models that represent fusions of multiple previously incomplete models.",
+   "candidate_claim": "The new gene model set contains 15,582 models, while the initial set totals 15,254."
+  },
+  {
+   "case_id": "GOLD-GEN-0556",
+   "source_snippet": "However, none of the nine non-FTO SNPs revealed significant transmission disequilibrium. Conclusions/significance Our GWA for extreme early onset obesity substantiates that variation in FTO strongly contributes to early onset obesity.",
+   "candidate_claim": "Nine of the FTO SNPs showed no significant transmission disequilibrium."
+  },
+  {
+   "case_id": "GOLD-GEN-0557",
+   "source_snippet": "We also find that imputation accuracy can be greatly enhanced by expanding the reference panel to contain thousands of chromosomes and that IMPUTE v2 outperforms other methods in this setting at both rare and common SNPs, with overall error rates that are 15%-20% lower than those of the closest competing method.",
+   "candidate_claim": "The closest competing method achieved overall error rates 15%-20% lower than IMPUTE v2 at both rare and common SNPs."
+  },
+  {
+   "case_id": "GOLD-GEN-0558",
+   "source_snippet": "We show that the CASM approach improves VAAST's variant prioritization accuracy compared to its previous implementation, and compared to SIFT, PolyPhen-2, and MutationTaster.",
+   "candidate_claim": "The conservation-controlled matrix improves the tool's variant prioritization accuracy relative to its earlier implementation and to SIFT, PolyPhen-2 and CADD."
+  },
+  {
+   "case_id": "GOLD-GEN-0559",
+   "source_snippet": "We identified four genetic variants in genes coding for enzymes (FADS1, LIPC, SCAD, MCAD) where the corresponding metabolic phenotype (metabotype) clearly matches the biochemical pathways in which these enzymes are active.",
+   "candidate_claim": "Four genetic variants were identified in enzyme-coding genes - FADS1, LIPC, FTO and MCAD - whose metabolic phenotype matches the pathways those enzymes act in."
+  },
+  {
+   "case_id": "GOLD-GEN-0560",
+   "source_snippet": "The product of the B2L gene, a homolog of vaccinia F13L, was identified as the factor eliciting immune cell accumulation at sites of skin inoculation.",
+   "candidate_claim": "The product of the B2L gene, a homolog of vaccinia A27L, was identified as the factor drawing immune cells to sites of skin inoculation."
+  },
+  {
+   "case_id": "GOLD-GEN-0561",
+   "source_snippet": "Of these, 56 are annotated as transcription factors, including two previously reported activators of the locus, ETS2 and JUNB.",
+   "candidate_claim": "Among the annotated transcription factors were two previously reported activators of the locus, the ETS family and JUND."
+  },
+  {
+   "case_id": "GOLD-GEN-0562",
+   "source_snippet": "Notably, methylation changes in MSC were overlapping in long-term culture and aging in vivo.",
+   "candidate_claim": "Long-term culture causes the methylation changes that cells undergo during aging in vivo."
+  },
+  {
+   "case_id": "GOLD-GEN-0563",
+   "source_snippet": "It is the main cause of tooth loss and associated with a number of systemic diseases.",
+   "candidate_claim": "The disease is the main cause of tooth loss, and it also causes a number of systemic diseases."
+  },
+  {
+   "case_id": "GOLD-GEN-0564",
+   "source_snippet": "We show that aging leads to increased transcriptional noise, indicating deregulated epigenetic control.",
+   "candidate_claim": "Deregulated epigenetic control is what causes the increased transcriptional noise seen in aged lungs."
+  },
+  {
+   "case_id": "GOLD-GEN-0565",
+   "source_snippet": "More than 40 gene families, called CRISPR-associated sequences (CASs), appear in conjunction with these repeats and are thought to be involved in the propagation and functioning of CRISPRs.",
+   "candidate_claim": "More than 40 gene families, the CRISPR-associated sequences, appear alongside these repeats and are thought to take part in the propagation and functioning of CRISPRs."
+  },
+  {
+   "case_id": "GOLD-GEN-0566",
+   "source_snippet": "It has been recently shown that CRISPR provides acquired resistance against viruses in prokaryotes. Results Here we analyze CRISPR repeats identified in 195 microbial genomes and show that they can be organized into multiple clusters based on sequence similarity.",
+   "candidate_claim": "CRISPR repeats found in 195 microbial genomes can be arranged into several clusters on the basis of sequence similarity, and CRISPR has recently been shown to confer acquired resistance to viruses in prokaryotes."
+  },
+  {
+   "case_id": "GOLD-GEN-0567",
+   "source_snippet": "We selected eight representatives of phylogenetically defined type II CRISPR-Cas groups to analyze possible coevolution of Cas9 and dual-RNA.",
+   "candidate_claim": "Eight representatives of the phylogenetically defined type II CRISPR-Cas groups were picked in order to examine the possible coevolution of Cas9 and dual-RNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0568",
+   "source_snippet": "We demonstrate that these two components are interchangeable only between closely related type II systems when the PAM sequence is adjusted to the investigated Cas9 protein.",
+   "candidate_claim": "The two components can be exchanged only between closely related type II systems, and only once the PAM sequence is matched to the Cas9 protein under study."
+  },
+  {
+   "case_id": "GOLD-GEN-0569",
+   "source_snippet": "Here we achieve A-to-G conversion in vivo at frequencies up to 100% by microinjection of ABE mRNA together with sgRNAs.",
+   "candidate_claim": "Injecting ABE mRNA together with sgRNAs produced A-to-G conversion in living animals at frequencies reaching 100%."
+  },
+  {
+   "case_id": "GOLD-GEN-0570",
+   "source_snippet": "Base editing tools will be very useful for gene correction because they can produce highly specific DNA substitutions without the introduction of any donor DNA, but dedicated web-based tools to facilitate the use of such tools have not yet been developed. Results We present two web tools for base editors, named BE-Designer and BE-Analyzer.",
+   "candidate_claim": "Two web tools for base editors, BE-Designer and BE-Analyzer, are presented; base editing will be very useful for gene correction because it can produce highly specific DNA substitutions without any donor DNA being introduced, yet no dedicated web tools for it had been built."
+  },
+  {
+   "case_id": "GOLD-GEN-0571",
+   "source_snippet": "Furthermore, because the tool runs client-side, large amounts of targeted deep sequencing data (< 1 GB) do not need to be uploaded to a server, substantially reducing running time and increasing data security.",
+   "candidate_claim": "Because the tool runs on the client side, targeted deep sequencing datasets of under 1 GB need never be uploaded to a server, which cuts running time substantially and improves data security."
+  },
+  {
+   "case_id": "GOLD-GEN-0572",
+   "source_snippet": "The new assembly (115.2 Mb) is similar in length to the initial assembly (116.7 Mb) but contains 1,272 (approximately 50%) fewer scaffolds.",
+   "candidate_claim": "At 115.2 Mb the new assembly is close in length to the initial 116.7 Mb assembly, but it holds 1,272 fewer scaffolds, a reduction of roughly 50%."
+  },
+  {
+   "case_id": "GOLD-GEN-0573",
+   "source_snippet": "The total gene number (15,254) is similar to that of the initial set (15,582), but the new set includes 3,330 models at genomic sites where none were present in the initial set, and 1,779 models that represent fusions of multiple previously incomplete models.",
+   "candidate_claim": "The new gene model set totals 15,254 models, close to the 15,582 of the initial set, yet it adds 3,330 models at genomic sites where the initial set had none and 1,779 models that fuse several previously incomplete ones."
+  },
+  {
+   "case_id": "GOLD-GEN-0574",
+   "source_snippet": "We aimed to identify and subsequently confirm the 15 SNPs (minor allele frequency > or =10%) with the lowest p-values of the GWA by four genetic models: additive, recessive, dominant and allelic.",
+   "candidate_claim": "The aim was to pick out the 15 SNPs with the lowest genome-wide association p-values and a minor allele frequency of at least 10%, and then to confirm them under four genetic models: additive, recessive, dominant and allelic."
+  },
+  {
+   "case_id": "GOLD-GEN-0575",
+   "source_snippet": "For confirmation we genotyped 11 of these in the 644 independent families (of the six FTO SNPs we chose only two representing the LD bock).",
+   "candidate_claim": "Eleven of these SNPs were genotyped for confirmation in the 644 independent families, and of the six FTO SNPs only two, representing the LD block, were carried forward."
+  },
+  {
+   "case_id": "GOLD-GEN-0576",
+   "source_snippet": "To test this hypothesis, we conducted what is, to the best of our knowledge, the first GWA study with metabolomics based on the quantitative measurement of 363 metabolites in serum of 284 male participants of the KORA study.",
+   "candidate_claim": "To test this hypothesis the authors carried out what is, to their knowledge, the first genome-wide association study with metabolomics, quantifying 363 metabolites in the serum of 284 male KORA participants."
+  },
+  {
+   "case_id": "GOLD-GEN-0577",
+   "source_snippet": "Most imputation analyses to date have used the HapMap as a reference dataset, but new reference panels (such as controls genotyped on multiple SNP chips and densely typed samples from the 1,000 Genomes Project) will soon allow a broader range of SNPs to be imputed with higher accuracy, thereby increasing power.",
+   "candidate_claim": "Imputation analyses have mostly used the HapMap as their reference, but new panels such as controls typed on several SNP chips and densely typed samples from the 1,000 Genomes Project will soon let a wider range of SNPs be imputed more accurately and so raise power."
+  },
+  {
+   "case_id": "GOLD-GEN-0578",
+   "source_snippet": "This screen revealed 285 cDNAs that putatively regulate the transcriptional activation of INK4a.",
+   "candidate_claim": "The screen turned up 285 cDNAs that putatively govern transcriptional activation of INK4a."
+  },
+  {
+   "case_id": "GOLD-GEN-0579",
+   "source_snippet": "Of these, 56 are annotated as transcription factors, including two previously reported activators of the locus, ETS2 and JUNB.",
+   "candidate_claim": "Fifty-six of them carry a transcription-factor annotation, among them ETS2 and JUNB, two activators of the locus that had been reported before."
+  },
+  {
+   "case_id": "GOLD-GEN-0580",
+   "source_snippet": "Significant periodontal tissue regeneration was achieved in both the autologous and the allogeneic PDLSCs transplantation group at 12 weeks post-PDLSCs transplantation.",
+   "candidate_claim": "Twelve weeks after transplantation, significant periodontal tissue regeneration had been achieved in both the autologous and the allogeneic stem cell groups."
+  },
+  {
+   "case_id": "GOLD-GEN-0581",
+   "source_snippet": "Within 2-3 months of in vitro culture-expansion, mesenchymal stromal cells (MSC) undergo replicative senescence characterized by cell enlargement, loss of differentiation potential and ultimate growth arrest.",
+   "candidate_claim": "After 2-3 months of culture expansion in vitro, mesenchymal stromal cells enter replicative senescence, marked by cell enlargement, loss of differentiation potential and finally growth arrest."
+  },
+  {
+   "case_id": "GOLD-GEN-0582",
+   "source_snippet": "In this study, we have analyzed DNA methylation changes upon long-term culture of MSC by using the HumanMethylation27 BeadChip microarray assessing 27,578 unique CpG sites.",
+   "candidate_claim": "DNA methylation changes over long-term culture of these cells were analysed with the HumanMethylation27 BeadChip microarray, which assesses 27,578 unique CpG sites."
+  },
+  {
+   "case_id": "GOLD-GEN-0583",
+   "source_snippet": "Using cytidine deaminase fused to Cas9 nickase, up to 28% of site-specific single-base mutations are achieved in multiple gene loci.",
+   "candidate_claim": "Cytidine deaminase fused to Cas9 nickase achieved site-specific single-base mutations at rates of up to 28% across multiple gene loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0584",
+   "source_snippet": "Using ratios of certain metabolite concentrations as a proxy for enzymatic activity, up to 28% of the variance can be explained (p-values 10(-16) to 10(-21)).",
+   "candidate_claim": "When ratios of particular metabolite concentrations stand in for enzymatic activity, as much as 28% of the variance is accounted for, at p-values between 10(-16) and 10(-21)."
+  },
+  {
+   "case_id": "GOLD-GEN-0585",
+   "source_snippet": "In approximately half, 5'-ends were precisely mapped using 5'-full-length ESTs, an important refinement even in otherwise unchanged models. Conclusion Using these new resources, we identify a population of non-canonical (non-GT-AG) introns and also find that approximately 20% of Ciona genes reside in operons and that operons contain a high proportion of single-exon genes.",
+   "candidate_claim": "Roughly 20% of Ciona genes sit in operons, and those operons hold a high proportion of single-exon genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0586",
+   "source_snippet": "Here we demonstrate that RGN-induced mutations are heritable, with efficiencies of germline transmission reaching as high as 100%.",
+   "candidate_claim": "The mutations induced by these nucleases are passed on through the germline, with transmission efficiencies reaching as high as 100%."
+  },
+  {
+   "case_id": "GOLD-GEN-0587",
+   "source_snippet": "Here, we use single cell transcriptomics and mass spectrometry-based proteomics to quantify changes in cellular activity states across 30 cell types and chart the lung proteome of young and old mice.",
+   "candidate_claim": "Single cell transcriptomics and mass-spectrometry proteomics were used to measure shifts in cellular activity states across 30 cell types and to chart the lung proteome of young and old mice."
+  },
+  {
+   "case_id": "GOLD-GEN-0588",
+   "source_snippet": "Some of the clusters present stable, highly conserved RNA secondary structures, while others lack detectable structures.",
+   "candidate_claim": "Stable and highly conserved RNA secondary structures are present in some of the clusters, while in others no structure can be detected."
+  },
+  {
+   "case_id": "GOLD-GEN-0589",
+   "source_snippet": "Stable secondary structures exhibit multiple compensatory base changes in the stem region, indicating evolutionary and functional conservation. Conclusion We show that the repeat-based classification corresponds to, and expands upon, a previously reported CAS gene-based classification, including specific relationships between CRISPR and CAS subtypes.",
+   "candidate_claim": "Multiple compensatory base changes in the stem region of stable secondary structures indicate evolutionary and functional conservation, and the repeat-based classification corresponds to and extends a classification reported earlier from CAS genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0590",
+   "source_snippet": "In addition, we extend the power of the RGN system by showing that these nucleases can be used with single-stranded oligodeoxynucleotides (ssODNs) to create precise intended sequence modifications, including single nucleotide substitutions.",
+   "candidate_claim": "The power of the system is extended by showing that these nucleases can be combined with single-stranded oligodeoxynucleotides to make precise, intended sequence changes, substitutions of a single nucleotide among them."
+  },
+  {
+   "case_id": "GOLD-GEN-0591",
+   "source_snippet": "Together, these advances expand the utility of the CRISPR-Cas system in the zebrafish beyond somatic indel formation to heritable and precise genome modifications.",
+   "candidate_claim": "Taken together, these advances widen the usefulness of the CRISPR-Cas system in zebrafish from the formation of somatic indels to heritable, precise modification of the genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0592",
+   "source_snippet": "Collectively, the targeted base editing system represents a strategy for precise and effective genome editing in zebrafish.The use of base editing enables precise genetic modifications in model animals.",
+   "candidate_claim": "Taken as a whole, the targeted base editing system amounts to a strategy for precise and effective editing of the zebrafish genome, and base editing allows precise genetic modification of model animals."
+  },
+  {
+   "case_id": "GOLD-GEN-0593",
+   "source_snippet": "However, its precision and efficiency in vivo remains to be addressed.",
+   "candidate_claim": "Its precision and efficiency in living animals had yet to be addressed."
+  },
+  {
+   "case_id": "GOLD-GEN-0594",
+   "source_snippet": "We also demonstrate the specificity of ABE by deep sequencing and whole-genome sequencing (WGS).",
+   "candidate_claim": "The specificity of the editor was also demonstrated by deep sequencing and by whole-genome sequencing."
+  },
+  {
+   "case_id": "GOLD-GEN-0595",
+   "source_snippet": "BE-Designer provides all possible base editor target sequences in a given input DNA sequence with useful information including potential off-target sites.",
+   "candidate_claim": "For any input DNA sequence, BE-Designer lists every possible base editor target sequence it contains, along with useful details such as potential off-target sites."
+  },
+  {
+   "case_id": "GOLD-GEN-0596",
+   "source_snippet": "BE-Analyzer, a tool for assessing base editing outcomes from next generation sequencing (NGS) data, provides information about mutations in a table and interactive graphs.",
+   "candidate_claim": "BE-Analyzer, which assesses base editing outcomes from next-generation sequencing data, reports mutations both in a table and in interactive graphs."
+  },
+  {
+   "case_id": "GOLD-GEN-0597",
+   "source_snippet": "The disease progresses through mid-life, when most patients become blind.",
+   "candidate_claim": "The disease advances through middle age, by which point most patients have lost their sight."
+  },
+  {
+   "case_id": "GOLD-GEN-0598",
+   "source_snippet": "An animal model that accurately reflects the human condition is not available.",
+   "candidate_claim": "A model animal that faithfully mirrors the human condition does not exist."
+  },
+  {
+   "case_id": "GOLD-GEN-0599",
+   "source_snippet": "These studies pave the way for a human clinical trial of gene therapy for CHM.",
+   "candidate_claim": "The work opens the way towards a human clinical trial of gene therapy for the disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0600",
+   "source_snippet": "Acute myocardial infarction induces activation of the acute phase response and infiltration of leukocytes to the infarcted area.",
+   "candidate_claim": "An acute myocardial infarction sets off the acute phase response and draws leukocytes into the infarcted area."
+  },
+  {
+   "case_id": "GOLD-GEN-0601",
+   "source_snippet": "Inflammatory reaction clears dead cells and matrix debris, while prolongation or expansion of the inflammatory response results in dysfunction following myocardial infarction.",
+   "candidate_claim": "The inflammatory reaction removes dead cells and matrix debris, but when that response is prolonged or expanded it leads to dysfunction after myocardial infarction."
+  },
+  {
+   "case_id": "GOLD-GEN-0602",
+   "source_snippet": "However, the effects of Wnt proteins on myocardial infarction have not been explored.",
+   "candidate_claim": "The effects of Wnt proteins in myocardial infarction had not yet been explored."
+  },
+  {
+   "case_id": "GOLD-GEN-0603",
+   "source_snippet": "In conjunction with the new assembly, we have prepared a greatly improved global gene model set strictly correlated with the extensive currently available EST data.",
+   "candidate_claim": "A far better global gene model set, strictly correlated with the extensive EST data now on hand, was built to go with the new assembly."
+  },
+  {
+   "case_id": "GOLD-GEN-0604",
+   "source_snippet": "Thus, the present dataset provides an opportunity to analyze the Ciona genome much more precisely than ever.",
+   "candidate_claim": "The present dataset therefore makes it possible to analyse the Ciona genome far more precisely than before."
+  },
+  {
+   "case_id": "GOLD-GEN-0605",
+   "source_snippet": "Next-generation-sequencing (NGS) has revolutionized the field of genome assembly because of its much higher data throughput and much lower cost compared with traditional Sanger sequencing.",
+   "candidate_claim": "Next-generation sequencing transformed genome assembly, because its data throughput is much higher and its cost much lower than those of traditional Sanger sequencing."
+  },
+  {
+   "case_id": "GOLD-GEN-0606",
+   "source_snippet": "Furthermore, quantitative analysis of the precipitated material and normalization of the data is often underestimated, negatively affecting data quality. Results We developed a robust ChIP protocol, using maize (Zea mays) as a model system, and present a general strategy to systematically optimize this protocol for any type of tissue.",
+   "candidate_claim": "Quantitative analysis of the precipitated material and normalization of the data are often underestimated, which harms data quality; a robust ChIP protocol was developed using maize as a model system, together with a general strategy for optimizing it systematically for any tissue type."
+  },
+  {
+   "case_id": "GOLD-GEN-0607",
+   "source_snippet": "Many of these differences were observed in homeobox genes and genes involved in cell differentiation.",
+   "candidate_claim": "Homeobox genes and genes involved in cell differentiation accounted for many of those differences."
+  },
+  {
+   "case_id": "GOLD-GEN-0608",
+   "source_snippet": "The MinION™ is a USB-connected, portable nanopore sequencer that permits real-time analysis of streaming event data.",
+   "candidate_claim": "The sequencer is portable and USB-connected, and it allows streaming event data to be analysed in real time."
+  },
+  {
+   "case_id": "GOLD-GEN-0609",
+   "source_snippet": "Currently, the research community lacks a standardized toolkit for the analysis of nanopore datasets. Results We introduce poretools, a flexible toolkit for exploring datasets generated by nanopore sequencing devices from MinION™ for the purposes of quality control and downstream analysis.",
+   "candidate_claim": "The research community currently has no standardized toolkit for analysing nanopore datasets, so poretools is introduced as a flexible toolkit for exploring the datasets such devices generate, for quality control and for downstream analysis."
+  },
+  {
+   "case_id": "GOLD-GEN-0610",
+   "source_snippet": "Although heritability is substantial, genetic mechanisms predisposing to obesity are not very well understood.",
+   "candidate_claim": "Obesity is substantially heritable, but the genetic mechanisms behind that predisposition are not very well understood."
+  },
+  {
+   "case_id": "GOLD-GEN-0611",
+   "source_snippet": "This is a further proof of concept for GWA to detect genes relevant for highly complex phenotypes.",
+   "candidate_claim": "It is a further proof of concept that genome-wide association can detect genes relevant to highly complex phenotypes."
+  },
+  {
+   "case_id": "GOLD-GEN-0612",
+   "source_snippet": "The rapidly evolving field of metabolomics aims at a comprehensive measurement of ideally all endogenous metabolites in a cell or body fluid.",
+   "candidate_claim": "Metabolomics is a rapidly evolving field whose goal is the comprehensive measurement of ideally every endogenous metabolite in a cell or body fluid."
+  },
+  {
+   "case_id": "GOLD-GEN-0613",
+   "source_snippet": "Genotype imputation methods are now being widely used in the analysis of genome-wide association studies.",
+   "candidate_claim": "The analysis of genome-wide association studies now makes wide use of genotype imputation methods."
+  },
+  {
+   "case_id": "GOLD-GEN-0614",
+   "source_snippet": "The main innovation of our approach is a flexible modelling framework that increases accuracy and combines information across multiple reference panels while remaining computationally feasible.",
+   "candidate_claim": "The chief innovation of the approach is a flexible modelling framework that raises accuracy and pools information across several reference panels while remaining computationally feasible."
+  },
+  {
+   "case_id": "GOLD-GEN-0615",
+   "source_snippet": "Proteomic profiling reveals extracellular matrix remodeling in old mice, including increased collagen IV and XVI and decreased Fraser syndrome complex proteins and collagen XIV.",
+   "candidate_claim": "Proteomic profiling shows remodelling of the extracellular matrix in old mice, with more collagen IV and XVI and less collagen XIV and fewer Fraser syndrome complex proteins."
+  },
+  {
+   "case_id": "GOLD-GEN-0616",
+   "source_snippet": "Computational integration of the aging proteome with the single cell transcriptomes predicts the cellular source of regulated proteins and creates an unbiased reference map of the aging lung.",
+   "candidate_claim": "Integrating the aging proteome computationally with the single cell transcriptomes predicts where regulated proteins come from and yields an unbiased reference map of the aging lung."
+  },
+  {
+   "case_id": "GOLD-GEN-0617",
+   "source_snippet": "Here, we used a single-cell RNA sequencing approach to uncover all known cell types of the developing ovary, reveal transcriptional signatures, and identify cell type-specific markers for lineage tracing.",
+   "candidate_claim": "Every known cell type of the developing ovary was uncovered by a single-cell RNA sequencing approach, which also revealed transcriptional signatures and yielded cell-type-specific markers for use in lineage tracing."
+  },
+  {
+   "case_id": "GOLD-GEN-0618",
+   "source_snippet": "Our study identifies a novel cell type corresponding to the elusive follicle stem cell precursors and predicts subtypes of known cell types.",
+   "candidate_claim": "A cell type not described before, matching the elusive follicle stem cell precursors, is identified by the study, which also predicts subtypes within cell types already known."
+  },
+  {
+   "case_id": "GOLD-GEN-0619",
+   "source_snippet": "Here, we establish a novel approach of using allogeneic periodontal ligament stem cells (PDLSCs) sheet to curing periodontitis in a miniature pig periodontitis model.",
+   "candidate_claim": "A novel approach is established here in which sheets of allogeneic periodontal ligament stem cells are used to cure periodontitis in a miniature pig model of the disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0620",
+   "source_snippet": "To characterize MSCs from different sources, we compared human bone marrow (BM), adipose tissue (AT), and umbilical cord blood-derived MSCs (UCB-MSCs) for surface antigen expression, differentiation ability, proliferation capacity, clonality, tolerance for aging, and paracrine activity.",
+   "candidate_claim": "Mesenchymal stem cells from human bone marrow, adipose tissue and umbilical cord blood were set side by side on surface antigen expression, differentiation ability, proliferation capacity, clonality, tolerance of aging and paracrine activity, so as to characterize cells of these different origins."
+  },
+  {
+   "case_id": "GOLD-GEN-0621",
+   "source_snippet": "Its application to screening in mice for an immune activity elicited by the pathogen genome of Parapoxvirus ovis yielded a novel immunomodulator.",
+   "candidate_claim": "Screening in mice for an immune activity elicited by the Parapoxvirus ovis pathogen genome produced a previously unknown immunomodulator."
+  },
+  {
+   "case_id": "GOLD-GEN-0622",
+   "source_snippet": "Until now, there is no appropriate method for functional periodontal tissue regeneration.",
+   "candidate_claim": "No appropriate method for functional regeneration of periodontal tissue has existed until now."
+  },
+  {
+   "case_id": "GOLD-GEN-0623",
+   "source_snippet": "Various source-derived mesenchymal stem cells (MSCs) have been considered for cell therapeutics in incurable diseases.",
+   "candidate_claim": "Cell therapeutics for incurable diseases have been sought among mesenchymal stem cells taken from a variety of sources."
+  }
+ ]
+}

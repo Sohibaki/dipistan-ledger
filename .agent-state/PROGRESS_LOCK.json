@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-001",
-  "status": "BLOCKED_ESCALATED",
+  "active_task_id": "DATA-005",
+  "status": "IN_PROGRESS",
   "retry_counter": 0,
   "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
-  "blocker_reason": "623-case benchmark measures 6 unsupported claims reaching GREEN_AUTO (0.96%, 95% CI 0.44-2.09%) against a 0.5% limit, and a 7.87% core rate. The 185-case zero was a fluke. See ledger ADR-0029.",
-  "next_deterministic_action": "DATA-004 is complete: the benchmark is 623 cases and the target is now measurable and measured as NOT met. Five of the six publication leaks are binding failures that ADR-0022's three checks were designed for, and ADR-0029 falsifies the measurement in ADR-0026 that argued the schema's benefit was zero, so the supervisor's pending choice between the three sizing options in PROPOSAL-ATOMIC-CLAIM-SCHEMA.fa.md is now the blocking decision. Also open: the digit-in-gene-symbol defect (ADR-0027), which wastes about 3% of the review queue and causes 7 false rejects; the licence clearance for the 72 non-CC-BY quotations; the two disputed gold labels (ADR-0019); and the eval-golden exit-code semantics (ADR-0024)."
+  "blocker_reason": null,
+  "next_deterministic_action": "DATA-005: annotate all 623 benchmark cases with the assertion object of ADR-0022 so the three binding checks of BUILD-013 can be measured. The annotation is deliberately BLIND: benchmarks/annotate-inputs/batch-1..4.json carry only case_id, source_snippet and candidate_claim, with no expected_outcome, category or lane, because the supervisor already knows which six cases leak and an annotation made with that knowledge would prove nothing. Annotators give surfaces and occurrence indices only; merge_assertions.py is the single place an offset is computed and the only place a binding span is chosen (the smallest span covering everything anchored), which removes the one field an annotator could use to change a verdict. Already measured on one case: B3 refuses the faithful GOLD-GEN-0001 because the source says 'custom sgRNAs' and the claim expands it to 'single-guide RNAs'. With no entity alias registry, B3's false-reject rate is a real cost of sizing option 3 and a real prerequisite the proposal did not state."
 }

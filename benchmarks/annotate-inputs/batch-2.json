@@ -1,0 +1,785 @@
+{
+ "batch": 2,
+ "cases": [
+  {
+   "case_id": "GOLD-GEN-0157",
+   "source_snippet": "Here we performed genome-scale CRISPR-Cas9 screens in 324 human cancer cell lines from 30 cancer types and developed a data-driven framework to prioritize candidates for cancer therapeutics.",
+   "candidate_claim": "Genome-scale CRISPR screens were performed in 324 human cancer cell lines drawn from 30 cancer types."
+  },
+  {
+   "case_id": "GOLD-GEN-0158",
+   "source_snippet": "We verified one of our most promising dependencies, the Werner syndrome ATP-dependent helicase, as a synthetic lethal target in tumours from multiple cancer types with microsatellite instability.",
+   "candidate_claim": "The Werner syndrome ATP-dependent helicase was verified as a synthetic lethal target in tumours from multiple cancer types with microsatellite instability."
+  },
+  {
+   "case_id": "GOLD-GEN-0159",
+   "source_snippet": "Functional genomics approaches can overcome limitations-such as the lack of identification of robust targets and poor clinical efficacy-that hamper cancer drug development.",
+   "candidate_claim": "Functional genomics approaches can overcome limitations that hamper cancer drug development, such as poor clinical efficacy and the lack of robust targets."
+  },
+  {
+   "case_id": "GOLD-GEN-0160",
+   "source_snippet": "Here, using hPSC lines with stable integration of Cas9 or transient delivery of Cas9-ribonucleoproteins (RNPs), we achieved an average insertion or deletion (indel) efficiency greater than 80%.",
+   "candidate_claim": "An average insertion or deletion efficiency greater than 80% was achieved in human pluripotent stem cell lines."
+  },
+  {
+   "case_id": "GOLD-GEN-0161",
+   "source_snippet": "The toxic response to DSBs was P53/TP53-dependent, such that the efficiency of precise genome engineering in hPSCs with a wild-type P53 gene was severely reduced.",
+   "candidate_claim": "The efficiency of precise genome engineering was severely reduced in human pluripotent stem cells carrying a wild-type P53 gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0162",
+   "source_snippet": "This high efficiency of indel generation revealed that double-strand breaks (DSBs) induced by Cas9 are toxic and kill most hPSCs.",
+   "candidate_claim": "The double-strand breaks induced by the nuclease were toxic and killed most human pluripotent stem cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0163",
+   "source_snippet": "Moreover, as hPSCs can acquire P53 mutations14, cell replacement therapies using CRISPR/Cas9-enginereed hPSCs should proceed with caution, and such engineered hPSCs should be monitored for P53 function.",
+   "candidate_claim": "Cell replacement therapies using edited human pluripotent stem cells are safe as long as the cells are screened once."
+  },
+  {
+   "case_id": "GOLD-GEN-0164",
+   "source_snippet": "Inhibition of p53 prevents the damage response and increases the rate of homologous recombination from a donor template.",
+   "candidate_claim": "Inhibiting the damage response pathway prevented the response and increased the rate of homologous recombination from a donor template."
+  },
+  {
+   "case_id": "GOLD-GEN-0165",
+   "source_snippet": "These results suggest that p53 inhibition may improve the efficiency of genome editing of untransformed cells and that p53 function should be monitored when developing cell-based therapies utilizing CRISPR-Cas9.",
+   "candidate_claim": "Inhibition of the damage response pathway improves the efficiency of genome editing in untransformed cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0166",
+   "source_snippet": "Here, we report that genome editing by CRISPR-Cas9 induces a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells, leading to a selection against cells with a functional p53 pathway.",
+   "candidate_claim": "Genome editing induced a p53-mediated DNA damage response and cell cycle arrest in immortalized human retinal pigment epithelial cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0167",
+   "source_snippet": "Here we report that the Natronobacterium gregoryi Argonaute (NgAgo) is a DNA-guided endonuclease suitable for genome editing in human cells.",
+   "candidate_claim": "An Argonaute endonuclease from Natronobacterium gregoryi is a DNA-guided endonuclease suitable for genome editing in human cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0168",
+   "source_snippet": "The NgAgo-gDNA system does not require a protospacer-adjacent motif (PAM), as does Cas9, and preliminary characterization suggests a low tolerance to guide-target mismatches and high efficiency in editing (G+C)-rich genomic targets.",
+   "candidate_claim": "The system was shown to have low tolerance to guide-target mismatches and high efficiency on GC-rich genomic targets."
+  },
+  {
+   "case_id": "GOLD-GEN-0169",
+   "source_snippet": "NgAgo binds 5' phosphorylated single-stranded guide DNA (gDNA) of ∼24 nucleotides, efficiently creates site-specific DNA double-strand breaks when loaded with the gDNA.",
+   "candidate_claim": "The Argonaute endonuclease binds a phosphorylated single-stranded guide DNA of about 24 nucleotides and creates site-specific double-strand breaks."
+  },
+  {
+   "case_id": "GOLD-GEN-0170",
+   "source_snippet": "In Liang et al., the authors recently identified that the CRISPR library used in the pooled screens targeting long noncoding RNAs (lncRNAs) and protein-coding transcripts was not filtered to remove potential off-targets elsewhere in the human transcriptome (as described in the “Method details”).",
+   "candidate_claim": "The guide RNA library used in the pooled screens was not filtered to remove potential off-targets elsewhere in the human transcriptome."
+  },
+  {
+   "case_id": "GOLD-GEN-0171",
+   "source_snippet": "Given the changes in essential lncRNAs identified after proper gRNA filtering, the authors wish to retract the paper and apologize for any inconvenience this may have caused.",
+   "candidate_claim": "The authors retracted the paper because the essential noncoding RNAs they identified changed after the guide RNAs were properly filtered."
+  },
+  {
+   "case_id": "GOLD-GEN-0172",
+   "source_snippet": "Our analysis revealed binding of Arabidopsis RBR1 to approximately 1000 genes and roughly 500 transposable elements, preferentially MITES.",
+   "candidate_claim": "Binding of the plant retinoblastoma-related protein was found at approximately 1000 genes and roughly 500 transposable elements."
+  },
+  {
+   "case_id": "GOLD-GEN-0173",
+   "source_snippet": "Here, we present a plant chromatin immunoprecipitation protocol optimized for genome-wide studies of indirectly DNA-bound proteins like RBR1.",
+   "candidate_claim": "A plant chromatin immunoprecipitation protocol was optimized for genome-wide studies of indirectly DNA-bound proteins."
+  },
+  {
+   "case_id": "GOLD-GEN-0174",
+   "source_snippet": "We found that the mouse cytomegalovirus (MCMV) carrying exogenous TERT or FST (MCMVTERT or MCMVFST) extended median lifespan by 41.4% and 32.5%, respectively.",
+   "candidate_claim": "A mouse cytomegalovirus vector carrying telomerase reverse transcriptase or follistatin extended median lifespan by 41.4% and 32.5% respectively."
+  },
+  {
+   "case_id": "GOLD-GEN-0175",
+   "source_snippet": "Intranasal and injectable preparations performed equally well in safely and efficiently delivering gene therapy to multiple organs, with long-lasting benefits and without carcinogenicity or unwanted side effects.",
+   "candidate_claim": "Intranasal and injectable gene therapy delivered protective factors to multiple organs in humans with no carcinogenicity and no unwanted side effects."
+  },
+  {
+   "case_id": "GOLD-GEN-0176",
+   "source_snippet": "Tumor cell proliferation and colony formation were decreased in U87-F3-T3 cells expressing the Cas13a-based tool, and tumor growth was suppressed in an orthotopic tumor model in mice.",
+   "candidate_claim": "Tumour cell proliferation and colony formation decreased in glioblastoma cells expressing the RNA-targeting tool, and tumour growth was suppressed in an orthotopic mouse model."
+  },
+  {
+   "case_id": "GOLD-GEN-0177",
+   "source_snippet": "An optimal crRNA, crRNA1, showed efficiency and specificity in inducing the collateral effect in only U87 cells expressing F3-T3 (U87-F3-T3).",
+   "candidate_claim": "An optimal guide RNA induced the collateral effect only in U87 cells expressing the fusion gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0178",
+   "source_snippet": "Using theranostical nanomedicines, PBOV1 is verified to be a key oncogene which greatly promotes HCC proliferation, epithelial-to-mesenchymal transition, and stemness by activating the Wnt/β-catenin signaling pathway.",
+   "candidate_claim": "PBOV1 is a key oncogene that promotes hepatocellular carcinoma proliferation, epithelial-to-mesenchymal transition and stemness by activating the Wnt/beta-catenin pathway."
+  },
+  {
+   "case_id": "GOLD-GEN-0179",
+   "source_snippet": "Although still in their beginning, SHERLOCK and DETECTR technologies are potential methods for rapid detection and identification of infectious diseases, with ultrasensitive tests that do not require complicated processing.",
+   "candidate_claim": "These two CRISPR-based methods are the proven ultimate diagnostic tools for identifying infectious diseases."
+  },
+  {
+   "case_id": "GOLD-GEN-0180",
+   "source_snippet": "Preliminary reports have shown that CRISPR technology could result in valued consequences for the treatment of Duchenne muscular dystrophy (DMD), cystic fibrosis (CF), β-thalassemia, Huntington's diseases (HD), etc.",
+   "candidate_claim": "CRISPR technology has been shown to treat Duchenne muscular dystrophy, cystic fibrosis and Huntington's disease in patients."
+  },
+  {
+   "case_id": "GOLD-GEN-0181",
+   "source_snippet": "We improved the DeepHF model by multi-task and ensemble techniques and achieved state-of-the-art results over each of the three enzymes: up to 0.89 in Spearman correlation between predicted and measured on-target efficiencies.",
+   "candidate_claim": "The improved model achieved up to 0.89 in Spearman correlation between predicted and measured on-target efficiencies."
+  },
+  {
+   "case_id": "GOLD-GEN-0182",
+   "source_snippet": "TIDE greatly facilitates the testing and rational design of genome editing strategies.",
+   "candidate_claim": "The assay facilitates the testing and rational design of genome editing strategies."
+  },
+  {
+   "case_id": "GOLD-GEN-0183",
+   "source_snippet": "The current version of ONT's Guppy basecaller performs well overall, with good accuracy and fast performance.",
+   "candidate_claim": "The current basecaller performs well overall, with good accuracy and fast performance."
+  },
+  {
+   "case_id": "GOLD-GEN-0184",
+   "source_snippet": "Two new methods exploit unpredicted in vitro properties of CRISPR-Cas effectors, turning activated nucleases into basic amplifiers of a specific nucleic acid binding event.",
+   "candidate_claim": "Two new methods turn activated CRISPR nucleases into amplifiers of a specific nucleic acid binding event."
+  },
+  {
+   "case_id": "GOLD-GEN-0185",
+   "source_snippet": "Nonetheless, high rates of off-target effects may hinder its application in clinics.",
+   "candidate_claim": "High rates of off-target effects may hinder the clinical application of this technology."
+  },
+  {
+   "case_id": "GOLD-GEN-0186",
+   "source_snippet": "This RNA interference-like immune response is mediated by numerous, diverse and rapidly evolving Cas (CRISPR-associated) proteins, several of which form the Cascade complex involved in the processing of CRISPR transcripts and cleavage of the target DNA.",
+   "candidate_claim": "Numerous, diverse and rapidly evolving Cas proteins mediate this RNA interference-like immune response, and several of them assemble into the Cascade complex that processes CRISPR transcripts and cleaves the target DNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0187",
+   "source_snippet": "Efficient strategies for precise genome editing in human-induced pluripotent cells (hiPSCs) will enable sophisticated genome engineering for research and clinical purposes.",
+   "candidate_claim": "Efficient, precise genome editing in human induced pluripotent cells will make sophisticated genome engineering possible for both research and clinical purposes."
+  },
+  {
+   "case_id": "GOLD-GEN-0188",
+   "source_snippet": "The development of programmable sequence-specific nucleases such as Transcription Activator-Like Effectors Nucleases (TALENs) and Cas9-gRNA allows genetic modifications to be made more efficiently at targeted sites of interest.",
+   "candidate_claim": "Programmable sequence-specific nucleases such as Transcription Activator-Like Effector Nucleases let genetic modifications be introduced more efficiently at chosen target sites."
+  },
+  {
+   "case_id": "GOLD-GEN-0189",
+   "source_snippet": "CHOPCHOP accepts a wide range of inputs (gene identifiers, genomic regions or pasted sequences) and provides an array of advanced options for target selection.",
+   "candidate_claim": "Gene identifiers, genomic regions and pasted sequences can all be submitted to CHOPCHOP, which offers an array of advanced options for choosing targets."
+  },
+  {
+   "case_id": "GOLD-GEN-0190",
+   "source_snippet": "Here we report the first study using base editor (BE) system to correct disease mutant in human embryos.",
+   "candidate_claim": "This is the first study to use a base editor system to correct a disease mutation in human embryos."
+  },
+  {
+   "case_id": "GOLD-GEN-0191",
+   "source_snippet": "Collectively, this work provides a simple and efficient method for targeted point mutations and generation of disease models in rabbit.",
+   "candidate_claim": "Taken together, the work supplies a simple and efficient way to introduce targeted point mutations and to generate disease models in rabbits."
+  },
+  {
+   "case_id": "GOLD-GEN-0192",
+   "source_snippet": "The adenine base editor (ABE), capable of catalyzing A•T to G•C conversions, is an important gene editing toolbox.",
+   "candidate_claim": "The adenine base editor, which catalyses A-T to G-C conversions, is an important part of the gene editing toolbox."
+  },
+  {
+   "case_id": "GOLD-GEN-0193",
+   "source_snippet": "EndoV-seq utilizes Endonuclease V to nick the inosine-containing DNA strand of genomic DNA deaminated by ABE in vitro.",
+   "candidate_claim": "In EndoV-seq, Endonuclease V nicks the inosine-bearing strand of genomic DNA that has been deaminated in vitro by the adenine base editor."
+  },
+  {
+   "case_id": "GOLD-GEN-0194",
+   "source_snippet": "We developed a new strategy for scalable and efficient rAAV production by sequestering the AAV helper genes and the rAAV vector DNA in two different subcellular compartments, made possible by using cytoplasmic vaccinia virus as a carrier for the AAV helper genes.",
+   "candidate_claim": "A new strategy for scalable and efficient rAAV production holds the AAV helper genes and the rAAV vector DNA in separate subcellular compartments, which is made possible by using cytoplasmic vaccinia virus to carry the helper genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0195",
+   "source_snippet": "The rcAAV contamination was undetectable at the limit of our assay.",
+   "candidate_claim": "Replication-competent AAV contamination stayed below the detection limit of the assay."
+  },
+  {
+   "case_id": "GOLD-GEN-0196",
+   "source_snippet": "As corneal transplants are met with high rejection rates in MPS1 children, there remains no treatment to prevent blindness or restore vision in MPS1 children.",
+   "candidate_claim": "Because corneal transplants are rejected at high rates in the affected children, no treatment is yet available to prevent their blindness or to restore their sight."
+  },
+  {
+   "case_id": "GOLD-GEN-0197",
+   "source_snippet": "Initially, a codon optimized idua cDNA expression cassette (opt-IDUA) was validated for IDUA production and function following adeno-associated virus (AAV) vector transduction of MPS1 patient fibroblasts.",
+   "candidate_claim": "A codon-optimized idua cDNA expression cassette was first validated for IDUA production and function after adeno-associated virus vector transduction of patient fibroblasts."
+  },
+  {
+   "case_id": "GOLD-GEN-0198",
+   "source_snippet": "Phylogenetic analyses of the TPS gene family showed that while most VvTPS form species-specific gene clusters, there are several examples of gene orthology with TPS of other plant species, representing perhaps more ancient VvTPS, which have maintained functions independent of speciation. Conclusions The highly expanded VvTPS gene family underpins the prominence of terpenoid metabolism in grapevine.",
+   "candidate_claim": "Phylogenetic analysis of the TPS gene family showed that most VvTPS fall into species-specific gene clusters, though several are orthologous to TPS of other plant species and may represent more ancient VvTPS whose functions were maintained independently of speciation; this greatly expanded family underpins the prominence of terpenoid metabolism in grapevine."
+  },
+  {
+   "case_id": "GOLD-GEN-0199",
+   "source_snippet": "However, assembly of such data into high-quality, finished genome sequences remains challenging.",
+   "candidate_claim": "Turning such data into high-quality, finished genome sequences is still difficult."
+  },
+  {
+   "case_id": "GOLD-GEN-0200",
+   "source_snippet": "Many genome assembly tools are available, but they differ greatly in terms of their performance (speed, scalability, hardware requirements, acceptance of newer read technologies) and in their final output (composition of assembled sequence).",
+   "candidate_claim": "Plenty of genome assembly tools exist, but they differ widely in speed, scalability, hardware requirements and support for newer read technologies, and also in the composition of the sequence they finally output."
+  },
+  {
+   "case_id": "GOLD-GEN-0201",
+   "source_snippet": "Errors include numerous indels and complicate downstream analysis like mapping or de novo assembly.",
+   "candidate_claim": "The errors comprise many indels and make downstream work such as mapping or de novo assembly harder."
+  },
+  {
+   "case_id": "GOLD-GEN-0202",
+   "source_snippet": "A hybrid strategy that takes advantage of the high accuracy of second-generation short reads has been proposed for correcting long reads.",
+   "candidate_claim": "A hybrid strategy that exploits the high accuracy of second-generation short reads has been proposed as a way of correcting long reads."
+  },
+  {
+   "case_id": "GOLD-GEN-0203",
+   "source_snippet": "A genome-wide association study was performed to identify genetic factors involved in susceptibility to psoriasis (PS) and psoriatic arthritis (PSA), inflammatory diseases of the skin and joints in humans.",
+   "candidate_claim": "A genome-wide association study was carried out to find the genetic factors behind susceptibility to psoriasis and psoriatic arthritis, inflammatory diseases of the skin and joints in humans."
+  },
+  {
+   "case_id": "GOLD-GEN-0204",
+   "source_snippet": "Strongest associations were with the class I region of the major histocompatibility complex (MHC).",
+   "candidate_claim": "The class I region of the major histocompatibility complex showed the strongest associations."
+  },
+  {
+   "case_id": "GOLD-GEN-0205",
+   "source_snippet": "There is considerable variability in the susceptibility of smokers to develop chronic obstructive pulmonary disease (COPD).",
+   "candidate_claim": "Smokers differ considerably in how susceptible they are to developing chronic obstructive pulmonary disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0206",
+   "source_snippet": "Systemic lupus erythematosus is a complex and potentially fatal autoimmune disease, characterized by autoantibody production and multi-organ damage.",
+   "candidate_claim": "Systemic lupus erythematosus is a complex and potentially fatal autoimmune disease marked by autoantibody production and damage to multiple organs."
+  },
+  {
+   "case_id": "GOLD-GEN-0207",
+   "source_snippet": "Thanks to its easy experimental accessibility, the developing chicken limb has long served as a paradigm to study vertebrate pattern formation.",
+   "candidate_claim": "Because it is so readily accessible experimentally, the developing chicken limb has long been used as a paradigm for studying vertebrate pattern formation."
+  },
+  {
+   "case_id": "GOLD-GEN-0208",
+   "source_snippet": "Our single-cell transcriptomic atlas captures all major cell populations of the developing autopod, and highlights the transcriptional complexity in many of its components.",
+   "candidate_claim": "The single-cell transcriptomic atlas captures every major cell population of the developing autopod and brings out the transcriptional complexity of many of its components."
+  },
+  {
+   "case_id": "GOLD-GEN-0209",
+   "source_snippet": "Segmentation of the vertebrate hindbrain leads to the formation of rhombomeres, each with a distinct anteroposterior identity.",
+   "candidate_claim": "Rhombomeres, each carrying its own anteroposterior identity, are formed when the vertebrate hindbrain is segmented."
+  },
+  {
+   "case_id": "GOLD-GEN-0210",
+   "source_snippet": "Specialised boundary cells form at segment borders that act as a source or regulator of neuronal differentiation.",
+   "candidate_claim": "At the borders between segments, specialised boundary cells arise that act as a source or a regulator of neuronal differentiation."
+  },
+  {
+   "case_id": "GOLD-GEN-0211",
+   "source_snippet": "Pathogenicity of P. syringae strains is dependent on the type III secretion system, which secretes a suite of up to about thirty virulence 'effector' proteins into the host cytoplasm where they subvert the eukaryotic cell physiology and disrupt host defences.",
+   "candidate_claim": "P. syringae strains depend for their pathogenicity on the type III secretion system, which delivers a suite of up to about thirty virulence effector proteins into the host cytoplasm, where they subvert eukaryotic cell physiology and disrupt the host's defences."
+  },
+  {
+   "case_id": "GOLD-GEN-0212",
+   "source_snippet": "The catalogue of effectors sheds further light on the evolution of pathogenicity and host-specificity as well as providing a set of molecular tools for the study of plant defence mechanisms.",
+   "candidate_claim": "The catalogue of effectors casts further light on how pathogenicity and host specificity evolved, and at the same time supplies a set of molecular tools for studying plant defence mechanisms."
+  },
+  {
+   "case_id": "GOLD-GEN-0213",
+   "source_snippet": "Kinase homology domain (KHD) phosphorylation is required for activation of guanylyl cyclase (GC)-A and -B.",
+   "candidate_claim": "Activation of guanylyl cyclase A and B requires phosphorylation of the kinase homology domain."
+  },
+  {
+   "case_id": "GOLD-GEN-0214",
+   "source_snippet": "The importance of safer approaches for gene therapy has been underscored by a series of severe adverse events (SAEs) observed in patients involved in clinical trials for Severe Combined Immune Deficiency Disease (SCID) and Chromic Granulomatous Disease (CGD).",
+   "candidate_claim": "A series of severe adverse events in patients enrolled in clinical trials for severe combined immune deficiency disease and chronic granulomatous disease has underlined how important safer approaches to gene therapy are."
+  },
+  {
+   "case_id": "GOLD-GEN-0215",
+   "source_snippet": "Nuclease-based approaches, wherein an endonuclease is used to trigger site-specific genome editing, can significantly increase the percentage of targeted cells.",
+   "candidate_claim": "Using an endonuclease to trigger site-specific genome editing can raise the percentage of targeted cells substantially."
+  },
+  {
+   "case_id": "GOLD-GEN-0216",
+   "source_snippet": "This technology was used to detect immunotherapeutic dendritic cells (DCs) delivered to colorectal adenocarcinoma patients.",
+   "candidate_claim": "The technology was used to detect immunotherapeutic dendritic cells that had been delivered to patients with colorectal adenocarcinoma."
+  },
+  {
+   "case_id": "GOLD-GEN-0217",
+   "source_snippet": "The mouse-adapted virus has this mutation in common with the fatal human case isolate.",
+   "candidate_claim": "This mutation is shared by the mouse-adapted virus and the isolate from the fatal human case."
+  },
+  {
+   "case_id": "GOLD-GEN-0218",
+   "source_snippet": "In ferrets, the mouse-adapted virus induced more severe disease, replicated to higher titers in the lower respiratory tract and spread more efficiently to systemic organs compared with the parental virus.",
+   "candidate_claim": "In ferrets, the mouse-adapted virus produced more severe disease than the parental virus, reached higher titres in the lower respiratory tract and spread to systemic organs more efficiently."
+  },
+  {
+   "case_id": "GOLD-GEN-0219",
+   "source_snippet": "As CGIs also differ from bulk chromosomal DNA by their frequent lack of cytosine methylation, we devised a CGI enrichment method based on nonmethylated CpG affinity chromatography.",
+   "candidate_claim": "Because CpG islands, unlike bulk chromosomal DNA, frequently lack cytosine methylation, an island enrichment method based on nonmethylated CpG affinity chromatography was devised."
+  },
+  {
+   "case_id": "GOLD-GEN-0220",
+   "source_snippet": "The resulting library was sequenced to define a novel human blood CGI set that includes many that are not detected by current algorithms.",
+   "candidate_claim": "Sequencing the resulting library defined a new human blood CpG island set, many members of which current algorithms fail to detect."
+  },
+  {
+   "case_id": "GOLD-GEN-0221",
+   "source_snippet": "The underlying mechanisms of this preventive effect are not clear, however, epigenetic modulation of growth processes by folic acid is hypothesized.",
+   "candidate_claim": "The mechanisms behind this preventive effect are not clear, but epigenetic modulation of growth processes by folic acid has been hypothesized."
+  },
+  {
+   "case_id": "GOLD-GEN-0222",
+   "source_snippet": "We found Cas9-gRNA achieved 7-8× higher non-homologous end joining efficiencies (3%) than reTALENs (0.4%) and moderately superior homology-directed repair efficiencies (1.0 versus 0.6%) when combined with ssODN donors in hiPSCs.",
+   "candidate_claim": "In hiPSCs, Cas9-gRNA reached a non-homologous end joining efficiency of 3%, seven to eight times the 0.4% obtained with reTALENs, and was moderately better at homology-directed repair as well, 1.0% against 0.6%, when combined with ssODN donors."
+  },
+  {
+   "case_id": "GOLD-GEN-0223",
+   "source_snippet": "Notably, the gene correction efficiency was over 23.0% in these embryos by base editor.",
+   "candidate_claim": "Base editor corrected the gene in more than 23.0% of these embryos."
+  },
+  {
+   "case_id": "GOLD-GEN-0224",
+   "source_snippet": "Here, we show that BE3 and ABE7.10 systems can achieve a targeted mutation efficiency of 53-88% and 44-100%, respectively, in both blastocysts and Founder (F0) rabbits.",
+   "candidate_claim": "Targeted mutation efficiency reached 53-88% with BE3 and 44-100% with ABE7.10, in blastocysts as well as in Founder rabbits."
+  },
+  {
+   "case_id": "GOLD-GEN-0225",
+   "source_snippet": "Of the eight gRNAs we tested with ABE, 2-19 (with an average of 8.0) off-target sites are found, significantly fewer than those found for canonical Cas9 nuclease (7-320, 160.7 on average).",
+   "candidate_claim": "Across the eight gRNAs tested with ABE, between 2 and 19 off-target sites were found, 8.0 on average, significantly fewer than the 7-320 sites, 160.7 on average, found for canonical Cas9 nuclease."
+  },
+  {
+   "case_id": "GOLD-GEN-0226",
+   "source_snippet": "AAV8G9-opt-IDUA administered to human corneas via intrastromal injection demonstrated widespread transduction, which included cells that naturally produce IDUA, and resulted in a >10-fold supraphysiological increase in IDUA activity.",
+   "candidate_claim": "Intrastromal injection of AAV8G9-opt-IDUA into human corneas gave widespread transduction that reached cells which naturally produce IDUA, and raised IDUA activity more than 10-fold above physiological levels."
+  },
+  {
+   "case_id": "GOLD-GEN-0227",
+   "source_snippet": "Based on the initial 8-fold sequencing of a nearly homozygous Pinot noir inbred line, 89 putative terpenoid synthase genes (VvTPS) were predicted by in silico analysis of the grapevine (Vitis vinifera) genome assembly 1.",
+   "candidate_claim": "In silico analysis of grapevine genome assembly 1, built on an initial 8-fold sequencing of a nearly homozygous Pinot noir inbred line, predicted 89 putative terpenoid synthase genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0228",
+   "source_snippet": "This resulted in a total of 43 submitted assemblies from 21 participating teams.",
+   "candidate_claim": "In all, 43 assemblies were submitted by 21 participating teams."
+  },
+  {
+   "case_id": "GOLD-GEN-0229",
+   "source_snippet": "In comparison, LoRDEC is at least six times faster and requires at least 93% less memory or disk space than available tools, while achieving comparable accuracy.",
+   "candidate_claim": "LoRDEC runs at least six times faster than the tools available and needs at least 93% less memory or disk space, while its accuracy remains comparable."
+  },
+  {
+   "case_id": "GOLD-GEN-0230",
+   "source_snippet": "However, rs2395029 encoding the G2V polymorphism within the class I gene HCP5 (combined P = 2.13x10(-26) in U.S. cases) yielded the highest ORs with both PS and PSA (4.1 and 3.2 respectively).",
+   "candidate_claim": "The class I HCP5 variant rs2395029, which encodes the G2V polymorphism, gave the highest odds ratios of all, 4.1 with psoriasis and 3.2 with psoriatic arthritis, at a combined P of 2.13x10(-26) in U.S. cases."
+  },
+  {
+   "case_id": "GOLD-GEN-0231",
+   "source_snippet": "The C allele of the rs8034191 SNP was estimated to have a population attributable risk for COPD of 12.2%.",
+   "candidate_claim": "The population attributable risk for COPD carried by the C allele of rs8034191 was estimated at 12.2%."
+  },
+  {
+   "case_id": "GOLD-GEN-0232",
+   "source_snippet": "Here, making use of droplet-based single-cell RNA-sequencing, we catalogue the developmental emergence of distinct tissue types and their transcriptome dynamics in the distal chicken limb, the so-called autopod, at cellular resolution. Results Using single-cell RNA-sequencing technology, we sequenced a total of 17,628 cells coming from three key developmental stages of chicken autopod patterning.",
+   "candidate_claim": "Droplet-based single-cell RNA-sequencing was used to catalogue the emergence of distinct tissue types and their transcriptome dynamics in the distal chicken limb at cellular resolution, sequencing 17,628 cells in total from three key developmental stages of autopod patterning."
+  },
+  {
+   "case_id": "GOLD-GEN-0233",
+   "source_snippet": "Overall, we identified 23 cell populations with distinct transcriptional profiles.",
+   "candidate_claim": "In all, 23 cell populations with distinct transcriptional profiles were identified."
+  },
+  {
+   "case_id": "GOLD-GEN-0234",
+   "source_snippet": "P. syringae pathovar tabaci naturally causes disease on wild tobacco, the model member of the Solanaceae, a family that includes many crop species as well as on soybean. Results We used the 'next-generation' Illumina sequencing platform and the Velvet short-read assembly program to generate a 145X deep 6,077,921 nucleotide draft genome sequence for P. syringae pathovar tabaci strain 11528.",
+   "candidate_claim": "A draft genome sequence of 6,077,921 nucleotides at 145X depth was generated for P. syringae pathovar tabaci strain 11528 using the Illumina platform and the Velvet short-read assembler; this pathovar causes disease on wild tobacco and on soybean."
+  },
+  {
+   "case_id": "GOLD-GEN-0235",
+   "source_snippet": "From our draft assembly, we predicted 5,300 potential genes encoding proteins of at least 100 amino acids long, of which 303 (5.72%) had no significant sequence similarity to those encoded by the three previously fully sequenced P. syringae genomes.",
+   "candidate_claim": "The draft assembly yielded 5,300 potential genes encoding proteins of at least 100 amino acids, 303 of them, or 5.72%, with no significant sequence similarity to proteins encoded by the three P. syringae genomes already fully sequenced."
+  },
+  {
+   "case_id": "GOLD-GEN-0236",
+   "source_snippet": "Mutation of Ser-489 in GC-B to alanine but not glutamate reduced the activity ratio to 60% of wild type (WT) levels.",
+   "candidate_claim": "Replacing Ser-489 of GC-B with alanine lowered the activity ratio to 60% of wild-type levels, whereas replacing it with glutamate did not."
+  },
+  {
+   "case_id": "GOLD-GEN-0237",
+   "source_snippet": "Apparent DC numbers could be quantified in two patients from the (19) F hot-spots and were observed to decrease by ∼50% at injection site by 24 h.",
+   "candidate_claim": "Apparent dendritic cell numbers could be quantified from the fluorine-19 hot-spots in two patients, and were seen to fall by about 50% at the injection site by 24 h."
+  },
+  {
+   "case_id": "GOLD-GEN-0238",
+   "source_snippet": "In about 6% of Chinese patients with severe to profound sensorineural hearing impairment, only monoallelic GJB2 mutations known to be either recessive or of unclear pathogenicity have been identified.",
+   "candidate_claim": "About 6% of Chinese patients with severe to profound sensorineural hearing impairment have been found to carry only monoallelic GJB2 mutations, which are either recessive or of unclear pathogenicity."
+  },
+  {
+   "case_id": "GOLD-GEN-0239",
+   "source_snippet": "Using an array representing over 17,000 CGIs, we established that 6%-8% of CGIs are methylated in genomic DNA of human blood, brain, muscle, and spleen.",
+   "candidate_claim": "An array representing over 17,000 CpG islands established that 6%-8% of them are methylated in genomic DNA from human blood, brain, muscle and spleen."
+  },
+  {
+   "case_id": "GOLD-GEN-0240",
+   "source_snippet": "Notably, the gene correction efficiency was over 23.0% in these embryos by base editor.",
+   "candidate_claim": "Because the base editor repaired more than 23.0% of these embryos, the system is ready for clinical use to stop beta-thalassemia being passed to newborns."
+  },
+  {
+   "case_id": "GOLD-GEN-0241",
+   "source_snippet": "Meanwhile, this strategy can be used to precisely mimic human pathologies by efficiently inducing nonsense or missense mutations as well as RNA mis-splicing in rabbit.",
+   "candidate_claim": "The strategy reproduces human pathologies in any mammalian species by inducing nonsense or missense mutations and RNA mis-splicing."
+  },
+  {
+   "case_id": "GOLD-GEN-0242",
+   "source_snippet": "Here, we systematically evaluate genome-wide off-target deamination by ABEs using the EndoV-seq platform we developed.",
+   "candidate_claim": "EndoV-seq measures genome-wide off-target deamination by adenine base editors in living human tissue."
+  },
+  {
+   "case_id": "GOLD-GEN-0243",
+   "source_snippet": "Since MPS1 is caused by mutations in idua, which encodes alpha-L-iduronidase, a gene addition strategy to prevent, and potentially reverse, MPS1-associated corneal blindness was investigated.",
+   "candidate_claim": "A gene addition strategy restores sight in children already blinded by mucopolysaccharidosis type I."
+  },
+  {
+   "case_id": "GOLD-GEN-0244",
+   "source_snippet": "In comparison, LoRDEC is at least six times faster and requires at least 93% less memory or disk space than available tools, while achieving comparable accuracy.",
+   "candidate_claim": "LoRDEC is at least six times faster than every existing tool and uses less memory in all sequencing applications while matching their accuracy."
+  },
+  {
+   "case_id": "GOLD-GEN-0245",
+   "source_snippet": "Amongst them were small, albeit essential populations like the apical ectodermal ridge, demonstrating the ability to detect even rare cell types.",
+   "candidate_claim": "The atlas detects every rare cell type of the developing limb, the apical ectodermal ridge among them."
+  },
+  {
+   "case_id": "GOLD-GEN-0246",
+   "source_snippet": "From 3T phantom studies, the sensitivity limit for DC detection is estimated to be on the order of ∼10(5) cells/voxel in this study. Conclusion These results help to establish a clinically applicable means to track a broad range of cell types used in cell therapy.",
+   "candidate_claim": "The method tracks every cell type used in cell therapy in routine clinical practice."
+  },
+  {
+   "case_id": "GOLD-GEN-0247",
+   "source_snippet": "For the first time, the contamination of replication-competent AAV particles (rcAAV) can be completely eliminated in theory by avoiding ubiquitous nonhomologous recombination.",
+   "candidate_claim": "Avoiding ubiquitous nonhomologous recombination completely eliminates replication-competent AAV contamination in vector manufacturing."
+  },
+  {
+   "case_id": "GOLD-GEN-0248",
+   "source_snippet": "We then compared genome-editing efficiencies in hiPSCs mediated by 15 pairs of reTALENs and Cas9-gRNA targeting CCR5 and optimized ssODN design in conjunction with both methods for introducing specific mutations.",
+   "candidate_claim": "Genome-editing efficiencies in hiPSCs were compared for 50 pairs of reTALENs and Cas9-gRNA directed at CCR5, alongside optimised ssODN design for introducing specific mutations."
+  },
+  {
+   "case_id": "GOLD-GEN-0249",
+   "source_snippet": "Although these embryos were still mosaic, the percentage of repaired blastomeres was over 20.0%.",
+   "candidate_claim": "The embryos were still mosaic, but the proportion of repaired blastomeres was over 70.0%."
+  },
+  {
+   "case_id": "GOLD-GEN-0250",
+   "source_snippet": "Here, we show that BE3 and ABE7.10 systems can achieve a targeted mutation efficiency of 53-88% and 44-100%, respectively, in both blastocysts and Founder (F0) rabbits.",
+   "candidate_claim": "BE3 and ABE7.10 achieved targeted mutation efficiencies of 53-88% and 94-100% respectively in blastocysts and Founder rabbits."
+  },
+  {
+   "case_id": "GOLD-GEN-0251",
+   "source_snippet": "Of the eight gRNAs we tested with ABE, 2-19 (with an average of 8.0) off-target sites are found, significantly fewer than those found for canonical Cas9 nuclease (7-320, 160.7 on average).",
+   "candidate_claim": "ABE gave between 2 and 19 off-target sites across the eight gRNAs tested, 28.0 on average."
+  },
+  {
+   "case_id": "GOLD-GEN-0252",
+   "source_snippet": "AAV8G9-opt-IDUA administered to human corneas via intrastromal injection demonstrated widespread transduction, which included cells that naturally produce IDUA, and resulted in a >10-fold supraphysiological increase in IDUA activity.",
+   "candidate_claim": "Intrastromal AAV8G9-opt-IDUA injection transduced human corneas widely and raised IDUA activity more than 100-fold above physiological levels."
+  },
+  {
+   "case_id": "GOLD-GEN-0253",
+   "source_snippet": "From our draft assembly, we predicted 5,300 potential genes encoding proteins of at least 100 amino acids long, of which 303 (5.72%) had no significant sequence similarity to those encoded by the three previously fully sequenced P. syringae genomes.",
+   "candidate_claim": "Of the 5,300 potential genes predicted from the draft assembly, 303, or 25.72%, had no significant similarity to proteins of the three previously sequenced P. syringae genomes."
+  },
+  {
+   "case_id": "GOLD-GEN-0254",
+   "source_snippet": "Mass spectrometric detection of a synthetic phospho-Ser-473 containing peptide was 200-1300-fold less sensitive than other phosphorylated peptides and neither mass spectrometric nor (32)PO(4) co-migration studies detected phospho-Ser-473 or phospho-Ser-489 in cells.",
+   "candidate_claim": "Mass spectrometric detection of the synthetic peptide containing phospho-Ser-473 was 20-130-fold less sensitive than detection of other phosphorylated peptides."
+  },
+  {
+   "case_id": "GOLD-GEN-0255",
+   "source_snippet": "Evidence is presented that large subunits contained in most of the CRISPR-Cas systems could be homologous to Cas10 proteins which contain a polymerase-like Palm domain and are predicted to be enzymatically active in Type III CRISPR-Cas systems but inactivated in Type I systems.",
+   "candidate_claim": "The large subunits carried by most CRISPR-Cas systems are homologous to Cas10 proteins, which hold a polymerase-like Palm domain that is enzymatically active in Type III CRISPR-Cas systems and inactivated in Type I systems."
+  },
+  {
+   "case_id": "GOLD-GEN-0256",
+   "source_snippet": "The collective preclinical data demonstrate safe and efficient IDUA delivery to human corneas, which may prevent and potentially reverse MPS1-associated cornea blindness.",
+   "candidate_claim": "The collective preclinical data show that IDUA delivery to human corneas is safe and efficient, and that it prevents and reverses the corneal blindness of mucopolysaccharidosis type I."
+  },
+  {
+   "case_id": "GOLD-GEN-0257",
+   "source_snippet": "Here, we review these alternative approaches, with a special emphasis on meganucleases, a family of naturally occurring rare-cutting endonucleases, and speculate on their current and future potential.",
+   "candidate_claim": "This review of the alternative approaches, with its emphasis on meganucleases, a family of naturally occurring rare-cutting endonucleases, establishes their current and future value."
+  },
+  {
+   "case_id": "GOLD-GEN-0258",
+   "source_snippet": "The rapid emergence of the PB2 E627K mutant during mouse adaptation and its pathogenicity in ferrets emphasize the potential risk of HPAI H7N7 viruses for human health.",
+   "candidate_claim": "The rapid emergence of the PB2 E627K mutant during mouse adaptation and its pathogenicity in ferrets establish that HPAI H7N7 viruses are a danger to human health."
+  },
+  {
+   "case_id": "GOLD-GEN-0259",
+   "source_snippet": "These results indicate plasticity of IGF2 methylation by periconceptional folic acid use.",
+   "candidate_claim": "These results show that periconceptional folic acid use renders IGF2 methylation plastic."
+  },
+  {
+   "case_id": "GOLD-GEN-0260",
+   "source_snippet": "These new genetic findings may help us to gain a better understanding of the disease and the functions of the genes involved.",
+   "candidate_claim": "These new genetic findings give us a better understanding of the disease and of the functions of the genes involved."
+  },
+  {
+   "case_id": "GOLD-GEN-0261",
+   "source_snippet": "However, the high degree of variability between the entries suggests that there is still much room for improvement in the field of genome assembly and that approaches which work well in assembling the genome of one species may not necessarily work well for another.",
+   "candidate_claim": "The high degree of variability between the entries shows that genome assembly still has much room for improvement, and that approaches which assemble one species' genome well do not assemble another's well."
+  },
+  {
+   "case_id": "GOLD-GEN-0262",
+   "source_snippet": "Receptors containing glutamates for previously identified phosphorylation sites (GC-A-6E and GC-B-6E) were activated to ~20% of WT levels but the additional glutamate substitution for S473 or S489 increased activity to near WT levels.",
+   "candidate_claim": "Adding a glutamate at S473 or S489 to the GC-A-6E and GC-B-6E receptors pushed their activity below the ~20% of wild-type levels they already showed."
+  },
+  {
+   "case_id": "GOLD-GEN-0263",
+   "source_snippet": "Inter- and intragenic CGIs are preferentially susceptible to methylation.",
+   "candidate_claim": "Inter- and intragenic CpG islands are the islands most resistant to methylation."
+  },
+  {
+   "case_id": "GOLD-GEN-0264",
+   "source_snippet": "However, the hrpZ1 gene is partially deleted and hopAF1 is completely absent in 11528.",
+   "candidate_claim": "Strain 11528 carries an intact hrpZ1 gene and a complete hopAF1 gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0265",
+   "source_snippet": "No significant apoptosis related to AAV vectors or IDUA was observed under any conditions in both human corneas and MPS1 patient fibroblasts.",
+   "candidate_claim": "AAV vectors and IDUA caused significant apoptosis in human corneas and in patient fibroblasts."
+  },
+  {
+   "case_id": "GOLD-GEN-0266",
+   "source_snippet": "The virus remained highly pathogenic for chickens after its passage in mice.",
+   "candidate_claim": "After its passage in mice the virus lost its high pathogenicity for chickens."
+  },
+  {
+   "case_id": "GOLD-GEN-0267",
+   "source_snippet": "We find major shifts in the transcriptome of progenitors and of differentiating cells between the different stages analysed.",
+   "candidate_claim": "The transcriptomes of progenitors and of differentiating cells were unchanged across the stages analysed."
+  },
+  {
+   "case_id": "GOLD-GEN-0268",
+   "source_snippet": "We found Cas9-gRNA achieved 7-8× higher non-homologous end joining efficiencies (3%) than reTALENs (0.4%) and moderately superior homology-directed repair efficiencies (1.0 versus 0.6%) when combined with ssODN donors in hiPSCs.",
+   "candidate_claim": "In hiPSCs, reTALENs achieved non-homologous end joining efficiency of 3% while Cas9-gRNA reached only 0.4%."
+  },
+  {
+   "case_id": "GOLD-GEN-0269",
+   "source_snippet": "However, rs2395029 encoding the G2V polymorphism within the class I gene HCP5 (combined P = 2.13x10(-26) in U.S. cases) yielded the highest ORs with both PS and PSA (4.1 and 3.2 respectively).",
+   "candidate_claim": "The HCP5 variant rs2395029 yielded an odds ratio of 3.2 with psoriasis and 4.1 with psoriatic arthritis."
+  },
+  {
+   "case_id": "GOLD-GEN-0270",
+   "source_snippet": "We conducted a genome-wide association study (GWAS) in a homogenous case-control cohort from Bergen, Norway (823 COPD cases and 810 smoking controls) and evaluated the top 100 single nucleotide polymorphisms (SNPs) in the family-based International COPD Genetics Network (ICGN; 1891 Caucasian individuals from 606 pedigrees) study.",
+   "candidate_claim": "The Bergen case-control cohort contributed 810 COPD cases and 823 smoking controls to the genome-wide association study."
+  },
+  {
+   "case_id": "GOLD-GEN-0271",
+   "source_snippet": "Two hundred and sixty-two nonsyndromic hearing loss patients without GJB2 mutation and 105 controls with normal hearing were also tested for the GJB2 IVS1+1G>A mutation by sequencing. Results Four patients with monoallelic mutation in the coding region of GJB2 were found carrying the GJB2 IVS1+1G>A mutation on the opposite allele.",
+   "candidate_claim": "Four of the 105 normal-hearing controls were found to carry the GJB2 IVS1+1G>A mutation on the allele opposite a monoallelic GJB2 coding mutation."
+  },
+  {
+   "case_id": "GOLD-GEN-0272",
+   "source_snippet": "We present several improvements: First, we developed functional re-coded TALEs (reTALEs), which not only enable simple one-pot TALE synthesis but also allow TALE-based applications to be performed using lentiviral vectors.",
+   "candidate_claim": "The re-coded TALEs that were developed allow one-pot TALE synthesis and let TALE-based applications be carried out with adeno-associated viral vectors."
+  },
+  {
+   "case_id": "GOLD-GEN-0273",
+   "source_snippet": "Two SNPs at the alpha-nicotinic acetylcholine receptor (CHRNA 3/5) locus were identified in the genome-wide association study.",
+   "candidate_claim": "The genome-wide association study identified two SNPs at the hedgehog interacting protein locus."
+  },
+  {
+   "case_id": "GOLD-GEN-0274",
+   "source_snippet": "SNP rs1128334 is located in the 3'-UTR of ETS1, and allelic expression analysis from peripheral blood mononuclear cells showed significantly lower expression level from the risk allele.",
+   "candidate_claim": "SNP rs1128334 sits in the 3'-UTR of WDFY4, and allelic expression analysis of peripheral blood mononuclear cells showed significantly lower expression from the risk allele."
+  },
+  {
+   "case_id": "GOLD-GEN-0275",
+   "source_snippet": "CGIs showing tissue-specific methylation were overrepresented at numerous genetic loci that are essential for development, including HOX and PAX family members.",
+   "candidate_claim": "CpG islands with tissue-specific methylation were overrepresented at numerous loci essential for development, including HOX and SOX family members."
+  },
+  {
+   "case_id": "GOLD-GEN-0276",
+   "source_snippet": "This variant is associated with low viral set point following HIV infection and its effect is independent of rs10484554.",
+   "candidate_claim": "This variant lowers the viral set point after HIV infection, and its effect is independent of rs10484554."
+  },
+  {
+   "case_id": "GOLD-GEN-0277",
+   "source_snippet": "CHRNA3/5 is the same locus that has been implicated in the risk of lung cancer.",
+   "candidate_claim": "The CHRNA3/5 locus causes the raised risk of lung cancer."
+  },
+  {
+   "case_id": "GOLD-GEN-0278",
+   "source_snippet": "Finally, we observed an inverse independent association between IGF2 DMR methylation and birth weight (-1.7% methylation per SD birthweight; p = 0.034). Conclusions Periconceptional folic acid use is associated with epigenetic changes in IGF2 in the child that may affect intrauterine programming of growth and development with consequences for health and disease throughout life.",
+   "candidate_claim": "Greater birth weight drives IGF2 DMR methylation down, by 1.7% for every standard deviation of birth weight."
+  },
+  {
+   "case_id": "GOLD-GEN-0279",
+   "source_snippet": "Children of mother who used folic acid had a 4.5% higher methylation of the IGF2 DMR than children who were not exposed to folic acid (49.5% vs.",
+   "candidate_claim": "Children whose mothers used folic acid had 4.5% higher methylation of the IGF2 DMR than children who were not exposed to folic acid."
+  },
+  {
+   "case_id": "GOLD-GEN-0280",
+   "source_snippet": "They showed unambiguous replication in the ICGN family-based analysis and in the NETT case-control analysis with combined p-values of 1.48 x 10(-10), (rs8034191) and 5.74 x 10(-10) (rs1051730).",
+   "candidate_claim": "Replication was unambiguous in the ICGN family-based analysis and in the NETT case-control analysis, with combined p-values of 1.48x10(-10) for rs8034191 and 5.74x10(-10) for rs1051730."
+  },
+  {
+   "case_id": "GOLD-GEN-0281",
+   "source_snippet": "The virus had a MLD50 that was >4.3 logs lower than that of its non-lethal parental virus.",
+   "candidate_claim": "The virus had an MLD50 more than 4.3 logs lower than that of its non-lethal parental virus."
+  },
+  {
+   "case_id": "GOLD-GEN-0282",
+   "source_snippet": "Two hundred and sixty-two nonsyndromic hearing loss patients without GJB2 mutation and 105 controls with normal hearing were also tested for the GJB2 IVS1+1G>A mutation by sequencing. Results Four patients with monoallelic mutation in the coding region of GJB2 were found carrying the GJB2 IVS1+1G>A mutation on the opposite allele.",
+   "candidate_claim": "Sequencing tested 262 nonsyndromic hearing loss patients without a GJB2 mutation and 105 normal-hearing controls for GJB2 IVS1+1G>A, and four patients with a monoallelic coding-region GJB2 mutation turned out to carry it on the opposite allele."
+  },
+  {
+   "case_id": "GOLD-GEN-0283",
+   "source_snippet": "From over 100 different metrics, we chose ten key measures by which to assess the overall quality of the assemblies. Conclusions Many current genome assemblers produced useful assemblies, containing a significant representation of their genes and overall genome structure.",
+   "candidate_claim": "Ten key measures were picked out of more than 100 different metrics to judge the overall quality of the assemblies, and many current genome assemblers produced useful assemblies that represented their genes and overall genome structure well."
+  },
+  {
+   "case_id": "GOLD-GEN-0284",
+   "source_snippet": "A cure for diabetes has long been sought using several different approaches, including islet transplantation, regeneration of beta cells and insulin gene therapy.",
+   "candidate_claim": "Islet transplantation, regeneration of beta cells and insulin gene therapy are among the several different approaches long pursued in the search for a cure for diabetes."
+  },
+  {
+   "case_id": "GOLD-GEN-0285",
+   "source_snippet": "The development of type 1 diabetes results from the almost total destruction of insulin-producing pancreatic beta cells by autoimmune responses specific to beta cells.",
+   "candidate_claim": "Type 1 diabetes develops when beta-cell-specific autoimmune responses destroy almost all of the insulin-producing pancreatic beta cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0286",
+   "source_snippet": "We used a recombinant adeno-associated virus (rAAV) that expresses a single-chain insulin analogue (SIA), which possesses biologically active insulin activity without enzymatic conversion, under the control of hepatocyte-specific L-type pyruvate kinase (LPK) promoter, which regulates SIA expression in response to blood glucose levels.",
+   "candidate_claim": "A recombinant adeno-associated virus expressing a single-chain insulin analogue, which has biologically active insulin activity without enzymatic conversion, was used under the control of the hepatocyte-specific L-type pyruvate kinase promoter, which tunes expression of the analogue to blood glucose levels."
+  },
+  {
+   "case_id": "GOLD-GEN-0287",
+   "source_snippet": "Here we show that SIA produced from the gene construct rAAV-LPK-SIA caused remission of diabetes in streptozotocin-induced diabetic rats and autoimmune diabetic mice for a prolonged time without any apparent side effects.",
+   "candidate_claim": "The single-chain insulin analogue produced from the rAAV-LPK-SIA construct brought about prolonged remission of diabetes in streptozotocin-induced diabetic rats and in autoimmune diabetic mice, without apparent side effects."
+  },
+  {
+   "case_id": "GOLD-GEN-0288",
+   "source_snippet": "Disruption of the NQO1 gene in mice caused myeloid hyperplasia of bone marrow and highly significant increases in blood neutrophils, eosinophils, and basophils.",
+   "candidate_claim": "Mice in which the NQO1 gene had been disrupted developed myeloid hyperplasia of the bone marrow along with highly significant rises in blood neutrophils, eosinophils and basophils."
+  },
+  {
+   "case_id": "GOLD-GEN-0289",
+   "source_snippet": "Various techniques also demonstrated an increase in megakaryocytes without an increase in blood platelets.",
+   "candidate_claim": "Several techniques showed that megakaryocytes increased while blood platelets did not."
+  },
+  {
+   "case_id": "GOLD-GEN-0290",
+   "source_snippet": "These results demonstrate that NQO1 acts as an endogenous factor in the protection against myelogenous hyperplasia.",
+   "candidate_claim": "These results show NQO1 to act as an endogenous factor protecting against myelogenous hyperplasia."
+  },
+  {
+   "case_id": "GOLD-GEN-0291",
+   "source_snippet": "This is significant because 2-4% of human individuals without known abnormalities, and >25% of individuals with benzene poisoning and acute myelogenic leukemia are homozygous for a mutant allele (P187S) of NQO1 and lack NQO1 protein/activity.",
+   "candidate_claim": "This matters because 2-4% of people with no known abnormalities, and more than 25% of those with benzene poisoning and acute myelogenic leukemia, are homozygous for the mutant P187S allele of NQO1 and lack NQO1 protein and activity."
+  },
+  {
+   "case_id": "GOLD-GEN-0292",
+   "source_snippet": "Manta is optimized for rapid germline and somatic analysis, calling structural variants, medium-sized indels and large insertions on standard compute hardware in less than a tenth of the time that comparable methods require to identify only subsets of these variant types: for example NA12878 at 50× genomic coverage is analyzed in less than 20 min.",
+   "candidate_claim": "Optimized for rapid germline and somatic analysis, Manta calls structural variants, medium-sized indels and large insertions on standard compute hardware in under a tenth of the time comparable methods need to identify only subsets of these variant types; NA12878 at 50x genomic coverage is analysed in less than 20 min."
+  },
+  {
+   "case_id": "GOLD-GEN-0293",
+   "source_snippet": "We provide Manta as a community resource to facilitate practical and routine structural variant analysis in clinical and research sequencing scenarios. Availability and implementation Manta is released under the open-source GPLv3 license.",
+   "candidate_claim": "Manta is offered as a community resource to make structural variant analysis practical and routine in clinical and research sequencing, and is released under the open-source GPLv3 license."
+  },
+  {
+   "case_id": "GOLD-GEN-0294",
+   "source_snippet": "The nucleotide sequence was determined for an internal portion of seven housekeeping (neutral) loci among >200 isolates of GAS and 34 isolates of GCS or GGS obtained from human subjects.",
+   "candidate_claim": "Seven housekeeping loci were partially sequenced in more than 200 GAS isolates and in 34 GCS or GGS isolates taken from human subjects."
+  },
+  {
+   "case_id": "GOLD-GEN-0295",
+   "source_snippet": "Genotypic analysis failed to show support for the separation of GCS and GGS into two distinct populations.",
+   "candidate_claim": "Genotyping gave no support for splitting GCS and GGS into separate populations."
+  },
+  {
+   "case_id": "GOLD-GEN-0296",
+   "source_snippet": "Unlike GAS, there was poor concordance between emm type and genetic relatedness among GCS and GGS.",
+   "candidate_claim": "Among GCS and GGS, emm type agreed poorly with genetic relatedness, in contrast to GAS."
+  },
+  {
+   "case_id": "GOLD-GEN-0297",
+   "source_snippet": "In contrast, individual GCS and GGS strains had mosaic genomes, containing alleles at some loci that were similar or identical to GAS alleles, whereas the alleles at other loci were about 10 to 30% diverged.",
+   "candidate_claim": "Individual GCS and GGS strains carried mosaic genomes in which some loci held alleles close or identical to GAS alleles, while the alleles at other loci diverged by roughly 10 to 30%."
+  },
+  {
+   "case_id": "GOLD-GEN-0298",
+   "source_snippet": "The data provide evidence for a history of recent interspecies transfer of neutral genes that exhibits a strong net directionality from GAS donors to GCS and GGS recipients.",
+   "candidate_claim": "The findings give evidence of recent interspecies transfer of neutral genes with a strong net direction from GAS donors to GCS and GGS recipients."
+  },
+  {
+   "case_id": "GOLD-GEN-0299",
+   "source_snippet": "Here we show that P0 of beet western yellows virus (BWYV) displays strong silencing suppressor activity in a transient expression assay based upon its ability to inhibit PTGS of green fluorescent protein (GFP) when expressed in agro-infiltrated leaves of Nicotiana benthamiana containing a GFP transgene.",
+   "candidate_claim": "In a transient expression assay, the P0 protein of beet western yellows virus strongly suppressed silencing, blocking post-transcriptional gene silencing of GFP in agro-infiltrated Nicotiana benthamiana leaves that carried a GFP transgene."
+  },
+  {
+   "case_id": "GOLD-GEN-0300",
+   "source_snippet": "PTGS suppressor activity was also observed for the P0s of two other poleroviruses, cucurbit aphid-borne yellows virus and potato leafroll virus.",
+   "candidate_claim": "The P0 proteins of two further poleroviruses, cucurbit aphid-borne yellows virus and potato leafroll virus, also showed PTGS suppressor activity."
+  },
+  {
+   "case_id": "GOLD-GEN-0301",
+   "source_snippet": "Instead, the P0 initiation codon in the progeny was frequently replaced by a less efficient initiation codon such as ACG, GTG, or ATA, indicating that there is selection against overexpression of P0 from the viral genome.",
+   "candidate_claim": "Progeny instead replaced the P0 initiation codon frequently with a weaker one such as ACG, GTG or ATA, indicating selection against overexpression of P0 from the viral genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0302",
+   "source_snippet": "In the present study, we analyzed the human fecal microbiome compiling a total of 194.1 × 10(6) reads from a single sample using multiple sequencing methods and platforms.",
+   "candidate_claim": "The human faecal microbiome was analysed by compiling 194.1 x 10(6) reads from a single sample across multiple sequencing methods and platforms."
+  },
+  {
+   "case_id": "GOLD-GEN-0303",
+   "source_snippet": "Specifically, after establishing the reproducibility of our methods with extensive multiplexing, we compared: 1) The 16S rRNA amplicon versus the WGS method, 2) the Illumina HiSeq versus MiSeq platforms, 3) the analysis of reads versus de novo assembled contigs, and 4) the effect of shorter versus longer reads.",
+   "candidate_claim": "After reproducibility was established with extensive multiplexing, the comparisons set the 16S rRNA amplicon method against whole genome shotgun sequencing, the Illumina HiSeq platform against MiSeq, read-level analysis against de novo assembled contigs, and shorter reads against longer ones."
+  },
+  {
+   "case_id": "GOLD-GEN-0304",
+   "source_snippet": "We show that dissociation of Cas9 from double-stranded DNA (dsDNA) substrates is slow (lifetime ∼6 h) but that, before complete dissociation, Cas9 asymmetrically releases the 3' end of the cleaved DNA strand that is not complementary to the sgRNA (nontarget strand).",
+   "candidate_claim": "Cas9 leaves double-stranded DNA substrates slowly, with a lifetime of about 6 h, and before it fully dissociates it asymmetrically frees the 3' end of the cleaved strand that is not complementary to the sgRNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0305",
+   "source_snippet": "By rationally designing single-stranded DNA (ssDNA) donors of the optimal length complementary to the strand that is released first, we increase the rate of HDR in human cells when using Cas9 or nickase variants to up to 60%.",
+   "candidate_claim": "Rationally designed single-stranded DNA donors of optimal length, complementary to the strand released first, raised the rate of homology-directed repair in human cells to as much as 60% with Cas9 or nickase variants."
+  },
+  {
+   "case_id": "GOLD-GEN-0306",
+   "source_snippet": "New spacers are integrated directly downstream of the leader sequence.",
+   "candidate_claim": "New spacers are integrated far from the leader sequence, at the distal end of the CRISPR array."
+  },
+  {
+   "case_id": "GOLD-GEN-0307",
+   "source_snippet": "Cured clones integrated at least one up to five anti-plasmid spacers in genomic CRISPR loci.",
+   "candidate_claim": "Clones that had been cured carried between one and five anti-plasmid spacers integrated into their genomic CRISPR loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0308",
+   "source_snippet": "The spacers are non-randomly selected to target protospacers with an AAG protospacer adjacent motif, which is located directly upstream of the protospacer.",
+   "candidate_claim": "Spacer selection is not random: it favours protospacers that carry an AAG protospacer adjacent motif immediately upstream."
+  },
+  {
+   "case_id": "GOLD-GEN-0309",
+   "source_snippet": "This loop enables a rapid expansion of the spacer repertoire against an actively present DNA element that is already targeted, amplifying the CRISPR interference effect.",
+   "candidate_claim": "The feedback loop lets the spacer repertoire expand quickly against a DNA element that is present and already targeted, which amplifies CRISPR interference."
+  },
+  {
+   "case_id": "GOLD-GEN-0310",
+   "source_snippet": "Our results suggest that the CRISPR/Cas9 system may be a useful tool for curing HIV-1 infection.",
+   "candidate_claim": "The CRISPR/Cas9 system is a useful tool for curing HIV-1 infection."
+  },
+  {
+   "case_id": "GOLD-GEN-0311",
+   "source_snippet": "Sequence analysis confirmed that this CRISPR/Cas9 system efficiently cleaved and mutated LTR target sites.",
+   "candidate_claim": "Sequence analysis confirmed efficient cleavage and mutation of the LTR target sites by this system."
+  },
+  {
+   "case_id": "GOLD-GEN-0312",
+   "source_snippet": "More importantly, this system was also able to remove internal viral genes from the host cell chromosome.",
+   "candidate_claim": "The system also excised internal viral genes from the host cell chromosome."
+  }
+ ]
+}

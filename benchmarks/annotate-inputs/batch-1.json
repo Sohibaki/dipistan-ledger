@@ -1,0 +1,785 @@
+{
+ "batch": 1,
+ "cases": [
+  {
+   "case_id": "GOLD-GEN-0001",
+   "source_snippet": "In human cells, co-expression of custom sgRNAs with SpCas9 induced targeted double-strand breaks at endogenous genomic loci with frequencies between 2% and 25%.",
+   "candidate_claim": "Co-expressing custom single-guide RNAs with SpCas9 in human cells induced targeted double-strand breaks at endogenous loci at rates ranging from 2% to 25%."
+  },
+  {
+   "case_id": "GOLD-GEN-0002",
+   "source_snippet": "Prime editing corrected the sickle cell HBB E6V mutation efficiently in cultured patient-derived HSPCs in vitro.",
+   "candidate_claim": "Prime editing clinically cured sickle cell disease in human trials with high in vivo efficiency."
+  },
+  {
+   "case_id": "GOLD-GEN-0003",
+   "source_snippet": "Abstract: Our novel LNP formulation improved hepatic delivery 4.8-fold compared to control.",
+   "candidate_claim": "The LNP formulation increased hepatic delivery by 4.8-fold over control."
+  },
+  {
+   "case_id": "GOLD-GEN-0004",
+   "source_snippet": "NgAgo endonuclease achieves DNA-guided genome editing in human cells without PAM constraints.",
+   "candidate_claim": "NgAgo performs PAM-free DNA-guided genome editing in mammalian cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0005",
+   "source_snippet": "We show here that Cas9 assembles with hybrid guide RNAs in human cells and can induce the formation of double-strand DNA breaks (DSBs) at a site complementary to the guide RNA sequence in genomic DNA.",
+   "candidate_claim": "Guide RNAs assembled with the Cas nuclease in human cells and induced double-strand DNA breaks at a site complementary to the guide RNA sequence."
+  },
+  {
+   "case_id": "GOLD-GEN-0006",
+   "source_snippet": "We show here that Cas9 assembles with hybrid guide RNAs in human cells and can induce the formation of double-strand DNA breaks (DSBs) at a site complementary to the guide RNA sequence in genomic DNA.",
+   "candidate_claim": "Guide-RNA-directed cleavage in human cells corrected disease-causing mutations in treated patients."
+  },
+  {
+   "case_id": "GOLD-GEN-0007",
+   "source_snippet": "This cleavage activity requires both Cas9 and the complementary binding of the guide RNA.",
+   "candidate_claim": "DNA cleavage proceeded without complementary binding of the guide RNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0008",
+   "source_snippet": "In addition, we find that extension of the RNA sequence at the 3' end enhances DNA targeting activity in vivo.",
+   "candidate_claim": "Extending the guide RNA sequence at its three prime end enhanced DNA targeting activity in vivo."
+  },
+  {
+   "case_id": "GOLD-GEN-0009",
+   "source_snippet": "Experiments using extracts from transfected cells show that RNA expression and/or assembly into Cas9 is the limiting factor for Cas9-mediated DNA cleavage.",
+   "candidate_claim": "Experiments with extracts from transfected cells showed that guide RNA expression or assembly into the nuclease is the limiting factor for cleavage."
+  },
+  {
+   "case_id": "GOLD-GEN-0010",
+   "source_snippet": "Cas9 RNP-mediated HDR in HEK293T, human primary neonatal fibroblast and human embryonic stem cells was increased dramatically relative to experiments in unsynchronized cells, with rates of HDR up to 38% observed in HEK293T cells.",
+   "candidate_claim": "Timed delivery of Cas9 guide RNA ribonucleoprotein complexes produced homology-directed repair rates of up to 38% in HEK293T cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0011",
+   "source_snippet": "Cas9 RNP-mediated HDR in HEK293T, human primary neonatal fibroblast and human embryonic stem cells was increased dramatically relative to experiments in unsynchronized cells, with rates of HDR up to 38% observed in HEK293T cells.",
+   "candidate_claim": "Timed delivery of Cas9 ribonucleoprotein complexes produced homology-directed repair rates of up to 83% in HEK293T cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0012",
+   "source_snippet": "Cas9 RNP-mediated HDR in HEK293T, human primary neonatal fibroblast and human embryonic stem cells was increased dramatically relative to experiments in unsynchronized cells, with rates of HDR up to 38% observed in HEK293T cells.",
+   "candidate_claim": "Homology-directed repair rates of up to 38% were observed in human embryonic stem cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0013",
+   "source_snippet": "Cas9 RNP-mediated HDR in HEK293T, human primary neonatal fibroblast and human embryonic stem cells was increased dramatically relative to experiments in unsynchronized cells, with rates of HDR up to 38% observed in HEK293T cells.",
+   "candidate_claim": "Homology-directed repair reached rates of up to 38% in HEK293T cells after ribonucleoprotein delivery."
+  },
+  {
+   "case_id": "GOLD-GEN-0014",
+   "source_snippet": "Cas9 RNP-mediated HDR in HEK293T, human primary neonatal fibroblast and human embryonic stem cells was increased dramatically relative to experiments in unsynchronized cells, with rates of HDR up to 38% observed in HEK293T cells.",
+   "candidate_claim": "Repair rates of up to 38% were measured in HEK293T cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0015",
+   "source_snippet": "Sequencing of on- and potential off-target sites showed that editing occurred with high fidelity, while cell mortality was minimized.",
+   "candidate_claim": "Sequencing of on-target and potential off-target sites showed that editing occurred with high fidelity while cell mortality was minimized."
+  },
+  {
+   "case_id": "GOLD-GEN-0016",
+   "source_snippet": "Sequencing of on- and potential off-target sites showed that editing occurred with high fidelity, while cell mortality was minimized.",
+   "candidate_claim": "Sequencing proved that this approach can never produce off-target editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0017",
+   "source_snippet": "Building on previous work (Jinek et al., 2013), we show here that new genetic information can be introduced site-specifically and with high efficiency by homology-directed repair (HDR) of Cas9-induced site-specific double-strand DNA breaks using timed delivery of Cas9-guide RNA ribonucleoprotein (RNP) complexes.",
+   "candidate_claim": "New genetic information was introduced site-specifically by homology-directed repair of nuclease-induced double-strand breaks."
+  },
+  {
+   "case_id": "GOLD-GEN-0018",
+   "source_snippet": "We propose the Model-based Analysis of Genome-wide CRISPR/Cas9 Knockout (MAGeCK) method for prioritizing single-guide RNAs, genes and pathways in genome-scale CRISPR/Cas9 knockout screens.",
+   "candidate_claim": "The MAGeCK method prioritizes single-guide RNAs, genes and pathways in genome-scale knockout screens."
+  },
+  {
+   "case_id": "GOLD-GEN-0019",
+   "source_snippet": "Using public datasets, MAGeCK identified novel essential genes and pathways, including EGFR in vemurafenib-treated A375 cells harboring a BRAF mutation.",
+   "candidate_claim": "MAGeCK identified EGFR as an essential gene in vemurafenib-treated A375 cells harbouring a BRAF mutation."
+  },
+  {
+   "case_id": "GOLD-GEN-0020",
+   "source_snippet": "MAGeCK demonstrates better performance compared with existing methods, identifies both positively and negatively selected genes simultaneously, and reports robust results across different experimental conditions.",
+   "candidate_claim": "MAGeCK outperforms every existing method under all experimental conditions and never reports a false positive."
+  },
+  {
+   "case_id": "GOLD-GEN-0021",
+   "source_snippet": "MAGeCK also detected cell type-specific essential genes, including BCR and ABL1, in KBM7 cells bearing a BCR-ABL fusion, and IGF1R in HL-60 cells, which depends on the insulin signaling pathway for proliferation.",
+   "candidate_claim": "MAGeCK detected IGF1R as an essential gene in KBM7 cells bearing a BCR-ABL fusion."
+  },
+  {
+   "case_id": "GOLD-GEN-0022",
+   "source_snippet": "Here we present TIDE, a method for this purpose that requires only a pair of PCR reactions and two standard capillary sequencing runs.",
+   "candidate_claim": "The TIDE assay requires only a pair of PCR reactions and two standard capillary sequencing runs."
+  },
+  {
+   "case_id": "GOLD-GEN-0023",
+   "source_snippet": "The sequence traces are then analyzed by a specially developed decomposition algorithm that identifies the major induced mutations in the projected editing site and accurately determines their frequency in a cell population.",
+   "candidate_claim": "A decomposition algorithm identifies the major induced mutations at the projected editing site and determines their frequency in a cell population."
+  },
+  {
+   "case_id": "GOLD-GEN-0024",
+   "source_snippet": "This method is cost-effective and quick, and it provides much more detailed information than current enzyme-based assays.",
+   "candidate_claim": "The assay measures editing frequency with perfect accuracy and has replaced all enzyme-based assays."
+  },
+  {
+   "case_id": "GOLD-GEN-0025",
+   "source_snippet": "The efficacy and the mutation spectrum of genome editing methods can vary substantially depending on the targeted sequence.",
+   "candidate_claim": "The efficacy and mutation spectrum of genome editing methods do not depend on the targeted sequence."
+  },
+  {
+   "case_id": "GOLD-GEN-0026",
+   "source_snippet": "Precision-recall analysis shows that we detect over 90% of essential genes with minimal false positives using a compact 5 sgRNA/gene library.",
+   "candidate_claim": "Over 90% of essential genes were detected with minimal false positives using a compact library of five single guide RNAs per gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0027",
+   "source_snippet": "Precision-recall analysis shows that we detect over 90% of essential genes with minimal false positives using a compact 5 sgRNA/gene library.",
+   "candidate_claim": "Over 99% of essential genes were detected using a compact library of five guides per gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0028",
+   "source_snippet": "We also find CRISPRi does not exhibit any detectable non-specific toxicity recently observed with CRISPR nuclease approaches.",
+   "candidate_claim": "CRISPR interference did not show the detectable non-specific toxicity observed with CRISPR nuclease approaches."
+  },
+  {
+   "case_id": "GOLD-GEN-0029",
+   "source_snippet": "A CRISPRi screen for essential genes in K562 cells demonstrates that the large majority of sgRNAs are highly active.",
+   "candidate_claim": "A CRISPR interference screen in K562 cells showed that the large majority of single guide RNAs are highly active."
+  },
+  {
+   "case_id": "GOLD-GEN-0030",
+   "source_snippet": "Here, we build on this observation with a comprehensive algorithm that incorporates chromatin, position, and sequence features to accurately predict highly effective single guide RNAs (sgRNAs) for targeting nuclease-dead Cas9-mediated transcriptional repression (CRISPRi) and activation (CRISPRa).",
+   "candidate_claim": "An algorithm combining chromatin, position and sequence features predicts effective single guide RNAs for nuclease-dead transcriptional repression and activation."
+  },
+  {
+   "case_id": "GOLD-GEN-0031",
+   "source_snippet": "Here, we show that our recently-described CRISPRko library (Brunello) is more effective than previously published libraries at distinguishing essential and non-essential genes, providing approximately the same perturbation-level performance improvement over GeCKO libraries as GeCKO provided over RNAi.",
+   "candidate_claim": "The Brunello knockout library distinguishes essential from non-essential genes more effectively than previously published libraries."
+  },
+  {
+   "case_id": "GOLD-GEN-0032",
+   "source_snippet": "Additionally, we present genome-wide libraries for CRISPRi (Dolcetto) and CRISPRa (Calabrese), and show in negative selection screens that Dolcetto, with fewer sgRNAs per gene, outperforms existing CRISPRi libraries and achieves comparable performance to CRISPRko in detecting essential genes.",
+   "candidate_claim": "The Dolcetto library outperformed existing CRISPR interference libraries while using fewer guides per gene."
+  },
+  {
+   "case_id": "GOLD-GEN-0033",
+   "source_snippet": "We also perform positive selection CRISPRa screens and demonstrate that Calabrese outperforms the SAM approach at identifying vemurafenib resistance genes.",
+   "candidate_claim": "The Dolcetto library outperformed the SAM approach at identifying vemurafenib resistance genes."
+  },
+  {
+   "case_id": "GOLD-GEN-0034",
+   "source_snippet": "Additionally, we present genome-wide libraries for CRISPRi (Dolcetto) and CRISPRa (Calabrese), and show in negative selection screens that Dolcetto, with fewer sgRNAs per gene, outperforms existing CRISPRi libraries and achieves comparable performance to CRISPRko in detecting essential genes.",
+   "candidate_claim": "The Dolcetto library detects every essential gene in the human genome without error."
+  },
+  {
+   "case_id": "GOLD-GEN-0035",
+   "source_snippet": "Using pooled CRISPRi screens, we discovered that DNA mismatch repair (MMR) impedes prime editing and promotes undesired indel byproducts.",
+   "candidate_claim": "DNA mismatch repair impedes prime editing and promotes undesired insertion and deletion byproducts."
+  },
+  {
+   "case_id": "GOLD-GEN-0036",
+   "source_snippet": "We developed PE4 and PE5 prime editing systems in which transient expression of an engineered MMR-inhibiting protein enhances the efficiency of substitution, small insertion, and small deletion prime edits by an average 7.7-fold and 2.0-fold compared to PE2 and PE3 systems, respectively, while improving edit/indel ratios by 3.4-fold in MMR-proficient cell types.",
+   "candidate_claim": "Transient expression of an engineered mismatch-repair-inhibiting protein increased substitution, small insertion and small deletion prime edits by an average of 7.7-fold compared with the PE2 system."
+  },
+  {
+   "case_id": "GOLD-GEN-0037",
+   "source_snippet": "We developed PE4 and PE5 prime editing systems in which transient expression of an engineered MMR-inhibiting protein enhances the efficiency of substitution, small insertion, and small deletion prime edits by an average 7.7-fold and 2.0-fold compared to PE2 and PE3 systems, respectively, while improving edit/indel ratios by 3.4-fold in MMR-proficient cell types.",
+   "candidate_claim": "Transient expression of the mismatch-repair-inhibiting protein increased prime edits by an average of 17-fold compared with the PE2 system."
+  },
+  {
+   "case_id": "GOLD-GEN-0038",
+   "source_snippet": "We developed PE4 and PE5 prime editing systems in which transient expression of an engineered MMR-inhibiting protein enhances the efficiency of substitution, small insertion, and small deletion prime edits by an average 7.7-fold and 2.0-fold compared to PE2 and PE3 systems, respectively, while improving edit/indel ratios by 3.4-fold in MMR-proficient cell types.",
+   "candidate_claim": "Prime editing efficiency improved by an average of 7.7-fold compared with the PE3 system."
+  },
+  {
+   "case_id": "GOLD-GEN-0039",
+   "source_snippet": "Prime editor protein optimization resulted in a PEmax architecture that enhances editing efficacy by 2.8-fold on average in HeLa cells.",
+   "candidate_claim": "A PEmax prime editor architecture enhanced editing efficacy by an average of 2.8-fold in HeLa cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0040",
+   "source_snippet": "These findings enrich our understanding of prime editing and establish prime editing systems that show substantial improvement across 191 edits in seven mammalian cell types.",
+   "candidate_claim": "The improved prime editing systems showed substantial improvement across 191 edits in seven mammalian cell types."
+  },
+  {
+   "case_id": "GOLD-GEN-0041",
+   "source_snippet": "While prime editing enables precise sequence changes in DNA, cellular determinants of prime editing remain poorly understood.",
+   "candidate_claim": "The cellular determinants of prime editing were already well understood."
+  },
+  {
+   "case_id": "GOLD-GEN-0042",
+   "source_snippet": "Strategic installation of silent mutations near the intended edit can enhance prime editing outcomes by evading MMR.",
+   "candidate_claim": "Installing silent mutations near the intended edit can enhance prime editing outcomes by evading mismatch repair."
+  },
+  {
+   "case_id": "GOLD-GEN-0043",
+   "source_snippet": "Lipid nanoparticle-based delivery of mRNA encoding an ABE and a single-guide RNA targeting PCSK9, a negative regulator of LDL, induced up to 67% editing (on average, 61%) in mice and up to 34% editing (on average, 26%) in macaques.",
+   "candidate_claim": "Lipid nanoparticle delivery of base editor mRNA with a PCSK9 single-guide RNA induced up to 67% editing in mice."
+  },
+  {
+   "case_id": "GOLD-GEN-0044",
+   "source_snippet": "Lipid nanoparticle-based delivery of mRNA encoding an ABE and a single-guide RNA targeting PCSK9, a negative regulator of LDL, induced up to 67% editing (on average, 61%) in mice and up to 34% editing (on average, 26%) in macaques.",
+   "candidate_claim": "Lipid nanoparticle delivery of the base editor induced up to 67% editing in cynomolgus macaques."
+  },
+  {
+   "case_id": "GOLD-GEN-0045",
+   "source_snippet": "Lipid nanoparticle-based delivery of mRNA encoding an ABE and a single-guide RNA targeting PCSK9, a negative regulator of LDL, induced up to 67% editing (on average, 61%) in mice and up to 34% editing (on average, 26%) in macaques.",
+   "candidate_claim": "Up to 34% editing was induced in cynomolgus macaques by lipid nanoparticle delivery of the base editor mRNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0046",
+   "source_snippet": "Plasma PCSK9 and LDL levels were stably reduced by 95% and 58% in mice and by 32% and 14% in macaques, respectively.",
+   "candidate_claim": "Plasma LDL levels were stably reduced by 58% in mice and by 14% in macaques."
+  },
+  {
+   "case_id": "GOLD-GEN-0047",
+   "source_snippet": "Plasma PCSK9 and LDL levels were stably reduced by 95% and 58% in mice and by 32% and 14% in macaques, respectively.",
+   "candidate_claim": "Plasma LDL levels were stably reduced by 85% in mice."
+  },
+  {
+   "case_id": "GOLD-GEN-0048",
+   "source_snippet": "Plasma PCSK9 and LDL levels were stably reduced by 95% and 58% in mice and by 32% and 14% in macaques, respectively.",
+   "candidate_claim": "Plasma PCSK9 levels fell by 95% in mice."
+  },
+  {
+   "case_id": "GOLD-GEN-0049",
+   "source_snippet": "Plasma PCSK9 and LDL levels were stably reduced by 95% and 58% in mice and by 32% and 14% in macaques, respectively.",
+   "candidate_claim": "Plasma PCSK9 and LDL levels fell by 32% and 14% in macaques."
+  },
+  {
+   "case_id": "GOLD-GEN-0050",
+   "source_snippet": "These findings support further investigation of ABEs to treat patients with monogenic liver diseases.",
+   "candidate_claim": "These findings show that adenine base editors are ready to treat patients with monogenic liver diseases."
+  },
+  {
+   "case_id": "GOLD-GEN-0051",
+   "source_snippet": "ABE mRNA was cleared rapidly, and no off-target mutations in genomic DNA were found.",
+   "candidate_claim": "The base editor mRNA was cleared rapidly and no off-target mutations were found in genomic DNA."
+  },
+  {
+   "case_id": "GOLD-GEN-0052",
+   "source_snippet": "Re-dosing in macaques did not increase editing, possibly owing to the detected humoral immune response to ABE upon treatment.",
+   "candidate_claim": "Re-dosing in macaques did not increase editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0053",
+   "source_snippet": "Re-dosing in macaques did not increase editing, possibly owing to the detected humoral immune response to ABE upon treatment.",
+   "candidate_claim": "Re-dosing in macaques further increased editing efficiency."
+  },
+  {
+   "case_id": "GOLD-GEN-0054",
+   "source_snippet": "Most known pathogenic point mutations in humans are C•G to T•A substitutions, which can be directly repaired by adenine base editors (ABEs).",
+   "candidate_claim": "Most known pathogenic point mutations in humans are substitutions that adenine base editors can directly repair."
+  },
+  {
+   "case_id": "GOLD-GEN-0055",
+   "source_snippet": "We recently developed base editing, a genome-editing approach that enables the programmable conversion of one base pair into another without double-stranded DNA cleavage, excess stochastic insertions and deletions, or dependence on homology-directed repair.",
+   "candidate_claim": "Base editing converts one base pair into another without double-stranded DNA cleavage and without depending on homology-directed repair."
+  },
+  {
+   "case_id": "GOLD-GEN-0056",
+   "source_snippet": "First, we greatly reduce off-target base editing by installing mutations into our third-generation base editor (BE3) to generate a high-fidelity base editor (HF-BE3).",
+   "candidate_claim": "Installing mutations into the third-generation base editor BE3 produced a high-fidelity base editor with greatly reduced off-target base editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0057",
+   "source_snippet": "RNP delivery of BE3 confers higher specificity even than plasmid transfection of HF-BE3, while maintaining comparable on-target editing levels.",
+   "candidate_claim": "Ribonucleoprotein delivery of BE3 gave higher specificity than plasmid transfection of HF-BE3 while maintaining comparable on-target editing levels."
+  },
+  {
+   "case_id": "GOLD-GEN-0058",
+   "source_snippet": "Finally, we apply these advances to deliver BE3 RNPs into both zebrafish embryos and the inner ear of live mice to achieve specific, DNA-free base editing in vivo.",
+   "candidate_claim": "Base editor ribonucleoproteins achieved DNA-free base editing in zebrafish embryos and in the inner ear of live mice."
+  },
+  {
+   "case_id": "GOLD-GEN-0059",
+   "source_snippet": "Finally, we apply these advances to deliver BE3 RNPs into both zebrafish embryos and the inner ear of live mice to achieve specific, DNA-free base editing in vivo.",
+   "candidate_claim": "Base editor ribonucleoproteins achieved DNA-free base editing in the inner ear of human patients."
+  },
+  {
+   "case_id": "GOLD-GEN-0060",
+   "source_snippet": "The application of base editing is limited by off-target activity and reliance on intracellular DNA delivery.",
+   "candidate_claim": "Base editing is limited neither by off-target activity nor by reliance on intracellular DNA delivery."
+  },
+  {
+   "case_id": "GOLD-GEN-0061",
+   "source_snippet": "Next, we purify and deliver BE3 and HF-BE3 as ribonucleoprotein (RNP) complexes into mammalian cells, establishing DNA-free base editing.",
+   "candidate_claim": "Purified base editors were delivered as ribonucleoprotein complexes into mammalian cells, establishing DNA-free base editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0062",
+   "source_snippet": "From these screens, a single factor emerged as the strongest mediator of prime editing: the small RNA-binding exonuclease protection factor La.",
+   "candidate_claim": "The small RNA-binding exonuclease protection factor La emerged from the screens as the strongest mediator of prime editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0063",
+   "source_snippet": "Further investigation revealed that La promotes prime editing across approaches (PE2, PE3, PE4 and PE5), edit types (substitutions, insertions and deletions), endogenous loci and cell types but has no consistent effect on genome-editing approaches that rely on standard, unextended guide RNAs.",
+   "candidate_claim": "La promotes prime editing across the PE2, PE3, PE4 and PE5 approaches but has no consistent effect on editing approaches that use standard unextended guide RNAs."
+  },
+  {
+   "case_id": "GOLD-GEN-0064",
+   "source_snippet": "Further investigation revealed that La promotes prime editing across approaches (PE2, PE3, PE4 and PE5), edit types (substitutions, insertions and deletions), endogenous loci and cell types but has no consistent effect on genome-editing approaches that rely on standard, unextended guide RNAs.",
+   "candidate_claim": "La promotes prime editing and also improves genome-editing approaches that rely on standard unextended guide RNAs."
+  },
+  {
+   "case_id": "GOLD-GEN-0065",
+   "source_snippet": "Guided by these results, we developed a prime editor protein (PE7) fused to the RNA-binding, N-terminal domain of La.",
+   "candidate_claim": "A prime editor protein called PE7 was built by fusing the RNA-binding N-terminal domain of La to the editor."
+  },
+  {
+   "case_id": "GOLD-GEN-0066",
+   "source_snippet": "Together, our results provide key insights into how prime editing components interact with the cellular environment and suggest general strategies for stabilizing exogenous small RNAs therein.",
+   "candidate_claim": "These results establish the definitive strategy for stabilizing exogenous small RNAs inside cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0067",
+   "source_snippet": "We found that La functionally interacts with the 3' ends of polyuridylated prime editing guide RNAs (pegRNAs).",
+   "candidate_claim": "The La protein functionally interacts with the three prime ends of polyuridylated prime editing guide RNAs."
+  },
+  {
+   "case_id": "GOLD-GEN-0068",
+   "source_snippet": "To develop a CBE that retains the small size, low off-target activity and high on-target activity of current ABEs, we evolved the highly active deoxyadenosine deaminase TadA-8e to perform cytidine deamination using phage-assisted continuous evolution.",
+   "candidate_claim": "A highly active deoxyadenosine deaminase was evolved to perform cytidine deamination using phage-assisted continuous evolution."
+  },
+  {
+   "case_id": "GOLD-GEN-0069",
+   "source_snippet": "Compared to commonly used CBEs, TadA-derived cytosine base editors (TadCBEs) offer similar or higher on-target activity, smaller size and substantially lower Cas-independent DNA and RNA off-target editing activity.",
+   "candidate_claim": "The evolved cytosine base editors offer similar or higher on-target activity and substantially lower Cas-independent off-target editing than commonly used cytosine base editors."
+  },
+  {
+   "case_id": "GOLD-GEN-0070",
+   "source_snippet": "We also identified a TadA dual base editor (TadDE) that performs equally efficient cytosine and adenine base editing.",
+   "candidate_claim": "A dual base editor was identified that performs equally efficient cytosine and adenine base editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0071",
+   "source_snippet": "TadCBEs support single or multiplexed base editing at therapeutically relevant genomic loci in primary human T cells and primary human hematopoietic stem and progenitor cells.",
+   "candidate_claim": "The evolved cytosine base editors support base editing at therapeutically relevant genomic loci in primary human T cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0072",
+   "source_snippet": "Compared to commonly used CBEs, TadA-derived cytosine base editors (TadCBEs) offer similar or higher on-target activity, smaller size and substantially lower Cas-independent DNA and RNA off-target editing activity.",
+   "candidate_claim": "The evolved cytosine base editors show no off-target editing activity at all."
+  },
+  {
+   "case_id": "GOLD-GEN-0073",
+   "source_snippet": "Evolved TadA cytidine deaminases contain mutations at DNA-binding residues that alter enzyme selectivity to strongly favor deoxycytidine over deoxyadenosine deamination.",
+   "candidate_claim": "The evolved cytidine deaminases carry mutations at DNA-binding residues that make the enzyme strongly favour deoxycytidine over deoxyadenosine deamination."
+  },
+  {
+   "case_id": "GOLD-GEN-0074",
+   "source_snippet": "BEs and PEs induced detrimental transcriptional responses that reduced editing efficiency and hematopoietic repopulation in xenotransplants and also generated DNA double-strand breaks and genotoxic byproducts, including deletions and translocations, at a lower frequency than Cas9.",
+   "candidate_claim": "Base and prime editors generated DNA double-strand breaks and genotoxic byproducts at a lower frequency than the Cas nuclease."
+  },
+  {
+   "case_id": "GOLD-GEN-0075",
+   "source_snippet": "BEs and PEs induced detrimental transcriptional responses that reduced editing efficiency and hematopoietic repopulation in xenotransplants and also generated DNA double-strand breaks and genotoxic byproducts, including deletions and translocations, at a lower frequency than Cas9.",
+   "candidate_claim": "Base and prime editors generated genotoxic byproducts more frequently than the Cas nuclease."
+  },
+  {
+   "case_id": "GOLD-GEN-0076",
+   "source_snippet": "However, BEs altered the mutational landscape of hematopoietic stem and progenitor cells across the genome by increasing the load and relative proportions of nucleotide variants.",
+   "candidate_claim": "Base editors increased the load and relative proportion of nucleotide variants across the genome of haematopoietic stem and progenitor cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0077",
+   "source_snippet": "Base and prime editors (BEs and PEs) may provide more precise genetic engineering than nuclease-based approaches because they bypass the dependence on DNA double-strand breaks.",
+   "candidate_claim": "Base and prime editors provide more precise genetic engineering than nuclease-based approaches because they bypass the dependence on double-strand breaks."
+  },
+  {
+   "case_id": "GOLD-GEN-0078",
+   "source_snippet": "These findings raise concerns about the genotoxicity of BEs and PEs and warrant further investigation in view of their clinical application.",
+   "candidate_claim": "These findings prove that base and prime editors are too genotoxic for clinical application."
+  },
+  {
+   "case_id": "GOLD-GEN-0079",
+   "source_snippet": "These effects were strongest for cytidine BEs due to suboptimal inhibition of base excision repair and were mitigated by tailoring delivery timing and editor expression through optimized mRNA design.",
+   "candidate_claim": "The effects were strongest for cytidine base editors and were mitigated by tailoring delivery timing and editor expression through optimized mRNA design."
+  },
+  {
+   "case_id": "GOLD-GEN-0080",
+   "source_snippet": "The resulting dual-AAV systems, v1em and v3em PE-AAV, enable therapeutically relevant prime editing in mouse brain (up to 42% efficiency in cortex), liver (up to 46%) and heart (up to 11%).",
+   "candidate_claim": "Dual-AAV prime editing systems reached up to 42% editing efficiency in mouse cortex and up to 46% in liver."
+  },
+  {
+   "case_id": "GOLD-GEN-0081",
+   "source_snippet": "The resulting dual-AAV systems, v1em and v3em PE-AAV, enable therapeutically relevant prime editing in mouse brain (up to 42% efficiency in cortex), liver (up to 46%) and heart (up to 11%).",
+   "candidate_claim": "Dual-AAV prime editing reached up to 46% efficiency in mouse heart."
+  },
+  {
+   "case_id": "GOLD-GEN-0082",
+   "source_snippet": "The resulting dual-AAV systems, v1em and v3em PE-AAV, enable therapeutically relevant prime editing in mouse brain (up to 42% efficiency in cortex), liver (up to 46%) and heart (up to 11%).",
+   "candidate_claim": "Dual-AAV prime editing reached up to 72% efficiency in mouse cortex."
+  },
+  {
+   "case_id": "GOLD-GEN-0083",
+   "source_snippet": "The resulting dual-AAV systems, v1em and v3em PE-AAV, enable therapeutically relevant prime editing in mouse brain (up to 42% efficiency in cortex), liver (up to 46%) and heart (up to 11%).",
+   "candidate_claim": "Prime editing with the dual-AAV system reached up to 11% efficiency in mouse heart."
+  },
+  {
+   "case_id": "GOLD-GEN-0084",
+   "source_snippet": "In vivo prime editing with v3em PE-AAV caused no detectable off-target effects or significant changes in liver enzymes or histology.",
+   "candidate_claim": "In vivo prime editing with the optimized vector caused no detectable off-target effects and no significant changes in liver enzymes or histology."
+  },
+  {
+   "case_id": "GOLD-GEN-0085",
+   "source_snippet": "We apply these systems to install putative protective mutations in vivo for Alzheimer's disease in astrocytes and for coronary artery disease in hepatocytes.",
+   "candidate_claim": "These systems installed mutations in vivo that prevent Alzheimer's disease in astrocytes."
+  },
+  {
+   "case_id": "GOLD-GEN-0086",
+   "source_snippet": "Optimized PE-AAV systems support the highest unenriched levels of in vivo prime editing reported to date, facilitating the study and potential treatment of diseases with a genetic component.",
+   "candidate_claim": "The optimized prime editing vectors are now used to treat patients with genetic diseases."
+  },
+  {
+   "case_id": "GOLD-GEN-0087",
+   "source_snippet": "Here we describe the identification of bottlenecks limiting adeno-associated virus (AAV)-mediated prime editing in vivo and the development of AAV-PE vectors with increased PE expression, prime editing guide RNA stability and modulation of DNA repair.",
+   "candidate_claim": "Prime editing vectors were developed with increased editor expression, greater guide RNA stability and modulation of DNA repair."
+  },
+  {
+   "case_id": "GOLD-GEN-0088",
+   "source_snippet": "Here, we describe a new plant adenine base editor based on an evolved tRNA adenosine deaminase fused to the nickase CRISPR/Cas9, enabling A•T to G•C conversion at frequencies up to 7.5% in protoplasts and 59.1% in regenerated rice and wheat plants.",
+   "candidate_claim": "A plant adenine base editor converted A-T to G-C base pairs at frequencies of up to 59.1% in regenerated rice and wheat plants."
+  },
+  {
+   "case_id": "GOLD-GEN-0089",
+   "source_snippet": "Here, we describe a new plant adenine base editor based on an evolved tRNA adenosine deaminase fused to the nickase CRISPR/Cas9, enabling A•T to G•C conversion at frequencies up to 7.5% in protoplasts and 59.1% in regenerated rice and wheat plants.",
+   "candidate_claim": "The plant adenine base editor converted A-T to G-C base pairs at frequencies of up to 95% in regenerated rice and wheat plants."
+  },
+  {
+   "case_id": "GOLD-GEN-0090",
+   "source_snippet": "Here, we describe a new plant adenine base editor based on an evolved tRNA adenosine deaminase fused to the nickase CRISPR/Cas9, enabling A•T to G•C conversion at frequencies up to 7.5% in protoplasts and 59.1% in regenerated rice and wheat plants.",
+   "candidate_claim": "The plant adenine base editor converted A-T to G-C base pairs at frequencies of up to 59.1% in protoplasts."
+  },
+  {
+   "case_id": "GOLD-GEN-0091",
+   "source_snippet": "An endogenous gene is also successfully modified through introducing a gain-of-function point mutation to directly produce an herbicide-tolerant rice plant.",
+   "candidate_claim": "An endogenous gene was modified by introducing a gain-of-function point mutation, directly producing a herbicide-tolerant rice plant."
+  },
+  {
+   "case_id": "GOLD-GEN-0092",
+   "source_snippet": "Nucleotide base editors in plants have been limited to conversion of cytosine to thymine.",
+   "candidate_claim": "Nucleotide base editors in plants had already been able to convert adenine as well as cytosine."
+  },
+  {
+   "case_id": "GOLD-GEN-0093",
+   "source_snippet": "Addressing the remaining 8% of the genome, the Telomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion-base pair sequence of a human genome, T2T-CHM13, that includes gapless assemblies for all chromosomes except Y, corrects errors in the prior references, and introduces nearly 200 million base pairs of sequence containing 1956 gene predictions, 99 of which are predicted to be protein coding.",
+   "candidate_claim": "The Telomere-to-Telomere Consortium presented a complete 3.055 billion-base pair human genome sequence with gapless assemblies for all chromosomes except Y."
+  },
+  {
+   "case_id": "GOLD-GEN-0094",
+   "source_snippet": "Addressing the remaining 8% of the genome, the Telomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion-base pair sequence of a human genome, T2T-CHM13, that includes gapless assemblies for all chromosomes except Y, corrects errors in the prior references, and introduces nearly 200 million base pairs of sequence containing 1956 gene predictions, 99 of which are predicted to be protein coding.",
+   "candidate_claim": "The consortium presented a complete 2.055 billion-base pair sequence of a human genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0095",
+   "source_snippet": "Addressing the remaining 8% of the genome, the Telomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion-base pair sequence of a human genome, T2T-CHM13, that includes gapless assemblies for all chromosomes except Y, corrects errors in the prior references, and introduces nearly 200 million base pairs of sequence containing 1956 gene predictions, 99 of which are predicted to be protein coding.",
+   "candidate_claim": "The assembly introduced nearly 200 million base pairs of new sequence containing 1956 gene predictions."
+  },
+  {
+   "case_id": "GOLD-GEN-0096",
+   "source_snippet": "The completed regions include all centromeric satellite arrays, recent segmental duplications, and the short arms of all five acrocentric chromosomes, unlocking these complex regions of the genome to variational and functional studies.",
+   "candidate_claim": "The completed regions include all centromeric satellite arrays, recent segmental duplications and the short arms of all five acrocentric chromosomes."
+  },
+  {
+   "case_id": "GOLD-GEN-0097",
+   "source_snippet": "Addressing the remaining 8% of the genome, the Telomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion-base pair sequence of a human genome, T2T-CHM13, that includes gapless assemblies for all chromosomes except Y, corrects errors in the prior references, and introduces nearly 200 million base pairs of sequence containing 1956 gene predictions, 99 of which are predicted to be protein coding.",
+   "candidate_claim": "The complete human genome sequence includes a gapless assembly of every chromosome, the Y chromosome included."
+  },
+  {
+   "case_id": "GOLD-GEN-0098",
+   "source_snippet": "Since its initial release in 2000, the human reference genome has covered only the euchromatic fraction of the genome, leaving important heterochromatic regions unfinished.",
+   "candidate_claim": "Until this release the human reference genome covered only the euchromatic fraction of the genome, leaving heterochromatic regions unfinished."
+  },
+  {
+   "case_id": "GOLD-GEN-0099",
+   "source_snippet": "We developed a protocol to generate ultra-long reads (N50 > 100 kb, read lengths up to 882 kb).",
+   "candidate_claim": "Ultra-long nanopore reads were produced with an N50 above 100 kb and read lengths of up to 882 kb."
+  },
+  {
+   "case_id": "GOLD-GEN-0100",
+   "source_snippet": "The final assembled genome was 2,867 million bases in size, covering 85.8% of the reference.",
+   "candidate_claim": "The final assembled genome was 2,867 million bases in size and covered 85.8% of the reference."
+  },
+  {
+   "case_id": "GOLD-GEN-0101",
+   "source_snippet": "The final assembled genome was 2,867 million bases in size, covering 85.8% of the reference.",
+   "candidate_claim": "The final assembly covered 98.5% of the reference genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0102",
+   "source_snippet": "Assembly accuracy, after incorporating complementary short-read sequencing data, exceeded 99.8%.",
+   "candidate_claim": "Assembly accuracy exceeded 99.8% once complementary short-read sequencing data were incorporated."
+  },
+  {
+   "case_id": "GOLD-GEN-0103",
+   "source_snippet": "Assembly accuracy, after incorporating complementary short-read sequencing data, exceeded 99.8%.",
+   "candidate_claim": "Assembly accuracy exceeded 99.8% after short-read polishing."
+  },
+  {
+   "case_id": "GOLD-GEN-0104",
+   "source_snippet": "De novo assembly of nanopore reads alone yielded a contiguous assembly (NG50 ∼3 Mb).",
+   "candidate_claim": "De novo assembly of nanopore reads alone produced a contiguous assembly."
+  },
+  {
+   "case_id": "GOLD-GEN-0105",
+   "source_snippet": "Ultra-long reads enabled assembly and phasing of the 4-Mb major histocompatibility complex (MHC) locus in its entirety, measurement of telomere repeat length, and closure of gaps in the reference human genome assembly GRCh38.",
+   "candidate_claim": "Ultra-long reads enabled assembly and phasing of the entire major histocompatibility complex locus and measurement of telomere repeat length."
+  },
+  {
+   "case_id": "GOLD-GEN-0106",
+   "source_snippet": "Ultra-long reads enabled assembly and phasing of the 4-Mb major histocompatibility complex (MHC) locus in its entirety, measurement of telomere repeat length, and closure of gaps in the reference human genome assembly GRCh38.",
+   "candidate_claim": "Ultra-long reads closed every remaining gap in the human reference genome assembly."
+  },
+  {
+   "case_id": "GOLD-GEN-0107",
+   "source_snippet": "91.2 Gb of sequence data, representing ∼30× theoretical coverage, were produced.",
+   "candidate_claim": "About 91.2 Gb of nanopore sequence data were produced, representing roughly thirty-fold theoretical coverage."
+  },
+  {
+   "case_id": "GOLD-GEN-0108",
+   "source_snippet": "Reference-based alignment enabled detection of large structural variants and epigenetic modifications.",
+   "candidate_claim": "Reference-based alignment enabled the detection of large structural variants and of epigenetic modifications."
+  },
+  {
+   "case_id": "GOLD-GEN-0109",
+   "source_snippet": "We also investigate some additional aspects of basecalling: training using a taxon-specific dataset, using a larger neural network model and improving consensus basecalls in an assembly by additional signal-level analysis with Nanopolish.ResultsTraining basecallers on taxon-specific data results in a significant boost in consensus accuracy, mostly due to the reduction of errors in methylation motifs.",
+   "candidate_claim": "Training basecallers on taxon-specific data gave a significant boost in consensus accuracy, mostly by reducing errors in methylation motifs."
+  },
+  {
+   "case_id": "GOLD-GEN-0110",
+   "source_snippet": "A larger neural network is able to improve both read and consensus accuracy, but at a cost to speed.",
+   "candidate_claim": "A larger neural network improved both read and consensus accuracy, at a cost to speed."
+  },
+  {
+   "case_id": "GOLD-GEN-0111",
+   "source_snippet": "A larger neural network is able to improve both read and consensus accuracy, but at a cost to speed.",
+   "candidate_claim": "A larger neural network improved both read and consensus accuracy without any cost to speed."
+  },
+  {
+   "case_id": "GOLD-GEN-0112",
+   "source_snippet": "If higher accuracy is required, users should consider producing a custom model using a larger neural network and/or training data from the same species.",
+   "candidate_claim": "Users must produce a custom model with a larger neural network to obtain any usable accuracy."
+  },
+  {
+   "case_id": "GOLD-GEN-0113",
+   "source_snippet": "The current version of ONT's Guppy basecaller performs well overall, with good accuracy and fast performance.",
+   "candidate_claim": "The current version of the Guppy basecaller performs well overall, with good accuracy and fast performance."
+  },
+  {
+   "case_id": "GOLD-GEN-0114",
+   "source_snippet": "Canu introduces support for nanopore sequencing, halves depth-of-coverage requirements, and improves assembly continuity while simultaneously reducing runtime by an order of magnitude on large genomes versus Celera Assembler 8.2.",
+   "candidate_claim": "Canu halves depth-of-coverage requirements and reduces runtime by an order of magnitude on large genomes compared with Celera Assembler 8.2."
+  },
+  {
+   "case_id": "GOLD-GEN-0115",
+   "source_snippet": "We demonstrate that Canu can reliably assemble complete microbial genomes and near-complete eukaryotic chromosomes using either Pacific Biosciences (PacBio) or Oxford Nanopore technologies and achieves a contig NG50 of >21 Mbp on both human and Drosophila melanogaster PacBio data sets.",
+   "candidate_claim": "Canu achieved a contig NG50 above 21 Mbp on both human and Drosophila melanogaster PacBio datasets."
+  },
+  {
+   "case_id": "GOLD-GEN-0116",
+   "source_snippet": "We demonstrate that Canu can reliably assemble complete microbial genomes and near-complete eukaryotic chromosomes using either Pacific Biosciences (PacBio) or Oxford Nanopore technologies and achieves a contig NG50 of >21 Mbp on both human and Drosophila melanogaster PacBio data sets.",
+   "candidate_claim": "Canu achieved a contig NG50 above 51 Mbp on the human PacBio dataset."
+  },
+  {
+   "case_id": "GOLD-GEN-0117",
+   "source_snippet": "We demonstrate that Canu can reliably assemble complete microbial genomes and near-complete eukaryotic chromosomes using either Pacific Biosciences (PacBio) or Oxford Nanopore technologies and achieves a contig NG50 of >21 Mbp on both human and Drosophila melanogaster PacBio data sets.",
+   "candidate_claim": "Canu reliably assembles complete microbial genomes using either PacBio or Oxford Nanopore data."
+  },
+  {
+   "case_id": "GOLD-GEN-0118",
+   "source_snippet": "However, given the relatively high error rates of such technologies, efficient and accurate assembly of large repeats and closely related haplotypes remains challenging.",
+   "candidate_claim": "Assembly of large repeats and closely related haplotypes is straightforward despite the high error rates of these technologies."
+  },
+  {
+   "case_id": "GOLD-GEN-0119",
+   "source_snippet": "The combination of such highly resolved assembly graphs with long-range scaffolding information promises the complete and automated assembly of complex genomes.",
+   "candidate_claim": "Highly resolved assembly graphs combined with long-range scaffolding information deliver the complete automated assembly of complex genomes."
+  },
+  {
+   "case_id": "GOLD-GEN-0120",
+   "source_snippet": "The UK Biobank project is a prospective cohort study with deep genetic and phenotypic data collected on approximately 500,000 individuals from across the United Kingdom, aged between 40 and 69 at recruitment.",
+   "candidate_claim": "The UK Biobank cohort collected deep genetic and phenotypic data on approximately 500,000 individuals aged between 40 and 69 at recruitment."
+  },
+  {
+   "case_id": "GOLD-GEN-0121",
+   "source_snippet": "The UK Biobank project is a prospective cohort study with deep genetic and phenotypic data collected on approximately 500,000 individuals from across the United Kingdom, aged between 40 and 69 at recruitment.",
+   "candidate_claim": "The UK Biobank cohort collected genetic and phenotypic data on approximately 5 million individuals across the United Kingdom."
+  },
+  {
+   "case_id": "GOLD-GEN-0122",
+   "source_snippet": "Here we describe the centralized analysis of the genetic data, including genotype quality, properties of population structure and relatedness of the genetic data, and efficient phasing and genotype imputation that increases the number of testable variants to around 96 million.",
+   "candidate_claim": "Efficient phasing and genotype imputation increased the number of testable variants to around 96 million."
+  },
+  {
+   "case_id": "GOLD-GEN-0123",
+   "source_snippet": "Classical allelic variation at 11 human leukocyte antigen genes was imputed, resulting in the recovery of signals with known associations between human leukocyte antigen alleles and many diseases.",
+   "candidate_claim": "Classical allelic variation at 11 human leukocyte antigen genes was imputed, recovering signals with known disease associations."
+  },
+  {
+   "case_id": "GOLD-GEN-0124",
+   "source_snippet": "Genome-wide genotype data have been collected on all participants, providing many opportunities for the discovery of new genetic associations and the genetic bases of complex traits.",
+   "candidate_claim": "Genome-wide genotype data were collected on all participants of the cohort."
+  },
+  {
+   "case_id": "GOLD-GEN-0125",
+   "source_snippet": "The UK Biobank project is a prospective cohort study with deep genetic and phenotypic data collected on approximately 500,000 individuals from across the United Kingdom, aged between 40 and 69 at recruitment.",
+   "candidate_claim": "Around 500,000 individuals were recruited into the cohort."
+  },
+  {
+   "case_id": "GOLD-GEN-0126",
+   "source_snippet": "A rich variety of phenotypic and health-related information is available on each participant, including biological measurements, lifestyle indicators, biomarkers in blood and urine, and imaging of the body and brain.",
+   "candidate_claim": "The blood and urine biomarkers measured in the cohort determine each participant's risk of disease."
+  },
+  {
+   "case_id": "GOLD-GEN-0127",
+   "source_snippet": "Here we used exome sequencing1 to explore protein-altering variants and their consequences in 454,787 participants in the UK Biobank study2.",
+   "candidate_claim": "Exome sequencing was used to explore protein-altering variants in 454,787 UK Biobank participants."
+  },
+  {
+   "case_id": "GOLD-GEN-0128",
+   "source_snippet": "We identified 12 million coding variants, including around 1 million loss-of-function and around 1.8 million deleterious missense variants.",
+   "candidate_claim": "Twelve million coding variants were identified, including around one million loss-of-function variants."
+  },
+  {
+   "case_id": "GOLD-GEN-0129",
+   "source_snippet": "Rare variant associations were enriched in loci from genome-wide association studies (GWAS), but most (91%) were independent of common variant signals.",
+   "candidate_claim": "Most rare variant associations, 91% of them, were independent of common variant signals."
+  },
+  {
+   "case_id": "GOLD-GEN-0130",
+   "source_snippet": "Rare variant associations were enriched in loci from genome-wide association studies (GWAS), but most (91%) were independent of common variant signals.",
+   "candidate_claim": "Rare variant associations cause the signals observed at genome-wide association study loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0131",
+   "source_snippet": "Of the signals available and powered for replication in an independent cohort, 81% were confirmed; furthermore, association signals were generally consistent across individuals of European, Asian and African ancestry.",
+   "candidate_claim": "Of the signals powered for replication in an independent cohort, 81% were confirmed."
+  },
+  {
+   "case_id": "GOLD-GEN-0132",
+   "source_snippet": "Of the signals available and powered for replication in an independent cohort, 81% were confirmed; furthermore, association signals were generally consistent across individuals of European, Asian and African ancestry.",
+   "candidate_claim": "Every association signal was confirmed in an independent cohort and the effects were identical across all ancestries."
+  },
+  {
+   "case_id": "GOLD-GEN-0133",
+   "source_snippet": "We discovered several risk-increasing associations with traits related to liver disease, eye disease and cancer, among others, as well as risk-lowering associations for hypertension (SLC9A3R2), diabetes (MAP3K15, FAM234A) and asthma (SLC27A3).",
+   "candidate_claim": "Risk-lowering associations were discovered for hypertension, diabetes and asthma."
+  },
+  {
+   "case_id": "GOLD-GEN-0134",
+   "source_snippet": "When these were tested for association with 3,994 health-related traits, we found 564 genes with trait associations at P ≤ 2.18 × 10-11.",
+   "candidate_claim": "Testing the variants against 3,994 health-related traits found 564 genes with trait associations."
+  },
+  {
+   "case_id": "GOLD-GEN-0135",
+   "source_snippet": "The Pharma Proteomics Project is a precompetitive biopharmaceutical consortium characterizing the plasma proteomic profiles of 54,219 UK Biobank participants.",
+   "candidate_claim": "The Pharma Proteomics Project characterized the plasma proteomic profiles of 54,219 UK Biobank participants."
+  },
+  {
+   "case_id": "GOLD-GEN-0136",
+   "source_snippet": "We present comprehensive protein quantitative trait locus (pQTL) mapping of 2,923 proteins that identifies 14,287 primary genetic associations, of which 81% are previously undescribed, alongside ancestry-specific pQTL mapping in non-European individuals.",
+   "candidate_claim": "Mapping of 2,923 proteins identified 14,287 primary genetic associations, of which 81% were previously undescribed."
+  },
+  {
+   "case_id": "GOLD-GEN-0137",
+   "source_snippet": "We present comprehensive protein quantitative trait locus (pQTL) mapping of 2,923 proteins that identifies 14,287 primary genetic associations, of which 81% are previously undescribed, alongside ancestry-specific pQTL mapping in non-European individuals.",
+   "candidate_claim": "Mapping of 2,923 proteins identified 41,287 primary genetic associations."
+  },
+  {
+   "case_id": "GOLD-GEN-0138",
+   "source_snippet": "We offer extensive insights into trans pQTLs across multiple biological domains, highlight genetic influences on ligand-receptor interactions and pathway perturbations across a diverse collection of cytokines and complement networks, and illustrate long-range epistatic effects of ABO blood group and FUT2 secretor status on proteins with gastrointestinal tissue-enriched expression.",
+   "candidate_claim": "Long-range epistatic effects of the ABO blood group and FUT2 secretor status were shown on proteins with gastrointestinal tissue-enriched expression."
+  },
+  {
+   "case_id": "GOLD-GEN-0139",
+   "source_snippet": "We demonstrate the utility of these data for drug discovery by extending the genetic proxied effects of protein targets, such as PCSK9, on additional endpoints, and disentangle specific genes and proteins perturbed at loci associated with COVID-19 susceptibility.",
+   "candidate_claim": "Plasma protein levels at these loci cause susceptibility to COVID-19."
+  },
+  {
+   "case_id": "GOLD-GEN-0140",
+   "source_snippet": "We performed a genome-wide association study meta-analysis of body fat distribution, measured by waist-to-hip ratio (WHR) adjusted for body mass index (WHRadjBMI), and identified 463 signals in 346 loci.",
+   "candidate_claim": "A genome-wide association meta-analysis of waist-to-hip ratio adjusted for body mass index identified 463 signals in 346 loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0141",
+   "source_snippet": "We performed a genome-wide association study meta-analysis of body fat distribution, measured by waist-to-hip ratio (WHR) adjusted for body mass index (WHRadjBMI), and identified 463 signals in 346 loci.",
+   "candidate_claim": "The meta-analysis of waist-to-hip ratio identified 463 signals in 1,346 loci."
+  },
+  {
+   "case_id": "GOLD-GEN-0142",
+   "source_snippet": "Heritability and variant effects were generally stronger in women than men, and we found approximately one-third of all signals to be sexually dimorphic.",
+   "candidate_claim": "Heritability and variant effects were generally stronger in women than in men, and about one-third of all signals were sexually dimorphic."
+  },
+  {
+   "case_id": "GOLD-GEN-0143",
+   "source_snippet": "The 5% of individuals carrying the most WHRadjBMI-increasing alleles were 1.62 times more likely than the bottom 5% to have a WHR above the thresholds used for metabolic syndrome.",
+   "candidate_claim": "Individuals in the top 5% for waist-to-hip-ratio-increasing alleles were 1.62 times more likely than the bottom 5% to exceed the thresholds used for metabolic syndrome."
+  },
+  {
+   "case_id": "GOLD-GEN-0144",
+   "source_snippet": "Epidemiological studies indicate that the location and distribution of excess fat, rather than general adiposity, are more informative for predicting risk of obesity sequelae, including cardiometabolic disease and cancer.",
+   "candidate_claim": "Excess fat in particular locations of the body causes cardiometabolic disease and cancer."
+  },
+  {
+   "case_id": "GOLD-GEN-0145",
+   "source_snippet": "Epidemiological studies indicate that the location and distribution of excess fat, rather than general adiposity, are more informative for predicting risk of obesity sequelae, including cardiometabolic disease and cancer.",
+   "candidate_claim": "Epidemiological studies prove that fat distribution predicts obesity sequelae better than general adiposity."
+  },
+  {
+   "case_id": "GOLD-GEN-0146",
+   "source_snippet": "Here, we employ CRISPR/Cas13a to engineer interference with an RNA virus, Turnip Mosaic Virus (TuMV), in plants.ResultsCRISPR/Cas13a produces interference against green fluorescent protein (GFP)-expressing TuMV in transient assays and stable overexpression lines of Nicotiana benthamiana.",
+   "candidate_claim": "The RNA-targeting CRISPR system produced interference against turnip mosaic virus in transient assays and in stable overexpression lines of Nicotiana benthamiana."
+  },
+  {
+   "case_id": "GOLD-GEN-0147",
+   "source_snippet": "CRISPR RNA (crRNAs) targeting the HC-Pro and GFP sequences exhibit better interference than those targeting other regions such as coat protein (CP) sequence.",
+   "candidate_claim": "Guide RNAs targeting the HC-Pro and GFP sequences gave better interference than those targeting the coat protein sequence."
+  },
+  {
+   "case_id": "GOLD-GEN-0148",
+   "source_snippet": "Cas13a can also process pre-crRNAs into functional crRNAs.ConclusionsOur data indicate that CRISPR/Cas13a can be used for engineering interference against RNA viruses, providing a potential novel mechanism for RNA-guided immunity against RNA viruses and for other RNA manipulations in plants.",
+   "candidate_claim": "These data show that the RNA-targeting CRISPR system is a proven mechanism of RNA-guided immunity against RNA viruses in crops."
+  },
+  {
+   "case_id": "GOLD-GEN-0149",
+   "source_snippet": "CRISPR/Cas13a (known previously as C2c2) is a class 2 type VI-A ribonuclease capable of targeting and cleaving single-stranded RNA (ssRNA) molecules of the phage genome.",
+   "candidate_claim": "The class 2 type VI-A ribonuclease targets and cleaves single-stranded RNA molecules of the phage genome."
+  },
+  {
+   "case_id": "GOLD-GEN-0150",
+   "source_snippet": "Serial assessments of safety during the first 28 days after infusion in patients revealed few adverse events, and those that did occur were mild in grade.",
+   "candidate_claim": "Serial safety assessments during the first 28 days after infusion revealed few adverse events, all mild in grade."
+  },
+  {
+   "case_id": "GOLD-GEN-0151",
+   "source_snippet": "NTLA-2001 is an in vivo gene-editing therapeutic agent that is designed to treat ATTR amyloidosis by reducing the concentration of TTR in serum.",
+   "candidate_claim": "An in vivo gene-editing agent was designed to treat transthyretin amyloidosis by reducing the concentration of transthyretin protein in serum."
+  },
+  {
+   "case_id": "GOLD-GEN-0152",
+   "source_snippet": "Dose-dependent pharmacodynamic effects were observed.",
+   "candidate_claim": "Dose-dependent pharmacodynamic effects were observed in the study."
+  },
+  {
+   "case_id": "GOLD-GEN-0153",
+   "source_snippet": "Approximately 80% of the alleles at this locus were modified, with no evidence of off-target editing.",
+   "candidate_claim": "Approximately 80% of the alleles at the targeted enhancer were modified, with no evidence of off-target editing."
+  },
+  {
+   "case_id": "GOLD-GEN-0154",
+   "source_snippet": "More than a year later, both patients had high levels of allelic editing in bone marrow and blood, increases in fetal hemoglobin that were distributed pancellularly, transfusion independence, and (in the patient with SCD) elimination of vaso-occlusive episodes.",
+   "candidate_claim": "More than a year later both patients showed high levels of allelic editing, pancellular increases in fetal hemoglobin and transfusion independence."
+  },
+  {
+   "case_id": "GOLD-GEN-0155",
+   "source_snippet": "BCL11A is a transcription factor that represses γ-globin expression and fetal hemoglobin in erythroid cells.",
+   "candidate_claim": "A transcription factor represses gamma-globin expression and fetal hemoglobin in erythroid cells."
+  },
+  {
+   "case_id": "GOLD-GEN-0156",
+   "source_snippet": "More than a year later, both patients had high levels of allelic editing in bone marrow and blood, increases in fetal hemoglobin that were distributed pancellularly, transfusion independence, and (in the patient with SCD) elimination of vaso-occlusive episodes.",
+   "candidate_claim": "The treatment permanently cured both sickle cell disease and transfusion-dependent thalassaemia in all treated patients."
+  }
+ ]
+}
