@@ -5,7 +5,7 @@
   "active_task_id": "BUILD-003",
   "status": "IDLE",
   "retry_counter": 0,
-  "last_verified_commit": "700d15542c3cbab155f8487bf9b7b3067297ef81",
+  "last_verified_commit": "ad8f2d7c7fec8d77a24440490295c0e5defe3509",
   "last_make_ci_pass_at": null,
   "blocker_reason": null,
   "next_deterministic_action": "Execute BUILD-003: verify the seeded ontology/core-enums.json, ontology/glossary.json and ontology/domains/genomics.ontology.json against SPEC-01 and the jq verification command."
