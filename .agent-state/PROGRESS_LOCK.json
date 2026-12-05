@@ -8,5 +8,5 @@
   "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
   "blocker_reason": "Benchmark curated (185 real-source cases) but eval-golden gives a 3.78% core hallucination rate against the <0.5% target; mostly hedge-stripped overclaims. See ledger ADR-0012 and ADR-0013.",
-  "next_deterministic_action": "Four external reviews are in and the combined package is measured (ledger ADR-0021): zero wrong claims auto-published, 10 instead of 15 correct claims rejected, queue 37->57. Awaiting supervisor decisions: implement the package, settle the two disputed gold labels (ADR-0019), and approve or refuse the span-anchored atomic claim schema (ADR-0022)."
+  "next_deterministic_action": "The guard package is implemented and measured (ADR-0023): zero wrong claims auto-published, 10 instead of 15 correct claims rejected, queue 37->57 per 185 claims. The supervisor set the review budget at 10 h/week, so the package is affordable up to about 487 claims/week at 4 min per review (ADR-0025); that per-review minute figure is an assumption and must be measured in the Studio. Awaiting supervisor decisions: the two disputed gold labels (ADR-0019), the span-anchored atomic claim schema (ADR-0022) and the eval-golden exit-code semantics (ADR-0024)."
 }
