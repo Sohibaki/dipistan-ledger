@@ -1,0 +1,12 @@
+{
+  "repo": "dipistan-ledger",
+  "spec_version_locked": "2.1.0",
+  "current_milestone": "M1_LEDGER_BOOTSTRAP",
+  "active_task_id": "BUILD-001",
+  "status": "IDLE",
+  "retry_counter": 0,
+  "last_verified_commit": "UNINITIALIZED",
+  "last_make_ci_pass_at": null,
+  "blocker_reason": null,
+  "next_deterministic_action": "Execute BUILD-001: Create exact directory tree, .gitignore, dual licenses, and commit atomically."
+}

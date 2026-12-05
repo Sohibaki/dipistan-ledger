@@ -1,0 +1,78 @@
+{
+  "domain_id": "DIP-DOM-GENOMICS",
+  "slug": "genomics",
+  "version": "1.0.0",
+  "gate4_approved_at": "2026-12-05T00:00:00Z",
+  "finops_hard_budget_usd": {
+    "pilot_build_cap_usd": 25.00,
+    "monthly_maintenance_cap_usd": 5.00
+  },
+  "titles": {
+    "en": "Genomics & Programmable Gene Editing",
+    "fa": "ژنومیکس و ویرایش برنامه‌پذیر ژن"
+  },
+  "scope_inclusions": [
+    "First, second (NGS), and third-generation (single-molecule nanopore & SMRT) nucleic acid sequencing",
+    "Programmable nucleases and editors: Meganucleases, ZFNs, TALENs, CRISPR-Cas9/Cas12/Cas13, Base Editing, Prime Editing, Epigenetic & RNA editing",
+    "In vivo and ex vivo delivery architectures: Adeno-Associated Virus (AAV), Lentiviral, Lipid Nanoparticles (LNP), VLP",
+    "Approved and clinical-stage somatic genomic medicines, diagnostics, and population-scale biobanks",
+    "Documented clinical holds, off-target controversies, germline ethics failures, and retracted gene-editing claims"
+  ],
+  "scope_exclusions": [
+    {
+      "topic": "Whole-genome de novo chemical synthesis of non-therapeutic industrial microbes",
+      "route_to_domain": "DIP-DOM-SYNTH_BIO"
+    },
+    {
+      "topic": "General neural network architectures not specifically benchmarking genomic/protein sequences",
+      "route_to_domain": "DIP-DOM-AI_LLM"
+    }
+  ],
+  "canonical_namespace_priority": {
+    "Concept": ["MESH", "GO"],
+    "Technology": ["MESH", "IPC_CPC", "DIP_INTERNAL"],
+    "Person": ["ORCID", "DIP_INTERNAL"],
+    "Organization": ["ROR", "DIP_INTERNAL"],
+    "Paper": ["DOI", "PMID", "ARXIV"],
+    "Patent": ["IPC_CPC"],
+    "Product": ["MESH", "DIP_INTERNAL"]
+  },
+  "seed_canonical_entities": [
+    {
+      "node_type": "Technology",
+      "canonical_ref": { "scheme": "MESH", "code": "D064113" },
+      "labels": { "en": "CRISPR-Cas Systems", "fa": "سامانه‌های کریسپر-کس" },
+      "aliases": {
+        "en": ["CRISPR", "CRISPR-Cas9", "Clustered Regularly Interspaced Short Palindromic Repeats", "SpCas9 editing"],
+        "fa": ["کریسپر", "ویرایش ژن کریسپر"]
+      }
+    },
+    {
+      "node_type": "Technology",
+      "canonical_ref": { "scheme": "MESH", "code": "D059014" },
+      "labels": { "en": "High-Throughput Nucleotide Sequencing", "fa": "توالی‌یابی نوکلئوتیدی با توان عملیاتی بالا" },
+      "aliases": {
+        "en": ["Next-Generation Sequencing", "NGS", "Massively Parallel Sequencing"],
+        "fa": ["توالی‌یابی نسل جدید"]
+      }
+    },
+    {
+      "node_type": "Technology",
+      "canonical_ref": { "scheme": "MESH", "code": "D000090482" },
+      "labels": { "en": "Nanopore Sequencing", "fa": "توالی‌یابی نانوحفره" },
+      "aliases": {
+        "en": ["Single-molecule nanopore sequencing", "ONT sequencing"],
+        "fa": ["توالی‌یابی نانوپور"]
+      }
+    },
+    {
+      "node_type": "Concept",
+      "canonical_ref": { "scheme": "GO", "code": "GO:0006302" },
+      "labels": { "en": "Double-Strand Break Repair", "fa": "ترمیم شکست دو-رشته‌ای DNA" },
+      "aliases": {
+        "en": ["DSB repair", "NHEJ and HDR repair pathways"],
+        "fa": ["ترمیم شکست دورشته‌ای"]
+      }
+    }
+  ]
+}

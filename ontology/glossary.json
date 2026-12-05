@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "terms": {
+    "double_strand_break": {
+      "canonical_en": "Double-Strand Break (DSB)",
+      "locked_translations": {
+        "fa": "شکست دو-رشته‌ای (DSB)"
+      },
+      "definition_en": "Simultaneous cleavage of both phosphodiester backbones of a DNA duplex."
+    },
+    "off_target_editing": {
+      "canonical_en": "Off-Target Editing",
+      "locked_translations": {
+        "fa": "ویرایش خارج از هدف (Off-Target)"
+      },
+      "definition_en": "Unintended genetic modification at genomic loci sharing partial sequence homology with the guide RNA."
+    },
+    "prime_editing": {
+      "canonical_en": "Prime Editing",
+      "locked_translations": {
+        "fa": "ویرایش پرایم (Prime Editing)"
+      },
+      "definition_en": "Search-and-replace genome editing using a Cas9 nickase fused to an engineered reverse transcriptase templated by a pegRNA."
+    },
+    "lipid_nanoparticle": {
+      "canonical_en": "Lipid Nanoparticle (LNP)",
+      "locked_translations": {
+        "fa": "نانوذره لیپیدی (LNP)"
+      },
+      "definition_en": "Non-viral synthetic lipid formulation encapsulating nucleic acid payloads for intracellular delivery."
+    },
+    "germline_editing": {
+      "canonical_en": "Heritable Germline Editing",
+      "locked_translations": {
+        "fa": "ویرایش رده زایا (قابل به ارث رسیدن)"
+      },
+      "definition_en": "Genetic modification of embryos, gametes, or gametogenic precursor cells transmissible to future generations."
+    }
+  }
+}

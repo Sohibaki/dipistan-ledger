@@ -1,0 +1,48 @@
+name: "Empirical Claim Challenge / Submit Counter-Evidence"
+description: "Submit a Tier-1/Tier-2 peer-reviewed source that contradicts, updates, or retracts a published Dipistan claim."
+title: "[CHALLENGE] DIP-CLM-XXXXXXXXXXXX"
+labels: ["peer-challenge", "gate-2-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for auditing **Dipistan**. Every valid empirical challenge backed by a Tier 1 or Tier 2 source is ingested directly into our **Gate 2 Human Triage Queue** and permanently recorded in our Bi-Temporal Knowledge Graph.
+  - type: input
+    id: claim_id
+    attributes:
+      label: "Target Claim ID (DIP-CLM-*)"
+      placeholder: "DIP-CLM-8f92a10b3c4d"
+    validations:
+      required: true
+  - type: input
+    id: build_commit
+    attributes:
+      label: "Signed Manifest / Git Commit SHA (auto-filled from site link)"
+      placeholder: "e4f902b..."
+    validations:
+      required: false
+  - type: dropdown
+    id: challenge_type
+    attributes:
+      label: "Nature of Challenge"
+      options:
+        - "Contradicting Empirical Evidence (Peer-Reviewed Tier 1/2)"
+        - "Upstream Source Retracted or Corrected"
+        - "Scope Inflation / Numeric Inaccuracy vs Original Witness Span"
+        - "Newer Milestone Supersedes Temporal Validity (valid_to update)"
+    validations:
+      required: true
+  - type: input
+    id: counter_source_id
+    attributes:
+      label: "Counter-Evidence Canonical Identifier (DOI / PMID / Patent Number)"
+      placeholder: "10.1038/s41586-026-XXXXX-X"
+    validations:
+      required: true
+  - type: textarea
+    id: witness_quote
+    attributes:
+      label: "Relevant Verbatim Excerpt & Section Locator (<= 500 chars)"
+      placeholder: "Results, p. 4: '...'"
+    validations:
+      required: true

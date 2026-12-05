@@ -1,0 +1,150 @@
+{
+  "backlog_version": "2.1.0",
+  "max_retries_per_task": 2,
+  "tasks": [
+    {
+      "task_id": "BUILD-001",
+      "milestone": "M1",
+      "repo": "dipistan-ledger",
+      "title": "Bootstrap dipistan-ledger directory tree, .gitignore, dual licenses, and GitHub Issue challenge template",
+      "verification_cmd": "test -f AGENTS.md && test -f CLAUDE.md && test -f LICENSE-DATA.md && test -f LICENSE-BENCHMARK.md",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-002",
+      "milestone": "M1",
+      "repo": "dipistan-ledger",
+      "title": "Author all 9 strict JSON Schema Draft 2020-12 files with additionalProperties: false and test fixtures",
+      "verification_cmd": "ls schemas/*.schema.json | wc -l | grep -q 9",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-003",
+      "milestone": "M1",
+      "repo": "dipistan-ledger",
+      "title": "Seed ontology/core-enums.json, ontology/glossary.json, and ontology/domains/genomics.ontology.json",
+      "verification_cmd": "jq -e '.domain_id == \"DIP-DOM-GENOMICS\"' ontology/domains/genomics.ontology.json",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-004",
+      "milestone": "M1",
+      "repo": "dipistan-ledger",
+      "title": "Populate agent-playbooks/01-discovery.md through 07-freshness-auditor.md and empty ledger/*.jsonl files",
+      "verification_cmd": "ls agent-playbooks/*.md | wc -l | grep -q 7",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-005",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Initialize Go 1.23+ module, Makefile, Ed25519 keygen tool, and dipistan validate-schemas CLI",
+      "verification_cmd": "go test ./internal/config/... && ./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-006",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Implement append-only JSONL ledger writer, atomic Git commit/push mutex, and modernc.org/sqlite working state projection",
+      "verification_cmd": "go test -race ./internal/ledger/... ./internal/state/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-007",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Implement RAM-only ephemeral text store, deterministic dip_search_slice_quote offset locator, Crossref/RetractionWatch/PMC/OpenAlex & Wayback clients",
+      "verification_cmd": "go test -race ./internal/ephemeral/... ./internal/external/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-008",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Implement local quantized DeBERTa-v3-mnli ONNX NLI runner, Colab batch JSONL fallback, and deterministic Risk Triage engine",
+      "verification_cmd": "go test -race ./internal/nli/... ./internal/triage/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-009",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Implement 14-tool MCP server (stdio + SSE) with MAX_RETRIES=2 anti-loop middleware and FinOps budget circuit breaker",
+      "verification_cmd": "go test -race ./internal/mcpserver/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-010",
+      "milestone": "M2",
+      "repo": "dipistan-engine",
+      "title": "Implement static JSON shard compiler, SVG graph layout pre-calculator, and Ed25519 manifest.sig signer/verifier",
+      "verification_cmd": "go test -race ./internal/compiler/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-011",
+      "milestone": "M3",
+      "repo": "dipistan-engine",
+      "title": "Build Local HITL Studio (127.0.0.1:4400) with Gate 1-4 tabs, LTR/RTL logical CSS, and A/C/R keyboard triage",
+      "verification_cmd": "go test -race ./internal/studio/...",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "DATA-001",
+      "milestone": "M4",
+      "repo": "dipistan-ledger",
+      "title": "Assemble benchmarks/genomics-golden-v1.jsonl (100-200 calibrated cases) and calibrate Golden Eval Harness (<0.5% error)",
+      "verification_cmd": "../dipistan-engine/bin/dipistan eval-golden --dataset benchmarks/genomics-golden-v1.jsonl --max-hallucination 0.005",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "DATA-002",
+      "milestone": "M4",
+      "repo": "dipistan-ledger",
+      "title": "Execute MCP Genomics Pilot ingestion, entity resolution, claim verification, Graveyard & Black Swan extraction",
+      "verification_cmd": "../dipistan-engine/bin/dipistan validate-schemas --ledger .",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "DATA-003",
+      "milestone": "M4",
+      "repo": "dipistan-ledger",
+      "title": "Complete Gate 2 triage, compose all 7 English Genomics Narrative AST sections, pass Gate 3, compile shards & sign manifest",
+      "verification_cmd": "cd ../dipistan-engine && make ci",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "WEB-001",
+      "milestone": "M5",
+      "repo": "dipistan-web",
+      "title": "Scaffold Next.js 16 static export app, Tailwind v4 logical-CSS lint rule, editorial typography, and /[locale] LTR/RTL shell",
+      "verification_cmd": "npm run lint && npm run test:unit",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "WEB-002",
+      "milestone": "M5",
+      "repo": "dipistan-web",
+      "title": "Implement 7-section Narrative Reader, Truth X-Ray Toggle, Provenance Slide-Over Drawer, Ed25519 badge & Challenge button",
+      "verification_cmd": "npm run lint && npm run build",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "WEB-003",
+      "milestone": "M5",
+      "repo": "dipistan-web",
+      "title": "Implement View 08 Static SVG + Lazy WebGL Bi-Temporal Graph, /c/[claim_id] OG cards, /core-explorer, /telemetry Sponsor Hub, Pagefind & /llms.txt",
+      "verification_cmd": "npm run lint && npm run build",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "WEB-004",
+      "milestone": "M5",
+      "repo": "dipistan-web",
+      "title": "Verify mobile memory guard, Schema.org ClaimReview JSON-LD, BibTeX export, and Cloudflare Pages static deployment readiness",
+      "verification_cmd": "cd ../dipistan-engine && make build-web",
+      "status": "PENDING"
+    }
+  ]
+}

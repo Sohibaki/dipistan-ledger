@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.1.0",
+  "node_types": [
+    "Concept",
+    "Technology",
+    "Person",
+    "Organization",
+    "Paper",
+    "Patent",
+    "Book",
+    "WebSource",
+    "Event",
+    "Product"
+  ],
+  "edge_types": [
+    "FOUNDED",
+    "BASED_ON",
+    "REPLACED_BY",
+    "INSPIRED_BY",
+    "COLLABORATED_WITH",
+    "CRITIQUED",
+    "CONTRADICTS",
+    "PATENTED_BY",
+    "BUILT_BY",
+    "REVIVED",
+    "MADE_EXTINCT",
+    "ANALYTICAL_LINK"
+  ],
+  "evidence_tiers": {
+    "1": {
+      "label": "Primary Empirical / Statutory",
+      "min_credibility_score": 70,
+      "allowed_source_types": ["peer_reviewed_paper", "patent", "regulatory_report", "official_tech_doc"]
+    },
+    "2": {
+      "label": "Authoritative Synthesis",
+      "min_credibility_score": 70,
+      "allowed_source_types": ["book", "industry_analysis"]
+    },
+    "3": {
+      "label": "Tier-1 Investigative Journalism",
+      "min_credibility_score": 80,
+      "requires_human_gate1": true,
+      "allowed_source_types": ["tier1_news"]
+    },
+    "4": {
+      "label": "Contextual Signal & Expert Commentary",
+      "min_credibility_score": 60,
+      "market_signal_only": true,
+      "allowed_source_types": ["expert_commentary"]
+    }
+  },
+  "approved_domains": [
+    { "domain_id": "DIP-DOM-AI_LLM", "slug": "ai-language-models", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-GENOMICS", "slug": "genomics", "phase1_status": "ACTIVE_PILOT" },
+    { "domain_id": "DIP-DOM-QUANTUM", "slug": "quantum-computing", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-ENERGY", "slug": "energy-storage", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-ROBOTICS", "slug": "robotics-embodied-ai", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-SYNTH_BIO", "slug": "synthetic-biology", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-SPACE", "slug": "space-systems", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-MATERIALS", "slug": "advanced-materials", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-SEMICON", "slug": "semiconductors-compute", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-BCI", "slug": "brain-computer-interfaces", "phase1_status": "GATE4_LOCKED" }
+  ]
+}

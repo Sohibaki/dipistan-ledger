@@ -1,0 +1,30 @@
+# STRICT BINARY & COPYRIGHT PROTECTION (NEVER REMOVE)
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.parquet
+*.onnx
+*.pdf
+*.epub
+*.zip
+*.tar.gz
+
+# Ephemeral ingestion & local working directories
+.tmp/
+/tmp/
+inbox/
+dist-binary/
+
+# Private keys (must live in ~/.dipistan/keys, double-guarded here)
+*.key
+*.pem
+*.env
+.env.*
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
