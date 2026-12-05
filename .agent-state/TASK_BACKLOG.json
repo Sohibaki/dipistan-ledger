@@ -56,7 +56,7 @@
       "repo": "dipistan-engine",
       "title": "Implement RAM-only ephemeral text store, deterministic dip_search_slice_quote offset locator, Crossref/RetractionWatch/PMC/OpenAlex & Wayback clients",
       "verification_cmd": "go test -race ./internal/ephemeral/... ./internal/external/...",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-008",
