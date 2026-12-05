@@ -48,7 +48,7 @@
       "repo": "dipistan-engine",
       "title": "Implement append-only JSONL ledger writer, atomic Git commit/push mutex, and modernc.org/sqlite working state projection",
       "verification_cmd": "go test -race ./internal/ledger/... ./internal/state/...",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-007",
