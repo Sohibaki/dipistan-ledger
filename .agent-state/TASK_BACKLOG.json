@@ -88,7 +88,7 @@
       "repo": "dipistan-engine",
       "title": "Build Local HITL Studio (127.0.0.1:4400) with Gate 1-4 tabs, LTR/RTL logical CSS, and A/C/R keyboard triage",
       "verification_cmd": "go test -race ./internal/studio/...",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "DATA-001",

@@ -1,12 +1,12 @@
 {
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
-  "current_milestone": "M1_LEDGER_BOOTSTRAP",
-  "active_task_id": "BUILD-004",
-  "status": "COMPLETED",
+  "current_milestone": "M4_GENOMICS_PILOT",
+  "active_task_id": "DATA-001",
+  "status": "IDLE",
   "retry_counter": 0,
-  "last_verified_commit": "35e6288d1f0fea567e1352cdef722d6f6a1659cc",
+  "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
   "blocker_reason": null,
-  "next_deterministic_action": "Milestone M1 complete. The ledger's next task is DATA-001 (M4), after dipistan-engine finishes M2 and M3; follow dipistan-engine/.agent-state/PROGRESS_LOCK.json until then."
+  "next_deterministic_action": "Blocked on the supervisor: DATA-001 needs the eval-golden command, a curated 100-200 case benchmark and NLI scores (batch or ONNX). See PROGRESS_REPORT.fa.md for the open decisions."
 }
