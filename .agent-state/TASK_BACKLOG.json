@@ -40,7 +40,7 @@
       "repo": "dipistan-engine",
       "title": "Initialize Go 1.23+ module, Makefile, Ed25519 keygen tool, and dipistan validate-schemas CLI",
       "verification_cmd": "go test ./internal/config/... && ./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-006",
