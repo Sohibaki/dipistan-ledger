@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M1_LEDGER_BOOTSTRAP",
-  "active_task_id": "BUILD-003",
+  "active_task_id": "BUILD-004",
   "status": "IDLE",
   "retry_counter": 0,
-  "last_verified_commit": "ad8f2d7c7fec8d77a24440490295c0e5defe3509",
+  "last_verified_commit": "ea3d09481d3e6c4534a6b8945de9aeb774b461f8",
   "last_make_ci_pass_at": null,
   "blocker_reason": null,
-  "next_deterministic_action": "Execute BUILD-003: verify the seeded ontology/core-enums.json, ontology/glossary.json and ontology/domains/genomics.ontology.json against SPEC-01 and the jq verification command."
+  "next_deterministic_action": "Execute BUILD-004: confirm the 7 agent-playbooks are present and create the empty ledger/*.jsonl files listed in SPEC-01 section 1."
 }

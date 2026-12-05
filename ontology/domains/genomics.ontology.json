@@ -58,7 +58,7 @@
     },
     {
       "node_type": "Technology",
-      "canonical_ref": { "scheme": "MESH", "code": "D000090482" },
+      "canonical_ref": { "scheme": "MESH", "code": "D000081414" },
       "labels": { "en": "Nanopore Sequencing", "fa": "توالی‌یابی نانوحفره" },
       "aliases": {
         "en": ["Single-molecule nanopore sequencing", "ONT sequencing"],

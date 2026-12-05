@@ -24,7 +24,7 @@
       "repo": "dipistan-ledger",
       "title": "Seed ontology/core-enums.json, ontology/glossary.json, and ontology/domains/genomics.ontology.json",
       "verification_cmd": "jq -e '.domain_id == \"DIP-DOM-GENOMICS\"' ontology/domains/genomics.ontology.json",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-004",
