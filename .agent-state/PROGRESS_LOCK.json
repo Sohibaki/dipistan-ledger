@@ -8,5 +8,5 @@
   "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
   "blocker_reason": "Benchmark curated (185 real-source cases) but eval-golden gives a 3.78% core hallucination rate against the <0.5% target; mostly hedge-stripped overclaims. See ledger ADR-0012 and ADR-0013.",
-  "next_deterministic_action": "Supervisor decision on ledger ADR-0013 (hedge override flag, metric definition, or stronger NLI model) and ADR-0014 (licence of 26 quoted non-CC-BY abstracts). DATA-002 must not start before the benchmark gate is settled."
+  "next_deterministic_action": "Supervisor decision pending. Measured best configuration is the hedge rule plus a reverse-entailment check on green-lane claims only (ledger ADR-0016): zero green-lane false accepts, 14 claims moved to the queue. The core metric still reads 3.78% because it ignores the lane; all three external reviewers advise adding publication-safety metrics rather than redefining it."
 }
