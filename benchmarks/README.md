@@ -82,7 +82,43 @@ nothing, and seven are outright false rejects under the paywalled-numeric ban or
 the two-source rule. The labels follow the engine's documented rule order rather
 than being corrected, and the defect is recorded as ledger ADR-0027.
 
-## Measured result (2026-12-05, 623 cases)
+## The assertion annotation
+
+Every case carries an `assertion`: the structured binding of ledger ADR-0022,
+recording what the claim predicates of what, how certainly, and exactly where in
+the snippet each piece of it rests. `internal/triage` reads it through three
+deterministic checks that run before any model.
+
+The annotation was made **blind**, by four independent sessions working from
+`annotate-inputs/batch-1..4.json`, which carry only the case id, the snippet and
+the claim — no expected outcome, no category, no lane. The six cases that
+defeated the guardrails were already known when this was commissioned, so an
+annotation made with that knowledge would have measured nothing but the
+annotator's ability to choose spans that catch them.
+
+Annotators recorded **surfaces and occurrence indices only**. Every character
+offset, and the binding span itself, is produced by
+`annotate-inputs/merge_assertions.py`, which sets the binding to the smallest
+span covering everything anchored. That removes the one field an annotator could
+have used to swing a verdict: widen the span and a hedge falls inside, narrow it
+and the hedge falls out.
+
+**The blinding was imperfect, and all four sessions said so unprompted.** Each
+read `.agent-state/PROGRESS_LOCK.json`, which the cold-boot ritual of `AGENTS.md`
+requires, and whose `blocker_reason` stated that six claims reach `GREEN_AUTO`
+and five of them are binding failures. That is an aggregate and names no case,
+but it is not nothing, and it was an authoring error: the answer sat in a file
+the constitution forces an annotator to open. One session additionally read a
+commit message naming `GOLD-GEN-0001` as a faithful case refused over an
+abbreviation.
+
+**One reading differs across batches.** Three of the four treated capability
+modals (`can`, `enables`, `able to`) as `asserted`; the fourth read some as
+hedges. 54 cases are `asserted` with a capability modal in the source but not in
+the claim, so the modality figures below are a lower bound under one reading and
+would rise under the other.
+
+## Measured result (2026-12-05, 623 cases, no assertions)
 
 Model `local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86` (quantized
 DeBERTa-v3-large MNLI, run locally through ONNX Runtime), with the BUILD-012
@@ -119,6 +155,67 @@ catch. See ledger ADR-0029.
 This result is recorded, not worked around. `.agent-state/PROGRESS_LOCK.json`
 holds `DATA-001` as `BLOCKED_ESCALATED` and the decision log explains the
 options (ledger ADR-0011 to ADR-0014, ADR-0027 to ADR-0029).
+
+## Measured result with the three binding checks (2026-12-06, 623 cases)
+
+Same file, same model, every case now annotated. The checks run before the model
+and need none.
+
+| Metric | Without assertions | **With the three checks** | Target |
+|---|---|---|---|
+| **Auto-published false accepts** | 6 (0.96%) | **0 (0.00%)** | 0 — **met** |
+| Core hallucination rate | 0.0787 (49) | **0.0080 (5)** | < 0.005 — not met |
+| Pass rate | 0.8507 | 0.5650 | — |
+| Lane mismatches | 46 | 184 | — |
+| Held for human review | 20 | 2 | — |
+
+All six claims that previously reached automatic publication —
+`GOLD-GEN-0272`, `0275`, `0329`, `0507`, `0378`, `0553` — are now refused, each
+with a reason that quotes one word of the source. The core rate falls tenfold
+and still misses its limit.
+
+### The cost, which is the reason this cannot ship as built
+
+The checks refuse **460 of 623** claims. **263 of those are faithful claims** —
+**84.8% of the 310-case faithful subset.** That ratio is the figure that carries
+over to a real claim stream, because unlike the raw count it does not depend on
+this file's deliberately adversarial mix. At four minutes a review it is **17.5
+hours against a 10 h/week budget.**
+
+| Fault | Faithful claims refused |
+|---|---|
+| `ERR_ASSERTION_SURFACE_NOT_IN_CLAIM` | 198 |
+| `ERR_ASSERTION_BINDING_NOT_CONTIGUOUS` | 26 |
+| `ERR_ASSERTION_POLARITY` | 22 |
+| `ERR_ASSERTION_MODALITY_OVERCLAIM` | 13 |
+| `ERR_ASSERTION_MODALITY_MARKER` | 4 |
+
+**198 of the 263 are the missing entity alias registry, not a flaw in the rule.**
+The engine refuses a faithful claim that expands the source's `sgRNAs` to
+`single-guide RNAs`, because no alias was ever registered against that entity and
+the harness runs with no resolver. If every one of those resolved, the residual
+would be 65 false rejects — 21.0% of faithful claims, 4.3 hours. **The alias
+registry is a hard prerequisite of this sizing, and ADR-0022 did not mention it.**
+
+### A defect in the instrument, found by the measurement
+
+Three of the five remaining false accepts are hedge-stripping that `B1` should
+have caught. Their sources open "These results **indicate**", "Our analyses
+**suggest**", "Our results **suggest** that" — and both words are in the closed
+lexicon. `B1` missed them because the binding is computed as the **minimal** span
+covering what was anchored, which structurally excludes a sentence-initial
+epistemic frame. That minimality was introduced to remove annotator discretion,
+and it defeats the protection `predicate_span` was added for. Widening `B1`'s
+audit to the whole anchor sentence would catch all three and would also add to
+the 13 faithful claims it already refuses, so the scope is a decision, not a fix.
+
+The other two are outside what these rules can reach. `GOLD-GEN-0276` turns
+"is **associated** with" into "lowers", and `associated` is not in the lexicon.
+`GOLD-GEN-0554` swaps two assemblies' lengths: both figures and both names appear
+in the source *and* in the claim, with no clause boundary between them, so none
+of the three checks can see it.
+
+See ledger ADR-0030.
 
 ## Licence
 

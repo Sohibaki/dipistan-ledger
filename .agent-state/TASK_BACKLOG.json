@@ -161,6 +161,14 @@
       "title": "Expand genomics-golden-v1 from 185 to about 625 cases so the <0.5% publication-safety target becomes statistically measurable",
       "verification_cmd": "python -c \"import sys;n=sum(1 for l in open('benchmarks/genomics-golden-v1.jsonl',encoding='utf-8') if l.strip());sys.exit(0 if n>=598 else 1)\"",
       "status": "COMPLETED"
+    },
+    {
+      "task_id": "DATA-005",
+      "milestone": "M4",
+      "repo": "dipistan-ledger",
+      "title": "Annotate all 623 benchmark cases with the ADR-0022 assertion object, blind to the expected outcomes, and measure the three binding checks",
+      "verification_cmd": "python dipistan-ledger/benchmarks/annotate-inputs/merge_assertions.py && ./bin/dipistan eval-golden --dataset ../dipistan-ledger/benchmarks/genomics-golden-v1.jsonl --max-hallucination 0.005",
+      "status": "COMPLETED"
     }
   ]
 }
