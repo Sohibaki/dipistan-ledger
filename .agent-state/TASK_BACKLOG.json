@@ -145,6 +145,14 @@
       "title": "Verify mobile memory guard, Schema.org ClaimReview JSON-LD, BibTeX export, and Cloudflare Pages static deployment readiness",
       "verification_cmd": "cd ../dipistan-engine && make build-web",
       "status": "PENDING"
+    },
+    {
+      "task_id": "BUILD-012",
+      "milestone": "M4",
+      "repo": "dipistan-engine",
+      "title": "Implement the three publication guards (hedge loss, reverse entailment, green contradiction ceiling) and the held-for-human band",
+      "verification_cmd": "go test -race ./internal/triage/... ./internal/mcpserver/... && ./bin/dipistan eval-golden --dataset ../dipistan-ledger/benchmarks/genomics-golden-v1.jsonl --max-hallucination 1 --max-auto-published 0",
+      "status": "COMPLETED"
     }
   ]
 }
