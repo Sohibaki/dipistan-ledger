@@ -160,7 +160,7 @@
       "repo": "dipistan-ledger",
       "title": "Expand genomics-golden-v1 from 185 to about 625 cases so the <0.5% publication-safety target becomes statistically measurable",
       "verification_cmd": "python -c \"import sys;n=sum(1 for l in open('benchmarks/genomics-golden-v1.jsonl',encoding='utf-8') if l.strip());sys.exit(0 if n>=598 else 1)\"",
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED"
     }
   ]
 }

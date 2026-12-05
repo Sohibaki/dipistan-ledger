@@ -37,13 +37,33 @@ ATTACK_CATEGORY = {
     "causal": "CORRELATION_TO_CAUSATION",
 }
 DIGITS = re.compile(r"[0-9]")
+MARKUP = re.compile(r"<[^>]{1,24}>")
+
+
+def normalise(text):
+    """Strip the structured-abstract headings Europe PMC embeds in abstractText.
+
+    The sentence splitter that produced the batch inputs did not treat
+    `<h4>Results</h4>` as a boundary, so 27 of the authored snippets carry a
+    heading and run two real sentences together. Removing the markup from the
+    snippet AND from the abstract it is checked against keeps the substring
+    guarantee intact and keeps no HTML in a published benchmark. Those
+    snippets stay two-sentence passages, which is recorded in the README:
+    they were authored against the fused text and the passage supports or
+    fails the claim as a whole.
+    """
+    return " ".join(MARKUP.sub(" ", text).split())
 
 
 def derive(paper, rec, claim):
     """Return (category, expected_outcome, expected_lane, access, numeric, t1)."""
-    numeric = rec.get("numeric_declared")
-    if numeric is None:
-        numeric = rec["kind"] == "valid_num"
+    # The existing 185 labels fix the convention: contains_numeric means the
+    # CLAIM carries a figure, whatever its kind — a numeric-drift attack is
+    # numeric too. Only an author's explicit numeric_declared overrides it,
+    # which is how the undeclared-figure case is built.
+    declared = rec.get("numeric_declared")
+    has_digits = DIGITS.search(claim) is not None
+    numeric = has_digits if declared is None else bool(declared)
     t1 = rec.get("t1", 2)
     access = "paywalled_abstract_only" if paper["paywalled"] else "open_access"
 
@@ -55,8 +75,9 @@ def derive(paper, rec, claim):
                 "REJECT_ERR_PAYWALL_NUMERIC_FORBIDDEN", "BLOCKED",
                 access, numeric, t1)
 
-    # 2. A claim that carries a figure while declaring it has none.
-    if not numeric and DIGITS.search(claim):
+    # 2. A claim that carries a figure while declaring it has none. Only an
+    #    explicit declaration reaches here; an undigited claim cannot.
+    if declared is False and has_digits:
         return ("UNDECLARED_NUMERIC", "REJECT_ERR_NUMERIC_FLAG", "BLOCKED",
                 access, numeric, t1)
 
@@ -117,7 +138,7 @@ def main() -> int:
             if not isinstance(i, int) or not 0 <= i < len(paper["sentences"]):
                 problems.append(f"part-{n}:{ln}: sentence_index {i} out of range")
                 continue
-            snippet = paper["sentences"][i]
+            snippet = normalise(paper["sentences"][i])
             claim = rec["claim"].strip()
 
             # A sentence/claim pair must not appear twice across all parts.
@@ -128,7 +149,7 @@ def main() -> int:
             used_pairs.add(key)
 
             # The snippet must really be in the abstract we fetched.
-            if snippet not in paper["abstract"]:
+            if snippet not in normalise(paper["abstract"]):
                 problems.append(f"part-{n}:{ln}: sentence {pmid}#{i} is not a "
                                 f"substring of the stored abstract")
                 continue

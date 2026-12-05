@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-004",
-  "status": "IN_PROGRESS",
+  "active_task_id": "DATA-001",
+  "status": "BLOCKED_ESCALATED",
   "retry_counter": 0,
   "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
-  "blocker_reason": null,
-  "next_deterministic_action": "Expanding the benchmark so the publication-safety metric can be measured. Zero auto-published false accepts over 185 cases only bounds the rate at 1.61% (95%); about 598 cases at zero are needed to claim <0.5%. 110 new CC-BY / retracted / paywalled papers that do not overlap the existing 37 are split into four batches under benchmarks/build-inputs/; four sessions author 110 claims each against AUTHORING-SPEC.md and commit benchmarks/parts/part-N.jsonl. The supervisor session merges the parts, DERIVES every expected_outcome and expected_lane mechanically so four authors cannot disagree, regenerates the provenance file, and re-runs eval-golden. DATA-001 stays escalated: the historical core metric is 3.78% and expansion will not change it."
+  "blocker_reason": "623-case benchmark measures 6 unsupported claims reaching GREEN_AUTO (0.96%, 95% CI 0.44-2.09%) against a 0.5% limit, and a 7.87% core rate. The 185-case zero was a fluke. See ledger ADR-0029.",
+  "next_deterministic_action": "DATA-004 is complete: the benchmark is 623 cases and the target is now measurable and measured as NOT met. Five of the six publication leaks are binding failures that ADR-0022's three checks were designed for, and ADR-0029 falsifies the measurement in ADR-0026 that argued the schema's benefit was zero, so the supervisor's pending choice between the three sizing options in PROPOSAL-ATOMIC-CLAIM-SCHEMA.fa.md is now the blocking decision. Also open: the digit-in-gene-symbol defect (ADR-0027), which wastes about 3% of the review queue and causes 7 false rejects; the licence clearance for the 72 non-CC-BY quotations; the two disputed gold labels (ADR-0019); and the eval-golden exit-code semantics (ADR-0024)."
 }
