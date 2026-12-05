@@ -72,7 +72,7 @@
       "repo": "dipistan-engine",
       "title": "Implement 14-tool MCP server (stdio + SSE) with MAX_RETRIES=2 anti-loop middleware and FinOps budget circuit breaker",
       "verification_cmd": "go test -race ./internal/mcpserver/...",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-010",
