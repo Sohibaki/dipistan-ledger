@@ -8,5 +8,5 @@
   "last_verified_commit": "ce6f853ae6f9ec584ff01eed32520eab793b6e74",
   "last_make_ci_pass_at": null,
   "blocker_reason": null,
-  "next_deterministic_action": "Blocked on the supervisor: DATA-001 needs the eval-golden command, a curated 100-200 case benchmark and NLI scores (batch or ONNX). See PROGRESS_REPORT.fa.md for the open decisions."
+  "next_deterministic_action": "eval-golden and local ONNX NLI exist (engine ADR-E042). DATA-001 still needs a curated 100-200 case benchmark built from real sources with supervisor review, and a release key (dipistan keygen). See PROGRESS_REPORT.fa.md."
 }
