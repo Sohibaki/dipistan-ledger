@@ -80,7 +80,7 @@
       "repo": "dipistan-engine",
       "title": "Implement static JSON shard compiler, SVG graph layout pre-calculator, and Ed25519 manifest.sig signer/verifier",
       "verification_cmd": "go test -race ./internal/compiler/...",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-011",
