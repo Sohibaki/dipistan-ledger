@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M1_LEDGER_BOOTSTRAP",
-  "active_task_id": "BUILD-004",
+  "active_task_id": "BUILD-005",
   "status": "IDLE",
   "retry_counter": 0,
-  "last_verified_commit": "ea3d09481d3e6c4534a6b8945de9aeb774b461f8",
+  "last_verified_commit": "d9da757482e1720f7eea570c35b36a0eab754c5e",
   "last_make_ci_pass_at": null,
   "blocker_reason": null,
-  "next_deterministic_action": "Execute BUILD-004: confirm the 7 agent-playbooks are present and create the empty ledger/*.jsonl files listed in SPEC-01 section 1."
+  "next_deterministic_action": "Milestone M1 complete (BUILD-001..004). Next is BUILD-005 in dipistan-engine: create dipistan-engine/.agent-state first, then initialise the Go module, Makefile, Ed25519 keygen and validate-schemas CLI."
 }

@@ -32,7 +32,7 @@
       "repo": "dipistan-ledger",
       "title": "Populate agent-playbooks/01-discovery.md through 07-freshness-auditor.md and empty ledger/*.jsonl files",
       "verification_cmd": "ls agent-playbooks/*.md | wc -l | grep -q 7",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-005",
