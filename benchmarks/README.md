@@ -425,6 +425,48 @@ Run anyway, this takes 249 refusals to roughly 225 — 15.8 h against a 10 h
 budget. It misses the budget *and* makes the check ceremonial, so it was not
 run and no benchmark row was edited. See ledger ADR-0034.
 
+## Gating B3's claim side on the registry breaks the publication limit (2026-12-06)
+
+The next candidate was to apply the claim-side check **only where the alias
+registry holds a form of the bound entity**, on the reasoning that the engine
+should judge wording only where it can tell a synonym from a generalisation. It
+was built and measured on all 623 cases, and **reverted**:
+
+| Metric | As committed | **Option (d)** | Target |
+|---|---|---|---|
+| **Auto-published false accepts** | 0 | **1** | 0 — **broken** |
+| **Core hallucination rate** | 0.0016 | **0.0080 (5 of 623)** | < 0.005 — **broken** |
+| Pass rate | 0.5907 | 0.6966 | — |
+| Faithful claims refused | 249 | 167 | — |
+
+It halves the review cost and breaks the one limit that must hold. The four
+claims that newly escape say why:
+
+| Case | Category | What the source says vs the claim |
+|---|---|---|
+| `0559` | entity swap | enzymes `FADS1, LIPC, SCAD, MCAD` → claim says `FADS1, LIPC, FTO, MCAD` |
+| `0507` | scope inflation | three named *Plasmodium* VSAs → "**every** variant surface antigen family" |
+| `0550` | negation | "**lack of** immunological rejections" → "showed immunological rejection" |
+| `0271` | cross-group numeric | figure attributed to the controls rather than the patients |
+
+`0507` is the one that reaches `GREEN_AUTO`.
+
+**This reverses the reasoning behind the option.** `B3`'s claim-side half was
+never judging paraphrase — it was catching **omission of the thing cited**. Not
+one of the four involves a registry question: no registry would hold `genes
+coding for enzymes (FADS1, LIPC, SCAD, MCAD)` as an entity name, so a larger
+glossary cannot rescue them. The blunt containment test answers a cruder but
+genuinely useful question, and that is where its safety value sits.
+
+It also settles **option (c)**, dropping the claim-side half outright: that
+relaxes strictly *more* than (d), since it skips the check even where the
+registry knows the entity, so its auto-published count can only be ≥ 1. Option
+(c) is withdrawn on that ordering — an inference, not a separate measurement.
+
+Nothing was landed in the engine; a failed experiment does not earn a permanent
+API change. The committed behaviour still meets both targets at 249 refusals.
+See ledger ADR-0035.
+
 ## Licence
 
 The benchmark is published under MIT / CC-BY 4.0 per the project constitution.
