@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-007",
-  "status": "IDLE",
+  "active_task_id": "DATA-002",
+  "status": "BLOCKED_ESCALATED",
   "retry_counter": 0,
   "last_verified_commit": "376515b",
   "last_make_ci_pass_at": null,
-  "blocker_reason": null,
-  "next_deterministic_action": "The atomic claim schema is enforced end to end (ledger ADR-0038, engine ADR-E052): assertion required in claim.schema.json and produced plus checked by dip_propose_claim. ALL M4 ENGINE TASKS ARE COMPLETE. The guardrails that were measured on the benchmark now apply to real extraction. NEXT IS DATA-002: the first real ingestion through the MCP harness - sources, entity resolution, claim verification, Graveyard and Black Swan extraction. Still no real data in the ledger, no shard compiled, nothing signed, and no independent human review of the 623 benchmark labels. Rate figures unchanged from ADR-0037: auto-published 0 of 623, core rate 0.0048, 148 faithful refusals at about 9.9 h review, every margin one claim wide."
+  "blocker_reason": "DATA-002 ingestion half is done (6 sources, 5 entities, 3 claims, 1 edge, 2 at Gate 2). Its Graveyard and Black Swan half cannot be built: no MCP tool writes those records (ADR-E030). A 15th tool is new engine scope - supervisor's call.",
+  "next_deterministic_action": "DATA-002 ran through the MCP harness and the ledger now holds REAL DATA for the first time: 33 validated rows - 6 sources, 5 entities, 3 published claims, 1 edge, 11 task events - plus 2 claims waiting at Gate 2 and 0.33 of 25 USD spent (ledger ADR-0039). THREE THINGS NEED THE SUPERVISOR. (1) The Graveyard and Black Swan half of DATA-002 is impossible with the 14 tools; playbook 05 demands those records and none of the tools writes them (ADR-E030). Building a 15th tool is new engine scope. (2) No claim whose subject is a GENE can be recorded, because Concept requires a MESH or GO code and identifiers may not be reconstructed from memory (ADR-0007). For a genomics ledger that is a sharp limit. (3) dip_propose_edge never checks that a supporting claim mentions either endpoint, so an edge can cite an unrelated claim; DIP-EDG-d28182b3bbf3 is such a case. Also waiting: the 2 Gate 2 claims need a human decision in the studio, and nothing is signed or compiled yet."
 }
