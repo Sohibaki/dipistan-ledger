@@ -321,6 +321,66 @@ ADR-0032.
 two assemblies' lengths, and both figures and both names appear in the source
 *and* in the claim with no clause boundary between them.
 
+## Measured result with B1 widened to the sentence (2026-12-06)
+
+The supervisor approved the widening priced immediately above. `B1` now audits
+the whole evidence anchor rather than the binding span.
+
+| Metric | Plus the registry | Plus B4 | **B1 widened** | Target |
+|---|---|---|---|---|
+| **Auto-published false accepts** | 1 | 0 | **0** | 0 — **met** |
+| **Core hallucination rate** | 0.0096 | 0.0064 | **0.0016 (1 of 623)** | < 0.005 — **met** |
+| Pass rate | 0.5843 | 0.5875 | 0.5907 | — |
+| Faithful claims refused | 248 | 248 | **249** | — |
+
+**Both targets are met together for the first time.** The three cases it caught
+are `0259`, `0476` and `0545`, whose sources open "These results indicate", "Our
+analyses suggest" and "Our results suggest that". Because the binding is the
+minimal cover of the spans the record anchors, those hedges sat outside it *by
+construction* — reading the binding span was not a narrower version of the rule
+but a hole in it, since the author of the record chooses the span and the hedge
+sits where the author is not looking.
+
+### The cost was one claim, not the four that were priced
+
+ADR-0032 priced four. Four *is* the number of faithful claims `B1` newly fires
+on — `0018`, `0052`, `0576`, `0581` — but three of them were **already** refused
+by `B3`'s surface rule, so they add nothing. The net cost is `GOLD-GEN-0052`
+alone: one added false reject out of 310 faithful claims.
+
+This was verified rather than recalled. The committed rule was rebuilt into a
+second binary and re-run, reproducing 0.5875 / 0.0064 exactly, and the two runs
+were diffed case by case. The estimate erred on the conservative side, which is
+the opposite direction to the two earlier estimates this file records as wrong.
+
+### What the change costs in meaning
+
+A published check now means *"the sentence you cited from"*, not *"the span you
+cited"*. A claim resting on one clause can be refused because a different clause
+of the same sentence hedges. That is a real loss of precision, and it is why the
+change was escalated instead of folded in.
+
+It also follows that a `modality_marker` may now sit **outside** the binding
+span. A record that answers an anchor-wide hedge honestly — declaring
+`suggested` and pointing at the sentence's opening verb — must not then be
+refused for pointing where the audit itself looked; refusing both shapes would
+leave the record no truthful form at all. The marker must still lie inside the
+anchor, still be the text at its own offsets, still be a word of the versioned
+lexicon, and the claim must still carry uncertainty of its own.
+
+### What is still wrong
+
+`GOLD-GEN-0554` is the one remaining core false accept, and none of the four
+checks can see it. It reaches a human in the Red lane.
+
+`eval-golden` still exits **FAILED**, because its gate requires every case to
+match as well as the two rates (ADR-0024, still open) and 255 do not — 249 of
+them faithful claims refused. **The hallucination rate is no longer the
+blocker; `B3`'s claim-side requirement is.** 295 firings, 249 of them on
+faithful claims, 101 because the annotation bound a clause instead of a name and
+needs re-annotation, the rest ordinary paraphrase — about 17.5 h of review per
+cycle against a 10 h/week budget.
+
 ## Licence
 
 The benchmark is published under MIT / CC-BY 4.0 per the project constitution.
