@@ -259,8 +259,67 @@ publication.
 
 The assertion already records the claim's `predicate` separately from the
 `predicate_span` surface it was anchored to — `determine` against `correlate` —
-and **nothing reads the pair**. A fourth deterministic check comparing predicate
-strength is the bounded fix. It is not built; see ledger ADR-0031.
+and nothing read the pair. The next section is what happened when something did.
+
+## Measured result with B4, predicate strength (2026-12-06)
+
+`B4` refuses a claim that asserts a stronger relation than the source word it
+was anchored to. A claim may weaken its source freely; it may never strengthen
+it.
+
+| Metric | Three checks | Plus the registry | **Plus B4** | Target |
+|---|---|---|---|---|
+| **Auto-published false accepts** | 0 (accidentally) | 1 | **0** | 0 — **met** |
+| Core hallucination rate | 0.0080 | 0.0096 | **0.0064** | < 0.005 — not met |
+| Pass rate | 0.5650 | 0.5843 | 0.5875 | — |
+| Faithful claims refused | 263 | 248 | **248** | — |
+
+**B4 cost nothing.** It fired on exactly 12 cases and every one is a case the
+benchmark already expects to be rejected, so the false-reject count did not move
+at all. It is the first of the four checks whose cost is measured at zero rather
+than argued to be small.
+
+The rule was measured on the data **before it was written**, after two earlier
+estimates in this file proved wrong. Of the 623 cases, 24 anchor on an
+associational source word; 12 keep the relation associational in the claim and
+pass — five of them faithful claims — and 12 strengthen it. That split was known
+before any code existed, which is why the result held exactly.
+
+The zero is now **earned rather than accidental**. `GOLD-GEN-0378` is refused on
+its real defect, quoting `correlate` against `determine`, not on a spelling
+difference. `GOLD-GEN-0276` goes the same way.
+
+### Why this closed list sits better than the hedge lexicon
+
+`B1`'s lexicon has to recognise *every* form of hedging or a claim slips past,
+which is the weakness this file records against it. `B4`'s list reads something
+different in kind: `predicate_span.surface` is **not a declaration**. `B3`
+verifies it character for character against the source buffer, so an extractor
+cannot write `determines` into a field that is checked against text saying
+`correlate`. The list only has to recognise the source's own word.
+
+The check's second half — a predicate declared associational while the published
+sentence states causation — is exercised by **no case in the benchmark**. Its
+benefit is structural and unmeasured, and is recorded as unmeasured.
+
+### What is left, and what it would cost to close it
+
+Four core false accepts remain, all in the Red lane where a human sees them.
+Three (`0259`, `0476`, `0545`) are the `B1` minimal-cover defect described
+above. Widening `B1`'s audit from the binding span to the whole anchor sentence
+was measured: it newly fires on 17 cases, **13 of which the benchmark expects to
+be rejected, and only 4 would become false rejects.**
+
+That would take the core false accepts from 4 to 1 — a rate of **0.0016, which
+meets the 0.005 limit** — for four added false rejects out of 310 faithful
+claims. It would be the first time both targets are met together. It changes
+what a published check means, from "the span you cited" to "the sentence you
+cited from", so it is a supervisor decision and not a quiet fix. See ledger
+ADR-0032.
+
+`GOLD-GEN-0554` is the fourth, and none of the four checks can see it: it swaps
+two assemblies' lengths, and both figures and both names appear in the source
+*and* in the claim with no clause boundary between them.
 
 ## Licence
 
