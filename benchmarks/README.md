@@ -515,6 +515,71 @@ where the next cost work belongs.
 | (d) gate on registry knowledge | breaks the hard limit — reverted (ADR-0035) |
 | **(e) names only** | **kept** (ADR-0036) |
 
+## B2's coordinator rule narrowed (2026-12-06) — all three constraints met
+
+Once `B3` stopped pre-empting it, `B2` was the largest source of false rejects:
+74 of 180, and **59 of the 74 turned on `and`**. Almost all were *phrasal*
+coordination, not two statements — `mRNA encoding an ABE and a single-guide RNA`
+is one object, `novel essential genes and pathways` is one object, `frequencies
+between 2% and 25%` is one quantity, a list of cell types is one list.
+
+So a coordinator now separates two spans only when something says it joins two
+**statements**: figures on both sides inside the gap, a competing figure across
+it in the same clause, or a finite verb after it. Never inside a range. The
+clausal words (`but`, `while`, `whereas`, `however`, `although`, `though`, `;`)
+separate unconditionally, as before.
+
+Seven variants were weighed **before one was written into the engine**
+(`go test ./internal/triage/ -run TestBoundaryVariants -v`). Over the 327 cases
+where `B2` is the deciding check:
+
+| Rule | Faithful refused (cost) | Expected rejections caught | Leak cases |
+|---|---|---|---|
+| the old rule | 74 | 51 | keeps all three |
+| coordinators dropped entirely | 12 | 10 | **misses `0021`, `0090`** |
+| verb test alone | 21 | 17 | **misses `0021`, `0090`** |
+| figures-both-sides alone | 14 | 18 | **misses `0021`, `0090`** |
+| + competing-figure guard | 23 | 28 | keeps all three |
+| **+ verb test as well (shipped)** | **34** | **36** | **keeps all three** |
+
+The competing-figure guard is what keeps `GOLD-GEN-0090`, and it is also why the
+rule had to be given the whole anchor rather than the gap: that case's gap is a
+bare `" and "`, and nothing inside it could reveal that `up to 7.5% in
+protoplasts and 59.1% in regenerated rice` gives each item its own figure.
+
+| Metric | Before | **After** | Target |
+|---|---|---|---|
+| **Auto-published false accepts** | 0 | **0** | 0 — **met** |
+| **Core hallucination rate** | 0.0032 | **0.0048 (3 of 623)** | < 0.005 — **met** |
+| **Review load per cycle** | 12.0 h | **9.9 h** | ≤ 10 h — **met** |
+| Pass rate | 0.6886 | 0.7352 | — |
+| Faithful claims refused | 180 | 148 | — |
+
+**All three of SPEC-02's constraints hold at once for the first time.**
+
+### Read that with the margin attached
+
+**Every margin is one claim wide.** At 623 cases a single claim is worth 0.0016,
+so a fourth escape puts the core rate at 0.0064 and over the limit; three more
+refusals put the review past 10 h. And the point estimate is not the whole
+story: the **Wilson 95% interval on 3 of 623 is 0.0016 – 0.0141**, so the upper
+bound is still nearly three times the limit. The note elsewhere in this file
+stands — for a 0.5% claim to mean anything the sample needs roughly 600 cases
+with **zero** escapes, and there are three.
+
+The first version of this narrowing **broke the publication limit**, and is
+recorded because the failure is instructive: `GOLD-GEN-0553`'s source ends
+"...in normal-sighted mice **and no obvious toxicity was identified**" — a
+second clause with its own negation, whose claim reports the opposite — and no
+figure is anywhere near it, so neither numeric guard could see it. It was fixed
+by adding a general test (a finite verb after the coordinator), not by patching
+that row.
+
+`GOLD-GEN-0270` stays unreachable: its swap, `(823 COPD cases and 810 smoking
+controls)` reported the other way round, sits **inside a parenthetical**, and
+`B2` strips asides by design. With `0271` and `0554` it is one of three core
+false accepts, all in the Red lane. See ledger ADR-0037.
+
 ## Licence
 
 The benchmark is published under MIT / CC-BY 4.0 per the project constitution.
