@@ -3,10 +3,10 @@
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-007",
-  "status": "BLOCKED_ESCALATED",
+  "status": "IDLE",
   "retry_counter": 0,
   "last_verified_commit": "376515b",
   "last_make_ci_pass_at": null,
-  "blocker_reason": "Option (d) measured and rejected: it breaks the hard limit (auto-published 0 -> 1) because B3's claim-side half catches entity swaps and scope inflation, not paraphrase. Option (c) relaxes more, so it fails too. See ADR-0035.",
-  "next_deterministic_action": "ENGINE UNCHANGED - option (d) was built, measured and reverted (ADR-0035). It took faithful refusals 249 -> 167 and the pass rate 0.5907 -> 0.6966, but the core rate 0.0016 -> 0.0080 and AUTO-PUBLISHED 0 -> 1, breaking the hard limit. The four escaping claims are an entity swap (0559, SCAD read as FTO), scope inflation (0507, three named VSAs read as 'every family', and this is the one that auto-publishes), a negation flip (0550) and a cross-group numeric attribution (0271). None is a registry question, so a bigger glossary cannot fix it: B3's claim-side half was catching OMISSION OF THE CITED THING, not paraphrase. Option (c) relaxes strictly more and so also breaks the limit - withdrawn. Both rate targets stay MET as committed (ADR-0033) at 249 refusals, about 17.5 h review against a 10 h/week budget. The one remaining candidate is option (e), UNMEASURED: require only the NAME-LIKE tokens of a bound surface - gene symbols, capitalised names, figures - to appear in the claim, rather than the whole phrase. Awaiting the supervisor on whether to build and measure it, or to accept the 17.5 h cost and move to BUILD-014 and DATA-002."
+  "blocker_reason": null,
+  "next_deterministic_action": "Option (e) is built, measured and KEPT (ledger ADR-0036, engine ADR-E050): B3's claim-side half requires only the NAMES a bound surface carries. Auto-published 0 of 623 and core rate 0.0032 - BOTH TARGETS MET - with faithful refusals 249 -> 180, about 12.0 h review against a 10 h/week budget. Of the four options for B3's claim side, (a), (c) and (d) were each measured or inferred to fail and (e) is the one that held. THE NEXT COST ITEM IS B2, NOT B3: its clause-boundary rule is now the largest single source of false rejects at 74 of 180, having risen from 29 as B3 stopped pre-empting it. After that, BUILD-014 (assertion required in claim.schema.json plus dip_propose_claim, in ONE commit), then DATA-002, the first real ingestion. Still no real data in the ledger, no shard compiled and nothing signed."
 }

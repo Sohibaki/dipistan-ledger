@@ -467,6 +467,54 @@ Nothing was landed in the engine; a failed experiment does not earn a permanent
 API change. The committed behaviour still meets both targets at 249 refusals.
 See ledger ADR-0035.
 
+## Requiring only the names a surface carries (2026-12-06) — kept
+
+The failure above is what gave this rule its shape. All four escapes differed
+from their source in a **symbol or a named list**, never in ordinary prose. So
+`B3`'s claim-side half now requires only the **names** a bound surface carries
+to appear in the claim, and says nothing about the rest of the phrase. A surface
+of ordinary prose carries no names, and then the claim-side half asks nothing of
+it at all; source-side verification is untouched in every case.
+
+A token is a name if it carries a digit anywhere (`p53`, `Cas9`, `GJB2`,
+`IVS1+1G>A`), is all capitals of two letters or more (`DNA`, `SCAD`, `FTO`), has
+a capital after its first character (`PfEMP1`, `SICAvar`, `sgRNA`), or begins
+with a capital **without opening the surface** (`Plasmodium`, `Brunello`). That
+last clause matters: an opening `Lipid` or `Experiments` is sentence case, not a
+name, and requiring it would refuse ordinary rewording of the subject.
+
+| Metric | Whole phrase | Option (d) | **Names only** | Target |
+|---|---|---|---|---|
+| **Auto-published false accepts** | 0 | 1 | **0** | 0 — **met** |
+| **Core hallucination rate** | 0.0016 | 0.0080 | **0.0032 (2 of 623)** | < 0.005 — **met** |
+| Pass rate | 0.5907 | 0.6966 | 0.6886 | — |
+| Faithful claims refused | 249 | 167 | **180** | — |
+
+**Both targets hold, and the review cost falls from 17.5 h to 12.0 h per cycle.**
+This is the one of the four options that survived measurement.
+
+**What it cost.** One further core false accept, `GOLD-GEN-0271`, a cross-group
+numeric attribution: the names of its `GJB2 IVS1+1G>A mutation` argument do reach
+the claim, and its other argument, `controls with normal hearing`, carries no
+name at all, so nothing refuses the misattribution. It is in the Red lane and a
+human sees it. This is plainly a **weaker check** than whole-phrase containment;
+it is kept because the stronger one costs 69 faithful claims.
+
+**The caveat that matters.** The net gain is smaller than the `B3` figure looks.
+`B3`'s own false rejects fall 177 → 63, but `B2`'s rise 29 → 74, because 45 of
+the claims `B3` stops refusing were failing `B2` too and are now refused there.
+12.0 h is still above the 10 h/week budget, and **`B2`'s clause-boundary rule is
+now the largest single source of false rejects at 74 of 180.** That, not `B3`, is
+where the next cost work belongs.
+
+| Option for B3's claim side | Outcome |
+|---|---|
+| (a) re-annotate to shorter spans | at most 24 of 177 honestly — rejected (ADR-0034) |
+| (b) tolerate morphology | never measured; the weakest, and such a tolerance masked `0378` once |
+| (c) drop the claim-side half | withdrawn by inference from (d) (ADR-0035) |
+| (d) gate on registry knowledge | breaks the hard limit — reverted (ADR-0035) |
+| **(e) names only** | **kept** (ADR-0036) |
+
 ## Licence
 
 The benchmark is published under MIT / CC-BY 4.0 per the project constitution.
