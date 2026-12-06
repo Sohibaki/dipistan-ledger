@@ -376,10 +376,54 @@ checks can see it. It reaches a human in the Red lane.
 `eval-golden` still exits **FAILED**, because its gate requires every case to
 match as well as the two rates (ADR-0024, still open) and 255 do not — 249 of
 them faithful claims refused. **The hallucination rate is no longer the
-blocker; `B3`'s claim-side requirement is.** 295 firings, 249 of them on
-faithful claims, 101 because the annotation bound a clause instead of a name and
-needs re-annotation, the rest ordinary paraphrase — about 17.5 h of review per
-cycle against a 10 h/week budget.
+blocker; `B3`'s claim-side requirement is.** 295 firings, 177 of them on
+faithful claims — about 17.5 h of review per cycle against a 10 h/week budget.
+
+## Re-annotation cannot rescue B3's claim-side half (2026-12-06)
+
+The obvious repair is to re-annotate the argument surfaces that bound a clause
+rather than an entity name, under a "bind the shortest span that names the
+entity" rule. **Its ceiling was computed before any annotation was done**, using
+the engine's own containment test and alias resolver, recomputing the binding as
+the minimal cover exactly as `merge_assertions.py` does, and re-running the full
+check set so a "fix" means the case passes everything:
+
+| Span rule | Fixed, of the 177 | Then refused by `B2` |
+|---|---|---|
+| Any contiguous sub-span | 85 | 62 |
+| No function word at either edge | 65 | 59 |
+| Entity-like spans only, chosen from the **source alone** | **24** | 23 |
+
+Reproduce with `go test ./internal/triage/ -run TestReannotationCeiling -v`.
+
+**The ceiling collapses as the rule gets honest, and that is the finding.** The
+unconstrained pass satisfies `B3` by binding `at` (`0008`), `of` (`0067`) and
+`base` (`0056`). Forbid function-word edges and it binds `Evolved` (`0073`),
+`cytosine` (`0069`) and `essential` (`0031`) — adjectives, not names. Even the
+strictest pass yields `(ABE)` (`0192`) and `I region` (`0204`). So 24 is itself
+an overestimate of what honest annotation recovers.
+
+The reason is structural: `B3`'s claim-side test asks whether the bound surface
+appears in the claim, and that question gets monotonically easier as the span
+shrinks. **The check rewards binding less.** Any annotation rule tuned to
+satisfy it drifts toward binding nothing, and whatever strength it appears to
+have rests on annotator judgement that no mechanical gate enforces. Re-annotating
+until it passes would weaken a check through the data rather than the code.
+
+Narrowing also fights `B2`: a shorter surface pulls the minimal cover apart and
+puts a clause boundary between the remaining spans.
+
+**What the 177 actually are.** 130 have no entity-like sub-span in the claim at
+all, because the claim paraphrases the entity *name* — `sgRNAs` to `guides`
+(`0032`), `MMR` to `mismatch-repair` (`0036`), `tumor` to `tumour` (`0378`).
+That is ordinary English, not misbinding, and `B3`'s claim-side half is simply
+wrong about them. 23 are fixable on the surface but then collide with `B2`. Only
+**24** are the annotation error the repair assumed, such as `GOLD-GEN-0001`
+binding `co-expression of custom sgRNAs with SpCas9` where `sgRNAs` is the name.
+
+Run anyway, this takes 249 refusals to roughly 225 — 15.8 h against a 10 h
+budget. It misses the budget *and* makes the check ceremonial, so it was not
+run and no benchmark row was edited. See ledger ADR-0034.
 
 ## Licence
 
