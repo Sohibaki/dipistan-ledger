@@ -14,6 +14,7 @@
     "contains_numeric_or_historical_fact",
     "is_future_claim",
     "evidence_anchors",
+    "assertion",
     "subject_entity_id",
     "object_entity_ids",
     "verification",
@@ -112,6 +113,185 @@
       },
       "minItems": 1,
       "uniqueItems": true
+    },
+    "assertion": {
+      "type": "object",
+      "description": "The structured form of the claim (ADR-0022): what is predicated of what, how certainly, and exactly where in one evidence anchor that rests. Required since BUILD-014, together with its producer in dip_propose_claim.",
+      "$comment": "The four deterministic checks that read this object cannot be expressed here, because they need the source buffer: B1 modality monotonicity, B2 single-span binding with the clause-boundary rule, B3 surface and name containment, B4 predicate strength monotonicity. The engine enforces them and returns ERR_ASSERTION_* on a refusal. All offsets are rune offsets in the source document, on the same scale as evidence_anchors.start_char.",
+      "additionalProperties": false,
+      "required": [
+        "predicate",
+        "predicate_span",
+        "polarity",
+        "modality",
+        "binding",
+        "arguments"
+      ],
+      "properties": {
+        "predicate": {
+          "description": "The relation the CLAIM makes, which may be a paraphrase of the source's own verb.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "predicate_span": {
+          "$ref": "#/$defs/span",
+          "description": "The source's own relation word. Verified character for character against the buffer, and required to lie inside the binding so a hedge governing it cannot be left outside."
+        },
+        "polarity": {
+          "enum": [
+            "affirmative",
+            "negative"
+          ]
+        },
+        "modality": {
+          "enum": [
+            "asserted",
+            "suggested",
+            "hypothesised"
+          ]
+        },
+        "binding": {
+          "type": "object",
+          "description": "The one contiguous stretch of one evidence anchor that supports the whole assertion.",
+          "additionalProperties": false,
+          "required": [
+            "anchor_index",
+            "start_char",
+            "end_char"
+          ],
+          "properties": {
+            "anchor_index": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "start_char": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "end_char": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "modality_marker": {
+          "description": "The epistemic word that licenses a modality of suggested or hypothesised. Null when the modality is asserted; the engine refuses a marker recorded alongside asserted, and a declared uncertainty with no marker.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/span"
+            }
+          ]
+        },
+        "arguments": {
+          "type": "array",
+          "description": "The filled roles, from a closed vocabulary. One assertion fills a role at most once.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "role",
+              "entity_id",
+              "start_char",
+              "end_char",
+              "surface"
+            ],
+            "properties": {
+              "role": {
+                "enum": [
+                  "agent",
+                  "patient",
+                  "population",
+                  "location",
+                  "method",
+                  "condition"
+                ]
+              },
+              "entity_id": {
+                "type": "string",
+                "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+              },
+              "start_char": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_char": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "surface": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          }
+        },
+        "numerics": {
+          "type": "array",
+          "description": "The figures of the assertion. applies_to_role is what makes a cross-group misattribution refusable: the role must be one this assertion binds.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "value",
+              "applies_to_role",
+              "start_char",
+              "end_char",
+              "surface"
+            ],
+            "properties": {
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "comparator": {
+                "enum": [
+                  "",
+                  "eq",
+                  "lt",
+                  "lte",
+                  "gt",
+                  "gte",
+                  "approx",
+                  "range"
+                ]
+              },
+              "applies_to_role": {
+                "enum": [
+                  "agent",
+                  "patient",
+                  "population",
+                  "location",
+                  "method",
+                  "condition"
+                ]
+              },
+              "start_char": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_char": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "surface": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              }
+            }
+          }
+        }
+      }
     },
     "subject_entity_id": {
       "type": "string",
@@ -221,6 +401,33 @@
         "stale",
         "retired"
       ]
+    }
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "description": "A stretch of the source document, by rune offset, with the text that stands there.",
+      "additionalProperties": false,
+      "required": [
+        "start_char",
+        "end_char",
+        "surface"
+      ],
+      "properties": {
+        "start_char": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_char": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "surface": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
     }
   },
   "allOf": [

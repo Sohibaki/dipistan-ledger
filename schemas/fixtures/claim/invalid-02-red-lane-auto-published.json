@@ -19,6 +19,39 @@
       "role": "evidence"
     }
   ],
+  "assertion": {
+    "predicate": "induce",
+    "predicate_span": {
+      "start_char": 172,
+      "end_char": 179,
+      "surface": "induced"
+    },
+    "polarity": "affirmative",
+    "modality": "asserted",
+    "binding": {
+      "anchor_index": 0,
+      "start_char": 146,
+      "end_char": 210
+    },
+    "modality_marker": null,
+    "arguments": [
+      {
+        "role": "agent",
+        "entity_id": "DIP-ENT-0dd3589a7116",
+        "start_char": 146,
+        "end_char": 171,
+        "surface": "the programmable nuclease"
+      },
+      {
+        "role": "patient",
+        "entity_id": "DIP-ENT-c7f48985c2bc",
+        "start_char": 180,
+        "end_char": 210,
+        "surface": "a targeted double-strand break"
+      }
+    ],
+    "numerics": []
+  },
   "subject_entity_id": "DIP-ENT-0dd3589a7116",
   "object_entity_ids": [
     "DIP-ENT-c7f48985c2bc"
