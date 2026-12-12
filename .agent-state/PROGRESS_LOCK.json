@@ -5,8 +5,8 @@
   "active_task_id": "DATA-003",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "e57ef9d",
+  "last_verified_commit": "0d5d6b0",
   "last_make_ci_pass_at": "2026-12-13",
   "blocker_reason": null,
-  "next_deterministic_action": "DATA-003 started. In task DIP-TSK-20261212-0030 (commit e57ef9d) the composer surveyed section 03-discoveries-inventions: 6 verified claims are available (5abc, a2b1, b790 verified_human, f721 contested, ffe2, d15f). NEXT: compose the narrative AST for the 7 sections from these claims (factual sentences must cite claim ids; illustrative/connective sentences carry no digits; glossary terms must be declared), submit them with dip_submit_narrative_ast (they land in Gate 3 drafts), then a human approves Gate 3, then compile the shards and sign the manifest."
+  "next_deterministic_action": "DATA-003 is under way. The first narrative section was composed and accepted: workspace/gate3_narrative_drafts/en/genomics/01-history-timeline.json (3 sentences, 1 factual citing DIP-CLM-801262d4270a, 2 blocks) in task DIP-TSK-20261212-0032 (commit 0d5d6b0), awaiting Gate 3 human review. NEXT: compose the other six sections (02 to 07) from the verified claims, then a human approves Gate 3 in the Studio, then compile-shards and sign-manifest."
 }
