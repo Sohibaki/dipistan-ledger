@@ -8,5 +8,5 @@
   "last_verified_commit": "dea47f6",
   "last_make_ci_pass_at": "2026-12-12",
   "blocker_reason": null,
-  "next_deterministic_action": "DATA-002 special half is now REAL: through the MCP harness, DIP-SRC-10bf6841bb17 (Greely 2019, JLB, Tier 1) was registered in task DIP-TSK-20261212-0001 (commit 2e45990) and black swan DIP-SWN-9975b95567e6 was recorded in DIP-TSK-20261212-0002 (commit dea47f6); validate-schemas now reports 41 ledger rows. NEXT: the 454 and NgAgo graveyard candidates need a lesson claim (dip_propose_claim) and an ANALYTICAL_LINK edge (dip_propose_edge) before dip_propose_special can record them; the 23andMe and nex-z black-swan candidates need a Tier 1 source first."
+  "next_deterministic_action": "DATA-002 special half has real records: DIP-SRC-10bf6841bb17 (Greely, Tier 1) and black swan DIP-SWN-9975b95567e6 (commits 2e45990, dea47f6). In task DIP-TSK-20261212-0003 (commit d4ae547) DIP-SRC-3948a138aae5 (Goodwin 2016, Nat Rev Genet, Tier 1) was registered for the 454 graveyard candidate; the NgAgo retraction note (DOI 10.1038/nbt0817-797a) FAILED once with ERR_TIER_TYPE_MISMATCH because peer_reviewed_paper is not allowed in Tier 2 - ONE retry is allowed, as peer_reviewed_paper at Tier 1. NEXT: retry that registration, then build the graveyard records (lesson claim + ANALYTICAL_LINK edge + dip_propose_special)."
 }
