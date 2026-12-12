@@ -5,8 +5,8 @@
   "active_task_id": "DATA-003",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "0d5d6b0",
+  "last_verified_commit": "4e4843a",
   "last_make_ci_pass_at": "2026-12-13",
   "blocker_reason": null,
-  "next_deterministic_action": "DATA-003 is under way. The first narrative section was composed and accepted: workspace/gate3_narrative_drafts/en/genomics/01-history-timeline.json (3 sentences, 1 factual citing DIP-CLM-801262d4270a, 2 blocks) in task DIP-TSK-20261212-0032 (commit 0d5d6b0), awaiting Gate 3 human review. NEXT: compose the other six sections (02 to 07) from the verified claims, then a human approves Gate 3 in the Studio, then compile-shards and sign-manifest."
+  "next_deterministic_action": "DATA-003 under way: 2 of 7 narrative sections are drafted in Gate 3 - 01-history-timeline (commit 0d5d6b0) and 03-discoveries-inventions (8 sentences, 5 factual from ffe2, b790, a2b1, 5abc, d15f; commit 4e4843a). NEXT: compose sections 02, 04, 05, 06 and 07 from the verified claims (07-black-swans needs black_swan_signal claims, which do not exist yet - the recorded black swans are specials, not claims), then a human approves Gate 3 in the Studio, then compile-shards and sign-manifest."
 }
