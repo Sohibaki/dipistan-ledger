@@ -4,9 +4,9 @@
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-002",
   "status": "BLOCKED_ESCALATED",
-  "retry_counter": 1,
-  "last_verified_commit": "6e6d3ce",
+  "retry_counter": 2,
+  "last_verified_commit": "05c4def",
   "last_make_ci_pass_at": "2026-12-12",
-  "blocker_reason": "The 454 lesson claim has no readable source: the Goodwin review is abstract-only and the Slatko review has no OA full text in Europe PMC (ERR_NOT_OPEN_ACCESS).",
-  "next_deterministic_action": "Graveyard prerequisites for 454 exist (entities DIP-ENT-4a0f167ff897 and DIP-ENT-f830a88644a1, analytical edge DIP-EDG-8a2082d124ab) but the lesson claim cannot be anchored: DIP-SRC-3948a138aae5 is paywalled_abstract_only (927 chars, no 454 sentence) and the Slatko review 10.1002/cpmb.59 was refused with ERR_NOT_OPEN_ACCESS (task DIP-TSK-20261212-0010, commit 6e6d3ce). NEEDS THE SUPERVISOR: (a) place a legal copy of a 454 source in the inbox, (b) approve switching the graveyard subject to NgAgo (PLoS One source DIP-SRC-3073aa7353d6 is open access; needs entities and an analytical edge first), or (c) accept a 454 record without the lesson claim is impossible and park it."
+  "blocker_reason": "The 454 lesson claim cannot be anchored: DIP-SRC-0eda5f7b1437 was registered with the hash of a mojibake text rendition; the clean UTF-8 extraction no longer matches (ERR_DOCUMENT_HASH_MISMATCH).",
+  "next_deterministic_action": "Sequence: DIP-SRC-0eda5f7b1437 (Slatko, DOI 10.1002/cpmb.59, local legal copy) was registered in DIP-TSK-20261212-0012 (commit 972cdca) from a .txt derived from the PDF. The inbox text is single-use (consumed on ingest) and the first .txt had been written through a PowerShell mojibake round-trip, so a clean re-extraction changed the bytes: the claim task DIP-TSK-20261212-0015 failed with ERR_DOCUMENT_HASH_MISMATCH (commit 05c4def). NEEDS THE SUPERVISOR / A NEW SESSION: re-register the source from a clean UTF-8 text copy (or restore the exact original bytes), then re-run ingest, search and the claim in one task. The 454 entities and the analytical edge DIP-EDG-8a2082d124ab are already in the ledger; the black swan DIP-SWN-9975b95567e6 is recorded."
 }
