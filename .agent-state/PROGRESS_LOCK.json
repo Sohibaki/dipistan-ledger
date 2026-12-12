@@ -3,10 +3,10 @@
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-002",
-  "status": "IN_PROGRESS",
-  "retry_counter": 0,
-  "last_verified_commit": "5560942",
+  "status": "BLOCKED_ESCALATED",
+  "retry_counter": 1,
+  "last_verified_commit": "6e6d3ce",
   "last_make_ci_pass_at": "2026-12-12",
-  "blocker_reason": null,
-  "next_deterministic_action": "Graveyard prerequisites are half built: entities DIP-ENT-4a0f167ff897 (454 Pyrosequencing) and DIP-ENT-f830a88644a1 (Illumina Sequencing) are resolved, and analytical edge DIP-EDG-8a2082d124ab links them (tasks DIP-TSK-20261212-0007/0008, commits 93c9e3f, 5560942). NEXT: the lesson claim - an extractor task that ingests DIP-SRC-3948a138aae5, locates a verbatim quote with dip_search_slice_quote and proposes the claim with dip_propose_claim (assertion object required) - then dip_propose_special for the graveyard record."
+  "blocker_reason": "The 454 lesson claim has no readable source: the Goodwin review is abstract-only and the Slatko review has no OA full text in Europe PMC (ERR_NOT_OPEN_ACCESS).",
+  "next_deterministic_action": "Graveyard prerequisites for 454 exist (entities DIP-ENT-4a0f167ff897 and DIP-ENT-f830a88644a1, analytical edge DIP-EDG-8a2082d124ab) but the lesson claim cannot be anchored: DIP-SRC-3948a138aae5 is paywalled_abstract_only (927 chars, no 454 sentence) and the Slatko review 10.1002/cpmb.59 was refused with ERR_NOT_OPEN_ACCESS (task DIP-TSK-20261212-0010, commit 6e6d3ce). NEEDS THE SUPERVISOR: (a) place a legal copy of a 454 source in the inbox, (b) approve switching the graveyard subject to NgAgo (PLoS One source DIP-SRC-3073aa7353d6 is open access; needs entities and an analytical edge first), or (c) accept a 454 record without the lesson claim is impossible and park it."
 }
