@@ -5,8 +5,8 @@
   "active_task_id": "DATA-002",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "7da2ed4",
+  "last_verified_commit": "5560942",
   "last_make_ci_pass_at": "2026-12-12",
   "blocker_reason": null,
-  "next_deterministic_action": "The NgAgo source question is resolved by option (b): DIP-SRC-3073aa7353d6 (Javidi-Parsijani 2017, PLoS One, Tier 1, score 80) was registered in task DIP-TSK-20261212-0005 (commit 7da2ed4) instead of the retraction note, so no rubric was raised. Registered so far: DIP-SRC-10bf6841bb17 (Greely), DIP-SRC-3948a138aae5 (454 review), DIP-SRC-3073aa7353d6 (NgAgo replication failure). NEXT: build the graveyard records - a lesson claim from a verbatim quote of each source, an ANALYTICAL_LINK edge, and dip_propose_special."
+  "next_deterministic_action": "Graveyard prerequisites are half built: entities DIP-ENT-4a0f167ff897 (454 Pyrosequencing) and DIP-ENT-f830a88644a1 (Illumina Sequencing) are resolved, and analytical edge DIP-EDG-8a2082d124ab links them (tasks DIP-TSK-20261212-0007/0008, commits 93c9e3f, 5560942). NEXT: the lesson claim - an extractor task that ingests DIP-SRC-3948a138aae5, locates a verbatim quote with dip_search_slice_quote and proposes the claim with dip_propose_claim (assertion object required) - then dip_propose_special for the graveyard record."
 }
