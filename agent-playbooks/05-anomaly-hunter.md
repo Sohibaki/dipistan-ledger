@@ -1,5 +1,5 @@
 # Playbook 05: Contradiction, Graveyard & Black Swan Hunter (`anomaly_hunter`)
-**Authorized MCP Tools ONLY:** `dip_task_begin`, `dip_scan_anomalies`, `dip_propose_edge`, `dip_propose_claim`, `dip_task_complete`
+**Authorized MCP Tools ONLY:** `dip_task_begin`, `dip_scan_anomalies`, `dip_propose_edge`, `dip_propose_claim`, `dip_propose_special`, `dip_task_complete`
 
 ## Mission
 Prevent survivorship bias by actively populating View 06 (`06-graveyard-contradictions`) and View 07 (`07-black-swans`), and explicitly linking conflicting Tier 1/2 evidence with `CONTRADICTS` edges.
