@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-002",
+  "active_task_id": "DATA-001",
   "status": "BLOCKED_ESCALATED",
   "retry_counter": 0,
-  "last_verified_commit": "376515b",
+  "last_verified_commit": "3ad44b8",
   "last_make_ci_pass_at": null,
-  "blocker_reason": "DATA-002 ingestion half is done (6 sources, 5 entities, 3 claims, 1 edge, 2 at Gate 2). Its Graveyard and Black Swan half cannot be built: no MCP tool writes those records (ADR-E030). A 15th tool is new engine scope - supervisor's call.",
-  "next_deterministic_action": "DATA-002 ran through the MCP harness and the ledger now holds REAL DATA for the first time: 33 validated rows - 6 sources, 5 entities, 3 published claims, 1 edge, 11 task events - plus 2 claims waiting at Gate 2 and 0.33 of 25 USD spent (ledger ADR-0039). THREE THINGS NEED THE SUPERVISOR. (1) The Graveyard and Black Swan half of DATA-002 is impossible with the 14 tools; playbook 05 demands those records and none of the tools writes them (ADR-E030). Building a 15th tool is new engine scope. (2) No claim whose subject is a GENE can be recorded, because Concept requires a MESH or GO code and identifiers may not be reconstructed from memory (ADR-0007). For a genomics ledger that is a sharp limit. (3) dip_propose_edge never checks that a supporting claim mentions either endpoint, so an edge can cite an unrelated claim; DIP-EDG-d28182b3bbf3 is such a case. Also waiting: the 2 Gate 2 claims need a human decision in the studio, and nothing is signed or compiled yet."
+  "blocker_reason": "Golden eval: hallucination 0.0048 (MET <=0.005), auto-published 0 (MET), but only 441/623 cases pass so the all-cases rule fails. 3 leaks: 0270, 0271, 0554.",
+  "next_deterministic_action": "DATA-001 verification was run on 2026-12-12 with the local ONNX model and no alias registry: EXIT 1. Core hallucination rate 0.0048 (3 of 623, limit 0.005: MET for the first time), auto-published false accepts 0 (MET), but pass rate 0.7079 (441/623), 118 lane mismatches and 6 held, so eval-golden's all-cases rule fails the command. Of the 182 failing cases, 86 are ERR_ASSERTION_SURFACE_NOT_IN_CLAIM (the alias registry exists in glossary/genomics-aliases.json but the DATA-001 command does not pass --aliases), 38 BINDING_NOT_CONTIGUOUS, 22 POLARITY, 17 MODALITY_OVERCLAIM, 4 MODALITY_MARKER, 15 unlabelled. The report also counts 342 assertion rejects and 167 assertion false rejects. The 3 unsupported claims that still reach PASS_VERIFIED are GOLD-GEN-0270, 0271 and 0554. NEEDS THE SUPERVISOR: (1) is DATA-001 accepted on its two explicit limits (both met) or must every case pass, (2) should the DATA-001 command include --aliases like BUILD-015+ do, (3) the 3 leaks and the 167 false rejects need engine tasks. Nothing was weakened or changed; .tmp/golden_eval.json holds the full report."
 }
