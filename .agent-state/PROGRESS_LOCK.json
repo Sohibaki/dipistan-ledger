@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-002",
-  "status": "COMPLETED",
+  "active_task_id": "DATA-003",
+  "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "f2c1dd1",
+  "last_verified_commit": "e57ef9d",
   "last_make_ci_pass_at": "2026-12-13",
   "blocker_reason": null,
-  "next_deterministic_action": "DATA-002 is COMPLETE: the ledger now holds 1 black swan for He Jiankui (DIP-SWN-9975b95567e6), 2 graveyard records (NgAgo DIP-ENT-81ad4e385e8d, 454 DIP-ENT-4a0f167ff897) and 2 further black swans recorded from Tier 1 papers: 23andMe (DIP-SWN-ff7df4e60494, source DIP-SRC-3fa2c7b2d9b0) and nex-z (DIP-SWN-b8d8691ab68e, source DIP-SRC-8602057ab032) in task DIP-TSK-20261212-0029 (commit f2c1dd1). NEXT IS DATA-003: finish Gate 2 triage, compose the 7 English narrative sections, pass Gate 3, compile the shards and sign the manifest."
+  "next_deterministic_action": "DATA-003 started. In task DIP-TSK-20261212-0030 (commit e57ef9d) the composer surveyed section 03-discoveries-inventions: 6 verified claims are available (5abc, a2b1, b790 verified_human, f721 contested, ffe2, d15f). NEXT: compose the narrative AST for the 7 sections from these claims (factual sentences must cite claim ids; illustrative/connective sentences carry no digits; glossary terms must be declared), submit them with dip_submit_narrative_ast (they land in Gate 3 drafts), then a human approves Gate 3, then compile the shards and sign the manifest."
 }
