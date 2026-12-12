@@ -3,10 +3,10 @@
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-002",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETED",
   "retry_counter": 0,
-  "last_verified_commit": "b92a39f",
-  "last_make_ci_pass_at": "2026-12-12",
+  "last_verified_commit": "f2c1dd1",
+  "last_make_ci_pass_at": "2026-12-13",
   "blocker_reason": null,
-  "next_deterministic_action": "The 454 graveyard record is now in the ledger (DIP-ENT-4a0f167ff897, task DIP-TSK-20261212-0027, commit b92a39f) after its lesson claim DIP-CLM-801262d4270a was accepted at Gate 2 (verified_human, commit 9ce721d). DATA-002 now holds one black swan (DIP-SWN-9975b95567e6) and two graveyard records (NgAgo DIP-ENT-81ad4e385e8d, 454 DIP-ENT-4a0f167ff897). REMAINING: the 23andMe and nex-z black-swan candidates still need a Tier 1 source. DATA-003 (Gate 3 narrative, shard compile and signing) follows once the pilot data is accepted."
+  "next_deterministic_action": "DATA-002 is COMPLETE: the ledger now holds 1 black swan for He Jiankui (DIP-SWN-9975b95567e6), 2 graveyard records (NgAgo DIP-ENT-81ad4e385e8d, 454 DIP-ENT-4a0f167ff897) and 2 further black swans recorded from Tier 1 papers: 23andMe (DIP-SWN-ff7df4e60494, source DIP-SRC-3fa2c7b2d9b0) and nex-z (DIP-SWN-b8d8691ab68e, source DIP-SRC-8602057ab032) in task DIP-TSK-20261212-0029 (commit f2c1dd1). NEXT IS DATA-003: finish Gate 2 triage, compose the 7 English narrative sections, pass Gate 3, compile the shards and sign the manifest."
 }
