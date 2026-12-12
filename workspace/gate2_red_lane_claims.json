@@ -1,4 +1,92 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-801262d4270a",
+      "kind": "claim",
+      "queued_at": "2026-12-12T21:17:39Z",
+      "task_id": "DIP-TSK-20261212-0025",
+      "reasons": [
+        "nli_contradiction_above_0.25",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "discontinue",
+          "predicate_span": {
+            "start_char": 14153,
+            "end_char": 14165,
+            "surface": "discontinued"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 14133,
+            "end_char": 14173
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4a0f167ff897",
+              "start_char": 14133,
+              "end_char": 14136,
+              "surface": "454"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-801262d4270a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:02f69f58fb34797c4378b4eddde0a9c3903b5c3b11c40693401dcbc4ff4d22cb",
+            "end_char": 14173,
+            "exact_quote": "454 sequencers were discontinued in 2013",
+            "role": "evidence",
+            "section_locator": "sec-001: Preamble",
+            "source_id": "DIP-SRC-cfc25fe63b6a",
+            "start_char": 14133
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:963c2e24d811985ba78ba1836c37c71282834da066848bf4a12c37d39338ecd9",
+            "end_char": 7089,
+            "exact_quote": "Roche 454 was phased out of the NGS field in 2016",
+            "role": "evidence",
+            "section_locator": "sec-001: Preamble",
+            "source_id": "DIP-SRC-ed7db2988123",
+            "start_char": 7040
+          }
+        ],
+        "importance_score": 60,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-12T21:17:39Z",
+        "object_entity_ids": [],
+        "statement_en": "454 sequencers were discontinued.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4a0f167ff897",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.27612382560381316,
+          "nli_entailment_score": 0.07484774146671053,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-12T21:17:39Z"
+        }
+      }
+    }
+  ]
 }
