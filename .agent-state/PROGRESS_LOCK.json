@@ -3,10 +3,10 @@
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-002",
-  "status": "BLOCKED_ESCALATED",
+  "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "0c4081c",
+  "last_verified_commit": "093cf76",
   "last_make_ci_pass_at": null,
-  "blocker_reason": "BUILD-022 added dip_propose_special, but the 6-source corpus documents no declined technology or black-swan scenario, so no record can be written without inventing evidence.",
-  "next_deterministic_action": "DATA-002's tooling blockers are all resolved (BUILD-020/021/022) and the 2 Gate 2 claims are decided (verified_human b790..., contested f721...). The remaining half is now corpus-limited, not tool-limited: the ledger holds 6 Tier 1 sources, 5 entities, 5 claims and one non-analytical edge, with no evidence of a technology's decline, no retraction, and no documented black-swan scenario, and no ANALYTICAL_LINK edge for a graveyard lesson. NEEDS THE SUPERVISOR: either approve a new discovery task to find sources documenting a retracted or declined technology (which the new tool can then record), or accept that DATA-002's special half stays open until such sources exist. Nothing was fabricated."
+  "blocker_reason": null,
+  "next_deterministic_action": "The research shortlist is in workspace/special-candidates.md (ADR-0042). NEXT: ingest the He Jiankui black-swan candidate through the MCP harness because it is the only one whose sources include Tier 1 peer-reviewed papers (S5 J Law Biosci 10.1093/jlb/lsz010, S6 Nature 10.1038/d41586-019-00726-5): start an anomaly_hunter task, register those sources (dip_register_source), propose a supporting claim from a verbatim quote (dip_propose_claim), then record the black swan with dip_propose_special. After that, the 454 and NgAgo graveyard candidates need an ANALYTICAL_LINK edge and a lesson claim before they can be recorded; 23andMe and nex-z need a Tier 1 source first."
 }
