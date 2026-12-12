@@ -3,10 +3,10 @@
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
   "active_task_id": "DATA-002",
-  "status": "BLOCKED_ESCALATED",
-  "retry_counter": 2,
-  "last_verified_commit": "edd5754",
+  "status": "IN_PROGRESS",
+  "retry_counter": 0,
+  "last_verified_commit": "7da2ed4",
   "last_make_ci_pass_at": "2026-12-12",
-  "blocker_reason": "NgAgo retraction note cannot be registered: Tier 2 forbids peer_reviewed_paper, and its rubric sums to 63, below the Tier 1 minimum of 70. Two attempts failed; the tier/rubric choice is the supervisor's.",
-  "next_deterministic_action": "Two consecutive failures on DOI 10.1038/nbt0817-797a (tasks DIP-TSK-20261212-0003/0004): Tier 2 rejects peer_reviewed_paper, Tier 1 rejects credibility_score 63 (<70). NEEDS THE SUPERVISOR: (a) approve a higher rubric for the notice (it is the journal's formal retraction record, not a study), (b) skip it and use the editorial 10.1038/nbt.3938 or a replication-failure paper as the NgAgo graveyard source, or (c) proceed with the 454 graveyard candidate only (source DIP-SRC-3948a138aae5 is registered). The black swan DIP-SWN-9975b95567e6 is already recorded."
+  "blocker_reason": null,
+  "next_deterministic_action": "The NgAgo source question is resolved by option (b): DIP-SRC-3073aa7353d6 (Javidi-Parsijani 2017, PLoS One, Tier 1, score 80) was registered in task DIP-TSK-20261212-0005 (commit 7da2ed4) instead of the retraction note, so no rubric was raised. Registered so far: DIP-SRC-10bf6841bb17 (Greely), DIP-SRC-3948a138aae5 (454 review), DIP-SRC-3073aa7353d6 (NgAgo replication failure). NEXT: build the graveyard records - a lesson claim from a verbatim quote of each source, an ANALYTICAL_LINK edge, and dip_propose_special."
 }
