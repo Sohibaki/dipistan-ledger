@@ -5,8 +5,8 @@
   "active_task_id": "DATA-002",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "9013922",
+  "last_verified_commit": "b92a39f",
   "last_make_ci_pass_at": "2026-12-12",
   "blocker_reason": null,
-  "next_deterministic_action": "The 454 lesson claim DIP-CLM-801262d4270a was accepted by dip_propose_claim with TWO independent Tier 1 anchors (Slatko 14133..14173, Zhong 7040..7089; task DIP-TSK-20261212-0025, commit afd5ad2) but it landed in RED_HUMAN_GATE2 as a draft, so it is in the Gate 2 queue and not yet in claims.jsonl. The graveyard record failed once with ERR_UNKNOWN_REFERENCE for that reason (task DIP-TSK-20261212-0026, commit dfb37ff). NEXT: decide the claim in Gate 2 (Studio A/C/R); once accepted it becomes verified_human in the ledger and the 454 graveyard record can be recorded with entity DIP-ENT-4a0f167ff897, edge DIP-EDG-8a2082d124ab, sources DIP-SRC-cfc25fe63b6a and DIP-SRC-ed7db2988123, peak_year 2007 (inferred from the 2007 acquisition), decline_year 2013, cause competitive."
+  "next_deterministic_action": "The 454 graveyard record is now in the ledger (DIP-ENT-4a0f167ff897, task DIP-TSK-20261212-0027, commit b92a39f) after its lesson claim DIP-CLM-801262d4270a was accepted at Gate 2 (verified_human, commit 9ce721d). DATA-002 now holds one black swan (DIP-SWN-9975b95567e6) and two graveyard records (NgAgo DIP-ENT-81ad4e385e8d, 454 DIP-ENT-4a0f167ff897). REMAINING: the 23andMe and nex-z black-swan candidates still need a Tier 1 source. DATA-003 (Gate 3 narrative, shard compile and signing) follows once the pilot data is accepted."
 }
