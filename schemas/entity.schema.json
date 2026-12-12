@@ -48,6 +48,7 @@
             "GO",
             "NCBI_GENE",
             "HGNC",
+            "ENSEMBL",
             "ORCID",
             "ROR",
             "DOI",

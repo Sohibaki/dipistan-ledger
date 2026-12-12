@@ -29,7 +29,7 @@
     }
   ],
   "canonical_namespace_priority": {
-    "Concept": ["MESH", "GO"],
+    "Concept": ["MESH", "GO", "HGNC", "ENSEMBL"],
     "Technology": ["MESH", "IPC_CPC", "DIP_INTERNAL"],
     "Person": ["ORCID", "DIP_INTERNAL"],
     "Organization": ["ROR", "DIP_INTERNAL"],
