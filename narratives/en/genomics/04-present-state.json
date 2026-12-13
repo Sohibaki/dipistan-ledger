@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-ffe2ff1e3e3b"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "Adenine base editors perform targeted base pair conversion with minimal byproducts."
+        },
+        {
+          "claim_ids": [
+            "DIP-CLM-5abc85fdf340"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0002",
+          "text": "Reference-based alignment enabled detection of large structural variants and epigenetic modifications."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0003",
+          "text": "A reader can think of the reference as a map that keeps being redrawn."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0004",
+          "text": "What the ledger can state today is narrower than what the field hopes."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:17:09Z",
+  "locale": "en",
+  "section_slug": "04-present-state",
+  "title": "The Present State",
+  "ttl_days": 90
+}
