@@ -5,8 +5,8 @@
   "active_task_id": "DATA-003",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "22d8a0c",
+  "last_verified_commit": "a1cacf6",
   "last_make_ci_pass_at": "2026-12-13",
-  "blocker_reason": null,
-  "next_deterministic_action": "All 7 English narrative sections are drafted in Gate 3 (workspace/gate3_narrative_drafts/en/genomics): 01-history-timeline, 02-key-figures, 03-discoveries-inventions, 04-present-state, 05-future-trajectories, 06-graveyard-contradictions and 07-black-swans (last commit 22d8a0c). Three claims were added meanwhile: numeric chicken mitogenome DIP-CLM-2faa2a755be9 (verified_human), future roadmap DIP-CLM-131b65cb00ae (verified_human) and black-swan signal DIP-CLM-79c905ed94c2 (verified_auto). NEXT: a human approves Gate 3 in the Studio, then compile-shards and sign-manifest (the release key is offline)."
+  "blocker_reason": "manifest is unsigned: sign-manifest needs the offline Ed25519 release key",
+  "next_deterministic_action": "Gate 3 approved all 7 narrative sections (7 Studio commits), the shards were compiled (6 files for genomics + manifest.json, manifest for ledger commit a1cacf6) and synced to dipistan-web/public/data (7 files); the web build passes and renders the real section pages. REMAINING TO CLOSE DATA-003: sign the manifest with the offline Ed25519 key (dipistan sign-manifest --key FILE), then verify-manifest and the final web build. The key is not in the workspace by design."
 }
