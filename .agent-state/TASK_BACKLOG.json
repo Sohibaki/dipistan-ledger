@@ -96,7 +96,7 @@
       "repo": "dipistan-ledger",
       "title": "Assemble benchmarks/genomics-golden-v1.jsonl (100-200 calibrated cases) and calibrate Golden Eval Harness (<0.5% error)",
       "verification_cmd": "../dipistan-engine/bin/dipistan eval-golden --dataset benchmarks/genomics-golden-v1.jsonl --max-hallucination 0.005",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "DATA-002",

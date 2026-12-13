@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.1.0",
   "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-003",
-  "status": "IN_PROGRESS",
+  "active_task_id": "DATA-001",
+  "status": "COMPLETED",
   "retry_counter": 0,
   "last_verified_commit": "a1cacf6",
   "last_make_ci_pass_at": "2026-12-14",
-  "blocker_reason": "release signature pending: the manifest is signed with the development key only",
-  "next_deterministic_action": "DATA-003 is functionally complete with a DEVELOPMENT signature: manifest.json is signed with the dev key (fingerprint sha256:bf5ed1d6..., ADR-0050), verify-manifest returned OK for 6 shards, the web data was synced (8 files including manifest.sig) and the site rebuilt (48 pages, fa/en). The Ed25519 badge now shows signed in the built site. FINAL STEP: re-sign with the official offline release key when the supervisor provides it."
+  "blocker_reason": null,
+  "next_deterministic_action": "DATA-001 is accepted (ADR-0051): the two binding limits are met (0.48% <= 0.5%, 0 auto-published) and the 182 mismatches with their reasons are preserved in workspace/golden-eval-2026-12-12.md. The benchmark quotes may be published as they are, and the numeric detector change is approved as the next engine task (BUILD-028). DATA-003 keeps only the release-key step, which the supervisor settled as the development key for now."
 }
