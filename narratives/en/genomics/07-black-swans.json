@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-79c905ed94c2"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [
+            "double_strand_break"
+          ],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "Chromothripsis is an on-target consequence of CRISPR-mediated double-strand breaks."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0002",
+          "text": "A risk that leaves a signature in the genome can be watched for."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0003",
+          "text": "The ledger keeps the signal beside the event it preceded."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:17:21Z",
+  "locale": "en",
+  "section_slug": "07-black-swans",
+  "title": "Black Swans",
+  "ttl_days": 30
+}
