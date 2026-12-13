@@ -1,0 +1,102 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-ffe2ff1e3e3b"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "Adenine base editors perform targeted base pair conversion with minimal byproducts."
+        },
+        {
+          "claim_ids": [
+            "DIP-CLM-b790eabc1e27"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0002",
+          "text": "ABE mRNA was cleared rapidly."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0003",
+          "text": "Think of an editor that changes one letter while leaving the rest of the page untouched."
+        }
+      ]
+    },
+    {
+      "block_id": "b002",
+      "heading": "Making an edit durable",
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-a2b137777a7d"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0004",
+          "text": "Structured RNA motifs were incorporated at the terminus of pegRNAs to enhance their stability."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0005",
+          "text": "Stability is what decides whether an edit survives long enough to matter."
+        }
+      ]
+    },
+    {
+      "block_id": "b003",
+      "heading": "Reading the genome",
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-5abc85fdf340"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0006",
+          "text": "Reference-based alignment enabled detection of large structural variants and epigenetic modifications."
+        },
+        {
+          "claim_ids": [
+            "DIP-CLM-d15f5f16399c"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0007",
+          "text": "These assays did not demonstrate genome editing activity by NgAgo."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0008",
+          "text": "The same ledger records the tools that worked and the ones that did not."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:17:04Z",
+  "locale": "en",
+  "section_slug": "03-discoveries-inventions",
+  "title": "Discoveries and Inventions",
+  "ttl_days": null
+}
