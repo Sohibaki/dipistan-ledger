@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-2faa2a755be9"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "The complete mitochondrial genome of chicken is 16,784 bp in length."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0002",
+          "text": "Even a single measured length can become a reference point."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0003",
+          "text": "The ledger keeps each figure next to its source."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:17:00Z",
+  "locale": "en",
+  "section_slug": "02-key-figures",
+  "title": "Key Figures",
+  "ttl_days": null
+}
