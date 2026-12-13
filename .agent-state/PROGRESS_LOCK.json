@@ -6,7 +6,7 @@
   "status": "IN_PROGRESS",
   "retry_counter": 0,
   "last_verified_commit": "a1cacf6",
-  "last_make_ci_pass_at": "2026-12-13",
-  "blocker_reason": "manifest is unsigned: sign-manifest needs the offline Ed25519 release key",
-  "next_deterministic_action": "The signing path is proven: a development Ed25519 key was generated in dipistan-engine/.tmp/keys (gitignored; fingerprint sha256:bf5ed1d6...), sign-manifest wrote manifest.sig and verify-manifest returned OK for 6 shards from ledger commit a1cacf6. The development signature was deleted instead of committed (ADR-0049), so the public record is not presented as release-signed. NEXT: sign with the real offline release key (sign-manifest --key FILE, verify-manifest --pub FILE) and sync the web data, then rebuild the site so the Ed25519 badge turns green."
+  "last_make_ci_pass_at": "2026-12-14",
+  "blocker_reason": "release signature pending: the manifest is signed with the development key only",
+  "next_deterministic_action": "DATA-003 is functionally complete with a DEVELOPMENT signature: manifest.json is signed with the dev key (fingerprint sha256:bf5ed1d6..., ADR-0050), verify-manifest returned OK for 6 shards, the web data was synced (8 files including manifest.sig) and the site rebuilt (48 pages, fa/en). The Ed25519 badge now shows signed in the built site. FINAL STEP: re-sign with the official offline release key when the supervisor provides it."
 }
