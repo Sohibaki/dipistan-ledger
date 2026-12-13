@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-801262d4270a"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "The 454 sequencers were discontinued."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0002",
+          "text": "A pioneer can still be overtaken when rivals make each sequenced base cheaper."
+        }
+      ]
+    },
+    {
+      "block_id": "b002",
+      "heading": "Why it matters",
+      "sentences": [
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0003",
+          "text": "The ledger keeps the lesson next to the machine."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:16:55Z",
+  "locale": "en",
+  "section_slug": "01-history-timeline",
+  "title": "A Pioneer Retired: 454 Pyrosequencing",
+  "ttl_days": null
+}
