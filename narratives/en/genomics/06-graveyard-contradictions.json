@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "block_id": "b001",
+      "heading": null,
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-d15f5f16399c"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "These assays did not demonstrate genome editing activity by NgAgo."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0002",
+          "text": "A tool that cannot reproduce its first result is not a tool yet."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "connective",
+          "sentence_id": "s0003",
+          "text": "The record keeps the failed claim beside the evidence that retired it."
+        }
+      ]
+    }
+  ],
+  "domain_id": "DIP-DOM-GENOMICS",
+  "last_reviewed_at": "2026-12-13T01:17:17Z",
+  "locale": "en",
+  "section_slug": "06-graveyard-contradictions",
+  "title": "Where a Claim Goes to Rest",
+  "ttl_days": null
+}
