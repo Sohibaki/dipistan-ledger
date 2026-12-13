@@ -8,5 +8,5 @@
   "last_verified_commit": "a1cacf6",
   "last_make_ci_pass_at": "2026-12-13",
   "blocker_reason": "manifest is unsigned: sign-manifest needs the offline Ed25519 release key",
-  "next_deterministic_action": "Gate 3 approved all 7 narrative sections (7 Studio commits), the shards were compiled (6 files for genomics + manifest.json, manifest for ledger commit a1cacf6) and synced to dipistan-web/public/data (7 files); the web build passes and renders the real section pages. REMAINING TO CLOSE DATA-003: sign the manifest with the offline Ed25519 key (dipistan sign-manifest --key FILE), then verify-manifest and the final web build. The key is not in the workspace by design."
+  "next_deterministic_action": "The signing path is proven: a development Ed25519 key was generated in dipistan-engine/.tmp/keys (gitignored; fingerprint sha256:bf5ed1d6...), sign-manifest wrote manifest.sig and verify-manifest returned OK for 6 shards from ledger commit a1cacf6. The development signature was deleted instead of committed (ADR-0049), so the public record is not presented as release-signed. NEXT: sign with the real offline release key (sign-manifest --key FILE, verify-manifest --pub FILE) and sync the web data, then rebuild the site so the Ed25519 badge turns green."
 }
