@@ -1,0 +1,42 @@
+{
+  "title": "Future Trajectories",
+  "domain_id": "DIP-DOM-GENOMICS",
+  "ttl_days": 30,
+  "last_reviewed_at": "2026-12-13T00:00:00Z",
+  "blocks": [
+    {
+      "heading": null,
+      "block_id": "b001",
+      "sentences": [
+        {
+          "text": "Addressing regulatory gaps will require infrastructural improvements to allow patient access to gene therapy.",
+          "glossary_terms": [],
+          "cross_lingual_entailment": null,
+          "sentence_id": "s0001",
+          "claim_ids": [
+            "DIP-CLM-131b65cb00ae"
+          ],
+          "layer": "factual"
+        },
+        {
+          "text": "A map of what is missing is often the first step toward access.",
+          "glossary_terms": [],
+          "cross_lingual_entailment": null,
+          "sentence_id": "s0002",
+          "claim_ids": [],
+          "layer": "illustrative"
+        },
+        {
+          "text": "The ledger records projections as projections, not as facts.",
+          "glossary_terms": [],
+          "cross_lingual_entailment": null,
+          "sentence_id": "s0003",
+          "claim_ids": [],
+          "layer": "connective"
+        }
+      ]
+    }
+  ],
+  "section_slug": "05-future-trajectories",
+  "locale": "en"
+}
