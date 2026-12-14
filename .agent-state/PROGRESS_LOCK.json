@@ -1,12 +1,12 @@
 {
-  "repo": "dipistan-ledger",
-  "spec_version_locked": "2.1.0",
-  "current_milestone": "M4_GENOMICS_PILOT",
-  "active_task_id": "DATA-003",
-  "status": "IN_PROGRESS",
-  "retry_counter": 0,
-  "last_verified_commit": "a1cacf6",
-  "last_make_ci_pass_at": "2026-12-14",
-  "blocker_reason": null,
-  "next_deterministic_action": "DATA-003 is the only open content task and only its last step remains: the official offline Ed25519 release key must re-sign manifest.json. Everything else is delivered - 7 Gate-3 approved narrative sections, 6 shards compiled and synced to the web, and the whole path proven end-to-end with the development key (ADR-0050, fingerprint sha256:bf5ed1d6...4980, private key only in the gitignored dipistan-engine/.tmp/keys). Ledger totals: 10 claims, 19 sources, 11 entities, 3 edges, 5 specials (3 black swan, 2 graveyard), 120 task rows, 0 challenges. SPEC-05-SCIENCE-TAXONOMY.md was drafted (ADR-0052) as the answer to R1/R6/R7 and is NON-BINDING: it adds Field as an 11th node type and SUBFIELD_OF/SPLIT_FROM/EMERGED_FROM/MERGED_INTO edge types, every taxonomy edge carried by a claim, acyclic and additive. DATA-006/DATA-007 stay PENDING until the supervisor answers D1-D5 (classification authority, depth, DAG vs tree, scope, publishing unsourced fields). NEXT: no ledger work that needs no input beyond content expansion, which requires the taxonomy decisions before it can be shaped as a tree."
+    "repo":  "dipistan-ledger",
+    "spec_version_locked":  "2.2.0",
+    "current_milestone":  "M4_GENOMICS_PILOT",
+    "active_task_id":  "DATA-003",
+    "status":  "IN_PROGRESS",
+    "retry_counter":  0,
+    "last_verified_commit":  "a1cacf6",
+    "last_make_ci_pass_at":  "2026-12-14",
+    "blocker_reason":  null,
+    "next_deterministic_action":  "SPEC-05 is binding (2.2.0, ADR-0054): the supervisor chose D1 hybrid OECD skeleton with claim-backed edges, D2 unlimited depth only where sources exist, D3 DAG, D4 science+technology+medicine now with infrastructure for all sciences, D5 publish a field on its sourced definition. DATA-003 still waits only on the official offline key. DATA-006 and DATA-007 are unblocked in principle but stay PENDING until the engine ships the Field node type and the four taxonomy relations (BUILD-031..BUILD-033) and the MCP tool dip_propose_field (BUILD-032), because content may only be written through the MCP harness. Ledger totals unchanged: 168 rows, 10 claims, 19 sources, 11 entities, 3 edges, 5 specials, 120 task rows, 0 challenges."
 }

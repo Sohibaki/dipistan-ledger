@@ -1,6 +1,6 @@
 # SPEC-05: Science Taxonomy — Fields, Splits, Merges and Black Swans
 
-**Status:** DRAFT — proposal, not binding. `spec_version_locked` stays `2.1.0` and no agent may implement this until the supervisor answers the open decisions in section 11; on approval the lock becomes `2.2.0`.
+**Status:** BINDING as of 2026-12-15 (`spec_version_locked` `2.2.0`). The supervisor answered D1–D5 in section 11; this is now the implementation contract for `BUILD-031`…`BUILD-033`, `WEB-012`, `DATA-006` and `DATA-007`.
 **Owner requirements:** `VISION.md` R1 (classification of the sciences), R6 (splits and merges), R7 (Black Swans of every branch), R4 (an ordinary reader must understand it).
 **Depends on:** SPEC-01 (ledger, IDs, schemas), SPEC-02 (MCP harness, gates), SPEC-03 (web).
 
@@ -69,10 +69,11 @@ Two more types are **deliberately excluded** from this draft and would each need
 2. **Sourced classification.** A taxonomy edge requires `supporting_claim_ids.length >= 1` (the general edge schema allows zero; the taxonomy types must not). The supporting claim's subject or object must be one of the two fields (the existing edge check from BUILD-020 applies unchanged).
 3. **Acyclic hierarchy.** The directed graph of `SUBFIELD_OF` ∪ `SPLIT_FROM` ∪ `EMERGED_FROM` ∪ `MERGED_INTO` must stay acyclic; the writer refuses an edge that would close a cycle.
 4. **Temporal coherence.** `edge.valid_from >= from_field.valid_from` and `valid_to >= valid_from`; a child cannot be older than its parent, and a merged field cannot merge before it existed.
-5. **One root rule.** A Field is a root (no `SUBFIELD_OF` parent) **or** has at least one parent; a Field with a parent may have more than one only if open decision D3 allows a DAG. Self-edges are refused.
+5. **Multi-parent allowed (DAG).** A Field may have any number of `SUBFIELD_OF` parents; D3 chose the DAG because it is truthful for interdisciplinary fields. The writer refuses only a self-edge and a cycle. The reader renders one **primary parent** first (the oldest `SUBFIELD_OF` edge) and labels the rest "also classified under".
 6. **Merge is terminal.** A Field with an active `MERGED_INTO` edge cannot also gain a new `SUBFIELD_OF` child without a Gate 2 decision; the writer refuses and queues it.
 7. **Retirement is additive.** No row is deleted: a merge appends an event that sets `valid_to` and `status: "retired"` (SPEC-01 §4.3, zero physical deletion).
-8. **No orphan publication.** A field page is published only if the field has at least one sourced taxonomy edge and at least one claim; an unsourced branch is not rendered, not even as a placeholder (unlike the seven SPEC-01 section routes, which exist before their content).
+8. **Publication needs a definition, not a narrative (D5).** A field page is published when the field has at least one `supporting_claim_ids`-backed taxonomy edge (so it is placed in the tree) **or** at least one claim that defines it. The page then says in words that its Gate-3 narrative has not been approved yet. A field with no claim at all is still not rendered, not even as a placeholder: an unsourced branch stays invisible.
+   *Consequence of D5:* invariant 8 of the draft required a Gate-3 narrative before any page. The supervisor chose to publish the sourced definition early so the tree can be walked; the page must never imply a narrative exists when it does not.
 
 ---
 
@@ -171,21 +172,21 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 
 ---
 
-## 11. Open decisions (supervisor)
+## 11. Decisions (locked 2026-12-15)
 
-| # | Question | Options |
+| # | Decision | Consequence in this spec |
 |---|---|---|
-| **D1** | Which classification authority is the skeleton? | (a) OECD Fields of Science (Frascati 2007) — stable, citable, coarse; (b) UNESCO ISCED-F 2013 — education-oriented, finer; (c) build the tree only from sourced definitions, no external skeleton; (d) hybrid: OECD as the initial skeleton, every edge still carried by a claim |
-| **D2** | How deep does the tree go in the first release? | (a) two levels (field, subfield); (b) three levels; (c) unlimited but only where sources exist |
-| **D3** | May a field have more than one parent (DAG) or exactly one (tree)? | (a) tree only — simpler reader, forces a decision where fields overlap; (b) DAG — truthful for interdisciplinary fields, harder to render |
-| **D4** | Scope: science only, or science + engineering + medicine + social sciences + humanities? | The `VISION.md` wording says "science and technology"; the ten domains are technology-heavy |
-| **D5** | Do we show a field before its narrative exists? | (a) no — invariant 8 stays; (b) yes, with a sourced definition claim only |
+| **D1** | **Hybrid:** OECD Fields of Science (Frascati 2007) is the initial skeleton, but no edge is ever imported — every taxonomy edge still needs its own claim and Tier 1/2 source. OECD only tells us which fields are worth looking for, never that a relation is true. | `DATA-006` seeds field names from OECD where they exist, and each parentage must be sourced separately; a field whose parent cannot be sourced stays a root marked "classification not yet sourced". |
+| **D2** | **Unlimited depth, only where sources exist.** | No depth constant in the schema or the compiler; the renderer collapses to two levels by default and expands on demand. A field is never invented to fill a level. |
+| **D3** | **DAG: multiple parents allowed.** | Invariant 5 rewritten; the writer checks acyclicity across `SUBFIELD_OF`/`SPLIT_FROM`/`EMERGED_FROM`/`MERGED_INTO`; the reader shows a primary parent plus "also classified under". |
+| **D4** | **Scope now: science + technology + medicine.** The infrastructure must still be able to hold every science, including social sciences and humanities, without a schema change. | The `Field` node type and the relation types are domain-neutral; no enum lists "allowed sciences". OECD's six major fields (natural sciences, engineering and technology, medical and health sciences, agricultural sciences, social sciences, humanities) are all representable; only the first three are seeded now. |
+| **D5** | **Publish a field as soon as it has a sourced definition**, with an explicit "narrative not yet approved" state. | Invariant 8 rewritten. A field with no claim at all is still invisible. |
 
-Until D1–D3 are answered this spec stays a draft and the backlog below stays PENDING.
+`spec_version_locked` moves to `2.2.0` in all three repositories with ADR-0054.
 
 ---
 
-## 12. Backlog this spec would create (not started)
+## 12. Backlog this spec creates
 
 | Task | Repo | Scope |
 |---|---|---|
@@ -203,4 +204,4 @@ Until D1–D3 are answered this spec stays a draft and the backlog below stays P
 - No automatic classification by an LLM. A model may propose a taxonomy edge with a quote; a gate decides it.
 - No import of an external classification database as truth. An external scheme may name a field; a claim must still justify the edge.
 - No renames, no deletions, no "current science map" that silently changes between builds.
-- No field page for a field with zero sourced edges (invariant 8), even if the field is famous.
+- No field page for a field with zero claims (invariant 8), even if the field is famous.
