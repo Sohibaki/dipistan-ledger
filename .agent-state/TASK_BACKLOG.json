@@ -169,6 +169,22 @@
       "title": "Annotate all 623 benchmark cases with the ADR-0022 assertion object, blind to the expected outcomes, and measure the three binding checks",
       "verification_cmd": "python dipistan-ledger/benchmarks/annotate-inputs/merge_assertions.py && ./bin/dipistan eval-golden --dataset ../dipistan-ledger/benchmarks/genomics-golden-v1.jsonl --max-hallucination 0.005",
       "status": "COMPLETED"
+    },
+    {
+      "task_id": "DATA-006",
+      "milestone": "M7",
+      "repo": "dipistan-ledger",
+      "title": "Seed the ten fields of science with sourced definitions and parentage per SPEC-05 (blocked on decisions D1-D3)",
+      "verification_cmd": "./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
+      "status": "PENDING"
+    },
+    {
+      "task_id": "DATA-007",
+      "milestone": "M7",
+      "repo": "dipistan-ledger",
+      "title": "Record one Tier-1 sourced Black Swan per active field per SPEC-05 section 6 and VISION.md R7",
+      "verification_cmd": "./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
+      "status": "PENDING"
     }
   ]
 }
