@@ -104,7 +104,7 @@
       "repo": "dipistan-ledger",
       "title": "Execute MCP Genomics Pilot ingestion, entity resolution, claim verification, Graveyard & Black Swan extraction",
       "verification_cmd": "../dipistan-engine/bin/dipistan validate-schemas --ledger .",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "DATA-003",
@@ -112,7 +112,7 @@
       "repo": "dipistan-ledger",
       "title": "Complete Gate 2 triage, compose all 7 English Genomics Narrative AST sections, pass Gate 3, compile shards & sign manifest",
       "verification_cmd": "cd ../dipistan-engine && make ci",
-      "status": "PENDING"
+      "status": "IN_PROGRESS"
     },
     {
       "task_id": "WEB-001",
@@ -120,7 +120,7 @@
       "repo": "dipistan-web",
       "title": "Scaffold Next.js 16 static export app, Tailwind v4 logical-CSS lint rule, editorial typography, and /[locale] LTR/RTL shell",
       "verification_cmd": "npm run lint && npm run test:unit",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "WEB-002",
@@ -128,7 +128,7 @@
       "repo": "dipistan-web",
       "title": "Implement 7-section Narrative Reader, Truth X-Ray Toggle, Provenance Slide-Over Drawer, Ed25519 badge & Challenge button",
       "verification_cmd": "npm run lint && npm run build",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "WEB-003",
@@ -136,7 +136,7 @@
       "repo": "dipistan-web",
       "title": "Implement View 08 Static SVG + Lazy WebGL Bi-Temporal Graph, /c/[claim_id] OG cards, /core-explorer, /telemetry Sponsor Hub, Pagefind & /llms.txt",
       "verification_cmd": "npm run lint && npm run build",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "WEB-004",
@@ -144,7 +144,7 @@
       "repo": "dipistan-web",
       "title": "Verify mobile memory guard, Schema.org ClaimReview JSON-LD, BibTeX export, and Cloudflare Pages static deployment readiness",
       "verification_cmd": "cd ../dipistan-engine && make build-web",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "task_id": "BUILD-012",
