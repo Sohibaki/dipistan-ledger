@@ -10,7 +10,8 @@
     "Book",
     "WebSource",
     "Event",
-    "Product"
+    "Product",
+    "Field"
   ],
   "edge_types": [
     "FOUNDED",
@@ -24,7 +25,11 @@
     "BUILT_BY",
     "REVIVED",
     "MADE_EXTINCT",
-    "ANALYTICAL_LINK"
+    "ANALYTICAL_LINK",
+    "SUBFIELD_OF",
+    "SPLIT_FROM",
+    "EMERGED_FROM",
+    "MERGED_INTO"
   ],
   "evidence_tiers": {
     "1": {

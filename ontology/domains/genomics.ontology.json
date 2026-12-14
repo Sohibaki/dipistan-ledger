@@ -35,7 +35,8 @@
     "Organization": ["ROR", "DIP_INTERNAL"],
     "Paper": ["DOI", "PMID", "ARXIV"],
     "Patent": ["IPC_CPC"],
-    "Product": ["MESH", "DIP_INTERNAL"]
+    "Product": ["MESH", "DIP_INTERNAL"],
+    "Field": ["DIP_FIELD"]
   },
   "seed_canonical_entities": [
     {

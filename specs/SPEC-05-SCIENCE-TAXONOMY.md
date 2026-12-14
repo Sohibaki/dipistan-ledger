@@ -188,14 +188,14 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 
 ## 12. Backlog this spec creates
 
-| Task | Repo | Scope |
-|---|---|---|
-| `BUILD-031` | engine | Add `Field` + four relation types to the enums and schemas; implement invariants 1–7 in the edge writer; tests for cycle, temporal and merge-terminal refusals |
-| `BUILD-032` | engine | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry |
-| `BUILD-033` | engine | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout |
-| `WEB-012` | web | Field tree, field page and field graph in both surfaces, English-only like the rest |
-| `DATA-006` | ledger | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
-| `DATA-007` | ledger | One Black Swan per active field, sourced at Tier 1 (R7) |
+| Task | Repo | Status | Scope |
+|---|---|---|---|
+| `BUILD-031` | engine | COMPLETED | Add `Field` + four relation types to the enums and schemas; implement the invariants in the edge writer; tests for cycle, temporal and merge-terminal refusals |
+| `BUILD-032` | engine | PENDING | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry |
+| `BUILD-033` | engine | PENDING | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout |
+| `WEB-012` | web | PENDING | Field tree, field page and field graph in both surfaces, English-only like the rest |
+| `DATA-006` | ledger | PENDING | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
+| `DATA-007` | ledger | PENDING | One Black Swan per active field, sourced at Tier 1 (R7) |
 
 ---
 

@@ -31,7 +31,8 @@
         "Book",
         "WebSource",
         "Event",
-        "Product"
+        "Product",
+        "Field"
       ]
     },
     "canonical_ref": {
@@ -58,7 +59,8 @@
             "PATENT_ID",
             "IPC_CPC",
             "URL_ARCHIVED",
-            "DIP_INTERNAL"
+            "DIP_INTERNAL",
+            "DIP_FIELD"
           ]
         },
         "code": {
@@ -107,12 +109,13 @@
         "type": "string",
         "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
       },
-      "minItems": 1,
+      "minItems": 0,
       "uniqueItems": true
     },
     "status": {
       "enum": [
         "active",
+        "contested",
         "retired"
       ]
     }
