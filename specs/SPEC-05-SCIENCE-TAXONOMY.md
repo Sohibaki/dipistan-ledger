@@ -192,7 +192,7 @@ Until D1–D3 are answered this spec stays a draft and the backlog below stays P
 | `BUILD-030` | engine | Add `Field` + four relation types to the enums and schemas; implement invariants 1–7 in the edge writer; tests for cycle, temporal and merge-terminal refusals |
 | `BUILD-031` | engine | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry |
 | `BUILD-032` | engine | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout |
-| `WEB-011` | web | Field tree, field page and field graph in both surfaces, English-only like the rest |
+| `WEB-012` | web | Field tree, field page and field graph in both surfaces, English-only like the rest |
 | `DATA-006` | ledger | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
 | `DATA-007` | ledger | One Black Swan per active field, sourced at Tier 1 (R7) |
 
