@@ -106,3 +106,5 @@ No completed task may remain solely in volatile RAM or uncommitted disk state:
 The owner's vision and every standing requirement are recorded in `VISION.md` at the workspace root (`R1`–`R10`), which is binding context for every agent. In short: Dipistan is a fact-based, Wikipedia-like classification of science, where every field carries its history, its splits and merges, and the documented Black Swans of every branch of science and technology, readable by an ordinary reader and built only from traceable sources.
 
 No agent may rely on the memory or context of a previous model. Durable project memory is exactly: `VISION.md`, this `AGENTS.md`, `.agent-state/` of each repository, and the git history. A new session must read them before starting work.
+
+Internationalisation: the infrastructure must support any number of languages (BCP 47 locale ids, text separated from logic, LTR/RTL from data, no hardcoded language), but for now the knowledge repository, the website and the engine are English only.
