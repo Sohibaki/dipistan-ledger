@@ -98,3 +98,11 @@ No completed task may remain solely in volatile RAM or uncommitted disk state:
 1. **Primary Launch Locale:** English (`en`) for both `Dipistan Core` and `Dipistan Editorial` in Phase 1 (Genomics Pilot), while maintaining full architectural readiness for RTL/LTR (`fa`, `ar`, etc.) from Day 1.
 2. **CSS Logical Properties Only:** In all frontend code (`dipistan-web` and Local HITL Studio), physical directional classes (`ml-*`, `mr-*`, `pl-*`, `pr-*`, `left-*`, `right-*`, `text-left`, `text-right`) are banned by linter. Use logical classes (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`, `text-start`, `text-end`) and dynamic `dir="ltr|rtl"`.
 3. **Visual Discipline:** Minimalist, ultra-clean editorial aesthetic inspired by Apple typography, Stripe Press, and Our World in Data. Zero decorative AI stock illustrations; 100% data-driven vector (`SVG` / `Canvas` / `WebGL`) visuals.
+
+---
+
+## 6. PRODUCT VISION & STANDING REQUIREMENTS
+
+The owner's vision and every standing requirement are recorded in `VISION.md` at the workspace root (`R1`–`R10`), which is binding context for every agent. In short: Dipistan is a fact-based, Wikipedia-like classification of science, where every field carries its history, its splits and merges, and the documented Black Swans of every branch of science and technology, readable by an ordinary reader and built only from traceable sources.
+
+No agent may rely on the memory or context of a previous model. Durable project memory is exactly: `VISION.md`, this `AGENTS.md`, `.agent-state/` of each repository, and the git history. A new session must read them before starting work.
