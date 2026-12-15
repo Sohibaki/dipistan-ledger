@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-15T00:52:40Z",
+  "generated_at": "2026-12-15T23:17:35Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "24aa13fece609cecb9c312aaf881965231f6e241",
+  "ledger_git_sha": "aee1c12dd9f1e0d9e2c42841c036c0544928b28a",
   "sources_by_status": {
     "active": 19
   },

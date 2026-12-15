@@ -1,12 +1,12 @@
 {
-    "repo":  "dipistan-ledger",
-    "spec_version_locked":  "2.2.0",
-    "current_milestone":  "M4_GENOMICS_PILOT",
-    "active_task_id":  "DATA-003",
-    "status":  "IN_PROGRESS",
-    "retry_counter":  0,
-    "last_verified_commit":  "a1cacf6",
-    "last_make_ci_pass_at":  "2026-12-14",
-    "blocker_reason":  null,
-    "next_deterministic_action":  "SPEC-05 is binding (2.2.0, ADR-0054): the supervisor chose D1 hybrid OECD skeleton with claim-backed edges, D2 unlimited depth only where sources exist, D3 DAG, D4 science+technology+medicine now with infrastructure for all sciences, D5 publish a field on its sourced definition. DATA-003 still waits only on the official offline key. DATA-006 and DATA-007 are unblocked in principle but stay PENDING until the engine ships the Field node type and the four taxonomy relations (BUILD-031..BUILD-033) and the MCP tool dip_propose_field (BUILD-032), because content may only be written through the MCP harness. Ledger totals unchanged: 168 rows, 10 claims, 19 sources, 11 entities, 3 edges, 5 specials, 120 task rows, 0 challenges."
+  "repo": "dipistan-ledger",
+  "spec_version_locked": "2.2.0",
+  "current_milestone": "M7_SCIENCE_TAXONOMY",
+  "active_task_id": "DATA-003",
+  "status": "COMPLETED",
+  "retry_counter": 0,
+  "last_verified_commit": "aee1c12",
+  "last_make_ci_pass_at": "2026-12-16",
+  "blocker_reason": null,
+  "next_deterministic_action": "DATA-003 is COMPLETED (ADR-0059): the supervisor generated the official offline Ed25519 release keypair at ~/.dipistan/keys/ (fingerprint sha256:f4ae2ce53a2c6aa7723fff5db4d895b4e2f06891b4ee5fe88b6de117a59e1494). dipistan pipeline compiled all 8 shards from commit aee1c12, signed manifest.json -> manifest.sig with the official offline release key, and synced all 10 files to dipistan-web/public/data. verify-manifest OK and dipistan doctor OK (keys:release OK, manifest:signature OK, web:data OK). Ledger totals: 168 rows (10 claims, 19 sources, 11 entities, 3 edges, 5 specials, 120 tasks, 0 challenges), 7 English Genomics narratives. All M4 Genomics Pilot tasks are now COMPLETED. NEXT: DATA-006 (seed science taxonomy Fields with sourced definitions and parentage per SPEC-05) and DATA-007 (one Tier-1 sourced Black Swan per active field); both require LLM credentials in dipistan-engine/.tmp/llm.env, paper sources/discovery, and human Gate 2 decisions in Studio."
 }

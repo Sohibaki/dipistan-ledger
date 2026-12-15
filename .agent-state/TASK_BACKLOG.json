@@ -112,7 +112,7 @@
       "repo": "dipistan-ledger",
       "title": "Complete Gate 2 triage, compose all 7 English Genomics Narrative AST sections, pass Gate 3, compile shards & sign manifest",
       "verification_cmd": "cd ../dipistan-engine && make ci",
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED"
     },
     {
       "task_id": "WEB-001",
