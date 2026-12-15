@@ -92,24 +92,33 @@ The same applies to Graveyard records: a retired *technology* stays as it is; a 
 
 ## 7. Derived shards and web surfaces
 
-Two new shards per build (compiled by `dipistan compile-shards`, signed by the same manifest):
+Two new shards per build (compiled by `dipistan compile-shards`, signed by the same manifest). They are domain-neutral, so they live in `compiled-shards/taxonomy/`, not under a domain slug. The manifest needs no format change: it already hashes every file under `compiled-shards/`.
 
 ```json
-// fields-index.json  (one entry per Field, < 200 KB for 5,000 fields)
+// compiled-shards/taxonomy/fields-index.json  (one entry per Field, < 200 KB for 5,000 fields)
 {
-  "field_id": "DIP-ENT-...", "slug": "genomics",
-  "labels": { "en": "Genomics" },
-  "parent_ids": ["DIP-ENT-..."], "child_ids": ["..."],
-  "relations": [{ "type": "SPLIT_FROM", "target": "DIP-ENT-...", "valid_from": "1977" }],
-  "status": "active", "claim_count": 12, "source_count": 9,
-  "black_swan_ids": ["DIP-SWN-..."], "valid_from": "1977", "valid_to": null
+  "shard_format": 1,
+  "fields": [{
+    "field_id": "DIP-ENT-...", "slug": "genomics",
+    "labels": { "en": "Genomics" }, "aliases": { "en": ["gene technology"] },
+    "parent_ids": ["DIP-ENT-..."], "child_ids": ["..."],
+    "relations": [{ "type": "SPLIT_FROM", "target": "DIP-ENT-...", "valid_from": "1977", "valid_to": null, "role": "origin", "claim_ids": ["DIP-CLM-..."] }],
+    "status": "active", "claim_count": 12, "source_count": 9,
+    "definition_claim_ids": ["DIP-CLM-..."], "valid_from": "1977", "valid_to": null
+  }]
 }
 ```
 
+`definition_claim_ids` is the list of published claims that name the field as subject or object; the field page opens with the first of them (BUILD-033). `parent_ids`/`child_ids` keep every `SUBFIELD_OF` parent (DAG, D3); `relations` holds the split, emerge and merge events with their role from this field's side. `valid_from` is the earliest `SPLIT_FROM`/`EMERGED_FROM` year, `valid_to` the merge year. `black_swan_ids` arrives with `BUILD-035`, when a Black Swan can name a field (section 6): until then no swan can belong to a field, so the key is not emitted and must not be read as an empty list of "no swans".
+
 ```json
-// taxonomy.json  (the whole tree, nodes + edges, for the SVG/WebGL view)
-{ "nodes": [...], "edges": [...] }
+// compiled-shards/taxonomy/taxonomy.json  (the whole tree, nodes + edges, for the SVG/WebGL view)
+{ "shard_format": 1, "layout": "concentric-rings-v1", "bounds": { "min_x": -80, "min_y": -80, "max_x": 80, "max_y": 80 },
+  "nodes": [{ "field_id": "...", "slug": "...", "labels": {...}, "status": "active", "parent_ids": [...], "claim_count": 12, "x": 0, "y": 0, "degree": 3 }],
+  "edges": [{ "edge_id": "...", "from_entity_id": "...", "to_entity_id": "...", "relation_type": "SUBFIELD_OF", "valid_from": "2001", "valid_to": null, "claim_ids": [...] }] }
 ```
+
+The layout is the same deterministic ring layout as a domain subgraph: the fields are ordered by degree and then by id, so two compilations from one commit produce byte-identical shards. `degree` counts the taxonomy edges touching the field.
 
 Web routes (SPEC-03 extension):
 
@@ -192,7 +201,7 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 |---|---|---|---|
 | `BUILD-031` | engine | COMPLETED | Add `Field` + four relation types to the enums and schemas; implement the invariants in the edge writer; tests for cycle, temporal and merge-terminal refusals |
 | `BUILD-032` | engine | COMPLETED | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry (ADR-0056) |
-| `BUILD-033` | engine | PENDING | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout |
+| `BUILD-033` | engine | COMPLETED | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout (ADR-0057) |
 | `BUILD-035` | engine | PENDING | Let a Black Swan carry `field_ids` (section 6): schema plus the `dip_propose_special` check that every referenced Field exists and is `active` or `retired` |
 | `WEB-012` | web | PENDING | Field tree, field page and field graph in both surfaces, English-only like the rest |
 | `DATA-006` | ledger | PENDING | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
