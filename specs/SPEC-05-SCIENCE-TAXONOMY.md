@@ -130,6 +130,8 @@ Web routes (SPEC-03 extension):
 
 Reader (R4): every field page opens with one sentence an ordinary reader can follow, marked `factual` and bound to a claim, followed by "Where this came from" (parent and split year) and "What it became" (children and merges). No field page may open with a list of names or dates.
 
+**Static export with no published field.** Next.js 16 refuses to export a dynamic route whose `generateStaticParams()` returns an empty array. Before the first field is published, the two `[slug]` routes therefore export one build-time sentinel address, `/[locale]/fields/__no-field-published__/` (plus its `/graph/`), which renders the site's not-found surface: no `<h1>` of a field, no link, no sitemap entry (`WEB-012`, ADR-W006). The sentinel is a build artefact of the empty state, not a ledger slug: `dip_propose_field` refuses the name at its slug validator (a field slug must start with a lowercase letter or digit, so a leading underscore can never be a field), long before the reserved-route list applies. As soon as one field is published the sentinel disappears from the export.
+
 ---
 
 ## 8. MCP harness changes
@@ -203,7 +205,7 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 | `BUILD-032` | engine | COMPLETED | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry (ADR-0056) |
 | `BUILD-033` | engine | COMPLETED | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout (ADR-0057) |
 | `BUILD-035` | engine | PENDING | Let a Black Swan carry `field_ids` (section 6): schema plus the `dip_propose_special` check that every referenced Field exists and is `active` or `retired` |
-| `WEB-012` | web | PENDING | Field tree, field page and field graph in both surfaces, English-only like the rest |
+| `WEB-012` | web | COMPLETED | Field tree, field page and field graph in both surfaces, English-only like the rest (ADR-W006) |
 | `DATA-006` | ledger | PENDING | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
 | `DATA-007` | ledger | PENDING | One Black Swan per active field, sourced at Tier 1 (R7) |
 
