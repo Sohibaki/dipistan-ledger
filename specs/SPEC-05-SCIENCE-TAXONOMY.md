@@ -127,10 +127,10 @@ Reader (R4): every field page opens with one sentence an ordinary reader can fol
 
 | Tool | Change |
 |---|---|
-| `dip_resolve_entity` | accepts `Field` with scheme `DIP_FIELD`; `anomaly_hunter` still cannot resolve entities (role matrix unchanged) |
+| `dip_resolve_entity` | returns an existing `Field` by its `DIP_FIELD` reference; an unregistered slug is refused with `ERR_FIELD_NOT_PROPOSED`, so resolution cannot bypass the Gate 2 decision |
 | `dip_propose_edge` | accepts the four taxonomy relation types; applies invariants 1–7 |
-| `dip_propose_field` (new, 16th tool) | creates a Field entity with slug, `labels.en`, aliases and `valid_from`; refuses a duplicate slug, a slug that collides with a domain slug, or a field with no parent when a root already claims that name |
-| `dip_propose_special` | accepts `field_ids` (section 6) |
+| `dip_propose_field` (new, 16th tool) | takes a lowercase slug, `labels.en` and optional aliases; validates the slug (2..63 characters, not a reserved web route), refuses a registered or already queued field, and enqueues a Gate 2 item of kind `entity`; it writes nothing to the ledger. No `valid_from`: a field is dated by its `SPLIT_FROM`/`EMERGED_FROM` edges. A field may share a slug with a content domain (section 10) |
+| `dip_propose_special` | accepts `field_ids` (section 6) — **not yet implemented**, tracked as `BUILD-035` |
 
 The extractor playbook gains a taxonomy section: a claim may support a taxonomy edge only if it states the relationship in words (e.g. "molecular biology emerged from biochemistry"), never if the relationship was inferred from the shape of a curriculum.
 
@@ -191,8 +191,9 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 | Task | Repo | Status | Scope |
 |---|---|---|---|
 | `BUILD-031` | engine | COMPLETED | Add `Field` + four relation types to the enums and schemas; implement the invariants in the edge writer; tests for cycle, temporal and merge-terminal refusals |
-| `BUILD-032` | engine | PENDING | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry |
+| `BUILD-032` | engine | COMPLETED | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry (ADR-0056) |
 | `BUILD-033` | engine | PENDING | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout |
+| `BUILD-035` | engine | PENDING | Let a Black Swan carry `field_ids` (section 6): schema plus the `dip_propose_special` check that every referenced Field exists and is `active` or `retired` |
 | `WEB-012` | web | PENDING | Field tree, field page and field graph in both surfaces, English-only like the rest |
 | `DATA-006` | ledger | PENDING | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
 | `DATA-007` | ledger | PENDING | One Black Swan per active field, sourced at Tier 1 (R7) |

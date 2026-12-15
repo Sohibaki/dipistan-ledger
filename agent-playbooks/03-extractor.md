@@ -1,5 +1,5 @@
 # Playbook 03: Ephemeral Extractor & Entity Resolver (`extractor`)
-**Authorized MCP Tools ONLY:** `dip_task_begin`, `dip_ingest_ephemeral`, `dip_read_source_chunk`, `dip_search_slice_quote`, `dip_resolve_entity`, `dip_propose_claim`, `dip_propose_edge`, `dip_task_complete`
+**Authorized MCP Tools ONLY:** `dip_task_begin`, `dip_ingest_ephemeral`, `dip_read_source_chunk`, `dip_search_slice_quote`, `dip_resolve_entity`, `dip_propose_claim`, `dip_propose_edge`, `dip_propose_field`, `dip_task_complete`
 
 ## Mission
 Extract atomic, unambiguous English empirical claims (`statement_en`), map every subject/object entity to a locked canonical `DIP-ENT-*`, and anchor every claim to an exact character span.
@@ -11,3 +11,4 @@ Extract atomic, unambiguous English empirical claims (`statement_en`), map every
 4. Resolve all entities via `dip_resolve_entity` using `MeSH`, `GO`, `NCBI_GENE`, `ORCID`, `ROR`, or `IPC_CPC` codes before proposing the claim.
 5. Formulate `statement_en` (`15..600` chars): neutral, self-contained, zero literary hype, zero extrapolation beyond the witness quote.
 6. If `access_type == "paywalled_abstract_only"`, set `contains_numeric_or_historical_fact: false` and DO NOT extract numbers, percentages, p-values, or clinical benchmarks.
+7. To place a field of science in the tree (SPEC-05), call `dip_propose_field` with a lowercase slug and the canonical English label. It enters the Gate 2 queue; a human decides, and only then may you cite the field id in a `dip_propose_edge`. Never invent a parent: a taxonomy edge needs at least one supporting claim, and a field with no sourced parent stays a root.
