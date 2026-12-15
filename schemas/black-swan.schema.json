@@ -3,13 +3,12 @@
   "$id": "https://dipistan.com/schemas/black-swan.schema.json",
   "title": "Dipistan Black Swan Record",
   "description": "Payload of ledger/specials.jsonl for View 07: a documented low-probability, high-impact scenario.",
-  "$comment": "Enforced by the Go engine: tier1_source_ids resolve to Tier 1 sources; next_review_at <= last_reviewed_at + 30 days; impact_estimate.max >= impact_estimate.min; black_swan_id hash.",
+  "$comment": "Enforced by the Go engine: tier1_source_ids resolve to Tier 1 sources; next_review_at <= last_reviewed_at + 30 days; impact_estimate.max >= impact_estimate.min; black_swan_id hash; every field_ids entry exists as a Field and is active or retired (SPEC-05 section 6). At least one of domain_id or field_ids is required.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "record_type",
     "black_swan_id",
-    "domain_id",
     "title_en",
     "criteria",
     "tier1_source_ids",
@@ -19,6 +18,10 @@
     "narrative_survival_score",
     "last_reviewed_at",
     "next_review_at"
+  ],
+  "anyOf": [
+    { "required": ["domain_id"] },
+    { "required": ["field_ids"], "properties": { "field_ids": { "minItems": 1 } } }
   ],
   "properties": {
     "record_type": {
@@ -31,6 +34,16 @@
     "domain_id": {
       "type": "string",
       "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+    },
+    "field_ids": {
+      "description": "The Fields this scenario could end (SPEC-05 section 6). The engine checks each one exists as a Field with status active or retired.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
     },
     "title_en": {
       "type": "string",

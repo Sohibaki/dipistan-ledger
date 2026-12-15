@@ -104,12 +104,12 @@ Two new shards per build (compiled by `dipistan compile-shards`, signed by the s
     "parent_ids": ["DIP-ENT-..."], "child_ids": ["..."],
     "relations": [{ "type": "SPLIT_FROM", "target": "DIP-ENT-...", "valid_from": "1977", "valid_to": null, "role": "origin", "claim_ids": ["DIP-CLM-..."] }],
     "status": "active", "claim_count": 12, "source_count": 9,
-    "definition_claim_ids": ["DIP-CLM-..."], "valid_from": "1977", "valid_to": null
+    "definition_claim_ids": ["DIP-CLM-..."], "black_swan_ids": ["DIP-SWN-..."], "valid_from": "1977", "valid_to": null
   }]
 }
 ```
 
-`definition_claim_ids` is the list of published claims that name the field as subject or object; the field page opens with the first of them (BUILD-033). `parent_ids`/`child_ids` keep every `SUBFIELD_OF` parent (DAG, D3); `relations` holds the split, emerge and merge events with their role from this field's side. `valid_from` is the earliest `SPLIT_FROM`/`EMERGED_FROM` year, `valid_to` the merge year. `black_swan_ids` arrives with `BUILD-035`, when a Black Swan can name a field (section 6): until then no swan can belong to a field, so the key is not emitted and must not be read as an empty list of "no swans".
+`definition_claim_ids` is the list of published claims that name the field as subject or object; the field page opens with the first of them (BUILD-033). `parent_ids`/`child_ids` keep every `SUBFIELD_OF` parent (DAG, D3); `relations` holds the split, emerge and merge events with their role from this field's side. `valid_from` is the earliest `SPLIT_FROM`/`EMERGED_FROM` year, `valid_to` the merge year. `black_swan_ids` lists every Black Swan whose `field_ids` names the field (sorted and deduplicated; `[]` when none exist, `BUILD-035`).
 
 ```json
 // compiled-shards/taxonomy/taxonomy.json  (the whole tree, nodes + edges, for the SVG/WebGL view)
@@ -141,7 +141,7 @@ Reader (R4): every field page opens with one sentence an ordinary reader can fol
 | `dip_resolve_entity` | returns an existing `Field` by its `DIP_FIELD` reference; an unregistered slug is refused with `ERR_FIELD_NOT_PROPOSED`, so resolution cannot bypass the Gate 2 decision |
 | `dip_propose_edge` | accepts the four taxonomy relation types; applies invariants 1–7 |
 | `dip_propose_field` (new, 16th tool) | takes a lowercase slug, `labels.en` and optional aliases; validates the slug (2..63 characters, not a reserved web route), refuses a registered or already queued field, and enqueues a Gate 2 item of kind `entity`; it writes nothing to the ledger. No `valid_from`: a field is dated by its `SPLIT_FROM`/`EMERGED_FROM` edges. A field may share a slug with a content domain (section 10) |
-| `dip_propose_special` | accepts `field_ids` (section 6) — **not yet implemented**, tracked as `BUILD-035` |
+| `dip_propose_special` | accepts `field_ids` (section 6, `BUILD-035`): a Black Swan needs `domain_id`, `field_ids` or both; every `field_ids` entry must exist as a `Field` with status `active` or `retired`; field-only swans are keyed by `DIP-SWN-` + hash of sorted `field_ids` and normalized `title_en` |
 
 The extractor playbook gains a taxonomy section: a claim may support a taxonomy edge only if it states the relationship in words (e.g. "molecular biology emerged from biochemistry"), never if the relationship was inferred from the shape of a curriculum.
 
@@ -204,7 +204,7 @@ Domains are not removed. A domain remains the content-scope container; a Field i
 | `BUILD-031` | engine | COMPLETED | Add `Field` + four relation types to the enums and schemas; implement the invariants in the edge writer; tests for cycle, temporal and merge-terminal refusals |
 | `BUILD-032` | engine | COMPLETED | `dip_propose_field` as the 16th MCP tool with the Gate 2 queue entry (ADR-0056) |
 | `BUILD-033` | engine | COMPLETED | Compile `fields-index.json` and `taxonomy.json`; extend the manifest and the graph layout (ADR-0057) |
-| `BUILD-035` | engine | PENDING | Let a Black Swan carry `field_ids` (section 6): schema plus the `dip_propose_special` check that every referenced Field exists and is `active` or `retired` |
+| `BUILD-035` | engine | COMPLETED | Let a Black Swan carry `field_ids` (section 6): schema, `dip_propose_special` active/retired Field check, field-scoped ID, and `black_swan_ids` in `fields-index.json` (ADR-0058) |
 | `WEB-012` | web | COMPLETED | Field tree, field page and field graph in both surfaces, English-only like the rest (ADR-W006) |
 | `DATA-006` | ledger | PENDING | Seed the ten fields with sourced definitions and parentage (no unsourced parent) |
 | `DATA-007` | ledger | PENDING | One Black Swan per active field, sourced at Tier 1 (R7) |

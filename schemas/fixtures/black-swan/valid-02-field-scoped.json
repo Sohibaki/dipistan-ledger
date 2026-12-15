@@ -1,0 +1,31 @@
+{
+  "record_type": "black_swan",
+  "black_swan_id": "DIP-SWN-2e91f0b73c41",
+  "field_ids": [
+    "DIP-ENT-a1b2c3d4e5f6"
+  ],
+  "title_en": "Fixture scenario: field-scoped regulatory moratorium on germline editing",
+  "criteria": {
+    "low_probability": true,
+    "high_impact": true,
+    "retrospective_explainability": true
+  },
+  "tier1_source_ids": [
+    "DIP-SRC-3531c4971fd4"
+  ],
+  "supporting_claim_ids": [
+    "DIP-CLM-b22d3fd6685a"
+  ],
+  "trigger_signs": [
+    "Fixture sign: international moratorium enacted across major funding agencies",
+    "Fixture sign: national bioethics panels revoke research licences"
+  ],
+  "impact_estimate": {
+    "min": 5,
+    "max": 15,
+    "unit": "years of field-wide clinical halt"
+  },
+  "narrative_survival_score": 0.4,
+  "last_reviewed_at": "2026-12-05T03:42:10Z",
+  "next_review_at": "2027-01-04T03:42:10Z"
+}
