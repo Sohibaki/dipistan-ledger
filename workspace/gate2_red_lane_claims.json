@@ -2,34 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-ENT-63aa79b458ca",
-      "kind": "entity",
-      "queued_at": "2026-12-16T10:41:04Z",
-      "task_id": "DIP-TSK-20261216-0002",
-      "reasons": [
-        "new_field_requires_human_review",
-        "Study of the entire genome and the large amounts of corresponding data generated from it (WHO European Observatory 2020, NBK569502)."
-      ],
-      "record": {
-        "aliases": {
-          "en": [
-            "genome science"
-          ]
-        },
-        "canonical_ref": {
-          "code": "genomics",
-          "scheme": "DIP_FIELD"
-        },
-        "domains": [],
-        "entity_id": "DIP-ENT-63aa79b458ca",
-        "labels": {
-          "en": "Genomics"
-        },
-        "node_type": "Field",
-        "status": "active"
-      }
-    },
-    {
       "id": "DIP-ENT-2a8ac756630c",
       "kind": "entity",
       "queued_at": "2026-12-16T10:41:04Z",
