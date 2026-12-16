@@ -1,4 +1,87 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-ENT-63aa79b458ca",
+      "kind": "entity",
+      "queued_at": "2026-12-16T10:41:04Z",
+      "task_id": "DIP-TSK-20261216-0002",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Study of the entire genome and the large amounts of corresponding data generated from it (WHO European Observatory 2020, NBK569502)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "genome science"
+          ]
+        },
+        "canonical_ref": {
+          "code": "genomics",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-63aa79b458ca",
+        "labels": {
+          "en": "Genomics"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-2a8ac756630c",
+      "kind": "entity",
+      "queued_at": "2026-12-16T10:41:04Z",
+      "task_id": "DIP-TSK-20261216-0002",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Branch of science concerned with the study of inheritance, the genes underlying it and their functions (WHO European Observatory 2020, NBK569502)."
+      ],
+      "record": {
+        "aliases": {
+          "en": []
+        },
+        "canonical_ref": {
+          "code": "genetics",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-2a8ac756630c",
+        "labels": {
+          "en": "Genetics"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-9a229f815269",
+      "kind": "entity",
+      "queued_at": "2026-12-16T10:41:04Z",
+      "task_id": "DIP-TSK-20261216-0002",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Emerging domain combining biological and engineering concepts (Shapira et al., Scientometrics 2017, DOI 10.1007/s11192-017-2452-5)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "SynBio"
+          ]
+        },
+        "canonical_ref": {
+          "code": "synthetic-biology",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-9a229f815269",
+        "labels": {
+          "en": "Synthetic Biology"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    }
+  ]
 }
