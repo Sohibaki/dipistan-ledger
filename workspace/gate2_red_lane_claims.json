@@ -2,32 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-ENT-2a8ac756630c",
-      "kind": "entity",
-      "queued_at": "2026-12-16T10:41:04Z",
-      "task_id": "DIP-TSK-20261216-0002",
-      "reasons": [
-        "new_field_requires_human_review",
-        "Branch of science concerned with the study of inheritance, the genes underlying it and their functions (WHO European Observatory 2020, NBK569502)."
-      ],
-      "record": {
-        "aliases": {
-          "en": []
-        },
-        "canonical_ref": {
-          "code": "genetics",
-          "scheme": "DIP_FIELD"
-        },
-        "domains": [],
-        "entity_id": "DIP-ENT-2a8ac756630c",
-        "labels": {
-          "en": "Genetics"
-        },
-        "node_type": "Field",
-        "status": "active"
-      }
-    },
-    {
       "id": "DIP-ENT-9a229f815269",
       "kind": "entity",
       "queued_at": "2026-12-16T10:41:04Z",
