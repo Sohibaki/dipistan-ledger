@@ -1,4 +1,81 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-33e8a6f8df75",
+      "kind": "claim",
+      "queued_at": "2026-12-16T23:42:04Z",
+      "task_id": "DIP-TSK-20261216-0008",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "combines",
+          "predicate_span": {
+            "start_char": 100,
+            "end_char": 108,
+            "surface": "combines"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 55,
+            "end_char": 108
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9a229f815269",
+              "start_char": 55,
+              "end_char": 72,
+              "surface": "Synthetic biology"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-33e8a6f8df75",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:67322d08c3f9ad2a7ea1bb6f0fcf19bf2667efd8f5a1b514772a61633e84d882",
+            "end_char": 238,
+            "exact_quote": "Synthetic biology is an emerging domain that combines biological and engineering concepts and which has seen rapid growth in research, innovation, and policy interest in recent years.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-23486f1aceb8",
+            "start_char": 55
+          }
+        ],
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-16T23:42:04Z",
+        "object_entity_ids": [],
+        "statement_en": "Synthetic biology is an emerging domain that combines biological and engineering concepts.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9a229f815269",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0017255747026775805,
+          "nli_entailment_score": 0.986904704903329,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-16T23:42:04Z"
+        }
+      }
+    }
+  ]
 }
