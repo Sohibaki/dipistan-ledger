@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-16T23:44:00Z",
+  "generated_at": "2026-12-17T00:26:20Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "1f0a87b5a8ade9d210d4f6c301210c56a52a29b4",
+  "ledger_git_sha": "3ee658fa270e233df37cc5d3360f3e8fa57d42b7",
   "sources_by_status": {
     "active": 21
   },
@@ -27,7 +27,7 @@
     "compiled-shards/genomics/sources-index.json": "sha256:d642ffb52748020ed9f4f0787b47f589c1e399641489d74f9acd6d228d00d683",
     "compiled-shards/genomics/subgraph.json": "sha256:84ccd89db72ed8d5d0082249fb94d298c93583a20157a8ba00ff7909e194cdc8",
     "compiled-shards/genomics/timeline.json": "sha256:f1f52cad9d19a99e87f93e4ae1ce17caf7bad9f3cd750cc4100c778e6fffa7cb",
-    "compiled-shards/taxonomy/fields-index.json": "sha256:eab5ce22adab4adcd75ac433fa01627d8465ad856802563b584fd3dda82c491f",
+    "compiled-shards/taxonomy/fields-index.json": "sha256:fff9253c4699b4a6d285587d122d13c248d1898351197b4e47a1b789f437ac5a",
     "compiled-shards/taxonomy/taxonomy.json": "sha256:fdfbe0f04eaa837b49903c48033030784e925c41ec7913cb081bb1372188fca4"
   }
 }
