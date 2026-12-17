@@ -76,6 +76,238 @@
           "verified_at": "2026-12-17T21:29:46Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-785e143aed45",
+      "kind": "claim",
+      "queued_at": "2026-12-17T23:01:20Z",
+      "task_id": "DIP-TSK-20261217-0017",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were called",
+          "predicate_span": {
+            "start_char": 4013,
+            "end_char": 4024,
+            "surface": "were called"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 4004,
+            "end_char": 4024
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2a8ac756630c",
+              "start_char": 4004,
+              "end_char": 4012,
+              "surface": "genetics"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-785e143aed45",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ef42a4d532e918691d03a06c732e974ff2f92718e5bc577ae70a06c7d052f8c2",
+            "end_char": 4131,
+            "exact_quote": "The elements of genetics were called “genes” by the Danish geneticist Wilhelm Johannsen, taking recourse to the “pangenesis” concept of Darwin.",
+            "role": "evidence",
+            "section_locator": "sec-005: The birth of genetics",
+            "source_id": "DIP-SRC-95c6774585d4",
+            "start_char": 3988
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-17T23:01:20Z",
+        "object_entity_ids": [],
+        "statement_en": "The elements of genetics were called genes by the Danish geneticist Wilhelm Johannsen.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2a8ac756630c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004841266225259646,
+          "nli_entailment_score": 0.9715075112315954,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-17T23:01:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d27d05ba57b3",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-17T23:01:21Z",
+      "task_id": "DIP-TSK-20261217-0017",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 1009,
+            "end_char": 1011,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 992,
+            "end_char": 1011
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-637ee4ca40f9",
+              "start_char": 992,
+              "end_char": 1008,
+              "surface": "DNA base pairing"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d27d05ba57b3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f89ce53392a95a3a58351712b60d55a1e0df304dc2de15e91fa3ad2b788a17f3",
+            "end_char": 1098,
+            "exact_quote": "DNA base pairing is entropy driven and is coupled to the enthalpy driven van der Waals base pair stacking.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aac63042ba83",
+            "start_char": 992
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-17T23:01:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "DNA base pairing is entropy driven and is coupled to enthalpy-driven van der Waals base pair stacking.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-637ee4ca40f9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006955024174943841,
+          "nli_entailment_score": 0.9473807630199963,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-17T23:01:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6f3b20e7f5b6",
+      "kind": "claim",
+      "queued_at": "2026-12-17T23:01:22Z",
+      "task_id": "DIP-TSK-20261217-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 931,
+            "end_char": 933,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 927,
+            "end_char": 933
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2bf003493f6f",
+              "start_char": 927,
+              "end_char": 930,
+              "surface": "RNA"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6f3b20e7f5b6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7141a02d2b3a178891b102a75569ce25937530bd2269dfb6de67ec62537ae432",
+            "end_char": 1118,
+            "exact_quote": "RNA is a chemist, modulator of gene expression both pre- and post-transcription, component of computational networks, allosteric entity, signaling molecule, and an agent of acquired immunity.",
+            "role": "evidence",
+            "section_locator": "sec-001: Central dogma alchemy",
+            "source_id": "DIP-SRC-17cd22406162",
+            "start_char": 927
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-17T23:01:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "RNA acts as a catalyst, modulator of gene expression, signaling molecule, and agent of acquired immunity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2bf003493f6f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 27
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008023079994042129,
+          "nli_entailment_score": 0.7257464198506168,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-17T23:01:22Z"
+        }
+      }
     }
   ]
 }
