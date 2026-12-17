@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-17T00:26:20Z",
+  "generated_at": "2026-12-17T19:38:31Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "3ee658fa270e233df37cc5d3360f3e8fa57d42b7",
+  "ledger_git_sha": "079003fae248aa224bb1ce08d3779fb9851620df",
   "sources_by_status": {
     "active": 21
   },
@@ -22,7 +22,7 @@
   "golden_eval": null,
   "shards": {
     "compiled-shards/genomics/claims-index.json": "sha256:a44ed5a166c53b46f26314a0a30148818f5671384f226c4c16cd9cbf4a485cb8",
-    "compiled-shards/genomics/meta.json": "sha256:728e8267c5c1b856b118121be1a463cb40631bae94f57ccac0966cbd552ec707",
+    "compiled-shards/genomics/meta.json": "sha256:a2eedb5c378e2ccd2f68f717eeb532bf5b4ffaf44668023ada860d02ca5f5b7f",
     "compiled-shards/genomics/narratives.en.json": "sha256:48c7a550666eee3eccf80cd180519fe9b0a592e35cd99282cf5ce30c6147ea4d",
     "compiled-shards/genomics/sources-index.json": "sha256:d642ffb52748020ed9f4f0787b47f589c1e399641489d74f9acd6d228d00d683",
     "compiled-shards/genomics/subgraph.json": "sha256:84ccd89db72ed8d5d0082249fb94d298c93583a20157a8ba00ff7909e194cdc8",
