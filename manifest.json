@@ -1,33 +1,33 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-17T20:40:28Z",
+  "generated_at": "2026-12-17T20:55:57Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "817e4055ada8da24510d4ef210c7674bf87746cd",
+  "ledger_git_sha": "355027440905431a1836d76018a7fd89efc078b9",
   "sources_by_status": {
-    "active": 21
+    "active": 23
   },
   "claims_by_status": {
     "contested": 1,
-    "verified_auto": 10,
+    "verified_auto": 12,
     "verified_human": 6
   },
   "finops": {
-    "tasks": 74,
+    "tasks": 77,
     "total_input_tokens": 17100,
     "total_output_tokens": 5100,
     "total_cost_usd": 0.33,
-    "verified_claims": 16,
-    "avg_cost_per_verified_claim_usd": 0.020625
+    "verified_claims": 18,
+    "avg_cost_per_verified_claim_usd": 0.018333
   },
   "golden_eval": null,
   "shards": {
-    "compiled-shards/genomics/claims-index.json": "sha256:169b48a9b3166e41957e75ad45929790bc481578bc88a90dc6266908d6a27247",
-    "compiled-shards/genomics/meta.json": "sha256:5a590e6386c3941674f1435fbdd7a0895764906a70c99048b8a7a5391291aa02",
+    "compiled-shards/genomics/claims-index.json": "sha256:b639592e1124acdddd54909a187f7a34846c5777e79a7d9b19aa6cc0418fbe84",
+    "compiled-shards/genomics/meta.json": "sha256:a93d803612439e099dc27a53c6bbef60fe4340a5ca18d52e7f7e9f4a9a83df31",
     "compiled-shards/genomics/narratives.en.json": "sha256:48c7a550666eee3eccf80cd180519fe9b0a592e35cd99282cf5ce30c6147ea4d",
-    "compiled-shards/genomics/sources-index.json": "sha256:eddc676bfe9ce8cfb740330fb40eb1799fe3635405a2a05b4a4d08e0c88aa912",
+    "compiled-shards/genomics/sources-index.json": "sha256:3e04434b472bfb5c00729e9439a91076a111507b161692d7283be2fef1e249ef",
     "compiled-shards/genomics/subgraph.json": "sha256:84ccd89db72ed8d5d0082249fb94d298c93583a20157a8ba00ff7909e194cdc8",
     "compiled-shards/genomics/timeline.json": "sha256:f1f52cad9d19a99e87f93e4ae1ce17caf7bad9f3cd750cc4100c778e6fffa7cb",
-    "compiled-shards/taxonomy/fields-index.json": "sha256:d60bab0efaf0a2d4fb8f55f1912124be3ebac1484b63ff0f3a8ca20c3eb86ef8",
+    "compiled-shards/taxonomy/fields-index.json": "sha256:12a50a2c3721ebbc88ef3f32322f096654470a657a54889565d1377a5d2ed0b6",
     "compiled-shards/taxonomy/taxonomy.json": "sha256:6150eccf52ca02d4e56f8ef4b3e4718682d0c00909eadc26f1f5d08a9ced1a9b"
   }
 }
