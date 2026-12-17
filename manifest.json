@@ -1,28 +1,28 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-17T20:17:04Z",
+  "generated_at": "2026-12-17T20:34:56Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "704369ff0b3d3bcd394e0e10ea89f3be6f921af5",
+  "ledger_git_sha": "55618628fac7559505f51e124822e3b0e492d0d1",
   "sources_by_status": {
     "active": 21
   },
   "claims_by_status": {
     "contested": 1,
-    "verified_auto": 6,
+    "verified_auto": 10,
     "verified_human": 4
   },
   "finops": {
-    "tasks": 72,
+    "tasks": 74,
     "total_input_tokens": 17100,
     "total_output_tokens": 5100,
     "total_cost_usd": 0.33,
-    "verified_claims": 10,
-    "avg_cost_per_verified_claim_usd": 0.033
+    "verified_claims": 14,
+    "avg_cost_per_verified_claim_usd": 0.023571
   },
   "golden_eval": null,
   "shards": {
-    "compiled-shards/genomics/claims-index.json": "sha256:a44ed5a166c53b46f26314a0a30148818f5671384f226c4c16cd9cbf4a485cb8",
-    "compiled-shards/genomics/meta.json": "sha256:a2eedb5c378e2ccd2f68f717eeb532bf5b4ffaf44668023ada860d02ca5f5b7f",
+    "compiled-shards/genomics/claims-index.json": "sha256:ddb23517051445c5503549a1255ac7293fa2c010b8812923c268f4421a5f0da3",
+    "compiled-shards/genomics/meta.json": "sha256:4598fdce423e4a9c5f63f40e3cea4556afcdf4adc9ed4282f1f2a63f62d7368e",
     "compiled-shards/genomics/narratives.en.json": "sha256:48c7a550666eee3eccf80cd180519fe9b0a592e35cd99282cf5ce30c6147ea4d",
     "compiled-shards/genomics/sources-index.json": "sha256:d642ffb52748020ed9f4f0787b47f589c1e399641489d74f9acd6d228d00d683",
     "compiled-shards/genomics/subgraph.json": "sha256:84ccd89db72ed8d5d0082249fb94d298c93583a20157a8ba00ff7909e194cdc8",
