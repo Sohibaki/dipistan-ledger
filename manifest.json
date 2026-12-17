@@ -1,33 +1,33 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-12-17T20:55:57Z",
+  "generated_at": "2026-12-17T21:01:06Z",
   "engine_version": "0.1.0-dev",
-  "ledger_git_sha": "355027440905431a1836d76018a7fd89efc078b9",
+  "ledger_git_sha": "b0435ce8da292e373cf766605581786a913dbe5b",
   "sources_by_status": {
     "active": 23
   },
   "claims_by_status": {
     "contested": 1,
     "verified_auto": 12,
-    "verified_human": 6
+    "verified_human": 7
   },
   "finops": {
-    "tasks": 77,
-    "total_input_tokens": 17100,
-    "total_output_tokens": 5100,
-    "total_cost_usd": 0.33,
-    "verified_claims": 18,
-    "avg_cost_per_verified_claim_usd": 0.018333
+    "tasks": 80,
+    "total_input_tokens": 43100,
+    "total_output_tokens": 10200,
+    "total_cost_usd": 1.25,
+    "verified_claims": 19,
+    "avg_cost_per_verified_claim_usd": 0.065789
   },
   "golden_eval": null,
   "shards": {
-    "compiled-shards/genomics/claims-index.json": "sha256:b639592e1124acdddd54909a187f7a34846c5777e79a7d9b19aa6cc0418fbe84",
-    "compiled-shards/genomics/meta.json": "sha256:a93d803612439e099dc27a53c6bbef60fe4340a5ca18d52e7f7e9f4a9a83df31",
-    "compiled-shards/genomics/narratives.en.json": "sha256:48c7a550666eee3eccf80cd180519fe9b0a592e35cd99282cf5ce30c6147ea4d",
-    "compiled-shards/genomics/sources-index.json": "sha256:3e04434b472bfb5c00729e9439a91076a111507b161692d7283be2fef1e249ef",
+    "compiled-shards/genomics/claims-index.json": "sha256:2609d2be90feee8edfb7d020780c3f0b197debfceb2e041e6d691ad5d0b4062d",
+    "compiled-shards/genomics/meta.json": "sha256:6dfffe5d82010b68104c6abc813736f4763ba181a5d7d3f1fd269544bb324942",
+    "compiled-shards/genomics/narratives.en.json": "sha256:ebe997e1d797399d78c383eff7f788718509b511ccacffdf7781c4e3b48c1152",
+    "compiled-shards/genomics/sources-index.json": "sha256:d74f2ff9a9a571b08a45cfee2e551925ed002c12033d78bfbf453ae7970edc6b",
     "compiled-shards/genomics/subgraph.json": "sha256:84ccd89db72ed8d5d0082249fb94d298c93583a20157a8ba00ff7909e194cdc8",
     "compiled-shards/genomics/timeline.json": "sha256:f1f52cad9d19a99e87f93e4ae1ce17caf7bad9f3cd750cc4100c778e6fffa7cb",
-    "compiled-shards/taxonomy/fields-index.json": "sha256:12a50a2c3721ebbc88ef3f32322f096654470a657a54889565d1377a5d2ed0b6",
+    "compiled-shards/taxonomy/fields-index.json": "sha256:c7ad9c802b0e05e0cd06e03c8a61309667174715aa12970477bc655e7fbd8a1f",
     "compiled-shards/taxonomy/taxonomy.json": "sha256:6150eccf52ca02d4e56f8ef4b3e4718682d0c00909eadc26f1f5d08a9ced1a9b"
   }
 }
