@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "DIP-SRC-1ef82cd24517",
+      "kind": "source",
+      "queued_at": "2026-12-17T21:12:16Z",
+      "task_id": "DIP-TSK-20261217-0010",
+      "reasons": [
+        "identifier_not_machine_verifiable"
+      ],
+      "record": {
+        "access_type": "local_legal_ephemeral",
+        "archive_url": null,
+        "canonical_id": "1706.03762",
+        "canonical_scheme": "ARXIV",
+        "country": "US",
+        "credibility_rubric": {
+          "doc_index_score": 26,
+          "methodology_quality": 20,
+          "publisher_neutrality": 18,
+          "recency": 13,
+          "reproducibility": 15
+        },
+        "credibility_score": 92,
+        "document_hash": "sha256:7221c3953da7801bf9cf333f97f780bb4e19d58c9a257468e638285274975080",
+        "language": "en",
+        "pub_year": 2017,
+        "publisher": "Advances in Neural Information Processing Systems (NeurIPS) / arXiv",
+        "retraction_check": {
+          "authority": "none",
+          "checked_at": "2026-12-17T21:12:16Z",
+          "is_retracted": false,
+          "retraction_doi": null
+        },
+        "source_id": "DIP-SRC-1ef82cd24517",
+        "source_type": "peer_reviewed_paper",
+        "status": "active",
+        "tier": 1,
+        "title": "Attention Is All You Need"
+      }
+    },
+    {
+      "id": "DIP-SRC-4951e1dec2a6",
+      "kind": "source",
+      "queued_at": "2026-12-17T21:12:16Z",
+      "task_id": "DIP-TSK-20261217-0010",
+      "reasons": [
+        "identifier_not_machine_verifiable"
+      ],
+      "record": {
+        "access_type": "local_legal_ephemeral",
+        "archive_url": null,
+        "canonical_id": "2005.14165",
+        "canonical_scheme": "ARXIV",
+        "country": "US",
+        "credibility_rubric": {
+          "doc_index_score": 26,
+          "methodology_quality": 20,
+          "publisher_neutrality": 18,
+          "recency": 13,
+          "reproducibility": 14
+        },
+        "credibility_score": 91,
+        "document_hash": "sha256:6623b1d584ad4b15771b8521d65d5364a0ab327406b68009768c893a178a84bc",
+        "language": "en",
+        "pub_year": 2020,
+        "publisher": "Advances in Neural Information Processing Systems (NeurIPS) / arXiv",
+        "retraction_check": {
+          "authority": "none",
+          "checked_at": "2026-12-17T21:12:16Z",
+          "is_retracted": false,
+          "retraction_doi": null
+        },
+        "source_id": "DIP-SRC-4951e1dec2a6",
+        "source_type": "peer_reviewed_paper",
+        "status": "active",
+        "tier": 1,
+        "title": "Language Models are Few-Shot Learners"
+      }
+    }
+  ]
+}
