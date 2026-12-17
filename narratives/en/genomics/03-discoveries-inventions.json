@@ -2,8 +2,18 @@
   "blocks": [
     {
       "block_id": "b001",
-      "heading": null,
+      "heading": "Precision single-letter editing",
       "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-657cb64871b7"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0001",
+          "text": "Most known pathogenic point mutations in humans can be directly repaired by adenine base editors."
+        },
         {
           "claim_ids": [
             "DIP-CLM-ffe2ff1e3e3b"
@@ -11,8 +21,42 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "factual",
-          "sentence_id": "s0001",
+          "sentence_id": "s0002",
           "text": "Adenine base editors perform targeted base pair conversion with minimal byproducts."
+        },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0003",
+          "text": "Think of a molecular pencil that corrects a single misspelled letter while leaving the rest of the page intact."
+        }
+      ]
+    },
+    {
+      "block_id": "b002",
+      "heading": "Moving from petri dishes to living animals",
+      "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-8c760fd7dff3"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0004",
+          "text": "In vivo base editing rescued vascular pathology, preserving vascular smooth muscle cell counts and preventing adventitial fibrosis."
+        },
+        {
+          "claim_ids": [
+            "DIP-CLM-622226299795"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0005",
+          "text": "Base editors are effective and safe for cholesterol reduction in non-human primates."
         },
         {
           "claim_ids": [
@@ -21,22 +65,22 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "factual",
-          "sentence_id": "s0002",
+          "sentence_id": "s0006",
           "text": "ABE mRNA was cleared rapidly."
         },
         {
           "claim_ids": [],
           "cross_lingual_entailment": null,
           "glossary_terms": [],
-          "layer": "illustrative",
-          "sentence_id": "s0003",
-          "text": "Think of an editor that changes one letter while leaving the rest of the page untouched."
+          "layer": "connective",
+          "sentence_id": "s0007",
+          "text": "Rapid clearance matters because an editor that vanishes after finishing its job leaves less room for stray edits."
         }
       ]
     },
     {
-      "block_id": "b002",
-      "heading": "Making an edit durable",
+      "block_id": "b003",
+      "heading": "Making prime editing durable",
       "sentences": [
         {
           "claim_ids": [
@@ -45,7 +89,7 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "factual",
-          "sentence_id": "s0004",
+          "sentence_id": "s0008",
           "text": "Structured RNA motifs were incorporated at the terminus of pegRNAs to enhance their stability."
         },
         {
@@ -53,15 +97,25 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "connective",
-          "sentence_id": "s0005",
-          "text": "Stability is what decides whether an edit survives long enough to matter."
+          "sentence_id": "s0009",
+          "text": "Stability decides whether a search-and-replace guide survives long enough inside a cell to complete its edit."
         }
       ]
     },
     {
-      "block_id": "b003",
-      "heading": "Reading the genome",
+      "block_id": "b004",
+      "heading": "Reading chromosomes end to end",
       "sentences": [
+        {
+          "claim_ids": [
+            "DIP-CLM-f7e21b38c14a"
+          ],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "factual",
+          "sentence_id": "s0010",
+          "text": "High-coverage, ultra-long-read nanopore sequencing enabled a gap-free, telomere-to-telomere human X chromosome assembly."
+        },
         {
           "claim_ids": [
             "DIP-CLM-5abc85fdf340"
@@ -69,9 +123,23 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "factual",
-          "sentence_id": "s0006",
+          "sentence_id": "s0011",
           "text": "Reference-based alignment enabled detection of large structural variants and epigenetic modifications."
         },
+        {
+          "claim_ids": [],
+          "cross_lingual_entailment": null,
+          "glossary_terms": [],
+          "layer": "illustrative",
+          "sentence_id": "s0012",
+          "text": "Switching from short fragments to ultra-long reads is like assembling a book from full chapters instead of shredded confetti."
+        }
+      ]
+    },
+    {
+      "block_id": "b005",
+      "heading": "Separating durable tools from dead ends",
+      "sentences": [
         {
           "claim_ids": [
             "DIP-CLM-d15f5f16399c"
@@ -79,7 +147,7 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "factual",
-          "sentence_id": "s0007",
+          "sentence_id": "s0013",
           "text": "These assays did not demonstrate genome editing activity by NgAgo."
         },
         {
@@ -87,16 +155,16 @@
           "cross_lingual_entailment": null,
           "glossary_terms": [],
           "layer": "connective",
-          "sentence_id": "s0008",
-          "text": "The same ledger records the tools that worked and the ones that did not."
+          "sentence_id": "s0014",
+          "text": "Keeping failed candidates right beside breakthroughs shows how scientific verification actually works."
         }
       ]
     }
   ],
   "domain_id": "DIP-DOM-GENOMICS",
-  "last_reviewed_at": "2026-12-13T01:17:04Z",
+  "last_reviewed_at": "2026-12-17T20:59:41Z",
   "locale": "en",
   "section_slug": "03-discoveries-inventions",
-  "title": "Discoveries and Inventions",
+  "title": "Discoveries and Inventions: From Reading Whole Chromosomes to Single-Letter Editing",
   "ttl_days": null
 }
