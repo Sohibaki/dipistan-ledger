@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-ENT-23dd35fb896b",
+      "kind": "entity",
+      "queued_at": "2026-12-17T20:53:59Z",
+      "task_id": "DIP-TSK-20261217-0003",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Neural architectures (such as Transformers) trained on large text corpora for language generation, translation, and few-shot reasoning."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Large Language Models",
+            "LLMs",
+            "Transformer Language Models"
+          ]
+        },
+        "canonical_ref": {
+          "code": "ai-language-models",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-23dd35fb896b",
+        "labels": {
+          "en": "AI Language Models"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    }
+  ]
 }
