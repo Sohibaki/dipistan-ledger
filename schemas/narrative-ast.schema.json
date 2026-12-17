@@ -7,7 +7,6 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "domain_id",
     "locale",
     "section_slug",
     "title",
@@ -15,10 +14,26 @@
     "last_reviewed_at",
     "blocks"
   ],
+  "anyOf": [
+    {
+      "required": [
+        "domain_id"
+      ]
+    },
+    {
+      "required": [
+        "field_id"
+      ]
+    }
+  ],
   "properties": {
     "domain_id": {
       "type": "string",
       "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+    },
+    "field_id": {
+      "type": "string",
+      "pattern": "^DIP-ENT-[0-9a-f]{12}$"
     },
     "locale": {
       "type": "string",

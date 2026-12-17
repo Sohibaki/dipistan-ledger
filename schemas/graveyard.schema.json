@@ -8,7 +8,6 @@
   "additionalProperties": false,
   "required": [
     "record_type",
-    "domain_id",
     "entity_id",
     "graveyard_state",
     "peak_year",
@@ -19,6 +18,18 @@
     "source_ids",
     "retraction_source_ids"
   ],
+  "anyOf": [
+    {
+      "required": [
+        "domain_id"
+      ]
+    },
+    {
+      "required": [
+        "field_ids"
+      ]
+    }
+  ],
   "properties": {
     "record_type": {
       "const": "graveyard"
@@ -26,6 +37,15 @@
     "domain_id": {
       "type": "string",
       "pattern": "^DIP-DOM-[A-Z0-9_]{3,16}$"
+    },
+    "field_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DIP-ENT-[0-9a-f]{12}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
     },
     "entity_id": {
       "type": "string",

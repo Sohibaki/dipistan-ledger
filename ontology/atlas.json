@@ -1,0 +1,142 @@
+{
+  "version": "1.0.0",
+  "standard": "OECD Frascati Manual (FOS)",
+  "branches": [
+    {
+      "code": "01",
+      "slug": "natural-sciences",
+      "phase": "phase1",
+      "labels": {
+        "en": "Natural Sciences",
+        "fa": "علوم طبیعی"
+      },
+      "field_slugs": ["genomics", "genetics", "synthetic-biology", "quantum-computing"],
+      "queued_items": [
+        {
+          "slug": "synthetic-biology",
+          "labels": { "en": "Synthetic Biology", "fa": "زیست‌شناسی ترکیبی" },
+          "status_note": {
+            "en": "Field approved · Definition claim awaiting Gate 2",
+            "fa": "شاخه تأییدشده · در انتظار تأیید ادعای تعریف در Gate 2"
+          }
+        },
+        {
+          "slug": "quantum-computing",
+          "labels": { "en": "Quantum Computing", "fa": "رایانش کوانتومی" },
+          "status_note": {
+            "en": "Queued for Tier-1 sourcing",
+            "fa": "در نوبت منبع‌یابی سطح ۱"
+          }
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "slug": "engineering-technology",
+      "phase": "phase1",
+      "labels": {
+        "en": "Engineering & Technology",
+        "fa": "مهندسی و فناوری"
+      },
+      "field_slugs": ["ai-language-models", "energy-storage", "robotics", "space-systems", "semiconductors", "advanced-materials"],
+      "queued_items": [
+        {
+          "slug": "ai-language-models",
+          "labels": { "en": "AI Language Models", "fa": "مدل‌های زبانی هوش مصنوعی" },
+          "status_note": { "en": "Queued for Tier-1 sourcing", "fa": "در نوبت منبع‌یابی سطح ۱" }
+        },
+        {
+          "slug": "energy-storage",
+          "labels": { "en": "Energy Storage", "fa": "ذخیره‌سازی انرژی" },
+          "status_note": { "en": "Queued for Tier-1 sourcing", "fa": "در نوبت منبع‌یابی سطح ۱" }
+        },
+        {
+          "slug": "robotics",
+          "labels": { "en": "Robotics & Embodied AI", "fa": "رباتیک و هوش تجسم‌یافته" },
+          "status_note": { "en": "Queued for Tier-1 sourcing", "fa": "در نوبت منبع‌یابی سطح ۱" }
+        },
+        {
+          "slug": "space-semiconductors-materials",
+          "labels": {
+            "en": "Space Systems · Semiconductors · Advanced Materials",
+            "fa": "سامانه‌های فضایی · نیمه‌هادی‌ها · مواد پیشرفته"
+          },
+          "status_note": { "en": "Queued for Tier-1 sourcing", "fa": "در نوبت منبع‌یابی سطح ۱" }
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "slug": "medical-health-sciences",
+      "phase": "phase1",
+      "labels": {
+        "en": "Medical & Health Sciences",
+        "fa": "علوم پزشکی و سلامت"
+      },
+      "field_slugs": ["brain-computer-interfaces", "translational-gene-therapy"],
+      "queued_items": [
+        {
+          "slug": "brain-computer-interfaces",
+          "labels": { "en": "Brain-Computer Interfaces (BCI)", "fa": "رابط‌های مغز و رایانه (BCI)" },
+          "status_note": { "en": "Queued for Tier-1 sourcing", "fa": "در نوبت منبع‌یابی سطح ۱" }
+        },
+        {
+          "slug": "translational-gene-therapy",
+          "labels": { "en": "Translational Gene Therapy", "fa": "ژن‌درمانی بالینی" },
+          "status_note": { "en": "Cross-linked to Genomics", "fa": "وابسته به شاخهٔ ژنومیک" }
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "slug": "agricultural-sciences",
+      "phase": "phase2",
+      "labels": {
+        "en": "Agricultural Sciences",
+        "fa": "علوم کشاورزی و محیط زیست"
+      },
+      "field_slugs": [],
+      "queued_items": [
+        {
+          "slug": "crop-genomics-agriculture",
+          "labels": { "en": "Crop Genomics · Sustainable Agriculture", "fa": "اصلاح نباتات · بوم‌شناسی کشاورزی" },
+          "status_note": { "en": "Domain-neutral schema ready (D4)", "fa": "بدون نیاز به تغییر اسکیما آمادهٔ ورود است" }
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "slug": "social-sciences",
+      "phase": "phase2",
+      "labels": {
+        "en": "Social Sciences",
+        "fa": "علوم اجتماعی و اقتصاد"
+      },
+      "field_slugs": [],
+      "queued_items": [
+        {
+          "slug": "economics-cognitive-policy",
+          "labels": { "en": "Economics · Cognitive Science · Science Policy", "fa": "اقتصاد · علوم شناختی · سیاست‌گذاری علم" },
+          "status_note": { "en": "Domain-neutral schema ready (D4)", "fa": "بدون نیاز به تغییر اسکیما آمادهٔ ورود است" }
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "slug": "humanities",
+      "phase": "phase2",
+      "labels": {
+        "en": "Humanities",
+        "fa": "علوم انسانی و تاریخ"
+      },
+      "field_slugs": [],
+      "queued_items": [
+        {
+          "slug": "philosophy-history-science",
+          "labels": { "en": "Philosophy of Science · History of Technology", "fa": "فلسفهٔ علم · تاریخ فناوری" },
+          "status_note": { "en": "Domain-neutral schema ready (D4)", "fa": "بدون نیاز به تغییر اسکیما آمادهٔ ورود است" }
+        }
+      ]
+    }
+  ]
+}
