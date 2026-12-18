@@ -1,4 +1,239 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-2902fae0a42c",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T01:32:07Z",
+      "task_id": "DIP-TSK-20261218-0017",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "drive",
+          "predicate_span": {
+            "start_char": 183,
+            "end_char": 188,
+            "surface": "drive"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 159,
+            "end_char": 188
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8e900d5b6a04",
+              "start_char": 159,
+              "end_char": 179,
+              "surface": "comparative genomics"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2902fae0a42c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:65faa30fabd2ed8ee0b043b6abee3c9e1e5c273cd660b7bf0961f2f773439166",
+            "end_char": 209,
+            "exact_quote": "The life cycle of genome builds spans interlocking pillars of assembly, annotation, and comparative genomics to drive biological insights.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e970ffe24ac3",
+            "start_char": 71
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T01:32:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-63aa79b458ca"
+        ],
+        "statement_en": "The life cycle of genome builds spans interlocking pillars of assembly, annotation, and comparative genomics to drive biological insights.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-8e900d5b6a04",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0028842279349205286,
+          "nli_entailment_score": 0.9812327238091759,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T01:32:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-387146308268",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T01:32:09Z",
+      "task_id": "DIP-TSK-20261218-0017",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are",
+          "predicate_span": {
+            "start_char": 3207,
+            "end_char": 3210,
+            "surface": "are"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 3188,
+            "end_char": 3210
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1b0971ebe000",
+              "start_char": 3188,
+              "end_char": 3195,
+              "surface": "spatial"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-387146308268",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b5abdf4897b3512c84c3643a932fa223fcae715e1c07c208b47be20528f8e7e8",
+            "end_char": 3221,
+            "exact_quote": "However, to develop fundamental understanding of the molecular hierarchy from genome to phenome in individual cells, multi-omics methodologies at single-cell and spatial resolution are necessary.",
+            "role": "evidence",
+            "section_locator": "sec-004: Introduction",
+            "source_id": "DIP-SRC-f8097ebe064b",
+            "start_char": 3026
+          }
+        ],
+        "importance_score": 95,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T01:32:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-63aa79b458ca"
+        ],
+        "statement_en": "However, to develop fundamental understanding of the molecular hierarchy from genome to phenome in individual cells, multi-omics methodologies at single-cell and spatial resolution are necessary.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-1b0971ebe000",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005908322436475809,
+          "nli_entailment_score": 0.9462744302040286,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T01:32:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4a516de98c33",
+      "kind": "claim",
+      "queued_at": "2026-12-18T01:32:12Z",
+      "task_id": "DIP-TSK-20261218-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 110,
+            "end_char": 112,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 89,
+            "end_char": 112
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bbd7911c5600",
+              "start_char": 89,
+              "end_char": 100,
+              "surface": "Ancient DNA"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4a516de98c33",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ca786fbb29969b81e7bfbc956bf816a3d2b9f447eee658795aeb89209f662d4f",
+            "end_char": 220,
+            "exact_quote": "Ancient DNA research is revealing a human history far more complex than that inferred from parsimonious models based on modern DNA.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4577c074929b",
+            "start_char": 89
+          }
+        ],
+        "importance_score": 96,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T01:32:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "Ancient DNA research is revealing a human history far more complex than that inferred from parsimonious models based on modern DNA.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bbd7911c5600",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.015224202217632776,
+          "nli_entailment_score": 0.8556636756756892,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T01:32:12Z"
+        }
+      }
+    }
+  ]
 }
