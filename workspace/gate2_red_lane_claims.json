@@ -2,36 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-ENT-1d8bb5c29e45",
-      "kind": "entity",
-      "queued_at": "2026-12-18T18:18:01Z",
-      "task_id": "DIP-TSK-20261218-0075",
-      "reasons": [
-        "new_field_requires_human_review",
-        "Engineering field on spacecraft, satellites, launch vehicles, propulsion and their operation in orbit and deep space (OECD FOS 2.3)."
-      ],
-      "record": {
-        "aliases": {
-          "en": [
-            "Space technology",
-            "Spacecraft engineering",
-            "Astronautics"
-          ]
-        },
-        "canonical_ref": {
-          "code": "space-systems",
-          "scheme": "DIP_FIELD"
-        },
-        "domains": [],
-        "entity_id": "DIP-ENT-1d8bb5c29e45",
-        "labels": {
-          "en": "Space Systems"
-        },
-        "node_type": "Field",
-        "status": "active"
-      }
-    },
-    {
       "id": "DIP-ENT-52b3720edec7",
       "kind": "entity",
       "queued_at": "2026-12-18T18:18:01Z",
