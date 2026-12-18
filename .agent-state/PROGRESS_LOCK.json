@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.2.0",
   "current_milestone": "M8_PUBLIC_ATLAS_EXPANSION",
-  "active_task_id": "DATA-008",
+  "active_task_id": "DATA-009",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "1a70c25e",
+  "last_verified_commit": "75efec1c",
   "last_make_ci_pass_at": "2026-12-18",
   "blocker_reason": null,
-  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 public key at keys/release_ed25519.pub; manifest.sig verified). Wave-600 Genomics & Genetics expansion complete: 1,171 Tier-1 sources registered (+651 new OA peer-reviewed papers across 22 Genomics/Genetics pillars: +356 Genetics, +295 Genomics), 144 compiled verified claims (+45 new GREEN_AUTO landmark claims: +23 Genomics, +22 Genetics), 65 entities (+18 new pillar Technology entities), 49 edges (61 nodes & 38 empirical edges in genomics subgraph), 9 specials (3 Black Swans, 2 Genetics Graveyard records: Eugenics & Lysenkoism), 1,664 valid ledger rows. NEXT: Expand Synthetic Biology, AI Language Models, or extract additional deep claims from the 1,171-paper Genetics/Genomics corpus."
+  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 public key at keys/release_ed25519.pub; manifest.sig verified). Synthetic Biology Wave-600 complete: 1,822 Tier-1 sources registered (+651 new OA peer-reviewed Synthetic Biology papers across all 20 pillars, skipped=0), 190 compiled verified claims (+46 new GREEN_AUTO Synthetic Biology claims -> 50 claims on Synthetic Biology field page), 85 entities (+20 new Synthetic Biology pillar technologies), 69 edges (81 nodes & 58 empirical edges in interactive subgraph), 10 specials (4 Black Swans including field-scoped Synthetic Biology Black Swan DIP-SWN-357dbeef1f7f + 2 Genetics Graveyard records: Eugenics & Lysenkoism), 2,424 valid ledger rows. NEXT: Expand AI Language Models, Quantum Computing, or additional OECD Frascati Phase 1 fields."
 }
