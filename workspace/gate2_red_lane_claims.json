@@ -2,36 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-ENT-52b3720edec7",
-      "kind": "entity",
-      "queued_at": "2026-12-18T18:18:01Z",
-      "task_id": "DIP-TSK-20261218-0075",
-      "reasons": [
-        "new_field_requires_human_review",
-        "Engineering field on semiconductor materials, transistors, fabrication and integrated devices (OECD FOS 2.2)."
-      ],
-      "record": {
-        "aliases": {
-          "en": [
-            "Semiconductor devices",
-            "Microelectronics",
-            "Semiconductor technology"
-          ]
-        },
-        "canonical_ref": {
-          "code": "semiconductors",
-          "scheme": "DIP_FIELD"
-        },
-        "domains": [],
-        "entity_id": "DIP-ENT-52b3720edec7",
-        "labels": {
-          "en": "Semiconductors"
-        },
-        "node_type": "Field",
-        "status": "active"
-      }
-    },
-    {
       "id": "DIP-ENT-a8b6e0351153",
       "kind": "entity",
       "queued_at": "2026-12-18T18:18:01Z",
