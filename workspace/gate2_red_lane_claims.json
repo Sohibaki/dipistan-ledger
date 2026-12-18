@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-ENT-1cf2d265aba5",
+      "kind": "entity",
+      "queued_at": "2026-12-18T04:32:32Z",
+      "task_id": "DIP-TSK-20261218-0053",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Computation and information processing harnessing quantum mechanical phenomena including superposition, entanglement, and quantum error correction across qubit hardware."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Quantum computation",
+            "Quantum computers",
+            "Quantum information processing"
+          ]
+        },
+        "canonical_ref": {
+          "code": "quantum-computing",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-1cf2d265aba5",
+        "labels": {
+          "en": "Quantum Computing"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    }
+  ]
 }
