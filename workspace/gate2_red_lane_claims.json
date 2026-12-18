@@ -698,6 +698,396 @@
           "verified_at": "2026-12-18T00:22:19Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-70ef0a5ddae0",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T00:55:05Z",
+      "task_id": "DIP-TSK-20261218-0009",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "produce",
+          "predicate_span": {
+            "start_char": 18868,
+            "end_char": 18875,
+            "surface": "produce"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 18847,
+            "end_char": 18875
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0dd3589a7116",
+              "start_char": 18847,
+              "end_char": 18853,
+              "surface": "CRISPR"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-70ef0a5ddae0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:21e739b8d0ef493bf2e911b2da206af949fcff4ac1deb318b404a597cc32a8f8",
+            "end_char": 18927,
+            "exact_quote": "Cells that ‘escape’ CRISPR-induced death produce a background that determines a limit of the method.",
+            "role": "evidence",
+            "section_locator": "sec-007: Mechanism and efficiency of editing",
+            "source_id": "DIP-SRC-e4ebd059a013",
+            "start_char": 18827
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T00:55:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-63aa79b458ca"
+        ],
+        "statement_en": "Cells that ‘escape’ CRISPR-induced death produce a background that determines a limit of the method.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-0dd3589a7116",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005882418470260464,
+          "nli_entailment_score": 0.9459095561486335,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T00:55:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ef85f3f7e120",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T00:55:07Z",
+      "task_id": "DIP-TSK-20261218-0009",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 677,
+            "end_char": 679,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 661,
+            "end_char": 679
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-64f1ad5e664b",
+              "start_char": 661,
+              "end_char": 676,
+              "surface": "DNA methylation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ef85f3f7e120",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c30e3f758926708995c29d58cc50a8e9a2d9352ec80d195e97fb9dd21aa99ad5",
+            "end_char": 816,
+            "exact_quote": "Emerging research demonstrates that DNA methylation is responsible for cellular differentiation, and when measured in whole peripheral blood, serves to distinguish cancer cases from controls.",
+            "role": "evidence",
+            "section_locator": "sec-003: Background",
+            "source_id": "DIP-SRC-163aa55b6ab1",
+            "start_char": 625
+          }
+        ],
+        "importance_score": 93,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T00:55:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "Emerging research demonstrates that DNA methylation is responsible for cellular differentiation, and when measured in whole peripheral blood, serves to distinguish cancer cases from controls.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-64f1ad5e664b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0035031021942130212,
+          "nli_entailment_score": 0.9708510263893018,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T00:55:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c3573be086aa",
+      "kind": "claim",
+      "queued_at": "2026-12-18T00:55:08Z",
+      "task_id": "DIP-TSK-20261218-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 4294,
+            "end_char": 4296,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 4277,
+            "end_char": 4296
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f7e1d9633c2c",
+              "start_char": 4277,
+              "end_char": 4293,
+              "surface": "genetic variants"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c3573be086aa",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3b6fbec662fea541fe6a275cdff3555327028bd21e050ba194571892a33cd6b2",
+            "end_char": 4420,
+            "exact_quote": "Further, selective constraint on genetic variants is related to the totality of their phenotype-relevant effects rather than any individual molecular or phenotypic consequence.",
+            "role": "evidence",
+            "section_locator": "sec-003: Technical Report",
+            "source_id": "DIP-SRC-442777923840",
+            "start_char": 4244
+          }
+        ],
+        "importance_score": 95,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T00:55:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "Further, selective constraint on genetic variants is related to the totality of their phenotype-relevant effects rather than any individual molecular or phenotypic consequence.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f7e1d9633c2c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.016856763763895225,
+          "nli_entailment_score": 0.8756930289913861,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T00:55:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-876031ccfbe4",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T00:55:08Z",
+      "task_id": "DIP-TSK-20261218-0009",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "cause",
+          "predicate_span": {
+            "start_char": 6399,
+            "end_char": 6404,
+            "surface": "cause"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 6389,
+            "end_char": 6404
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cd0195952102",
+              "start_char": 6389,
+              "end_char": 6398,
+              "surface": "mutations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-876031ccfbe4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:31f709cac3ebada477c3f13dc5c860a867f8dc3f98ae115bf2fcf6af1f687960",
+            "end_char": 6466,
+            "exact_quote": "Having identified a candidate gene, a thorough literature review is performed to identify the biological functions of the gene and to establish how mutations cause dysfunction of that gene to promote oncogenic transformation.",
+            "role": "evidence",
+            "section_locator": "sec-005: Cancer gene census",
+            "source_id": "DIP-SRC-a322e6c87560",
+            "start_char": 6241
+          }
+        ],
+        "importance_score": 93,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T00:55:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "Having identified a candidate gene, a thorough literature review is performed to identify the biological functions of the gene and to establish how mutations cause dysfunction of that gene to promote oncogenic transformation.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-cd0195952102",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00789675372866301,
+          "nli_entailment_score": 0.9526001054296092,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T00:55:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-21ea1db537f1",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T00:55:08Z",
+      "task_id": "DIP-TSK-20261218-0009",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal",
+          "predicate_span": {
+            "start_char": 4628,
+            "end_char": 4634,
+            "surface": "reveal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 4618,
+            "end_char": 4634
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cd0195952102",
+              "start_char": 4618,
+              "end_char": 4627,
+              "surface": "mutations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-21ea1db537f1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:18e0399facf7e12fa6c354d188295d775c4e244351b00ff530f0d40d3e43c4d8",
+            "end_char": 4696,
+            "exact_quote": "The subclonal structure and transcription status of underlying somatic mutations reveal the trajectory of tumour progression in patients with cancer.",
+            "role": "evidence",
+            "section_locator": "sec-008: Main",
+            "source_id": "DIP-SRC-0de3b321ebef",
+            "start_char": 4547
+          }
+        ],
+        "importance_score": 94,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T00:55:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-2a8ac756630c"
+        ],
+        "statement_en": "The subclonal structure and transcription status of underlying somatic mutations reveal the trajectory of tumour progression in patients with cancer.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-cd0195952102",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0036606742546346615,
+          "nli_entailment_score": 0.9427804528563503,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T00:55:08Z"
+        }
+      }
     }
   ]
 }
