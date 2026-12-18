@@ -1,4 +1,153 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-ENT-b7bc66961ec7",
+      "kind": "entity",
+      "queued_at": "2026-12-18T18:18:01Z",
+      "task_id": "DIP-TSK-20261218-0075",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Engineering field on storing energy for later use: batteries, supercapacitors, thermal, hydrogen and mechanical storage (OECD FOS 2.7)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Electrochemical energy storage",
+            "Battery technology",
+            "Grid energy storage"
+          ]
+        },
+        "canonical_ref": {
+          "code": "energy-storage",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-b7bc66961ec7",
+        "labels": {
+          "en": "Energy Storage"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-479f9c1fc151",
+      "kind": "entity",
+      "queued_at": "2026-12-18T18:18:01Z",
+      "task_id": "DIP-TSK-20261218-0075",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Engineering field on design, control, perception and autonomy of robots (OECD FOS 2.2/2.3)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Robot engineering",
+            "Robotic systems"
+          ]
+        },
+        "canonical_ref": {
+          "code": "robotics",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-479f9c1fc151",
+        "labels": {
+          "en": "Robotics"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-1d8bb5c29e45",
+      "kind": "entity",
+      "queued_at": "2026-12-18T18:18:01Z",
+      "task_id": "DIP-TSK-20261218-0075",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Engineering field on spacecraft, satellites, launch vehicles, propulsion and their operation in orbit and deep space (OECD FOS 2.3)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Space technology",
+            "Spacecraft engineering",
+            "Astronautics"
+          ]
+        },
+        "canonical_ref": {
+          "code": "space-systems",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-1d8bb5c29e45",
+        "labels": {
+          "en": "Space Systems"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-52b3720edec7",
+      "kind": "entity",
+      "queued_at": "2026-12-18T18:18:01Z",
+      "task_id": "DIP-TSK-20261218-0075",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Engineering field on semiconductor materials, transistors, fabrication and integrated devices (OECD FOS 2.2)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Semiconductor devices",
+            "Microelectronics",
+            "Semiconductor technology"
+          ]
+        },
+        "canonical_ref": {
+          "code": "semiconductors",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-52b3720edec7",
+        "labels": {
+          "en": "Semiconductors"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    },
+    {
+      "id": "DIP-ENT-a8b6e0351153",
+      "kind": "entity",
+      "queued_at": "2026-12-18T18:18:01Z",
+      "task_id": "DIP-TSK-20261218-0075",
+      "reasons": [
+        "new_field_requires_human_review",
+        "Materials engineering field on designed materials with novel structure or properties: alloys, 2D materials, metamaterials, composites (OECD FOS 2.5)."
+      ],
+      "record": {
+        "aliases": {
+          "en": [
+            "Advanced functional materials",
+            "Engineered materials"
+          ]
+        },
+        "canonical_ref": {
+          "code": "advanced-materials",
+          "scheme": "DIP_FIELD"
+        },
+        "domains": [],
+        "entity_id": "DIP-ENT-a8b6e0351153",
+        "labels": {
+          "en": "Advanced Materials"
+        },
+        "node_type": "Field",
+        "status": "active"
+      }
+    }
+  ]
 }
