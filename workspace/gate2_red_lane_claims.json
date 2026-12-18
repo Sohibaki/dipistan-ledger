@@ -1,4 +1,317 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-a54cf85b6510",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T03:42:58Z",
+      "task_id": "DIP-TSK-20261218-0040",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 146,
+            "end_char": 148,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 111,
+            "end_char": 148
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-601b64973a4c",
+              "start_char": 111,
+              "end_char": 138,
+              "surface": "Cell-free protein synthesis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a54cf85b6510",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8ff33ecfd8a12ba75ba607e927da59fce70b5c38898971f4202873321d0ec799",
+            "end_char": 264,
+            "exact_quote": "Cell-free protein synthesis (CFPS) is a powerful tool for the preparation of toxic proteins, directed protein evolution, and bottom-up synthetic biology.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-cd64b1297cf1",
+            "start_char": 111
+          }
+        ],
+        "importance_score": 93,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T03:42:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "Cell-free protein synthesis (CFPS) is a powerful tool for the preparation of toxic proteins, directed protein evolution, and bottom-up synthetic biology.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-601b64973a4c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0030711582595996257,
+          "nli_entailment_score": 0.9736644699356802,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T03:42:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6eefe063fe6b",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T03:42:58Z",
+      "task_id": "DIP-TSK-20261218-0040",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 2443,
+            "end_char": 2445,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2425,
+            "end_char": 2445
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-53e01fe25933",
+              "start_char": 2425,
+              "end_char": 2433,
+              "surface": "BioBrick"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6eefe063fe6b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:583c0e5e4f71bf317b22e92f0094c974582075c0df0da90ae59940d3f9d66607",
+            "end_char": 2618,
+            "exact_quote": "The assembly process of the BioBrick standard is idempotent because the combination of two parts will preserve the pre- and suffix of the standard after the assembly and removes the restriction sites in between the parts.",
+            "role": "evidence",
+            "section_locator": "sec-003: Introduction",
+            "source_id": "DIP-SRC-e21f03f47c92",
+            "start_char": 2397
+          }
+        ],
+        "importance_score": 94,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T03:42:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "The assembly process of the BioBrick standard is idempotent because the combination of two parts will preserve the pre- and suffix of the standard after the assembly and removes the restriction sites in between the parts.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-53e01fe25933",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003654863354422862,
+          "nli_entailment_score": 0.9776793147225101,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T03:42:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8bc61772ce43",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T03:43:00Z",
+      "task_id": "DIP-TSK-20261218-0040",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are",
+          "predicate_span": {
+            "start_char": 1165,
+            "end_char": 1168,
+            "surface": "are"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1151,
+            "end_char": 1168
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8b925b7f432f",
+              "start_char": 1151,
+              "end_char": 1164,
+              "surface": "Cyanobacteria"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8bc61772ce43",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bcbf144df7373ec14f9dae4e926d9b19cd2039ea031d017093e065cf3c27c29a",
+            "end_char": 1251,
+            "exact_quote": "Cyanobacteria are photosynthetic unicellular microorganisms with powerful biotechnological features.",
+            "role": "evidence",
+            "section_locator": "sec-003: 1. Introduction",
+            "source_id": "DIP-SRC-a7c9375418d9",
+            "start_char": 1151
+          }
+        ],
+        "importance_score": 92,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T03:43:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "Cyanobacteria are photosynthetic unicellular microorganisms with powerful biotechnological features.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-8b925b7f432f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0017400989961644667,
+          "nli_entailment_score": 0.9601074496915085,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T03:43:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d9bda58e3167",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T03:43:00Z",
+      "task_id": "DIP-TSK-20261218-0040",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has",
+          "predicate_span": {
+            "start_char": 1706,
+            "end_char": 1709,
+            "surface": "has"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1672,
+            "end_char": 1709
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-669784f923ac",
+              "start_char": 1672,
+              "end_char": 1684,
+              "surface": "circular RNA"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d9bda58e3167",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:208dbf90fd9140e40dd0fc7a2da7338ee40c74e190d4582251a2c2e026325e4f",
+            "end_char": 1756,
+            "exact_quote": "A new class of covalently closed circular RNA molecules (circRNAs) has recently become the object of intensive study.",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-e04b1f4bfcab",
+            "start_char": 1639
+          }
+        ],
+        "importance_score": 93,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T03:43:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "A new class of covalently closed circular RNA molecules (circRNAs) has recently become the object of intensive study.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-669784f923ac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0049145996364627935,
+          "nli_entailment_score": 0.9523591959120059,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T03:43:00Z"
+        }
+      }
+    }
+  ]
 }
