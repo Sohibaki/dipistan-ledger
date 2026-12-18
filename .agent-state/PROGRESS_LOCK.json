@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.2.0",
   "current_milestone": "M8_PUBLIC_ATLAS_EXPANSION",
-  "active_task_id": "DATA-010",
-  "status": "IN_PROGRESS",
+  "active_task_id": "DATA-012",
+  "status": "COMPLETED",
   "retry_counter": 0,
-  "last_verified_commit": "4f3e99d7",
+  "last_verified_commit": "4943ff4d",
   "last_make_ci_pass_at": "2026-12-18",
   "blocker_reason": null,
-  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 verified). Synthetic Biology Wave-1000 complete: 2,867 Tier-1 sources registered (+1,045 new OA peer-reviewed Synthetic Biology papers across 25 pillars), 226 compiled verified claims (+36 new GREEN_AUTO SynBio claims -> 86 claims on Synthetic Biology field page), 93 entities (+8 new SynBio technologies), 77 edges (+8 empirical BASED_ON edges), 3,552 valid ledger rows. NEXT: Wave 2 Quantum Computing (+1,000 papers) and Wave 3 AI Language Models (+1,500 papers)."
+  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 verified). All 3 sequential expansion waves complete: Wave 1 Synthetic Biology (+1,045 papers, 86 claims), Wave 2 Quantum Computing (+1,046 papers, 34 claims, 20 tech nodes, 21 edges, 1 Black Swan), Wave 3 AI Language Models (+1,554 papers, 44 claims, 22 tech nodes, 24 edges, 1 Black Swan). Ledger totals: 5,467 active Tier-1 OA sources, 300 verified claims (301 incl. 1 contested), 136 entities, 122 edges, 12 special records, 6,385 validated ledger rows across 5 published fields."
 }
