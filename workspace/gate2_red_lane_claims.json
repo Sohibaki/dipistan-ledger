@@ -1,4 +1,239 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-8f807a45de8a",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T10:35:53Z",
+      "task_id": "DIP-TSK-20261218-0054",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have",
+          "predicate_span": {
+            "start_char": 2629,
+            "end_char": 2633,
+            "surface": "have"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2614,
+            "end_char": 2633
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dbba619145f9",
+              "start_char": 2614,
+              "end_char": 2628,
+              "surface": "Boson Sampling"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8f807a45de8a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e80a8cfc4b99de638ce950f920451d64d84fda7818db9f69bcabe2b5fc7b4e68",
+            "end_char": 2656,
+            "exact_quote": "Practical applications of Boson Sampling have already been reported.",
+            "role": "evidence",
+            "section_locator": "sec-004: INTRODUCTION",
+            "source_id": "DIP-SRC-ba2f12f742d6",
+            "start_char": 2588
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T10:35:53Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Practical applications of Boson Sampling have already been reported.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-dbba619145f9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0032758164152739333,
+          "nli_entailment_score": 0.9656579722675215,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T10:35:53Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-622b3f318ae5",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T10:35:55Z",
+      "task_id": "DIP-TSK-20261218-0054",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 74,
+            "end_char": 76,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 53,
+            "end_char": 76
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8660858f22c5",
+              "start_char": 53,
+              "end_char": 73,
+              "surface": "Quantum Entanglement"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-622b3f318ae5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:defd640e7495776c8621cea05f8ee7e746fa280ce4aeb2ac0be553a79426045c",
+            "end_char": 184,
+            "exact_quote": "Quantum Entanglement is widely regarded as one of the most prominent features of quantum mechanics and quantum information science.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de53921674ae",
+            "start_char": 53
+          }
+        ],
+        "importance_score": 94,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T10:35:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Quantum Entanglement is widely regarded as one of the most prominent features of quantum mechanics and quantum information science.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-8660858f22c5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033830283785138255,
+          "nli_entailment_score": 0.9624830270330215,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T10:35:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-024c81f9671c",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-18T10:35:55Z",
+      "task_id": "DIP-TSK-20261218-0054",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are",
+          "predicate_span": {
+            "start_char": 1037,
+            "end_char": 1040,
+            "surface": "are"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1001,
+            "end_char": 1040
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cd95bc19c75d",
+              "start_char": 1001,
+              "end_char": 1025,
+              "surface": "quantum machine learning"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-024c81f9671c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-GENOMICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:12c4923068570542292850052c65301e70277e51930cadf42a0b9f21a7dd3d24",
+            "end_char": 1122,
+            "exact_quote": "With the future availability of larger-scale quantum computers, quantum machine learning techniques are set to become powerful tools to obtain accurate values for electronic structures.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d023591885bc",
+            "start_char": 937
+          }
+        ],
+        "importance_score": 92,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-18T10:35:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "With the future availability of larger-scale quantum computers, quantum machine learning techniques are set to become powerful tools to obtain accurate values for electronic structures.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-cd95bc19c75d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 19,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008469751337943905,
+          "nli_entailment_score": 0.9229348010041599,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-18T10:35:55Z"
+        }
+      }
+    }
+  ]
 }
