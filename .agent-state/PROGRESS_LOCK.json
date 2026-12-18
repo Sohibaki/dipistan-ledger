@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.2.0",
   "current_milestone": "M8_PUBLIC_ATLAS_EXPANSION",
-  "active_task_id": "DATA-009",
+  "active_task_id": "DATA-010",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "75efec1c",
+  "last_verified_commit": "4f3e99d7",
   "last_make_ci_pass_at": "2026-12-18",
   "blocker_reason": null,
-  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 public key at keys/release_ed25519.pub; manifest.sig verified). Synthetic Biology Wave-600 complete: 1,822 Tier-1 sources registered (+651 new OA peer-reviewed Synthetic Biology papers across all 20 pillars, skipped=0), 190 compiled verified claims (+46 new GREEN_AUTO Synthetic Biology claims -> 50 claims on Synthetic Biology field page), 85 entities (+20 new Synthetic Biology pillar technologies), 69 edges (81 nodes & 58 empirical edges in interactive subgraph), 10 specials (4 Black Swans including field-scoped Synthetic Biology Black Swan DIP-SWN-357dbeef1f7f + 2 Genetics Graveyard records: Eugenics & Lysenkoism), 2,424 valid ledger rows. NEXT: Expand AI Language Models, Quantum Computing, or additional OECD Frascati Phase 1 fields."
+  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 verified). Synthetic Biology Wave-1000 complete: 2,867 Tier-1 sources registered (+1,045 new OA peer-reviewed Synthetic Biology papers across 25 pillars), 226 compiled verified claims (+36 new GREEN_AUTO SynBio claims -> 86 claims on Synthetic Biology field page), 93 entities (+8 new SynBio technologies), 77 edges (+8 empirical BASED_ON edges), 3,552 valid ledger rows. NEXT: Wave 2 Quantum Computing (+1,000 papers) and Wave 3 AI Language Models (+1,500 papers)."
 }
