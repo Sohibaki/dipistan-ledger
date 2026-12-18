@@ -2,11 +2,11 @@
   "repo": "dipistan-ledger",
   "spec_version_locked": "2.2.0",
   "current_milestone": "M8_PUBLIC_ATLAS_EXPANSION",
-  "active_task_id": "DATA-007",
+  "active_task_id": "DATA-008",
   "status": "IN_PROGRESS",
   "retry_counter": 0,
-  "last_verified_commit": "f52cdca8",
+  "last_verified_commit": "1a70c25e",
   "last_make_ci_pass_at": "2026-12-18",
   "blocker_reason": null,
-  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 public key at keys/release_ed25519.pub; manifest.sig verified). Wave-300 Genomics & Genetics expansion complete: 518 Tier-1 sources registered (+358 new OA peer-reviewed papers across all 15 Genomics/Genetics pillars: +186 Genetics, +172 Genomics), 93 verified claims (+33 new GREEN_AUTO landmark claims: +17 Genomics, +16 Genetics), 47 entities (+12 new pillar Technology entities), 31 edges (43 nodes & 20 empirical edges in genomics subgraph), 9 specials (3 Black Swans, 2 Genetics Graveyard records: Eugenics & Lysenkoism), 900 valid ledger rows. Pending human review in Studio (http://127.0.0.1:4400): Gate 1 has 2 seminal arXiv papers (1706.03762 & 2005.14165); Gate 2 has queued AI Language Models claim + 1 CADD variant pathogenicity claim. NEXT: Expand Synthetic Biology, AI Language Models, or extract additional deep claims from the 518-paper Genetics/Genomics corpus."
+  "next_deterministic_action": "Independent PUBLIC repository live at https://github.com/Sohibaki/dipistan-ledger (Ed25519 public key at keys/release_ed25519.pub; manifest.sig verified). Wave-600 Genomics & Genetics expansion complete: 1,171 Tier-1 sources registered (+651 new OA peer-reviewed papers across 22 Genomics/Genetics pillars: +356 Genetics, +295 Genomics), 144 compiled verified claims (+45 new GREEN_AUTO landmark claims: +23 Genomics, +22 Genetics), 65 entities (+18 new pillar Technology entities), 49 edges (61 nodes & 38 empirical edges in genomics subgraph), 9 specials (3 Black Swans, 2 Genetics Graveyard records: Eugenics & Lysenkoism), 1,664 valid ledger rows. NEXT: Expand Synthetic Biology, AI Language Models, or extract additional deep claims from the 1,171-paper Genetics/Genomics corpus."
 }
