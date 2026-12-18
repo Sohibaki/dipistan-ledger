@@ -2,36 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-ENT-b7bc66961ec7",
-      "kind": "entity",
-      "queued_at": "2026-12-18T18:18:01Z",
-      "task_id": "DIP-TSK-20261218-0075",
-      "reasons": [
-        "new_field_requires_human_review",
-        "Engineering field on storing energy for later use: batteries, supercapacitors, thermal, hydrogen and mechanical storage (OECD FOS 2.7)."
-      ],
-      "record": {
-        "aliases": {
-          "en": [
-            "Electrochemical energy storage",
-            "Battery technology",
-            "Grid energy storage"
-          ]
-        },
-        "canonical_ref": {
-          "code": "energy-storage",
-          "scheme": "DIP_FIELD"
-        },
-        "domains": [],
-        "entity_id": "DIP-ENT-b7bc66961ec7",
-        "labels": {
-          "en": "Energy Storage"
-        },
-        "node_type": "Field",
-        "status": "active"
-      }
-    },
-    {
       "id": "DIP-ENT-479f9c1fc151",
       "kind": "entity",
       "queued_at": "2026-12-18T18:18:01Z",
