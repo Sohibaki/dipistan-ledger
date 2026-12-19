@@ -185,6 +185,14 @@
       "title": "Record one Tier-1 sourced Black Swan per active field per SPEC-05 section 6 and VISION.md R7",
       "verification_cmd": "./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
       "status": "PENDING"
+    },
+    {
+      "task_id": "DATA-014",
+      "milestone": "M8",
+      "repo": "dipistan-ledger",
+      "title": "Register the remaining ~1,000 filtered Tier-1 OA candidates of the Wave-3000 engineering expansion (Quantum Computing, Energy Storage, Robotics, Semiconductors, Advanced Materials, Space Systems) held for unmapped publisher country or never attempted",
+      "verification_cmd": "./bin/dipistan validate-schemas --ledger ../dipistan-ledger",
+      "status": "PENDING"
     }
   ]
 }
