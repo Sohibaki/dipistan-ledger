@@ -1,0 +1,57 @@
+{
+  "canonical_namespace_priority": {
+    "Concept": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Field": [
+      "DIP_FIELD"
+    ],
+    "Organization": [
+      "ROR",
+      "DIP_INTERNAL"
+    ],
+    "Paper": [
+      "DOI",
+      "PMID",
+      "ARXIV"
+    ],
+    "Patent": [
+      "IPC_CPC"
+    ],
+    "Person": [
+      "ORCID",
+      "DIP_INTERNAL"
+    ],
+    "Product": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Technology": [
+      "IPC_CPC",
+      "DIP_INTERNAL",
+      "MESH"
+    ]
+  },
+  "domain_id": "DIP-DOM-SPACE",
+  "field_slugs": [
+    "space-systems"
+  ],
+  "finops_hard_budget_usd": {
+    "monthly_maintenance_cap_usd": 5,
+    "pilot_build_cap_usd": 25
+  },
+  "gate4_approved_at": "2026-12-19T23:17:58Z",
+  "scope_exclusions": [],
+  "scope_inclusions": [
+    "Spacecraft, propulsion, attitude and orbit systems",
+    "Planetary exploration and in situ resource utilization",
+    "Space debris, satellites and space communications"
+  ],
+  "seed_canonical_entities": [],
+  "slug": "space-systems",
+  "titles": {
+    "en": "Space Systems"
+  },
+  "version": "1.0.0"
+}
