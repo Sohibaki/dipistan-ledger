@@ -1,0 +1,57 @@
+{
+  "canonical_namespace_priority": {
+    "Concept": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Field": [
+      "DIP_FIELD"
+    ],
+    "Organization": [
+      "ROR",
+      "DIP_INTERNAL"
+    ],
+    "Paper": [
+      "DOI",
+      "PMID",
+      "ARXIV"
+    ],
+    "Patent": [
+      "IPC_CPC"
+    ],
+    "Person": [
+      "ORCID",
+      "DIP_INTERNAL"
+    ],
+    "Product": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Technology": [
+      "IPC_CPC",
+      "DIP_INTERNAL",
+      "MESH"
+    ]
+  },
+  "domain_id": "DIP-DOM-SYNTH_BIO",
+  "field_slugs": [
+    "synthetic-biology"
+  ],
+  "finops_hard_budget_usd": {
+    "monthly_maintenance_cap_usd": 5,
+    "pilot_build_cap_usd": 25
+  },
+  "gate4_approved_at": "2026-12-19T23:17:44Z",
+  "scope_exclusions": [],
+  "scope_inclusions": [
+    "Design and construction of genetic circuits, parts and chassis organisms",
+    "Metabolic engineering and cell factories",
+    "Cell-free systems, genetic code expansion and biocontainment"
+  ],
+  "seed_canonical_entities": [],
+  "slug": "synthetic-biology",
+  "titles": {
+    "en": "Synthetic Biology"
+  },
+  "version": "1.0.0"
+}
