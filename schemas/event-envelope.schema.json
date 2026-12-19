@@ -36,7 +36,8 @@
       "enum": [
         "REGISTER",
         "UPDATE_STATUS",
-        "RETRACT_CASCADE"
+        "RETRACT_CASCADE",
+        "RECLASSIFY_DOMAINS"
       ]
     },
     "payload": {

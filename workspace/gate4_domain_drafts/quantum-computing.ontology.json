@@ -1,0 +1,56 @@
+{
+  "domain_id": "DIP-DOM-QUANTUM",
+  "slug": "quantum-computing",
+  "version": "1.0.0",
+  "finops_hard_budget_usd": {
+    "pilot_build_cap_usd": 25.0,
+    "monthly_maintenance_cap_usd": 5.0
+  },
+  "titles": {
+    "en": "Quantum Computing"
+  },
+  "field_slugs": [
+    "quantum-computing"
+  ],
+  "scope_inclusions": [
+    "Qubit platforms: superconducting, trapped-ion, neutral-atom, spin and photonic",
+    "Quantum error correction and fault tolerance",
+    "Quantum algorithms, simulation, annealing and communication"
+  ],
+  "scope_exclusions": [],
+  "canonical_namespace_priority": {
+    "Concept": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Technology": [
+      "IPC_CPC",
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Person": [
+      "ORCID",
+      "DIP_INTERNAL"
+    ],
+    "Organization": [
+      "ROR",
+      "DIP_INTERNAL"
+    ],
+    "Paper": [
+      "DOI",
+      "PMID",
+      "ARXIV"
+    ],
+    "Patent": [
+      "IPC_CPC"
+    ],
+    "Product": [
+      "DIP_INTERNAL",
+      "MESH"
+    ],
+    "Field": [
+      "DIP_FIELD"
+    ]
+  },
+  "seed_canonical_entities": []
+}
