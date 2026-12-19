@@ -60,7 +60,7 @@
     { "domain_id": "DIP-DOM-GENOMICS", "slug": "genomics", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-QUANTUM", "slug": "quantum-computing", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-ENERGY", "slug": "energy-storage", "phase1_status": "ACTIVE_PILOT" },
-    { "domain_id": "DIP-DOM-ROBOTICS", "slug": "robotics-embodied-ai", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-ROBOTICS", "slug": "robotics-embodied-ai", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-SYNTH_BIO", "slug": "synthetic-biology", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-SPACE", "slug": "space-systems", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-MATERIALS", "slug": "advanced-materials", "phase1_status": "GATE4_LOCKED" },
