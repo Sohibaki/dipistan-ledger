@@ -1,4 +1,83 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-26e708180eaa",
+      "kind": "claim",
+      "queued_at": "2026-12-19T23:27:56Z",
+      "task_id": "DIP-TSK-20261219-0032",
+      "reasons": [
+        "verifier_escalation"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "maintains",
+          "predicate_span": {
+            "start_char": 310,
+            "end_char": 319,
+            "surface": "maintains"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 290,
+            "end_char": 319
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8a0b932ffab1",
+              "start_char": 290,
+              "end_char": 309,
+              "surface": "Conventional wisdom"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-26e708180eaa",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e47f0b3627cf4bdb5d627d7965ef3017469deb261a42ae534cd0f18dcc9a7ae6",
+            "end_char": 425,
+            "exact_quote": "Conventional wisdom maintains that electron wind force drives atomic migration along electron flow direction in metallic interconnects.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f6137cde8917",
+            "start_char": 290
+          }
+        ],
+        "importance_score": 89,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-19T23:27:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Conventional wisdom maintains that electron wind force drives atomic migration along electron flow direction in metallic interconnects.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8a0b932ffab1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 100,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 46,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002300762019023623,
+          "nli_entailment_score": 0.978890593699124,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-19T23:27:56Z"
+        }
+      }
+    }
+  ]
 }
