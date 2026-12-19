@@ -56,7 +56,7 @@
     }
   },
   "approved_domains": [
-    { "domain_id": "DIP-DOM-AI_LLM", "slug": "ai-language-models", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-AI_LLM", "slug": "ai-language-models", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-GENOMICS", "slug": "genomics", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-QUANTUM", "slug": "quantum-computing", "phase1_status": "GATE4_LOCKED" },
     { "domain_id": "DIP-DOM-ENERGY", "slug": "energy-storage", "phase1_status": "GATE4_LOCKED" },
