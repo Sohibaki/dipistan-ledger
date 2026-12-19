@@ -64,7 +64,7 @@
     { "domain_id": "DIP-DOM-SYNTH_BIO", "slug": "synthetic-biology", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-SPACE", "slug": "space-systems", "phase1_status": "GATE4_LOCKED" },
     { "domain_id": "DIP-DOM-MATERIALS", "slug": "advanced-materials", "phase1_status": "GATE4_LOCKED" },
-    { "domain_id": "DIP-DOM-SEMICON", "slug": "semiconductors-compute", "phase1_status": "GATE4_LOCKED" },
+    { "domain_id": "DIP-DOM-SEMICON", "slug": "semiconductors-compute", "phase1_status": "ACTIVE_PILOT" },
     { "domain_id": "DIP-DOM-BCI", "slug": "brain-computer-interfaces", "phase1_status": "GATE4_LOCKED" }
   ]
 }
