@@ -2080,6 +2080,1492 @@
           "verified_at": "2026-12-20T14:13:06Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-676c7b55090b",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:15Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reuses",
+          "predicate_span": {
+            "start_char": 322,
+            "end_char": 328,
+            "surface": "reuses"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 313,
+            "end_char": 328
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4d19511dcdde",
+              "start_char": 313,
+              "end_char": 321,
+              "surface": "approach"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-676c7b55090b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:09ca0ff09bc7bae4c8d1426a3949e23211a01b2957795e0364700cec6313bdfa",
+            "end_char": 427,
+            "exact_quote": "our approach reuses previously established entanglement through iterative gap-patching, thereby reducing waiting times",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d423c3a668c6",
+            "start_char": 309
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The merging-based repeater approach reuses previously established entanglement through iterative gap-patching, thereby reducing waiting times.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4d19511dcdde",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 65
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.014008278720405382,
+          "nli_entailment_score": 0.35047970916516846,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-488b13b534b3",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:15Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate",
+          "predicate_span": {
+            "start_char": 690,
+            "end_char": 701,
+            "surface": "demonstrate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 701
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4d19511dcdde",
+              "start_char": 667,
+              "end_char": 675,
+              "surface": "repeater"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-488b13b534b3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:09ca0ff09bc7bae4c8d1426a3949e23211a01b2957795e0364700cec6313bdfa",
+            "end_char": 772,
+            "exact_quote": "We compare it with standard repeater protocols and demonstrate a clear advantage in secret-key rate across relevant operating regimes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d423c3a668c6",
+            "start_char": 639
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The authors compare the merging-based repeater with standard repeater protocols and demonstrate a clear advantage for it in secret-key rate across relevant operating regimes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4d19511dcdde",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 31
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00449992620423241,
+          "nli_entailment_score": 0.6935482267730437,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4b851efc85c8",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:17Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enabling",
+          "predicate_span": {
+            "start_char": 899,
+            "end_char": 907,
+            "surface": "enabling"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 864,
+            "end_char": 907
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-90a20e0b1dc5",
+              "start_char": 864,
+              "end_char": 898,
+              "surface": "random polarization-state encoding"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4b851efc85c8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e2e325e931cee9b985628e757601a78137fdf092a267e663b14febe2fcb976d9",
+            "end_char": 949,
+            "exact_quote": "We achieve this by employing a state-of-the-art deterministic quantum dot light source in combination with fast, random polarization-state encoding enabling sufficiently low quantum bit error ratio.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-521ca69a9216",
+            "start_char": 751
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The single-photon coin flipping experiment uses a deterministic quantum dot light source in combination with fast, random polarization-state encoding enabling sufficiently low quantum bit error ratio.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-90a20e0b1dc5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 26
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004182670797632678,
+          "nli_entailment_score": 0.7414478670604576,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1906d41e9a95",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:18Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal",
+          "predicate_span": {
+            "start_char": 995,
+            "end_char": 1001,
+            "surface": "reveal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 982,
+            "end_char": 1001
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-293ab37f0941",
+              "start_char": 982,
+              "end_char": 994,
+              "surface": "oscillations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1906d41e9a95",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:308f94a1ca56e112f53ed8c1de8402b1afec26be82388b7ff2474ce05a162b60",
+            "end_char": 1051,
+            "exact_quote": "These oscillations reveal topological quenching and higher-order anisotropy",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-99d4f102ea78",
+            "start_char": 976
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The tunnel-splitting oscillations observed in the Gd-based molecular magnet reveal topological quenching and higher-order anisotropy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-293ab37f0941",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006489605045813767,
+          "nli_entailment_score": 0.08084037869384991,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b49513aab048",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:20Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 701,
+            "end_char": 703,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 691,
+            "end_char": 703
+          },
+          "modality_marker": {
+            "start_char": 805,
+            "end_char": 813,
+            "surface": "possible"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9bef8fb81a1d",
+              "start_char": 691,
+              "end_char": 695,
+              "surface": "core"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b49513aab048",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c891d7ff357f62872adf090681862cd6d12dd037d4cf62c505691dc75fd3c782",
+            "end_char": 834,
+            "exact_quote": "The core of this approach is the representation of the space of candidate structures as a linear superposition of all possible atomic compositions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-23c78c94dbe3",
+            "start_char": 687
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The core of the quantum algorithm for material design is the representation of the space of candidate structures as a linear superposition of all possible atomic compositions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9bef8fb81a1d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005979684062805412,
+          "nli_entailment_score": 0.11396358925779329,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2c07d7f762c0",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:20Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "resides in",
+          "predicate_span": {
+            "start_char": 1136,
+            "end_char": 1146,
+            "surface": "resides in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1118,
+            "end_char": 1146
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9bef8fb81a1d",
+              "start_char": 1118,
+              "end_char": 1135,
+              "surface": "quantum advantage"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2c07d7f762c0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c891d7ff357f62872adf090681862cd6d12dd037d4cf62c505691dc75fd3c782",
+            "end_char": 1290,
+            "exact_quote": "The quantum advantage resides in the efficient calculation of the electronic structure properties together with the sampling of the exponentially large chemical compound space.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-23c78c94dbe3",
+            "start_char": 1114
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The quantum advantage of the alchemical material-design algorithm resides in the efficient calculation of the electronic structure properties together with the sampling of the exponentially large chemical compound space.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9bef8fb81a1d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006720240680212335,
+          "nli_entailment_score": 0.0809102550565938,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9345cda586bf",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:22Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables",
+          "predicate_span": {
+            "start_char": 1031,
+            "end_char": 1038,
+            "surface": "enables"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1018,
+            "end_char": 1038
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2dfce49f4b2f",
+              "start_char": 1018,
+              "end_char": 1030,
+              "surface": "TSP solution"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9345cda586bf",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:27637033ac3a500963f2af2d972a083c93e7cd38699d23f14b1100f9c229a7fe",
+            "end_char": 1124,
+            "exact_quote": "The TSP solution enables the guide tree to be constructed with linear time overhead using the molecular clock.",
+            "role": "evidence",
+            "section_locator": "sec-004: Results",
+            "source_id": "DIP-SRC-916b7c55be44",
+            "start_char": 1014
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a guide tree construction algorithm based on quantum annealing, the TSP solution enables the guide tree to be constructed with linear time overhead using the molecular clock.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2dfce49f4b2f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0030592640410262843,
+          "nli_entailment_score": 0.1477425779774166,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ecf473cb7160",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:22Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed",
+          "predicate_span": {
+            "start_char": 1346,
+            "end_char": 1352,
+            "surface": "showed"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1317,
+            "end_char": 1352
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2dfce49f4b2f",
+              "start_char": 1317,
+              "end_char": 1329,
+              "surface": "Benchmarking"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ecf473cb7160",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:27637033ac3a500963f2af2d972a083c93e7cd38699d23f14b1100f9c229a7fe",
+            "end_char": 1459,
+            "exact_quote": "Benchmarking on BAliBASE 3.0 showed no statistically significant differences in alignment scores between our method and classical guide trees.",
+            "role": "evidence",
+            "section_locator": "sec-004: Results",
+            "source_id": "DIP-SRC-916b7c55be44",
+            "start_char": 1317
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Benchmarking on BAliBASE showed no statistically significant differences in alignment scores between the quantum-annealing guide tree method and classical guide trees.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2dfce49f4b2f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 60
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.04410084664859073,
+          "nli_entailment_score": 0.3965840141710477,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6e5b947fff88",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:22Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was better than",
+          "predicate_span": {
+            "start_char": 1536,
+            "end_char": 1551,
+            "surface": "was better than"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1488,
+            "end_char": 1551
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2dfce49f4b2f",
+              "start_char": 1488,
+              "end_char": 1521,
+              "surface": "empirical wall-clock time scaling"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6e5b947fff88",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:27637033ac3a500963f2af2d972a083c93e7cd38699d23f14b1100f9c229a7fe",
+            "end_char": 1594,
+            "exact_quote": "When Concorde was used, the empirical wall-clock time scaling of our method was better than that of the textbook UPGMA implementation.",
+            "role": "evidence",
+            "section_locator": "sec-004: Results",
+            "source_id": "DIP-SRC-916b7c55be44",
+            "start_char": 1460
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "When Concorde was used, the empirical wall-clock time scaling of the TSP-based guide tree method was better than that of the textbook UPGMA implementation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2dfce49f4b2f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.014047836124124857,
+          "nli_entailment_score": 0.13062446362865954,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-df25e1b8d1be",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:24Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "encodes",
+          "predicate_span": {
+            "start_char": 581,
+            "end_char": 588,
+            "surface": "encodes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 539,
+            "end_char": 588
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e13ffb1f0b7b",
+              "start_char": 539,
+              "end_char": 575,
+              "surface": "repetitive amplitude encoding method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-df25e1b8d1be",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:37f3c435509af293454c1a857020b9b28ecdf902850b89a0db6f4a2900df7e91",
+            "end_char": 691,
+            "exact_quote": "a repetitive amplitude encoding method that encodes the probability amplitudes of multiple qubit blocks by repeatedly using the same set of classical data",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e00838544ec6",
+            "start_char": 537
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "A repetitive amplitude encoding method for quantum neural networks encodes the probability amplitudes of multiple qubit blocks by repeatedly using the same set of classical data.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e13ffb1f0b7b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 72
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004226810472450402,
+          "nli_entailment_score": 0.281843901456573,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b911e3b8d5ea",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:24Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is superior to",
+          "predicate_span": {
+            "start_char": 992,
+            "end_char": 1006,
+            "surface": "is superior to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 962,
+            "end_char": 1006
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e13ffb1f0b7b",
+              "start_char": 962,
+              "end_char": 991,
+              "surface": "repetitive amplitude encoding"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b911e3b8d5ea",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:37f3c435509af293454c1a857020b9b28ecdf902850b89a0db6f4a2900df7e91",
+            "end_char": 1020,
+            "exact_quote": "when the number of classes is fixed, the repetitive amplitude encoding is superior to other methods",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e00838544ec6",
+            "start_char": 921
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "When the number of classes is fixed, the repetitive amplitude encoding is superior to other encoding methods for quantum neural networks.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e13ffb1f0b7b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0015964632252021458,
+          "nli_entailment_score": 0.011743450413826979,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3877ba112d2f",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:24Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperforms",
+          "predicate_span": {
+            "start_char": 1189,
+            "end_char": 1200,
+            "surface": "outperforms"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1122,
+            "end_char": 1200
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e13ffb1f0b7b",
+              "start_char": 1122,
+              "end_char": 1166,
+              "surface": "performance of repetitive amplitude encoding"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3877ba112d2f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:37f3c435509af293454c1a857020b9b28ecdf902850b89a0db6f4a2900df7e91",
+            "end_char": 1264,
+            "exact_quote": "when the number of hidden layers in QNN is fixed, as the number of classes increases, the performance of repetitive amplitude encoding not only consistently outperforms other methods, but this advantage becomes increasingly apparent",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e00838544ec6",
+            "start_char": 1032
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "When the number of hidden layers in a quantum neural network (QNN) is fixed and the number of classes increases, the performance of repetitive amplitude encoding consistently outperforms other methods, and this advantage becomes increasingly apparent.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e13ffb1f0b7b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 39
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.021481897020503887,
+          "nli_entailment_score": 0.6069698509229119,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4385528f06c2",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:26Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal",
+          "predicate_span": {
+            "start_char": 946,
+            "end_char": 952,
+            "surface": "reveal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 938,
+            "end_char": 952
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b16251016e53",
+              "start_char": 938,
+              "end_char": 945,
+              "surface": "results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4385528f06c2",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d855617ecbb2caeece2a3d8ac071e95431296ac10451d9acd48355c895c5a995",
+            "end_char": 1055,
+            "exact_quote": "The results reveal an inverse relationship between the effectiveness of DD and the inherent performance of the algorithm.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2ca358b3699d",
+            "start_char": 934
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The results reveal an inverse relationship between the effectiveness of DD (dynamical decoupling) and the inherent performance of the algorithm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b16251016e53",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.016142496479798516,
+          "nli_entailment_score": 0.23359260196765053,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7556f0b5a731",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:26Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improving performance",
+          "predicate_span": {
+            "start_char": 1144,
+            "end_char": 1165,
+            "surface": "improving performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1100,
+            "end_char": 1165
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b16251016e53",
+              "start_char": 1100,
+              "end_char": 1140,
+              "surface": "gate directionality and circuit symmetry"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7556f0b5a731",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d855617ecbb2caeece2a3d8ac071e95431296ac10451d9acd48355c895c5a995",
+            "end_char": 1165,
+            "exact_quote": "we emphasize the importance of gate directionality and circuit symmetry in improving performance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2ca358b3699d",
+            "start_char": 1069
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The authors of a dynamical decoupling study emphasize the importance of gate directionality and circuit symmetry in improving performance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b16251016e53",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 82
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002512322350326823,
+          "nli_entailment_score": 0.17646954144798524,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-08e6f9241a73",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:29Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "unitarizes",
+          "predicate_span": {
+            "start_char": 877,
+            "end_char": 887,
+            "surface": "unitarizes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 872,
+            "end_char": 887
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-862341ad53fe",
+              "start_char": 872,
+              "end_char": 876,
+              "surface": "VQUE"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-08e6f9241a73",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3991ad6aae2643d777f829d09e3b3054abb0052d529f99dfe686a3f088e75f98",
+            "end_char": 990,
+            "exact_quote": "VQUE unitarizes the eigenvalue problem to a procedure of searching unitary transformation matrices via quantum devices",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-83970a761741",
+            "start_char": 872
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The Variational Quantum Universal Eigensolver (VQUE) unitarizes the eigenvalue problem to a procedure of searching unitary transformation matrices via quantum devices.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-862341ad53fe",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 65
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.012430308927913216,
+          "nli_entailment_score": 0.34710167585417573,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c5ffd8e9ddc7",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:29Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "efficiently identifies",
+          "predicate_span": {
+            "start_char": 1469,
+            "end_char": 1491,
+            "surface": "efficiently identifies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1462,
+            "end_char": 1491
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-32f3a594465b",
+              "start_char": 1462,
+              "end_char": 1468,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c5ffd8e9ddc7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3991ad6aae2643d777f829d09e3b3054abb0052d529f99dfe686a3f088e75f98",
+            "end_char": 1562,
+            "exact_quote": "this method efficiently identifies whether a unitary operator is triangular with respect to a given basis",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-83970a761741",
+            "start_char": 1457
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The Quantum Process Snapshot method used in VQUE efficiently identifies whether a unitary operator is triangular with respect to a given basis.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-32f3a594465b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004755707869639134,
+          "nli_entailment_score": 0.031160032896325296,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b8937b8b4914",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-20T14:13:31Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "transform",
+          "predicate_span": {
+            "start_char": 687,
+            "end_char": 696,
+            "surface": "transform"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 599,
+            "end_char": 696
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-79856492c13d",
+              "start_char": 599,
+              "end_char": 647,
+              "surface": "high-fidelity qubit readout and feedback control"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b8937b8b4914",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5456e011da7557e597c367f2a3813d9292031da607b337c518eeb2214581e0cf",
+            "end_char": 770,
+            "exact_quote": "by integrating recent developments in high-fidelity qubit readout and feedback control in circuit quantum electrodynamics, we transform a state-of-the-art transmon into its own real-time charge-parity detector",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-366927609da1",
+            "start_char": 561
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Integrating high-fidelity qubit readout and feedback control in circuit quantum electrodynamics, researchers transform a state-of-the-art transmon into its own real-time charge-parity detector.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-79856492c13d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004316005205777327,
+          "nli_entailment_score": 0.9629564065787364,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-800fdd40a3c5",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:31Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "does not presently bottleneck",
+          "predicate_span": {
+            "start_char": 1041,
+            "end_char": 1070,
+            "surface": "does not presently bottleneck"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1016,
+            "end_char": 1070
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8efb7416dbd8",
+              "start_char": 1016,
+              "end_char": 1040,
+              "surface": "quasiparticle tunnelling"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-800fdd40a3c5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5456e011da7557e597c367f2a3813d9292031da607b337c518eeb2214581e0cf",
+            "end_char": 1154,
+            "exact_quote": "The millisecond timescales measured demonstrate that quasiparticle tunnelling does not presently bottleneck transmon qubit coherence, leaving room for yet another order of magnitude increase.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-366927609da1",
+            "start_char": 963
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The millisecond timescales measured for quasiparticle tunnelling in a transmon demonstrate that quasiparticle tunnelling does not presently bottleneck transmon qubit coherence, leaving room for yet another order of magnitude increase.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8efb7416dbd8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013913245373155022,
+          "nli_entailment_score": 0.8627967125805709,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-20d70eab64aa",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:31Z",
+      "task_id": "DIP-TSK-20261220-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "isolate",
+          "predicate_span": {
+            "start_char": 856,
+            "end_char": 863,
+            "surface": "isolate"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 796,
+            "end_char": 863
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8efb7416dbd8",
+              "start_char": 796,
+              "end_char": 824,
+              "surface": "tunnelling of quasiparticles"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-20d70eab64aa",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5456e011da7557e597c367f2a3813d9292031da607b337c518eeb2214581e0cf",
+            "end_char": 962,
+            "exact_quote": "We directly measure the tunnelling of quasiparticles across the single junction and isolate the contribution of this tunnelling to qubit relaxation and dephasing, without reliance on theory.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-366927609da1",
+            "start_char": 772
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a transmon qubit, researchers directly measure the tunnelling of quasiparticles across the single junction and isolate the contribution of this tunnelling to qubit relaxation and dephasing, without reliance on theory.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8efb7416dbd8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 28
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.018106843450772122,
+          "nli_entailment_score": 0.7206714024926287,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:31Z"
+        }
+      }
     }
   ]
 }
