@@ -5024,6 +5024,980 @@
           "verified_at": "2026-12-20T00:22:47Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-e7c3efc45f43",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:54Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is inspired by",
+          "predicate_span": {
+            "start_char": 249,
+            "end_char": 263,
+            "surface": "is inspired by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 238,
+            "end_char": 263
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-940deb788350",
+              "start_char": 238,
+              "end_char": 248,
+              "surface": "The design"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e7c3efc45f43",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1e8582d40a090f4f01f6008c1f3b275049fbf1c3bba1de8d13459751077bdd3a",
+            "end_char": 288,
+            "exact_quote": "The design is inspired by a delta robot structure.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-abed03d2b68e",
+            "start_char": 238
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The design of the new soft parallel robot is inspired by a delta robot structure.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-940deb788350",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0018695342363108795,
+          "nli_entailment_score": 0.054178477329162956,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-27e13e97782c",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:55Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is validated experimentally",
+          "predicate_span": {
+            "start_char": 881,
+            "end_char": 908,
+            "surface": "is validated experimentally"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 871,
+            "end_char": 922
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d51297d74708",
+              "start_char": 871,
+              "end_char": 880,
+              "surface": "the model"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6,
+              "unit": "DOF",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 917,
+              "end_char": 922,
+              "surface": "6-DOF"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-27e13e97782c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1e8582d40a090f4f01f6008c1f3b275049fbf1c3bba1de8d13459751077bdd3a",
+            "end_char": 955,
+            "exact_quote": "The complex nonlinear dynamics of the soft robot are numerically modeled, and the model is validated experimentally using a 6-DOF electromagnetic position sensor.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-abed03d2b68e",
+            "start_char": 793
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a 2024 study, the soft robot's complex nonlinear dynamics are numerically modeled, and the model is validated experimentally using a 6-DOF electromagnetic position sensor.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d51297d74708",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006200561281199087,
+          "nli_entailment_score": 0.0242852851100698,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b8c5405f59d9",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:55Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are typically low in structural stiffness",
+          "predicate_span": {
+            "start_char": 379,
+            "end_char": 420,
+            "surface": "are typically low in structural stiffness"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 337,
+            "end_char": 420
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c64d10931b20",
+              "start_char": 337,
+              "end_char": 371,
+              "surface": "traditional soft serial robot arms"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b8c5405f59d9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1e8582d40a090f4f01f6008c1f3b275049fbf1c3bba1de8d13459751077bdd3a",
+            "end_char": 440,
+            "exact_quote": "It is engineered to overcome the limitations of traditional soft serial robot arms, which are typically low in structural stiffness and blocking force.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-abed03d2b68e",
+            "start_char": 289
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The new soft parallel robot is engineered to overcome the limitations of traditional soft serial robot arms, which are typically low in structural stiffness and blocking force.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c64d10931b20",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0026859948923481287,
+          "nli_entailment_score": 0.07491007114173237,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d2e7e89f5232",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:56Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were incorporated into",
+          "predicate_span": {
+            "start_char": 870,
+            "end_char": 892,
+            "surface": "were incorporated into"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 844,
+            "end_char": 892
+          },
+          "modality_marker": {
+            "start_char": 897,
+            "end_char": 905,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3845f11f7ad4",
+              "start_char": 844,
+              "end_char": 869,
+              "surface": "effects of robot dynamics"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d2e7e89f5232",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea41e09243358cc9bbe4b64798b93ff36b0c96b86d6f7a8fcd7788770befe06e",
+            "end_char": 977,
+            "exact_quote": "the effects of robot dynamics were incorporated into the proposed controller without prior knowledge of the exact parameters of the robot",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4903817623dd",
+            "start_char": 840
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The effects of robot dynamics were incorporated into the proposed sliding mode path-tracking controller.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3845f11f7ad4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 59
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.029947729750565956,
+          "nli_entailment_score": 0.40737209283137954,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d44c0bb63fc2",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:57Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were conducted to compare",
+          "predicate_span": {
+            "start_char": 991,
+            "end_char": 1016,
+            "surface": "were conducted to compare"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 979,
+            "end_char": 1016
+          },
+          "modality_marker": {
+            "start_char": 1021,
+            "end_char": 1029,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4c1fde677ed",
+              "start_char": 979,
+              "end_char": 990,
+              "surface": "Simulations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d44c0bb63fc2",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea41e09243358cc9bbe4b64798b93ff36b0c96b86d6f7a8fcd7788770befe06e",
+            "end_char": 1214,
+            "exact_quote": "Simulations were conducted to compare the proposed control system with a widely used approach to demonstrate the effectiveness of the proposed controller in tight maneuvers, particularly at directional discontinuity and/or sharp turns.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4903817623dd",
+            "start_char": 979
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Simulations were conducted to compare the proposed sliding mode path-tracking controller with a widely used approach to demonstrate its effectiveness in tight maneuvers, particularly at directional discontinuity and/or sharp turns.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4c1fde677ed",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 68
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02629620116555508,
+          "nli_entailment_score": 0.3240511361381542,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4f2ff9face5a",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:57Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was verified through real-time experimental tests",
+          "predicate_span": {
+            "start_char": 1238,
+            "end_char": 1287,
+            "surface": "was verified through real-time experimental tests"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1228,
+            "end_char": 1287
+          },
+          "modality_marker": {
+            "start_char": 1219,
+            "end_char": 1227,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-df6377bb2815",
+              "start_char": 1228,
+              "end_char": 1237,
+              "surface": "technique"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4f2ff9face5a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea41e09243358cc9bbe4b64798b93ff36b0c96b86d6f7a8fcd7788770befe06e",
+            "end_char": 1321,
+            "exact_quote": "The proposed technique was verified through real-time experimental tests using a differential drive robot.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4903817623dd",
+            "start_char": 1215
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The proposed sliding mode path-tracking technique was verified through real-time experimental tests using a differential drive robot.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-df6377bb2815",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010978154001872877,
+          "nli_entailment_score": 0.39131009155318147,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-711438144c6a",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:59Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved",
+          "predicate_span": {
+            "start_char": 1190,
+            "end_char": 1198,
+            "surface": "achieved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1180,
+            "end_char": 1241
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5760d61cf39d",
+              "start_char": 1180,
+              "end_char": 1189,
+              "surface": "ATP-VPDSG"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 91.2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1236,
+              "end_char": 1241,
+              "surface": "91.2%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-711438144c6a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a33db467bdcdd3d3505c09352b564d3ba1725dd50d1cb7fc8e25fec7f539936b",
+            "end_char": 1338,
+            "exact_quote": "Results showed that ATP-VPDSG achieved an average task planning accuracy of 91.2% and a task execution success rate of 74.67%, outperforming the selected task planning baselines.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02a280017360",
+            "start_char": 1160
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a 2026 study, the ATP-VPDSG robot task planner achieved an average task planning accuracy of 91.2% and a task execution success rate of 74.67%, outperforming the selected task planning baselines.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5760d61cf39d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011536246927435403,
+          "nli_entailment_score": 0.15804006658796677,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9e8e8180a53d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:59Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "verified",
+          "predicate_span": {
+            "start_char": 1356,
+            "end_char": 1364,
+            "surface": "verified"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1339,
+            "end_char": 1364
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5760d61cf39d",
+              "start_char": 1339,
+              "end_char": 1355,
+              "surface": "Ablation studies"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9e8e8180a53d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a33db467bdcdd3d3505c09352b564d3ba1725dd50d1cb7fc8e25fec7f539936b",
+            "end_char": 1486,
+            "exact_quote": "Ablation studies verified that video priors and dynamic scene graphs exerted complementary effects on logical constraints and physical feasibility.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02a280017360",
+            "start_char": 1339
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Ablation studies of the ATP-VPDSG planner verified that video priors and dynamic scene graphs exerted complementary effects on logical constraints and physical feasibility.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5760d61cf39d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008684035993466687,
+          "nli_entailment_score": 0.15204132448575958,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5553a87baafd",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:59Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was further incorporated",
+          "predicate_span": {
+            "start_char": 929,
+            "end_char": 953,
+            "surface": "was further incorporated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 870,
+            "end_char": 953
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-512bc0b9a8a0",
+              "start_char": 870,
+              "end_char": 899,
+              "surface": "dual-track feedback mechanism"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5553a87baafd",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a33db467bdcdd3d3505c09352b564d3ba1725dd50d1cb7fc8e25fec7f539936b",
+            "end_char": 1030,
+            "exact_quote": "A dual-track feedback mechanism based on visual expectations was further incorporated to enable failure diagnosis and adaptive replanning in complex environments.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02a280017360",
+            "start_char": 868
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "A dual-track feedback mechanism based on visual expectations was further incorporated into the ATP-VPDSG planner to enable failure diagnosis and adaptive replanning in complex environments.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-512bc0b9a8a0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005329354821833642,
+          "nli_entailment_score": 0.20388000878946316,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4e3ad6e880b4",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:01Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were essential for stable standing",
+          "predicate_span": {
+            "start_char": 1462,
+            "end_char": 1496,
+            "surface": "were essential for stable standing"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1427,
+            "end_char": 1496
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2a664d2a8b30",
+              "start_char": 1427,
+              "end_char": 1440,
+              "surface": "ankle muscles"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4e3ad6e880b4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9ddf953a67b01aad193826f49b8de5144431189ed59f5581de2610944e0894dc",
+            "end_char": 1552,
+            "exact_quote": "ankle muscles, such as the soleus, were essential for stable standing mainly through their passive morphological contribution",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7659c97e3a23",
+            "start_char": 1427
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In the robot, ankle muscles, such as the soleus, were essential for stable standing mainly through their passive morphological contribution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2a664d2a8b30",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007029284988123258,
+          "nli_entailment_score": 0.1337997563476953,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9dd564b67b30",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:03Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is designed",
+          "predicate_span": {
+            "start_char": 792,
+            "end_char": 803,
+            "surface": "is designed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 734,
+            "end_char": 803
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6135a296a201",
+              "start_char": 734,
+              "end_char": 752,
+              "surface": "CPG coupling model"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9dd564b67b30",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:30f8212aab5cf8b52314b762830e2070bd583bdbdd1f8657fef4ea6da79a104c",
+            "end_char": 803,
+            "exact_quote": "a CPG coupling model incorporating spinal motion parameters is designed",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a27f13430fc3",
+            "start_char": 732
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For a quadruped robot with an actuated spinal joint, a CPG coupling model incorporating spinal motion parameters is designed.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6135a296a201",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0008586618865478187,
+          "nli_entailment_score": 0.014731472200698701,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0d9acc90bc5d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:03Z",
+      "task_id": "DIP-TSK-20261220-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are conducted on various obstacle terrains",
+          "predicate_span": {
+            "start_char": 1045,
+            "end_char": 1087,
+            "surface": "are conducted on various obstacle terrains"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1033,
+            "end_char": 1087
+          },
+          "modality_marker": {
+            "start_char": 1104,
+            "end_char": 1112,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cd5711c6813b",
+              "start_char": 1033,
+              "end_char": 1044,
+              "surface": "experiments"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0d9acc90bc5d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:30f8212aab5cf8b52314b762830e2070bd583bdbdd1f8657fef4ea6da79a104c",
+            "end_char": 1122,
+            "exact_quote": "experiments are conducted on various obstacle terrains to validate the proposed algorithm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a27f13430fc3",
+            "start_char": 1033
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Robot experiments are conducted on various obstacle terrains to validate the proposed gait-optimization algorithm for the spinal quadruped robot.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cd5711c6813b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006514794482961455,
+          "nli_entailment_score": 0.05486166239233969,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:03Z"
+        }
+      }
     }
   ]
 }
