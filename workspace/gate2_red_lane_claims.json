@@ -875,6 +875,1211 @@
           "verified_at": "2026-12-20T14:12:47Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-7801199f819d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:52Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was the finding most significantly associated with XLAS",
+          "predicate_span": {
+            "start_char": 1313,
+            "end_char": 1368,
+            "surface": "was the finding most significantly associated with XLAS"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1253,
+            "end_char": 1381
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-561777647cd7",
+              "start_char": 1253,
+              "end_char": 1277,
+              "surface": "metabolite at m/z 278.43"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 278.43,
+              "unit": "m/z",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1271,
+              "end_char": 1277,
+              "surface": "278.43"
+            },
+            {
+              "value": 0.752,
+              "unit": "AUC",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1376,
+              "end_char": 1381,
+              "surface": "0.752"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7801199f819d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1a2dbaf6ea167b03a1e11c582511004f9df5da93d9e31a9e81e23b5d267b8dab",
+            "end_char": 1382,
+            "exact_quote": "The metabolite at m/z 278.43, assigned to urinary homocysteine, was the finding most significantly associated with XLAS (AUC = 0.752)",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-3bbe242c6467",
+            "start_char": 1249
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the metabolite at m/z 278.43, assigned to urinary homocysteine, was the finding most significantly associated with XLAS (AUC = 0.752).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-561777647cd7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003435475361916795,
+          "nli_entailment_score": 0.9261999121789257,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2b890eb7b646",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:52Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "tolerated high concentrations of salt and protein",
+          "predicate_span": {
+            "start_char": 1155,
+            "end_char": 1204,
+            "surface": "tolerated high concentrations of salt and protein"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1146,
+            "end_char": 1204
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2d56b7b2596b",
+              "start_char": 1146,
+              "end_char": 1154,
+              "surface": "platform"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2b890eb7b646",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1a2dbaf6ea167b03a1e11c582511004f9df5da93d9e31a9e81e23b5d267b8dab",
+            "end_char": 1248,
+            "exact_quote": "The platform tolerated high concentrations of salt and protein and was applicable to both urine and serum.",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-3bbe242c6467",
+            "start_char": 1142
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The MXene@AuNWs platform tolerated high concentrations of salt and protein and was applicable to both urine and serum.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2d56b7b2596b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 33
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011173616011898238,
+          "nli_entailment_score": 0.6676728232046368,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b3a70657eef8",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:54Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits a single-phase body-centered cubic (BCC) crystal structure",
+          "predicate_span": {
+            "start_char": 456,
+            "end_char": 523,
+            "surface": "exhibits a single-phase body-centered cubic (BCC) crystal structure"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 391,
+            "end_char": 564
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c06045bf7792",
+              "start_char": 391,
+              "end_char": 418,
+              "surface": "Ni-containing HEA thin film"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.6,
+              "unit": "at. %",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 446,
+              "end_char": 455,
+              "surface": "3.6 at. %"
+            },
+            {
+              "value": 0.316,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 556,
+              "end_char": 564,
+              "surface": "0.316 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b3a70657eef8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c5dfef4a7afdb5a6f1f41e291bdd0a6d287059b1dc8acea622e7ea521f98ab4c",
+            "end_char": 565,
+            "exact_quote": "The Ni-containing HEA thin film with a Ni concentration of 3.6 at. % exhibits a single-phase body-centered cubic (BCC) crystal structure with a lattice parameter of a = 0.316 nm.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-381f533fe981",
+            "start_char": 387
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the Ni-containing HEA thin film with a Ni concentration of 3.6 at. % exhibits a single-phase body-centered cubic (BCC) crystal structure with a lattice parameter of a = 0.316 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c06045bf7792",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002194171218202712,
+          "nli_entailment_score": 0.9615807649324395,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-026642f2fbc3",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-20T14:12:57Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "evolves from a semimetal to a strong metal",
+          "predicate_span": {
+            "start_char": 1014,
+            "end_char": 1056,
+            "surface": "evolves from a semimetal to a strong metal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 983,
+            "end_char": 1056
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-92113730ea62",
+              "start_char": 983,
+              "end_char": 1013,
+              "surface": "quantum-confined topmost layer"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-026642f2fbc3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dbc961c60bd8eb04c9c09990185c25b72d86477ac1714c77ee663f7653eb76cc",
+            "end_char": 1127,
+            "exact_quote": "The quantum-confined topmost layer evolves from a semimetal to a strong metal with a Lifshitz transition departing substantially from the bulk band.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e79927949cf0",
+            "start_char": 979
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The quantum-confined topmost layer evolves from a semimetal to a strong metal with a Lifshitz transition departing substantially from the bulk band.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-92113730ea62",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005110589752840827,
+          "nli_entailment_score": 0.9546250473811513,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-26fa6cc8a72d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:00Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has 69 possible phonon modes",
+          "predicate_span": {
+            "start_char": 689,
+            "end_char": 717,
+            "surface": "has 69 possible phonon modes"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 607,
+            "end_char": 740
+          },
+          "modality_marker": {
+            "start_char": 696,
+            "end_char": 704,
+            "surface": "possible"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1e25d1ac6169",
+              "start_char": 607,
+              "end_char": 688,
+              "surface": "van der Waals semimetal with broken inversion symmetry and 24 atoms per unit cell"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 24,
+              "unit": "atoms per unit cell",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 666,
+              "end_char": 668,
+              "surface": "24"
+            },
+            {
+              "value": 69,
+              "unit": "phonon modes",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 693,
+              "end_char": 695,
+              "surface": "69"
+            },
+            {
+              "value": 19,
+              "unit": "modes",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 738,
+              "end_char": 740,
+              "surface": "19"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-26fa6cc8a72d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3b23b2543164c877bc1686398c27cfa80390ea9e440a562545c6121c6960e7e9",
+            "end_char": 834,
+            "exact_quote": "This van der Waals semimetal with broken inversion symmetry and 24 atoms per unit cell has 69 possible phonon modes of which we measure 19 modes with frequencies and symmetries consistent with Density Functional Theory calculations.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-73b99f6125b4",
+            "start_char": 602
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the NbIrTe4 van der Waals semimetal with broken inversion symmetry and 24 atoms per unit cell has 69 possible phonon modes of which researchers measure 19 modes with frequencies and symmetries consistent with Density Functional Theory calculations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1e25d1ac6169",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 13
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010702566581380836,
+          "nli_entailment_score": 0.8689799907223815,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dfff837dc916",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:02Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "sustains a reductive quenching cycle",
+          "predicate_span": {
+            "start_char": 695,
+            "end_char": 731,
+            "surface": "sustains a reductive quenching cycle"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 731
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1f2bdf77b130",
+              "start_char": 667,
+              "end_char": 694,
+              "surface": "heterogeneous photocatalyst"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dfff837dc916",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dd9d5709466be4455ae8e224bebe1299692cabba3f0b7a3679d73c53e30eedff",
+            "end_char": 843,
+            "exact_quote": "This heterogeneous photocatalyst sustains a reductive quenching cycle in which controlled radical generation, catalyst regeneration and hydrogen evolution are intrinsically coupled.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75f048cdb59",
+            "start_char": 662
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The NPy-Per-COF heterogeneous photocatalyst sustains a reductive quenching cycle in which controlled radical generation, catalyst regeneration and hydrogen evolution are intrinsically coupled.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1f2bdf77b130",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 45
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.039227938028297486,
+          "nli_entailment_score": 0.5542576466489273,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6d3dec371744",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:02Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables dehydrogenative radical cascade reactions",
+          "predicate_span": {
+            "start_char": 855,
+            "end_char": 904,
+            "surface": "enables dehydrogenative radical cascade reactions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 848,
+            "end_char": 904
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1f2bdf77b130",
+              "start_char": 848,
+              "end_char": 854,
+              "surface": "system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6d3dec371744",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dd9d5709466be4455ae8e224bebe1299692cabba3f0b7a3679d73c53e30eedff",
+            "end_char": 1062,
+            "exact_quote": "The system enables dehydrogenative radical cascade reactions between lignin-inspired precursors and structurally diverse unsaturated partners, providing access to a broad range of functionalized aromatic architectures.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75f048cdb59",
+            "start_char": 844
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The NPy-Per-COF photocatalytic system enables dehydrogenative radical cascade reactions between lignin-inspired precursors and structurally diverse unsaturated partners, providing access to a broad range of functionalized aromatic architectures.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1f2bdf77b130",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 59
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.030258002150657277,
+          "nli_entailment_score": 0.4105538026658237,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-db0430c6379c",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:02Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be extended to lignin-derived motifs",
+          "predicate_span": {
+            "start_char": 1256,
+            "end_char": 1296,
+            "surface": "can be extended to lignin-derived motifs"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1234,
+            "end_char": 1296
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1f2bdf77b130",
+              "start_char": 1234,
+              "end_char": 1255,
+              "surface": "photocatalytic system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-db0430c6379c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dd9d5709466be4455ae8e224bebe1299692cabba3f0b7a3679d73c53e30eedff",
+            "end_char": 1296,
+            "exact_quote": "Beyond model substrates, the photocatalytic system can be extended to lignin-derived motifs",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75f048cdb59",
+            "start_char": 1205
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Beyond model substrates, the NPy-Per-COF photocatalytic system can be extended to lignin-derived motifs.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1f2bdf77b130",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 53
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02428584372842288,
+          "nli_entailment_score": 0.4687954470002145,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bae7521fed24",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:02Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "support the view",
+          "predicate_span": {
+            "start_char": 1405,
+            "end_char": 1421,
+            "surface": "support the view"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1378,
+            "end_char": 1421
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1f2bdf77b130",
+              "start_char": 1378,
+              "end_char": 1404,
+              "surface": "Mechanistic investigations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bae7521fed24",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dd9d5709466be4455ae8e224bebe1299692cabba3f0b7a3679d73c53e30eedff",
+            "end_char": 1610,
+            "exact_quote": "Mechanistic investigations support the view that donor-acceptor polarization within the COF promotes efficient charge separation, stabilizes the photocatalyst radical anion and facilitates a PCET-initiated reductive quenching cycle.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75f048cdb59",
+            "start_char": 1378
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Mechanistic investigations support the view that donor-acceptor polarization within the NPy-Per-COF promotes efficient charge separation, stabilizes the photocatalyst radical anion and facilitates a PCET-initiated reductive quenching cycle.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1f2bdf77b130",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 22
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.03800536466564828,
+          "nli_entailment_score": 0.7838668043780262,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-11a26136229e",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:04Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved a high ZT",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 858,
+            "surface": "achieved a high ZT"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 792,
+            "end_char": 875
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-86281868b252",
+              "start_char": 792,
+              "end_char": 839,
+              "surface": "sample with an average particle size of ∼200 nm"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 200,
+              "unit": "nm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 832,
+              "end_char": 839,
+              "surface": "∼200 nm"
+            },
+            {
+              "value": 1.18,
+              "unit": "ZT",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 862,
+              "end_char": 866,
+              "surface": "1.18"
+            },
+            {
+              "value": 300,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 870,
+              "end_char": 875,
+              "surface": "300 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-11a26136229e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ae0ce8e012c4142154c0db6831ab094d6d9cb09e452939198153de8a1658093d",
+            "end_char": 875,
+            "exact_quote": "The sample with an average particle size of ∼200 nm achieved a high ZT of 1.18 at 300 K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de1a2f7c4bf3",
+            "start_char": 788
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the Bi0.3Sb1.7Te3 sample with an average particle size of ∼200 nm achieved a high ZT of 1.18 at 300 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-86281868b252",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 13
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00373196855964232,
+          "nli_entailment_score": 0.8717732458450439,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2feee148b9f0",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-20T14:13:04Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited excellent Seebeck coefficient",
+          "predicate_span": {
+            "start_char": 553,
+            "end_char": 592,
+            "surface": "exhibited excellent Seebeck coefficient"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 546,
+            "end_char": 592
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-86281868b252",
+              "start_char": 546,
+              "end_char": 552,
+              "surface": "sample"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2feee148b9f0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ae0ce8e012c4142154c0db6831ab094d6d9cb09e452939198153de8a1658093d",
+            "end_char": 621,
+            "exact_quote": "The cold-press sintered sample exhibited excellent Seebeck coefficient and electrical conductivity.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de1a2f7c4bf3",
+            "start_char": 522
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The cold-press sintered sample exhibited excellent Seebeck coefficient and electrical conductivity.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-86281868b252",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0022582802055093132,
+          "nli_entailment_score": 0.9753380351720242,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a37eaf5d0feb",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:06Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "decreased by",
+          "predicate_span": {
+            "start_char": 1442,
+            "end_char": 1454,
+            "surface": "decreased by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1420,
+            "end_char": 1460
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70c6a0a03084",
+              "start_char": 1420,
+              "end_char": 1441,
+              "surface": "THD rates of I2V type"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 27.2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1455,
+              "end_char": 1460,
+              "surface": "27.2%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a37eaf5d0feb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0be2addd1dad6e99abbbce51f9b6e2e0d334b3dec8dffea1b60d07d4e0da13a0",
+            "end_char": 1461,
+            "exact_quote": "Compared with V type, the THD rates of I2V type decreased by 27.2%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8c41f81e648a",
+            "start_char": 1394
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, compared with V type, the THD rates of I2V type decreased by 27.2%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70c6a0a03084",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 24
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005611277686985354,
+          "nli_entailment_score": 0.7578894581554004,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3d8d9d9d4c08",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-20T14:13:06Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is primarily influenced by the operating frequency",
+          "predicate_span": {
+            "start_char": 716,
+            "end_char": 766,
+            "surface": "is primarily influenced by the operating frequency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 706,
+            "end_char": 766
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-07b9fe064e68",
+              "start_char": 706,
+              "end_char": 715,
+              "surface": "Iron loss"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3d8d9d9d4c08",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0be2addd1dad6e99abbbce51f9b6e2e0d334b3dec8dffea1b60d07d4e0da13a0",
+            "end_char": 842,
+            "exact_quote": "Iron loss is primarily influenced by the operating frequency, as well as the amplitude and harmonic content of the air gap flux density.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8c41f81e648a",
+            "start_char": 706
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Iron loss is primarily influenced by the operating frequency, as well as the amplitude and harmonic content of the air gap flux density.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-07b9fe064e68",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0023254217382925072,
+          "nli_entailment_score": 0.9723596188365322,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bf4d3a3108fd",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:13:06Z",
+      "task_id": "DIP-TSK-20261220-0022",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrates greater accuracy",
+          "predicate_span": {
+            "start_char": 535,
+            "end_char": 564,
+            "surface": "demonstrates greater accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 504,
+            "end_char": 564
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7d51658b6027",
+              "start_char": 504,
+              "end_char": 534,
+              "surface": "orthogonal decomposition model"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bf4d3a3108fd",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0be2addd1dad6e99abbbce51f9b6e2e0d334b3dec8dffea1b60d07d4e0da13a0",
+            "end_char": 608,
+            "exact_quote": "Among these, the orthogonal decomposition model demonstrates greater accuracy and is relatively straightforward to apply.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8c41f81e648a",
+            "start_char": 487
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:13:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Among three models for calculating iron loss, the orthogonal decomposition model demonstrates greater accuracy and is relatively straightforward to apply.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7d51658b6027",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0034194376426766827,
+          "nli_entailment_score": 0.014593400729001664,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:13:06Z"
+        }
+      }
     }
   ]
 }
