@@ -3754,6 +3754,641 @@
           "verified_at": "2026-12-20T00:22:21Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-e894974c8a0a",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:28Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is maximized",
+          "predicate_span": {
+            "start_char": 1029,
+            "end_char": 1041,
+            "surface": "is maximized"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1009,
+            "end_char": 1041
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1cc902d9d4b7",
+              "start_char": 1009,
+              "end_char": 1028,
+              "surface": "healing performance"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e894974c8a0a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d1f6fbbdcd299280238f6268ccbc25bb7e71b71b45487a975f137de4979a540a",
+            "end_char": 1105,
+            "exact_quote": "The synthesis reveals that healing performance is maximized within intermediate filler contents near the percolation regime",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7410f0445e53",
+            "start_char": 982
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "A literature synthesis reveals that healing performance is maximized within intermediate filler contents near the percolation regime.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1cc902d9d4b7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 24
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004127065450222412,
+          "nli_entailment_score": 0.7623794533639229,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e6eb7cbdcd4e",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:28Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "commonly suppresses healing",
+          "predicate_span": {
+            "start_char": 1144,
+            "end_char": 1171,
+            "surface": "commonly suppresses healing"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1115,
+            "end_char": 1171
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e3b167ccc57f",
+              "start_char": 1115,
+              "end_char": 1143,
+              "surface": "excessive nanofiller loading"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e6eb7cbdcd4e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d1f6fbbdcd299280238f6268ccbc25bb7e71b71b45487a975f137de4979a540a",
+            "end_char": 1269,
+            "exact_quote": "excessive nanofiller loading commonly suppresses healing by nanoscale confinement and interphase immobilization despite improving modulus and conductivity",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7410f0445e53",
+            "start_char": 1115
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In self-healing composites, excessive nanofiller loading commonly suppresses healing by nanoscale confinement and interphase immobilization despite improving modulus and conductivity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e3b167ccc57f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 20
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004546894619805232,
+          "nli_entailment_score": 0.7991518535954377,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-94e916cc7ee1",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:28Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "links polymer network architecture",
+          "predicate_span": {
+            "start_char": 720,
+            "end_char": 754,
+            "surface": "links polymer network architecture"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 694,
+            "end_char": 754
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1cc902d9d4b7",
+              "start_char": 694,
+              "end_char": 714,
+              "surface": "integrated framework"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-94e916cc7ee1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d1f6fbbdcd299280238f6268ccbc25bb7e71b71b45487a975f137de4979a540a",
+            "end_char": 842,
+            "exact_quote": "we develop an integrated framework that links polymer network architecture, nanofiller geometry/percolation behavior, and interfacial dynamics to healing kinetics",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7410f0445e53",
+            "start_char": 680
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The review develops an integrated framework that links polymer network architecture, nanofiller geometry/percolation behavior, and interfacial dynamics to healing kinetics.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1cc902d9d4b7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 23
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007058476592291335,
+          "nli_entailment_score": 0.770808687725632,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-06bb79c66796",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:33Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "primarily governs the load levels",
+          "predicate_span": {
+            "start_char": 1246,
+            "end_char": 1279,
+            "surface": "primarily governs the load levels"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1234,
+            "end_char": 1279
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4120f5397cbd",
+              "start_char": 1234,
+              "end_char": 1245,
+              "surface": "Temperature"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-06bb79c66796",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0fbb9c4cbb0961318b100b97e747328092d0cab789c5fb4ce0d890e7b1c13e24",
+            "end_char": 1326,
+            "exact_quote": "Temperature primarily governs the load levels through the superelastic response of the alloy",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-1695dff63860",
+            "start_char": 1234
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Temperature primarily governs the load levels of the NiTi auxetic structures through the superelastic response of the alloy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4120f5397cbd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002260763215135703,
+          "nli_entailment_score": 0.04891489862420246,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a8cd3c31cbfb",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:33Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are mainly controlled by the structural geometry",
+          "predicate_span": {
+            "start_char": 1389,
+            "end_char": 1437,
+            "surface": "are mainly controlled by the structural geometry"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1336,
+            "end_char": 1437
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a3d7316c4d10",
+              "start_char": 1336,
+              "end_char": 1388,
+              "surface": "auxetic deformation behaviour and failure mechanisms"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a8cd3c31cbfb",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0fbb9c4cbb0961318b100b97e747328092d0cab789c5fb4ce0d890e7b1c13e24",
+            "end_char": 1469,
+            "exact_quote": "auxetic deformation behaviour and failure mechanisms are mainly controlled by the structural geometry, particularly the fillet radius",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-1695dff63860",
+            "start_char": 1336
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In the NiTi auxetic cells, auxetic deformation behaviour and failure mechanisms are mainly controlled by the structural geometry, particularly the fillet radius.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a3d7316c4d10",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013010224009840823,
+          "nli_entailment_score": 0.20239359118522593,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e3cfb5eb7886",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:33Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly affects the deformation and failure response",
+          "predicate_span": {
+            "start_char": 1500,
+            "end_char": 1558,
+            "surface": "significantly affects the deformation and failure response"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1486,
+            "end_char": 1558
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fec566210de2",
+              "start_char": 1486,
+              "end_char": 1499,
+              "surface": "fillet radius"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e3cfb5eb7886",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0fbb9c4cbb0961318b100b97e747328092d0cab789c5fb4ce0d890e7b1c13e24",
+            "end_char": 1584,
+            "exact_quote": "Increasing the fillet radius significantly affects the deformation and failure response of the auxetic structures",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-1695dff63860",
+            "start_char": 1471
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Increasing the fillet radius significantly affects the deformation and failure response of the additively manufactured NiTi auxetic structures.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fec566210de2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004880323149494621,
+          "nli_entailment_score": 0.030102125181618252,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-88ccfcd905c8",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:34Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were performed",
+          "predicate_span": {
+            "start_char": 984,
+            "end_char": 998,
+            "surface": "were performed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 963,
+            "end_char": 998
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-601f34154acb",
+              "start_char": 963,
+              "end_char": 983,
+              "surface": "cyclic tensile tests"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-88ccfcd905c8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0fbb9c4cbb0961318b100b97e747328092d0cab789c5fb4ce0d890e7b1c13e24",
+            "end_char": 1147,
+            "exact_quote": "Monotonic and strain-controlled cyclic tensile tests were performed on auxetic cells with three different fillet radii, using a dedicated setup combining digital image correlation and closed-loop temperature control.",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-1695dff63860",
+            "start_char": 931
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Monotonic and strain-controlled cyclic tensile tests were performed on NiTi auxetic cells with three different fillet radii, using digital image correlation and closed-loop temperature control.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-601f34154acb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 28
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.09185158136115093,
+          "nli_entailment_score": 0.7233651209585752,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b3ea9c01195d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:35Z",
+      "task_id": "DIP-TSK-20261220-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yield a compressive strength",
+          "predicate_span": {
+            "start_char": 1453,
+            "end_char": 1481,
+            "surface": "yield a compressive strength"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1402,
+            "end_char": 1499
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-27cb06dc5e14",
+              "start_char": 1402,
+              "end_char": 1452,
+              "surface": "physical interlocking and interfacial interactions"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 17.7,
+              "unit": "MPa",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1491,
+              "end_char": 1499,
+              "surface": "17.7 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b3ea9c01195d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f75a740a7ff3929c1f29843dd0f3f93df2bb4b2689a09bb2ed5c834dbef93414",
+            "end_char": 1518,
+            "exact_quote": "physical interlocking and interfacial interactions yield a compressive strength of up to 17.7 MPa (at 3 wt% loading)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-35d723b3c6db",
+            "start_char": 1402
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a 2026 study, in the PEEK/SiO2 aerogel blends, physical interlocking and interfacial interactions yield a compressive strength of up to 17.7 MPa (at 3 wt% loading).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-27cb06dc5e14",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01006148105362688,
+          "nli_entailment_score": 0.04280684664013311,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:35Z"
+        }
+      }
     }
   ]
 }
