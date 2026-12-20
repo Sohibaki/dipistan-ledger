@@ -7127,6 +7127,954 @@
           "verified_at": "2026-12-20T00:23:19Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-ffb5be4fbdba",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:24Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is shown to accurately describe",
+          "predicate_span": {
+            "start_char": 708,
+            "end_char": 739,
+            "surface": "is shown to accurately describe"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 651,
+            "end_char": 739
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ad2f5a623f1c",
+              "start_char": 651,
+              "end_char": 667,
+              "surface": "emittance metric"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ffb5be4fbdba",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cfb3583b81aded936a0a4a81f0751c901732efbc9982cbbff623e011038a0611",
+            "end_char": 810,
+            "exact_quote": "the emittance metric from the particle accelerator community is shown to accurately describe plume evolution in a two-dimensional position and momentum angle space",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0e909128446e",
+            "start_char": 647
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For electric propulsion plumes, the emittance metric from the particle accelerator community is shown to accurately describe plume evolution in a two-dimensional position and momentum angle space.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ad2f5a623f1c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 65
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002508188477683617,
+          "nli_entailment_score": 0.3538028453133055,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c0da50782f2e",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:24Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are used to display",
+          "predicate_span": {
+            "start_char": 851,
+            "end_char": 870,
+            "surface": "are used to display"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 812,
+            "end_char": 870
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e046a82ad513",
+              "start_char": 812,
+              "end_char": 850,
+              "surface": "Cross-sectional emittance measurements"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c0da50782f2e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cfb3583b81aded936a0a4a81f0751c901732efbc9982cbbff623e011038a0611",
+            "end_char": 997,
+            "exact_quote": "Cross-sectional emittance measurements are used to display the presence of non-Hamiltonian forces in plume evolution, namely stochastic Coulomb collisions between neighboring particles.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0e909128446e",
+            "start_char": 812
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Cross-sectional emittance measurements are used to display the presence of non-Hamiltonian forces in electric propulsion plume evolution, namely stochastic Coulomb collisions between neighboring particles.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e046a82ad513",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008457381959843926,
+          "nli_entailment_score": 0.1062752392402211,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-931713e126ad",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:25Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are demonstrated",
+          "predicate_span": {
+            "start_char": 1037,
+            "end_char": 1053,
+            "surface": "are demonstrated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1007,
+            "end_char": 1053
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3330ea32fa85",
+              "start_char": 1007,
+              "end_char": 1036,
+              "surface": "full-plume emittance diagrams"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-931713e126ad",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cfb3583b81aded936a0a4a81f0751c901732efbc9982cbbff623e011038a0611",
+            "end_char": 1138,
+            "exact_quote": "full-plume emittance diagrams are demonstrated as a means of identifying when an electric propulsion plume has reached steady state",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0e909128446e",
+            "start_char": 1007
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the paper, full-plume emittance diagrams are demonstrated as a means of identifying when an electric propulsion plume has reached steady state.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3330ea32fa85",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 15
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006495490656062311,
+          "nli_entailment_score": 0.8487972320193374,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-662174681081",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:27Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is realised",
+          "predicate_span": {
+            "start_char": 722,
+            "end_char": 733,
+            "surface": "is realised"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 699,
+            "end_char": 733
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cf5176f30f11",
+              "start_char": 699,
+              "end_char": 721,
+              "surface": "system wave aberration"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-662174681081",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:02f0296e60b7222348e22a5a861a853b2e75d20625c9def68de094fedb11ed3a",
+            "end_char": 759,
+            "exact_quote": "Characterisation of the system wave aberration is realised by using the eigenfactors",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c09ea8e52e43",
+            "start_char": 675
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the telescope mounting method, characterisation of the system wave aberration is realised by using the eigenfactors.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cf5176f30f11",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0015966029855671586,
+          "nli_entailment_score": 0.030984552447203478,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:27Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e3f410f01d62",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:29Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "establishes finite-time convergence",
+          "predicate_span": {
+            "start_char": 829,
+            "end_char": 864,
+            "surface": "establishes finite-time convergence"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 804,
+            "end_char": 864
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-46b986b88384",
+              "start_char": 804,
+              "end_char": 828,
+              "surface": "strict Lyapunov analysis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e3f410f01d62",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0f4c423e2aea4d8eb909d9a7264206853276918944c9a156d3e80914ccceed2c",
+            "end_char": 939,
+            "exact_quote": "A strict Lyapunov analysis establishes finite-time convergence to the second-order sliding set and provides constructive gain conditions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ec171289ab8e",
+            "start_char": 802
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For the geometric Super-Twisting controller, a strict Lyapunov analysis establishes finite-time convergence to the second-order sliding set and provides constructive gain conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-46b986b88384",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004950209995566495,
+          "nli_entailment_score": 0.17259360672903915,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8d74a964f3ed",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:29Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is obtained",
+          "predicate_span": {
+            "start_char": 1032,
+            "end_char": 1043,
+            "surface": "is obtained"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 992,
+            "end_char": 1043
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c654b6b091eb",
+              "start_char": 992,
+              "end_char": 1031,
+              "surface": "exact rejection of matched disturbances"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8d74a964f3ed",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0f4c423e2aea4d8eb909d9a7264206853276918944c9a156d3e80914ccceed2c",
+            "end_char": 1043,
+            "exact_quote": "Under suitable matching and regularity assumptions, exact rejection of matched disturbances is obtained",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ec171289ab8e",
+            "start_char": 940
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Under suitable matching and regularity assumptions, exact rejection of matched disturbances is obtained by the geometric Super-Twisting controller.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c654b6b091eb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0031858015164645333,
+          "nli_entailment_score": 0.024334168297637602,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fa8b2a7d886d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:29Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "ensure almost-global asymptotic tracking",
+          "predicate_span": {
+            "start_char": 1072,
+            "end_char": 1112,
+            "surface": "ensure almost-global asymptotic tracking"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1051,
+            "end_char": 1112
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-aad24904c628",
+              "start_char": 1051,
+              "end_char": 1071,
+              "surface": "the sliding dynamics"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fa8b2a7d886d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0f4c423e2aea4d8eb909d9a7264206853276918944c9a156d3e80914ccceed2c",
+            "end_char": 1112,
+            "exact_quote": "the sliding dynamics ensure almost-global asymptotic tracking",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ec171289ab8e",
+            "start_char": 1051
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the geometric Super-Twisting controller, the sliding dynamics ensure almost-global asymptotic tracking.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-aad24904c628",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004291778984397525,
+          "nli_entailment_score": 0.01750756441564444,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8e30d447a303",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:29Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is formulated on the Lie algebra",
+          "predicate_span": {
+            "start_char": 677,
+            "end_char": 709,
+            "surface": "is formulated on the Lie algebra"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 709
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ee3bf61e91f2",
+              "start_char": 667,
+              "end_char": 676,
+              "surface": "algorithm"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8e30d447a303",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0f4c423e2aea4d8eb909d9a7264206853276918944c9a156d3e80914ccceed2c",
+            "end_char": 801,
+            "exact_quote": "The algorithm is formulated on the Lie algebra through covariant derivatives and builds upon the existing state-space Lie group structure.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ec171289ab8e",
+            "start_char": 663
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The Super-Twisting control algorithm is formulated on the Lie algebra through covariant derivatives.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ee3bf61e91f2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 79
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.022987681498773515,
+          "nli_entailment_score": 0.2052779766564209,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-88fe55e49b84",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:31Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "acquired by",
+          "predicate_span": {
+            "start_char": 456,
+            "end_char": 467,
+            "surface": "acquired by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 424,
+            "end_char": 467
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-db871d0be05c",
+              "start_char": 424,
+              "end_char": 455,
+              "surface": "dataset of near-infrared images"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-88fe55e49b84",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:899bfd52c2c1b63f26db0f005d720869dfbe9a87d18154d6462bc71221cc7b1f",
+            "end_char": 551,
+            "exact_quote": "We present a dataset of near-infrared images acquired by the Fast Auroral Imager on the CASSIOPE spacecraft between January and August 2023.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-50d0b9efda5e",
+            "start_char": 411
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a 2026 study, the benchmark is a dataset of near-infrared images acquired by the Fast Auroral Imager on the CASSIOPE spacecraft between January and August 2023.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-db871d0be05c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.039384154520234756,
+          "nli_entailment_score": 0.10862613652759534,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a0496f3961ea",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:31Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "comprises",
+          "predicate_span": {
+            "start_char": 567,
+            "end_char": 576,
+            "surface": "comprises"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 556,
+            "end_char": 582
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-db871d0be05c",
+              "start_char": 556,
+              "end_char": 566,
+              "surface": "collection"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1378,
+              "unit": "frames",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 577,
+              "end_char": 582,
+              "surface": "1,378"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a0496f3961ea",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:899bfd52c2c1b63f26db0f005d720869dfbe9a87d18154d6462bc71221cc7b1f",
+            "end_char": 707,
+            "exact_quote": "The collection comprises 1,378 frames with astrometrically calibrated stars and 4,237 manually verified resident space object instances across 160 transits",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-50d0b9efda5e",
+            "start_char": 552
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a 2026 study, the CASSIOPE image collection comprises 1,378 frames with astrometrically calibrated stars and 4,237 manually verified resident space object instances across 160 transits.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-db871d0be05c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008163587995457968,
+          "nli_entailment_score": 0.07183327851927498,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9b107d31853c",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:31Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "supports tasks",
+          "predicate_span": {
+            "start_char": 1006,
+            "end_char": 1020,
+            "surface": "supports tasks"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 998,
+            "end_char": 1020
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-db871d0be05c",
+              "start_char": 998,
+              "end_char": 1005,
+              "surface": "dataset"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9b107d31853c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:899bfd52c2c1b63f26db0f005d720869dfbe9a87d18154d6462bc71221cc7b1f",
+            "end_char": 1192,
+            "exact_quote": "The dataset supports tasks such as resident space object detection in dense star fields, multi-object tracking under realistic orbital motion, and attitude estimation from star tracker class imagery",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-50d0b9efda5e",
+            "start_char": 994
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The CASSIOPE dataset supports tasks such as resident space object detection in dense star fields, multi-object tracking under realistic orbital motion, and attitude estimation from star tracker class imagery.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-db871d0be05c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 82
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.015384228288507029,
+          "nli_entailment_score": 0.17980329873935905,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-76ae75da90b9",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:34Z",
+      "task_id": "DIP-TSK-20261220-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are combined",
+          "predicate_span": {
+            "start_char": 642,
+            "end_char": 654,
+            "surface": "are combined"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 615,
+            "end_char": 654
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a6777a7be3a1",
+              "start_char": 615,
+              "end_char": 641,
+              "surface": "high-rate IMU measurements"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-76ae75da90b9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:89c83b2a96288b7108a9025341527ace72739b45183267c855df55936d220825",
+            "end_char": 761,
+            "exact_quote": "At the lower layer, high-rate IMU measurements are combined with motion-blurred star streak observations to construct a local factor graph over the exposure interval.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-95d38aa1cea2",
+            "start_char": 595
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "At the lower layer of the fusion framework, high-rate IMU measurements are combined with motion-blurred star streak observations to construct a local factor graph over the exposure interval.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a6777a7be3a1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007891948225358528,
+          "nli_entailment_score": 0.17375036367903468,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:34Z"
+        }
+      }
     }
   ]
 }
