@@ -375,6 +375,10 @@
         }
       }
     },
+    "evidence_scope": {
+      "description": "single_study: a numeric or historical result reported by one Tier 1 peer-reviewed study and not yet confirmed by a second source (ADR-0062).",
+      "enum": ["single_study"]
+    },
     "importance_score": {
       "type": "integer",
       "minimum": 1,

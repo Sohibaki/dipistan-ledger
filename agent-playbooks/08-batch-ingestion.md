@@ -71,6 +71,7 @@ Do **NOT** dump hundreds of raw XML files into an LLM prompt. Use a two-step fil
 2. **Anchor Every Quote via Engine RAM (`dip_ingest_ephemeral` → `dip_search_slice_quote`):** NEVER count character offsets manually. Always obtain exact `(start_char, end_char, document_hash)` from `dip_search_slice_quote`.
 3. **Bind Claims to the Target Field Entity (`object_entity_ids`):**
    - **Domain = owner of the Field (CRITICAL, ADR-0061):** Run every MCP task under the `domain_id` that owns the target Field (`field_slugs` in `ontology/domains/<slug>.ontology.json`). The engine refuses a claim citing a Field of another domain (`ERR_DOMAIN_FIELD_MISMATCH`) or of no active domain (`ERR_FIELD_DOMAIN_UNMAPPED`). If the owning domain is still `GATE4_LOCKED`, STOP and ask the human to approve its draft at Gate 4; never file the work under another domain such as `DIP-DOM-GENOMICS`.
+   - **Single-study figures (ADR-0062):** a number from one paper is registered with `evidence_scope: "single_study"` and a statement that names it as one study's result ("In a 2024 study, ..."). Never present a single paper's figure as settled fact.
 4. **Construct Clean Span-Anchored Assertions (`B1–B4`):**
    - `predicate_span.surface` must match the exact source verb at its offsets; never strengthen an associational verb (`associated`, `correlates`) into causation (`B4`).
    - Every named argument surface (`arguments[].surface`) must appear verbatim at its source span AND its proper names/symbols must appear in `statement_en` (`B3`).
