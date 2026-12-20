@@ -377,7 +377,9 @@
     },
     "evidence_scope": {
       "description": "single_study: a numeric or historical result reported by one Tier 1 peer-reviewed study and not yet confirmed by a second source (ADR-0062).",
-      "enum": ["single_study"]
+      "enum": [
+        "single_study"
+      ]
     },
     "importance_score": {
       "type": "integer",
@@ -405,6 +407,40 @@
         "stale",
         "retired"
       ]
+    },
+    "retirement": {
+      "type": "object",
+      "description": "Why a human reviewer retired the claim at Gate 2 (ADR-0063). Present only on a retired claim; retirements recorded before ADR-0063 carry none.",
+      "additionalProperties": false,
+      "required": [
+        "reason_code",
+        "recorded_at"
+      ],
+      "properties": {
+        "reason_code": {
+          "enum": [
+            "overstated",
+            "not_in_source",
+            "wrong_number",
+            "wrong_subject",
+            "out_of_context",
+            "not_a_finding",
+            "wrong_field",
+            "duplicate",
+            "other"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        }
+      }
     }
   },
   "$defs": {
@@ -493,6 +529,20 @@
                 "const": "RED_HUMAN_GATE2"
               }
             }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "retirement"
+        ]
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "retired"
           }
         }
       }
