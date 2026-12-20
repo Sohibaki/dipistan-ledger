@@ -8075,6 +8075,812 @@
           "verified_at": "2026-12-20T00:23:34Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-97db063c5074",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:40Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are resistant to further cleavage",
+          "predicate_span": {
+            "start_char": 1535,
+            "end_char": 1568,
+            "surface": "are resistant to further cleavage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1477,
+            "end_char": 1568
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c5bdb9cf0cf1",
+              "start_char": 1477,
+              "end_char": 1529,
+              "surface": "small, nuclease-induced mutations at the target gene"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-97db063c5074",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1599,
+            "exact_quote": "Following the initial increase of the gene drive we observed a gradual decrease in its frequency that was accompanied by the spread of small, nuclease-induced mutations at the target gene that are resistant to further cleavage and restore its functionality.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 1342
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "In the caged mosquito population, the gene drive frequency fell gradually after its initial increase, with the spread of small, nuclease-induced mutations at the target gene that are resistant to further cleavage and restore its functionality.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c5bdb9cf0cf1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0032036648020341437,
+          "nli_entailment_score": 0.008857730643079719,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4ba3b148b83e",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:40Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed rapid invasion",
+          "predicate_span": {
+            "start_char": 1026,
+            "end_char": 1047,
+            "surface": "showed rapid invasion"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 991,
+            "end_char": 1088
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-370d8084fce2",
+              "start_char": 991,
+              "end_char": 1024,
+              "surface": "population suppression gene drive"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "generations",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1075,
+              "end_char": 1088,
+              "surface": "4 generations"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4ba3b148b83e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1088,
+            "exact_quote": "One of these population suppression gene drives showed rapid invasion of a caged population over 4 generations",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 978
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "In a 2017 study, A CRISPR population suppression gene drive in the malaria mosquito showed rapid invasion of a caged population over 4 generations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-370d8084fce2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0041820003954559795,
+          "nli_entailment_score": 0.011651680308354265,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-840043230e0d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:40Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "run for 25 generations",
+          "predicate_span": {
+            "start_char": 1262,
+            "end_char": 1284,
+            "surface": "run for 25 generations"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1211,
+            "end_char": 1284
+          },
+          "modality_marker": {
+            "start_char": 1166,
+            "end_char": 1175,
+            "surface": "potential"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-370d8084fce2",
+              "start_char": 1211,
+              "end_char": 1225,
+              "surface": "the gene drive"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 25,
+              "unit": "generations",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1270,
+              "end_char": 1284,
+              "surface": "25 generations"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-840043230e0d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1341,
+            "exact_quote": "In order to assess the potential for the emergence of resistance to the gene drive in this population we allowed it to run for 25 generations and monitored the frequency of the gene drive over time.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 1143
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "In a 2017 study, to assess the potential for resistance to emerge, the caged mosquito population carrying the gene drive was allowed to run for 25 generations while its frequency was monitored.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-370d8084fce2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020994026999699017,
+          "nli_entailment_score": 0.025415425697644076,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-98ab27e991ff",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:40Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed rates of increase",
+          "predicate_span": {
+            "start_char": 1615,
+            "end_char": 1639,
+            "surface": "showed rates of increase"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1605,
+            "end_char": 1639
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c5bdb9cf0cf1",
+              "start_char": 1605,
+              "end_char": 1614,
+              "surface": "mutations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-98ab27e991ff",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1705,
+            "exact_quote": "Such mutations showed rates of increase consistent with positive selection in the face of the gene drive.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 1600
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "The cleavage-resistant mutations showed rates of increase consistent with positive selection in the face of the gene drive.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c5bdb9cf0cf1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 76
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01230818275602208,
+          "nli_entailment_score": 0.2404638252235196,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0dde3fb5fce9",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:40Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "represent the first documented example",
+          "predicate_span": {
+            "start_char": 1719,
+            "end_char": 1757,
+            "surface": "represent the first documented example"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1710,
+            "end_char": 1757
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-717ce67b3a3f",
+              "start_char": 1710,
+              "end_char": 1718,
+              "surface": "findings"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-0dde3fb5fce9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1811,
+            "exact_quote": "Our findings represent the first documented example of selection for resistance to a synthetic gene drive",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 1706
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "The study's findings in malaria mosquitoes represent the first documented example of selection for resistance to a synthetic gene drive.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-717ce67b3a3f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0012658685759636657,
+          "nli_entailment_score": 0.01175066773760454,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cbce72a732be",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:42Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were also described",
+          "predicate_span": {
+            "start_char": 1317,
+            "end_char": 1336,
+            "surface": "were also described"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1256,
+            "end_char": 1336
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-692656170198",
+              "start_char": 1256,
+              "end_char": 1288,
+              "surface": "effectiveness and safety aspects"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cbce72a732be",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:20711b0ef8fce04b51fb0645d7adf8a0fce04de0cd10d72328e73f31c5078b72",
+            "end_char": 1336,
+            "exact_quote": "the effectiveness and safety aspects of these bioactive peptides were also described",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-33da8c70c646",
+            "start_char": 1252
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "The effectiveness and safety aspects of bioactive peptides from engineered probiotics were also described in the review.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-692656170198",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0014802450672958955,
+          "nli_entailment_score": 0.010112006523101581,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ad6a6ced5d15",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:45Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is still required",
+          "predicate_span": {
+            "start_char": 475,
+            "end_char": 492,
+            "surface": "is still required"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 456,
+            "end_char": 492
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7320f7bb5447",
+              "start_char": 456,
+              "end_char": 474,
+              "surface": "strain development"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ad6a6ced5d15",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bcbf144df7373ec14f9dae4e926d9b19cd2039ea031d017093e065cf3c27c29a",
+            "end_char": 571,
+            "exact_quote": "strain development is still required to optimize their biosynthesis and increase titers for industrial applications",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a7c9375418d9",
+            "start_char": 456
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "For cyanobacteria, strain development is still required to optimize their biosynthesis and increase titers for industrial applications.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7320f7bb5447",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0026559314859076048,
+          "nli_entailment_score": 0.003961223962640519,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4301cdce0633",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:46Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are expanded and genetically modified",
+          "predicate_span": {
+            "start_char": 340,
+            "end_char": 377,
+            "surface": "are expanded and genetically modified"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 328,
+            "end_char": 377
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-62e3fc16ec1d",
+              "start_char": 328,
+              "end_char": 339,
+              "surface": "the T cells"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4301cdce0633",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:271d98cff6ca5dd45e25f24031d5ade992b7cfd24604994177223ca93c449c80",
+            "end_char": 416,
+            "exact_quote": "After the T cells are expanded and genetically modified, they are reinfused into the patients.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c66ce436ac77",
+            "start_char": 322
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "To make CAR-T cells, the T cells are expanded and genetically modified, and then they are reinfused into the patients.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-62e3fc16ec1d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 42
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006421699895892295,
+          "nli_entailment_score": 0.5784888884535587,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2a6ccbfe6e28",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:47Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "still need to be resolved",
+          "predicate_span": {
+            "start_char": 442,
+            "end_char": 467,
+            "surface": "still need to be resolved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 426,
+            "end_char": 467
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9246f48980a8",
+              "start_char": 426,
+              "end_char": 441,
+              "surface": "many challenges"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2a6ccbfe6e28",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:271d98cff6ca5dd45e25f24031d5ade992b7cfd24604994177223ca93c449c80",
+            "end_char": 524,
+            "exact_quote": "many challenges still need to be resolved in order for this technology to gain widespread adoption",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c66ce436ac77",
+            "start_char": 426
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "For CAR-T cell technology, many challenges still need to be resolved in order for it to gain widespread adoption.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9246f48980a8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0035885816304200365,
+          "nli_entailment_score": 0.03455988037492007,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d3aef5f0fc92",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:23:48Z",
+      "task_id": "DIP-TSK-20261220-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "will have to be extended",
+          "predicate_span": {
+            "start_char": 730,
+            "end_char": 754,
+            "surface": "will have to be extended"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 649,
+            "end_char": 754
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7586ac675bad",
+              "start_char": 649,
+              "end_char": 729,
+              "surface": "classical engineering strategies of standardization, decoupling, and abstraction"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d3aef5f0fc92",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:32373248e5933ab6b8d8602d75fd4b139e5f10bfb3c19260725ef1c1aef8f4e8",
+            "end_char": 839,
+            "exact_quote": "The classical engineering strategies of standardization, decoupling, and abstraction will have to be extended to take into account the inherent characteristics of biological devices and modules.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0660b9803193",
+            "start_char": 645
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:23:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "In synthetic biology, the classical engineering strategies of standardization, decoupling, and abstraction will have to be extended to take into account the inherent characteristics of biological devices and modules.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7586ac675bad",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 91
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0031170716468042104,
+          "nli_entailment_score": 0.08536509482157373,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:23:48Z"
+        }
+      }
     }
   ]
 }
