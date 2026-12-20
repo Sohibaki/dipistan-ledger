@@ -1274,6 +1274,1113 @@
           "verified_at": "2026-12-20T00:09:37Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-cdf6a62086a9",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:41Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "serves as",
+          "predicate_span": {
+            "start_char": 780,
+            "end_char": 789,
+            "surface": "serves as"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 756,
+            "end_char": 857
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-72c0f3548d5e",
+              "start_char": 756,
+              "end_char": 779,
+              "surface": "Scenario 1 (PV/BESS/UG)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 74.7,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 852,
+              "end_char": 857,
+              "surface": "74.7%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cdf6a62086a9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5c766ad8c683836ad329261e74858537e42f7ad062f0bb326c283aa64eff9472",
+            "end_char": 857,
+            "exact_quote": "Scenario 1 (PV/BESS/UG) serves as the baseline configuration, achieving a renewable fraction of 74.7%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb346a5ccb11",
+            "start_char": 756
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a 2026 study, scenario 1 (PV/BESS/UG), a solar, battery and grid setup, serves as the baseline configuration, achieving a renewable fraction of 74.7%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-72c0f3548d5e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002757268675795735,
+          "nli_entailment_score": 0.04714388446006198,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d67850289f38",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:42Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "emerges as",
+          "predicate_span": {
+            "start_char": 1242,
+            "end_char": 1252,
+            "surface": "emerges as"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1212,
+            "end_char": 1252
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-257242f868a2",
+              "start_char": 1212,
+              "end_char": 1220,
+              "surface": "Scenario"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d67850289f38",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5c766ad8c683836ad329261e74858537e42f7ad062f0bb326c283aa64eff9472",
+            "end_char": 1285,
+            "exact_quote": "Scenario 3 (PV/FC/BESS/H2/UG) emerges as the most effective configuration",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb346a5ccb11",
+            "start_char": 1212
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In the hybrid energy study, the third Scenario, combining solar PV, fuel cells, batteries, hydrogen storage and the grid, emerges as the most effective configuration.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-257242f868a2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 57
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002886886694143417,
+          "nli_entailment_score": 0.4274875819098194,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-197dae3bb1a6",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:43Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was successfully introduced",
+          "predicate_span": {
+            "start_char": 700,
+            "end_char": 727,
+            "surface": "was successfully introduced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 727
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2aa9a4b1f55f",
+              "start_char": 667,
+              "end_char": 699,
+              "surface": "a small amount of manganese ions"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-197dae3bb1a6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f5732818c707ea3509d792a2f1159af6e3c6592e06e61161e522fcc0fe498a80",
+            "end_char": 835,
+            "exact_quote": "a small amount of manganese ions was successfully introduced into the N-coordinated metal sites of zinc hexacyanoferrate (ZnHCF) to tailor its electrochemical stability",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-74b43d6749e5",
+            "start_char": 667
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Researchers report that a small amount of manganese ions was successfully introduced into the N-coordinated metal sites of zinc hexacyanoferrate (ZnHCF) to tailor its electrochemical stability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2aa9a4b1f55f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 19
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0024629078413908496,
+          "nli_entailment_score": 0.8120575430642012,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7762b9750f43",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:43Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is an effective strategy",
+          "predicate_span": {
+            "start_char": 1600,
+            "end_char": 1624,
+            "surface": "is an effective strategy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1533,
+            "end_char": 1624
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5b2fc71f9d49",
+              "start_char": 1533,
+              "end_char": 1599,
+              "surface": "substituting the N-coordinated metal in PBAs with other metal ions"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7762b9750f43",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f5732818c707ea3509d792a2f1159af6e3c6592e06e61161e522fcc0fe498a80",
+            "end_char": 1688,
+            "exact_quote": "substituting the N-coordinated metal in PBAs with other metal ions is an effective strategy to improve their electrochemical cycling stability and capacity",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-74b43d6749e5",
+            "start_char": 1533
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "For Prussian blue analogue battery cathodes, substituting the N-coordinated metal in PBAs with other metal ions is an effective strategy to improve their electrochemical cycling stability and capacity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5b2fc71f9d49",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 63
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.012490144346448523,
+          "nli_entailment_score": 0.3684810345881293,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5b26dc737ada",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:45Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is established",
+          "predicate_span": {
+            "start_char": 733,
+            "end_char": 747,
+            "surface": "is established"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 646,
+            "end_char": 747
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-96e7f1bdaa37",
+              "start_char": 646,
+              "end_char": 679,
+              "surface": "a THM coupled numerical framework"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5b26dc737ada",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:146bf281e9b06afb122ba9ec7877829b836b21bebbcc2a32da335a50a795f36d",
+            "end_char": 827,
+            "exact_quote": "a THM coupled numerical framework integrated with a fracture-growth permeability model is established to describe gas migration, pore-pressure evolution and convective heat transfer",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-33481394c7ea",
+            "start_char": 646
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "For compressed air energy storage in closed mine roadways, a THM coupled numerical framework integrated with a fracture-growth permeability model is established to describe gas migration, pore-pressure evolution and convective heat transfer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-96e7f1bdaa37",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 79
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004152484851485695,
+          "nli_entailment_score": 0.20638693020223767,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-008f914edf84",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:45Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "rises",
+          "predicate_span": {
+            "start_char": 1119,
+            "end_char": 1124,
+            "surface": "rises"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1103,
+            "end_char": 1124
+          },
+          "modality_marker": {
+            "start_char": 1089,
+            "end_char": 1097,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-96e7f1bdaa37",
+              "start_char": 1103,
+              "end_char": 1118,
+              "surface": "cavern pressure"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-008f914edf84",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:146bf281e9b06afb122ba9ec7877829b836b21bebbcc2a32da335a50a795f36d",
+            "end_char": 1197,
+            "exact_quote": "The results indicate that cavern pressure rises nearly linearly during charging and declines steadily during discharging",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-33481394c7ea",
+            "start_char": 1077
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Simulations of compressed air energy storage in mine roadways indicate that cavern pressure rises nearly linearly during charging and declines steadily during discharging.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-96e7f1bdaa37",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 79
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005504172355612381,
+          "nli_entailment_score": 0.21357218949780388,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6ea48af140fc",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:45Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yields",
+          "predicate_span": {
+            "start_char": 1833,
+            "end_char": 1839,
+            "surface": "yields"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1824,
+            "end_char": 1839
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a93e8e7b08c8",
+              "start_char": 1824,
+              "end_char": 1832,
+              "surface": "hydrogen"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6ea48af140fc",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:146bf281e9b06afb122ba9ec7877829b836b21bebbcc2a32da335a50a795f36d",
+            "end_char": 1892,
+            "exact_quote": "Under identical conditions, hydrogen yields larger leakage mass flux than air and carbon dioxide",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-33481394c7ea",
+            "start_char": 1796
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "When stored in a mine-roadway cavern under identical conditions, hydrogen yields larger leakage mass flux than air and carbon dioxide.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a93e8e7b08c8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.015573349211628774,
+          "nli_entailment_score": 0.28961541710135,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-691479ae841d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:47Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduce",
+          "predicate_span": {
+            "start_char": 1232,
+            "end_char": 1238,
+            "surface": "reduce"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1205,
+            "end_char": 1238
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-efd90fa0b203",
+              "start_char": 1205,
+              "end_char": 1231,
+              "surface": "graphite, polymers, and Al"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-691479ae841d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3a08b8153e086023470fe883ff4904401e42437272934ff4ff00a25026c06b25",
+            "end_char": 1338,
+            "exact_quote": "graphite, polymers, and Al reduce cathode active materials into metallic species via in situ carbothermic or aluminothermic reduction",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e836f51b0430",
+            "start_char": 1205
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "During pyrolysis of lithium-ion battery black mass, graphite, polymers, and Al reduce cathode active materials into metallic species via in situ carbothermic or aluminothermic reduction.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-efd90fa0b203",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00537649544487253,
+          "nli_entailment_score": 0.039712486478092196,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5133207f0b07",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:47Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "offered insights",
+          "predicate_span": {
+            "start_char": 959,
+            "end_char": 975,
+            "surface": "offered insights"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 878,
+            "end_char": 975
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-47a8cb1b9cdc",
+              "start_char": 878,
+              "end_char": 925,
+              "surface": "analysis of gaseous byproducts during pyrolysis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5133207f0b07",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3a08b8153e086023470fe883ff4904401e42437272934ff4ff00a25026c06b25",
+            "end_char": 1038,
+            "exact_quote": "analysis of gaseous byproducts during pyrolysis using Fourier transform infrared offered insights on the decomposition byproducts and their environmental impact",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e836f51b0430",
+            "start_char": 878
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In battery black mass pyrolysis, analysis of gaseous byproducts during pyrolysis using Fourier transform infrared offered insights on the decomposition byproducts and their environmental impact.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-47a8cb1b9cdc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006405974190370126,
+          "nli_entailment_score": 0.13090586869530005,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7d621706ad73",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:47Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can compromise",
+          "predicate_span": {
+            "start_char": 1516,
+            "end_char": 1530,
+            "surface": "can compromise"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1489,
+            "end_char": 1530
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-efd90fa0b203",
+              "start_char": 1489,
+              "end_char": 1515,
+              "surface": "pretreatment via pyrolysis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7d621706ad73",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3a08b8153e086023470fe883ff4904401e42437272934ff4ff00a25026c06b25",
+            "end_char": 1642,
+            "exact_quote": "pretreatment via pyrolysis can compromise the preservation of battery active material and needs to be carefully considered during direct recycling routes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e836f51b0430",
+            "start_char": 1489
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In lithium-ion battery recycling, pretreatment via pyrolysis can compromise the preservation of battery active material and needs to be carefully considered during direct recycling routes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-efd90fa0b203",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001024826181558079,
+          "nli_entailment_score": 0.006591769456413014,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c5b0ca7801b3",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:49Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables",
+          "predicate_span": {
+            "start_char": 653,
+            "end_char": 660,
+            "surface": "enables"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 596,
+            "end_char": 660
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7daac267e3aa",
+              "start_char": 596,
+              "end_char": 647,
+              "surface": "a sunlight-driven photocatalytic leaching framework"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c5b0ca7801b3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:901f4838874bf35a0ee991d4df05b46f590c256741411fbe283ffa2ad3c50dbe",
+            "end_char": 737,
+            "exact_quote": "a sunlight-driven photocatalytic leaching framework that enables robust recovery of critical metals from diverse commercial cathode materials",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0afb231a45db",
+            "start_char": 596
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Researchers report a sunlight-driven photocatalytic leaching framework that enables robust recovery of critical metals from diverse commercial cathode materials.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7daac267e3aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 57
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033223905562676827,
+          "nli_entailment_score": 0.42827677360982885,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d6bda7cc710c",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:49Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is generated",
+          "predicate_span": {
+            "start_char": 899,
+            "end_char": 911,
+            "surface": "is generated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 881,
+            "end_char": 911
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-216323a95fd9",
+              "start_char": 881,
+              "end_char": 898,
+              "surface": "hydrogen peroxide"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d6bda7cc710c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:901f4838874bf35a0ee991d4df05b46f590c256741411fbe283ffa2ad3c50dbe",
+            "end_char": 1046,
+            "exact_quote": "hydrogen peroxide is generated in situ across the solar spectrum and further activated by UV components to enhance metal extraction without external oxidizing agents",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0afb231a45db",
+            "start_char": 881
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In sunlight-driven leaching of battery cathodes, hydrogen peroxide is generated in situ across the solar spectrum and further activated by UV components to enhance metal extraction.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-216323a95fd9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011355705101558405,
+          "nli_entailment_score": 0.0792818261428421,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-65ae2c709cd1",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:49Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "maintains",
+          "predicate_span": {
+            "start_char": 1072,
+            "end_char": 1081,
+            "surface": "maintains"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1065,
+            "end_char": 1081
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7daac267e3aa",
+              "start_char": 1065,
+              "end_char": 1071,
+              "surface": "system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-65ae2c709cd1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:901f4838874bf35a0ee991d4df05b46f590c256741411fbe283ffa2ad3c50dbe",
+            "end_char": 1182,
+            "exact_quote": "the system maintains consistent performance over multiple operation cycles, supporting process robustness and scalability",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0afb231a45db",
+            "start_char": 1061
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The photocatalytic leaching system maintains consistent performance over multiple operation cycles, supporting process robustness and scalability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7daac267e3aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004659111455514294,
+          "nli_entailment_score": 0.01898336260070698,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cbe0e0a49fe6",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:09:50Z",
+      "task_id": "DIP-TSK-20261220-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate",
+          "predicate_span": {
+            "start_char": 1258,
+            "end_char": 1269,
+            "surface": "demonstrate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1218,
+            "end_char": 1269
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7daac267e3aa",
+              "start_char": 1218,
+              "end_char": 1257,
+              "surface": "techno-economic and life cycle analyses"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cbe0e0a49fe6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:901f4838874bf35a0ee991d4df05b46f590c256741411fbe283ffa2ad3c50dbe",
+            "end_char": 1390,
+            "exact_quote": "techno-economic and life cycle analyses demonstrate clear advantages over conventional recycling methods, including lower energy inputs and reduced greenhouse gas emissions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0afb231a45db",
+            "start_char": 1218
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:09:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "For the sunlight-driven battery recycling method, techno-economic and life cycle analyses demonstrate clear advantages over conventional recycling methods, including lower energy inputs and reduced greenhouse gas emissions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7daac267e3aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003827468687034828,
+          "nli_entailment_score": 0.04746217457437635,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:09:50Z"
+        }
+      }
     }
   ]
 }
