@@ -1,4 +1,261 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-3da8705f3df8",
+      "kind": "claim",
+      "queued_at": "2026-12-20T10:26:37Z",
+      "task_id": "DIP-TSK-20261220-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperforms state-of-the-art models",
+          "predicate_span": {
+            "start_char": 1987,
+            "end_char": 2022,
+            "surface": "outperforms state-of-the-art models"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1981,
+            "end_char": 2022
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f5b3f64dd047",
+              "start_char": 1981,
+              "end_char": 1986,
+              "surface": "model"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3da8705f3df8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-AI_LLM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4a287dab62a07244f7e2e0ef8dd8264eb8d7a4ba4ed9b2d949d16fb12ed06199",
+            "end_char": 2022,
+            "exact_quote": "Our model outperforms state-of-the-art models",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-bbb84e95888a",
+            "start_char": 1977
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T10:26:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-23dd35fb896b"
+        ],
+        "statement_en": "In one study, the TULIP model outperformed state-of-the-art models.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f5b3f64dd047",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.024195821100092375,
+          "nli_entailment_score": 0.23438433222494637,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T10:26:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b2c188f71c8d",
+      "kind": "claim",
+      "queued_at": "2026-12-20T10:26:38Z",
+      "task_id": "DIP-TSK-20261220-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperformed InstructGPT",
+          "predicate_span": {
+            "start_char": 2351,
+            "end_char": 2375,
+            "surface": "outperformed InstructGPT"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2343,
+            "end_char": 2384
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-af42cc100ffd",
+              "start_char": 2343,
+              "end_char": 2350,
+              "surface": "ChatGPT"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8.15,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2379,
+              "end_char": 2384,
+              "surface": "8.15%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b2c188f71c8d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-AI_LLM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:35e9393efec6d54139241c68ffe2033c44a151093417ca99258ed2eafa35e41d",
+            "end_char": 2465,
+            "exact_quote": "ChatGPT outperformed InstructGPT by 8.15% on average across all data sets, and GPT-3 performed similarly to random chance.",
+            "role": "evidence",
+            "section_locator": "sec-011: Results",
+            "source_id": "DIP-SRC-08f3a1762acd",
+            "start_char": 2343
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T10:26:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-23dd35fb896b"
+        ],
+        "statement_en": "In a study, ChatGPT outperformed InstructGPT by 8.15% on average across all data sets.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-af42cc100ffd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0022024771618976207,
+          "nli_entailment_score": 0.9579299787666989,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T10:26:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7b742dccfa79",
+      "kind": "claim",
+      "queued_at": "2026-12-20T10:26:38Z",
+      "task_id": "DIP-TSK-20261220-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves the equivalent of a passing score",
+          "predicate_span": {
+            "start_char": 3261,
+            "end_char": 3303,
+            "surface": "achieves the equivalent of a passing score"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 3190,
+            "end_char": 3303
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-af42cc100ffd",
+              "start_char": 3255,
+              "end_char": 3260,
+              "surface": "model"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 60,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 3190,
+              "end_char": 3193,
+              "surface": "60%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7b742dccfa79",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-AI_LLM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:35e9393efec6d54139241c68ffe2033c44a151093417ca99258ed2eafa35e41d",
+            "end_char": 3337,
+            "exact_quote": "By performing at a greater than 60% threshold on the NBME-Free-Step-1 data set, we show that the model achieves the equivalent of a passing score for a third-year medical student.",
+            "role": "evidence",
+            "section_locator": "sec-012: Conclusions",
+            "source_id": "DIP-SRC-08f3a1762acd",
+            "start_char": 3158
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T10:26:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-23dd35fb896b"
+        ],
+        "statement_en": "In a study, by performing at a greater than 60% threshold on the NBME-Free-Step-1 data set, the ChatGPT model achieves the equivalent of a passing score for a third-year medical student.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-af42cc100ffd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 54
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.02511626111878511,
+          "nli_entailment_score": 0.4602862930321684,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T10:26:38Z"
+        }
+      }
+    }
+  ]
 }
