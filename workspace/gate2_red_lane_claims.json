@@ -657,6 +657,95 @@
           "verified_at": "2026-12-20T10:26:55Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-247fd4ae3c00",
+      "kind": "claim",
+      "queued_at": "2026-12-20T10:27:01Z",
+      "task_id": "DIP-TSK-20261220-0019",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed rapid invasion",
+          "predicate_span": {
+            "start_char": 1026,
+            "end_char": 1047,
+            "surface": "showed rapid invasion"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 991,
+            "end_char": 1088
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-370d8084fce2",
+              "start_char": 991,
+              "end_char": 1024,
+              "surface": "population suppression gene drive"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "generations",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1075,
+              "end_char": 1088,
+              "surface": "4 generations"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-247fd4ae3c00",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SYNTH_BIO"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e352215d372bae67d64fb7a664eab4a7fca16e83cf905632eb822f72325f960d",
+            "end_char": 1088,
+            "exact_quote": "One of these population suppression gene drives showed rapid invasion of a caged population over 4 generations",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8aac8857ea5b",
+            "start_char": 978
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T10:27:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-9a229f815269"
+        ],
+        "statement_en": "In a study, one population suppression gene drive showed rapid invasion of a caged population over 4 generations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-370d8084fce2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00160642553091355,
+          "nli_entailment_score": 0.9603925601226272,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T10:27:01Z"
+        }
+      }
     }
   ]
 }
