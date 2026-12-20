@@ -4389,6 +4389,641 @@
           "verified_at": "2026-12-20T00:22:35Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-28cd4042fdc6",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:41Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is limited by underlying entanglement",
+          "predicate_span": {
+            "start_char": 950,
+            "end_char": 987,
+            "surface": "is limited by underlying entanglement"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 850,
+            "end_char": 987
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ee3bea85a775",
+              "start_char": 850,
+              "end_char": 890,
+              "surface": "temporal duration of Cherenkov radiation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-28cd4042fdc6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7df6449d1be90311644b8dc3a5a0cbe05791265368d302db40bd1646ce812f9a",
+            "end_char": 1018,
+            "exact_quote": "the temporal duration of Cherenkov radiation, envisioned for almost a century as a shock wave of light, is limited by underlying entanglement between the particle and light",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-3af504be197e",
+            "start_char": 846
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The temporal duration of Cherenkov radiation is limited by underlying entanglement between the particle and light.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ee3bea85a775",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0024060195713798485,
+          "nli_entailment_score": 0.9839736667901803,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2d5fe65a8837",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:45Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "generates",
+          "predicate_span": {
+            "start_char": 655,
+            "end_char": 664,
+            "surface": "generates"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 621,
+            "end_char": 664
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1c69e6a447f9",
+              "start_char": 621,
+              "end_char": 649,
+              "surface": "individual-addressing system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2d5fe65a8837",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e3f387ccc4ddafb63e4d3923bbf7ea979fbb80087a30d6ab8299fd5ffc08611",
+            "end_char": 703,
+            "exact_quote": "developing a trapped-ion processor with an individual-addressing system that generates steerable Hermite-Gaussian beam arrays",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-969d228dfb69",
+            "start_char": 578
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The work involves developing a trapped-ion processor with an individual-addressing system that generates steerable Hermite-Gaussian beam arrays.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1c69e6a447f9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00261038328328544,
+          "nli_entailment_score": 0.8610931099657534,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eb6214d36e60",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:45Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "couples qubits selectively",
+          "predicate_span": {
+            "start_char": 745,
+            "end_char": 771,
+            "surface": "couples qubits selectively"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 709,
+            "end_char": 771
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-642c7f0f6955",
+              "start_char": 709,
+              "end_char": 729,
+              "surface": "transversal gradient"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-eb6214d36e60",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e3f387ccc4ddafb63e4d3923bbf7ea979fbb80087a30d6ab8299fd5ffc08611",
+            "end_char": 802,
+            "exact_quote": "The transversal gradient of these beams couples qubits selectively to sparse axial motional modes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-969d228dfb69",
+            "start_char": 705
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The transversal gradient of the steerable Hermite-Gaussian beams couples qubits selectively to sparse axial motional modes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-642c7f0f6955",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006280603968441425,
+          "nli_entailment_score": 0.044465029895933636,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-be96c8201452",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:45Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved",
+          "predicate_span": {
+            "start_char": 1045,
+            "end_char": 1053,
+            "surface": "achieved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 985,
+            "end_char": 1053
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e4b0a2fa638e",
+              "start_char": 985,
+              "end_char": 1018,
+              "surface": "Bell-state preparation fidelities"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.97,
+              "unit": "fidelity",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1039,
+              "end_char": 1043,
+              "surface": "0.97"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-be96c8201452",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e3f387ccc4ddafb63e4d3923bbf7ea979fbb80087a30d6ab8299fd5ffc08611",
+            "end_char": 1083,
+            "exact_quote": "we demonstrate addressable two-qubit entangling gates in chains up to six ions, with Bell-state preparation fidelities consistently around 0.97, achieved without complex pulse shaping",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-969d228dfb69",
+            "start_char": 900
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a 2026 study, in trapped-ion chains up to six ions, two-qubit entangling gates were achieved with Bell-state preparation fidelities consistently around 0.97.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e4b0a2fa638e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.05739246397725453,
+          "nli_entailment_score": 0.19372816773492493,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f381eba1f14e",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:45Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "substantially reduces",
+          "predicate_span": {
+            "start_char": 1096,
+            "end_char": 1117,
+            "surface": "substantially reduces"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1089,
+            "end_char": 1117
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-642c7f0f6955",
+              "start_char": 1089,
+              "end_char": 1095,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f381eba1f14e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e3f387ccc4ddafb63e4d3923bbf7ea979fbb80087a30d6ab8299fd5ffc08611",
+            "end_char": 1163,
+            "exact_quote": "Our method substantially reduces control overhead while preserving scalability",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-969d228dfb69",
+            "start_char": 1085
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The structured-light addressing method substantially reduces control overhead while preserving scalability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-642c7f0f6955",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 30
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0034091707706593874,
+          "nli_entailment_score": 0.6950146752299144,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f593e363b728",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:47Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "uses",
+          "predicate_span": {
+            "start_char": 766,
+            "end_char": 770,
+            "surface": "uses"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 758,
+            "end_char": 770
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-602bf25d079a",
+              "start_char": 758,
+              "end_char": 765,
+              "surface": "network"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f593e363b728",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:66d6d372487728db8b8633e7c3a72f18544af393a714311b7745215dec019851",
+            "end_char": 836,
+            "exact_quote": "The network uses three optically connected nodes based on solid-state spin qubits.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ac4a85c837c2",
+            "start_char": 754
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The quantum network uses three optically connected nodes based on solid-state spin qubits.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-602bf25d079a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005689976235789673,
+          "nli_entailment_score": 0.38973654648251327,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-907a51606b49",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:47Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is prepared",
+          "predicate_span": {
+            "start_char": 852,
+            "end_char": 863,
+            "surface": "is prepared"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 841,
+            "end_char": 863
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ca5b3459e667",
+              "start_char": 841,
+              "end_char": 851,
+              "surface": "teleporter"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-907a51606b49",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:66d6d372487728db8b8633e7c3a72f18544af393a714311b7745215dec019851",
+            "end_char": 1001,
+            "exact_quote": "The teleporter is prepared by establishing remote entanglement on the two links, followed by entanglement swapping on the middle node and storage in a memory qubit.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ac4a85c837c2",
+            "start_char": 837
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The quantum teleporter is prepared by establishing remote entanglement on the two links, followed by entanglement swapping on the middle node and storage in a memory qubit.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ca5b3459e667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006800854141379605,
+          "nli_entailment_score": 0.864047025270937,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e58e8f14271a",
+      "kind": "claim",
+      "queued_at": "2026-12-20T00:22:47Z",
+      "task_id": "DIP-TSK-20261220-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are enabled",
+          "predicate_span": {
+            "start_char": 1205,
+            "end_char": 1216,
+            "surface": "are enabled"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1197,
+            "end_char": 1216
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ca5b3459e667",
+              "start_char": 1197,
+              "end_char": 1204,
+              "surface": "results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e58e8f14271a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:66d6d372487728db8b8633e7c3a72f18544af393a714311b7745215dec019851",
+            "end_char": 1399,
+            "exact_quote": "These results are enabled by key innovations in the qubit readout procedure, active memory qubit protection during entanglement generation and tailored heralding that reduces remote entanglement infidelities.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ac4a85c837c2",
+            "start_char": 1191
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T00:22:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The teleportation results are enabled by key innovations in the qubit readout procedure, active memory qubit protection during entanglement generation and tailored heralding.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ca5b3459e667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005792577459751325,
+          "nli_entailment_score": 0.8558238419004132,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T00:22:47Z"
+        }
+      }
     }
   ]
 }
