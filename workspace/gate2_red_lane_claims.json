@@ -1,4 +1,880 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-25c1a722aaf3",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:32Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal",
+          "predicate_span": {
+            "start_char": 743,
+            "end_char": 749,
+            "surface": "reveal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 721,
+            "end_char": 749
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c465f3ed43da",
+              "start_char": 721,
+              "end_char": 742,
+              "surface": "Photochemical studies"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-25c1a722aaf3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:45fc08b5891d7dbf5b1b4d77e9971ae33599b298a3ffcf53500be4f92bc1a5cd",
+            "end_char": 816,
+            "exact_quote": "Photochemical studies reveal that both the NBD and AZO components of the hybrid are switchable.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aa8eb4eb9193",
+            "start_char": 721
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Photochemical studies reveal that both the NBD and AZO components of the AZO-NBD hybrid are switchable.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c465f3ed43da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 18
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01782315227279264,
+          "nli_entailment_score": 0.8232743599832897,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-929d363395f4",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:32Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be switched back independently",
+          "predicate_span": {
+            "start_char": 912,
+            "end_char": 946,
+            "surface": "can be switched back independently"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 896,
+            "end_char": 946
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c465f3ed43da",
+              "start_char": 896,
+              "end_char": 911,
+              "surface": "metastable unit"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-929d363395f4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:45fc08b5891d7dbf5b1b4d77e9971ae33599b298a3ffcf53500be4f92bc1a5cd",
+            "end_char": 997,
+            "exact_quote": "each metastable unit can be switched back independently to its corresponding thermodynamically stable form",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aa8eb4eb9193",
+            "start_char": 891
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Each metastable unit of the AZO-NBD photoswitches can be switched back independently to its corresponding thermodynamically stable form.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c465f3ed43da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006438913078319773,
+          "nli_entailment_score": 0.07674786736122041,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8627bf8b1a78",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:34Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited capacity retention rate",
+          "predicate_span": {
+            "start_char": 1096,
+            "end_char": 1129,
+            "surface": "exhibited capacity retention rate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1089,
+            "end_char": 1162
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4619f1948166",
+              "start_char": 1089,
+              "end_char": 1095,
+              "surface": "EG/LTO"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 98.4,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1133,
+              "end_char": 1138,
+              "surface": "98.4%"
+            },
+            {
+              "value": 500,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1145,
+              "end_char": 1155,
+              "surface": "500 cycles"
+            },
+            {
+              "value": 10,
+              "unit": "C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1159,
+              "end_char": 1162,
+              "surface": "10C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8627bf8b1a78",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6e0718e261555dfa281d1b67ea46ba82e5e75d5ca48fba20abf98b5621c07101",
+            "end_char": 1162,
+            "exact_quote": "EG/LTO exhibited capacity retention rate of 98.4% after 500 cycles at 10C",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-2f9178c7296d",
+            "start_char": 1089
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, EG/LTO exhibited capacity retention rate of 98.4% after 500 cycles at 10C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4619f1948166",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0016356461675903903,
+          "nli_entailment_score": 0.945836780232805,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4529822a7f16",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:39Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enable the Zn electrode to maintain good performance",
+          "predicate_span": {
+            "start_char": 1039,
+            "end_char": 1091,
+            "surface": "enable the Zn electrode to maintain good performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1007,
+            "end_char": 1091
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6e0b7771a564",
+              "start_char": 1007,
+              "end_char": 1038,
+              "surface": "robust adhesion and flexibility"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4529822a7f16",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:682c6d4efe37bc5723ca8efb37da41ad5950e177fd8e22ff868f79fe7dd8a8e9",
+            "end_char": 1127,
+            "exact_quote": "its robust adhesion and flexibility enable the Zn electrode to maintain good performance under a variety of harsh conditions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a674f92b7d06",
+            "start_char": 1003
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The protective layer's robust adhesion and flexibility enable the Zn electrode to maintain good performance under a variety of harsh conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6e0b7771a564",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 42
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004890992200207629,
+          "nli_entailment_score": 0.5758975885155005,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-982ab4b8d2e0",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:42Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated initial discharge capacities",
+          "predicate_span": {
+            "start_char": 1246,
+            "end_char": 1287,
+            "surface": "demonstrated initial discharge capacities"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1195,
+            "end_char": 1306
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-07c7eda42d5b",
+              "start_char": 1195,
+              "end_char": 1218,
+              "surface": "nitrate-based particles"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 775,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1231,
+              "end_char": 1237,
+              "surface": "775 °C"
+            },
+            {
+              "value": 1,
+              "unit": "h",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1242,
+              "end_char": 1245,
+              "surface": "1 h"
+            },
+            {
+              "value": 179,
+              "unit": "mAh/g",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1297,
+              "end_char": 1306,
+              "surface": "179 mAh/g"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-982ab4b8d2e0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e7554493e487e9ee8f30cc164e7383fdd25a10026a9e27a5d4314ced8a15164f",
+            "end_char": 1306,
+            "exact_quote": "nitrate-based particles annealed at 775 °C for 1 h demonstrated initial discharge capacities close to 179 mAh/g",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0f9aa9b4f725",
+            "start_char": 1195
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, nitrate-based particles annealed at 775 °C for 1 h demonstrated initial discharge capacities close to 179 mAh/g.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-07c7eda42d5b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0021103466580559855,
+          "nli_entailment_score": 0.9428705473891426,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cb0f9f0e4d5a",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-20T14:12:42Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showcased well-defined layered structures",
+          "predicate_span": {
+            "start_char": 1089,
+            "end_char": 1130,
+            "surface": "showcased well-defined layered structures"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1060,
+            "end_char": 1130
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b9a349968e79",
+              "start_char": 1060,
+              "end_char": 1088,
+              "surface": "Optimally annealed particles"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cb0f9f0e4d5a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e7554493e487e9ee8f30cc164e7383fdd25a10026a9e27a5d4314ced8a15164f",
+            "end_char": 1180,
+            "exact_quote": "Optimally annealed particles showcased well-defined layered structures, translating to high electrochemical performance.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0f9aa9b4f725",
+            "start_char": 1060
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Optimally annealed particles showcased well-defined layered structures, translating to high electrochemical performance.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-b9a349968e79",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0038811464828328664,
+          "nli_entailment_score": 0.9600414828555074,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-72eb030584bc",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:46Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits the least damage",
+          "predicate_span": {
+            "start_char": 698,
+            "end_char": 723,
+            "surface": "exhibits the least damage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 723
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b58a70f16397",
+              "start_char": 682,
+              "end_char": 697,
+              "surface": "electrode sheet"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 30,
+              "unit": "°",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 667,
+              "end_char": 670,
+              "surface": "30°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-72eb030584bc",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e21960bae2e53f7aee9579b2d874fa76583e1b6f3debf104495fad1266cb11c",
+            "end_char": 723,
+            "exact_quote": "when the printed lines of the upper and lower layers form a 30° angle, the electrode sheet exhibits the least damage",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de0ca64c1115",
+            "start_char": 607
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, when the printed lines of the upper and lower layers form a 30° angle, the electrode sheet exhibits the least damage.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b58a70f16397",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 31
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005030110157347126,
+          "nli_entailment_score": 0.690752649975297,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e8c44e766acb",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:46Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could stably power",
+          "predicate_span": {
+            "start_char": 1149,
+            "end_char": 1167,
+            "surface": "could stably power"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1111,
+            "end_char": 1175
+          },
+          "modality_marker": {
+            "start_char": 1149,
+            "end_char": 1154,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-51f9da0890da",
+              "start_char": 1111,
+              "end_char": 1148,
+              "surface": "assembled 3D-printed flexible battery"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.5,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1170,
+              "end_char": 1175,
+              "surface": "1.5 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e8c44e766acb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e21960bae2e53f7aee9579b2d874fa76583e1b6f3debf104495fad1266cb11c",
+            "end_char": 1222,
+            "exact_quote": "The assembled 3D-printed flexible battery could stably power a 1.5 V LED bulb under flat, bent, and twisted states.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de0ca64c1115",
+            "start_char": 1107
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the assembled 3D-printed flexible battery could stably power a 1.5 V LED bulb under flat, bent, and twisted states.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-51f9da0890da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017313820523670053,
+          "nli_entailment_score": 0.8929690278286205,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-65f0bed07ea8",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:47Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were very stable",
+          "predicate_span": {
+            "start_char": 1297,
+            "end_char": 1313,
+            "surface": "were very stable"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1286,
+            "end_char": 1339
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4c3e8e367b03",
+              "start_char": 1286,
+              "end_char": 1296,
+              "surface": "electrodes"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1000,
+              "unit": "cycles",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1328,
+              "end_char": 1339,
+              "surface": "1000 cycles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-65f0bed07ea8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c84e0be4bc1b4142f2f4a3679ca4ba905fa0400abccbdd1c028ec7f2049712b",
+            "end_char": 1340,
+            "exact_quote": "The stability investigations showed that the electrodes were very stable for more than 1000 cycles.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75724d6be39",
+            "start_char": 1241
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, stability investigations showed that the electrodes were very stable for more than 1000 cycles.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4c3e8e367b03",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024919046605714847,
+          "nli_entailment_score": 0.9245290362538268,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a11e03aa13be",
+      "kind": "claim",
+      "queued_at": "2026-12-20T14:12:47Z",
+      "task_id": "DIP-TSK-20261220-0021",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is multilayered and waved",
+          "predicate_span": {
+            "start_char": 817,
+            "end_char": 842,
+            "surface": "is multilayered and waved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 796,
+            "end_char": 842
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-51ae6cd5901f",
+              "start_char": 796,
+              "end_char": 816,
+              "surface": "structure of the LIG"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a11e03aa13be",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c84e0be4bc1b4142f2f4a3679ca4ba905fa0400abccbdd1c028ec7f2049712b",
+            "end_char": 842,
+            "exact_quote": "the structure of the LIG is multilayered and waved",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f75724d6be39",
+            "start_char": 792
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-20T14:12:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The structure of the LIG (laser-induced graphene) is multilayered and waved.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-51ae6cd5901f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004454053763561104,
+          "nli_entailment_score": 0.2900731423775407,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-20T14:12:47Z"
+        }
+      }
+    }
+  ]
 }
