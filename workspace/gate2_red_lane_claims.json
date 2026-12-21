@@ -1905,6 +1905,1391 @@
           "verified_at": "2026-12-21T01:33:05Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-646c07b6e3f2",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:10Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaches",
+          "predicate_span": {
+            "start_char": 1210,
+            "end_char": 1217,
+            "surface": "reaches"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1199,
+            "end_char": 1223
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b5802f2bd686",
+              "start_char": 1199,
+              "end_char": 1209,
+              "surface": "Eq-MG-QCNN"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 94.3,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1218,
+              "end_char": 1223,
+              "surface": "94.3%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-646c07b6e3f2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c3b26ff03891747ba631f8b920ad5e1bb205449c1e076336bfcad2358e9ced50",
+            "end_char": 1295,
+            "exact_quote": "Eq-MG-QCNN reaches 94.3% best accuracy on ORL and 89.9% on Yale with only six quantum parameters",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b0858e3870d1",
+            "start_char": 1199
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, Eq-MG-QCNN reaches 94.3% best accuracy on ORL with only six quantum parameters.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b5802f2bd686",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019435237964152141,
+          "nli_entailment_score": 0.9496832888470501,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b1fd4cbfb8d0",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:10Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows low rotational variation",
+          "predicate_span": {
+            "start_char": 1341,
+            "end_char": 1371,
+            "surface": "shows low rotational variation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1326,
+            "end_char": 1371
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b5802f2bd686",
+              "start_char": 1326,
+              "end_char": 1335,
+              "surface": "The model"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b1fd4cbfb8d0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c3b26ff03891747ba631f8b920ad5e1bb205449c1e076336bfcad2358e9ced50",
+            "end_char": 1400,
+            "exact_quote": "The model also shows low rotational variation across all four test angles.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b0858e3870d1",
+            "start_char": 1326
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The model Eq-MG-QCNN also shows low rotational variation across all four test angles.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b5802f2bd686",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 54
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.022644569448220537,
+          "nli_entailment_score": 0.46270365606185737,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-364f0358a89e",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:10Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is designed to be exactly equivariant",
+          "predicate_span": {
+            "start_char": 609,
+            "end_char": 646,
+            "surface": "is designed to be exactly equivariant"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 590,
+            "end_char": 646
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0bce76055b1a",
+              "start_char": 590,
+              "end_char": 608,
+              "surface": "The quantum filter"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-364f0358a89e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c3b26ff03891747ba631f8b920ad5e1bb205449c1e076336bfcad2358e9ced50",
+            "end_char": 673,
+            "exact_quote": "The quantum filter is designed to be exactly equivariant under the Klein four-group",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b0858e3870d1",
+            "start_char": 590
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The quantum filter of Eq-MG-QCNN is designed to be exactly equivariant under the Klein four-group.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0bce76055b1a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 66
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009974857060561124,
+          "nli_entailment_score": 0.3383815603100705,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ac5d09c1e635",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:11Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "use noiseless quantum simulation",
+          "predicate_span": {
+            "start_char": 1165,
+            "end_char": 1197,
+            "surface": "use noiseless quantum simulation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1149,
+            "end_char": 1197
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b5802f2bd686",
+              "start_char": 1149,
+              "end_char": 1164,
+              "surface": "All experiments"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ac5d09c1e635",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c3b26ff03891747ba631f8b920ad5e1bb205449c1e076336bfcad2358e9ced50",
+            "end_char": 1198,
+            "exact_quote": "All experiments use noiseless quantum simulation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b0858e3870d1",
+            "start_char": 1149
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "All experiments on Eq-MG-QCNN use noiseless quantum simulation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b5802f2bd686",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0049232269413429525,
+          "nli_entailment_score": 0.11031010682554848,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-61a300995f9f",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:12Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows strong cryptographic resilience",
+          "predicate_span": {
+            "start_char": 1501,
+            "end_char": 1538,
+            "surface": "shows strong cryptographic resilience"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1467,
+            "end_char": 1567
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5e8d03aa03d9",
+              "start_char": 1467,
+              "end_char": 1492,
+              "surface": "chaotic encryption scheme"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 7.96,
+              "unit": "",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1563,
+              "end_char": 1567,
+              "surface": "7.96"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-61a300995f9f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8c116a7155424bcdce4ea19df126ec7553910e4c784042b659ef9a558c3d3a30",
+            "end_char": 1567,
+            "exact_quote": "The underlying chaotic encryption scheme further shows strong cryptographic resilience, with Shannon entropy ≈ 7.96",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ad9c8da113fa",
+            "start_char": 1452
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the underlying chaotic encryption scheme shows strong cryptographic resilience, with Shannon entropy ≈ 7.96.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5e8d03aa03d9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001937399223541096,
+          "nli_entailment_score": 0.9045779180358843,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b31e5ad6eb1c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:18Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is nearly maximal",
+          "predicate_span": {
+            "start_char": 349,
+            "end_char": 366,
+            "surface": "is nearly maximal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 309,
+            "end_char": 366
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b1a1851bc6f5",
+              "start_char": 309,
+              "end_char": 348,
+              "surface": "the degree of multipartite entanglement"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b31e5ad6eb1c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0895b32bf2745de0321f460005029cb110db83e07e8abe18e6f8c5e54f111e63",
+            "end_char": 366,
+            "exact_quote": "pseudo-random quantum states, for which the degree of multipartite entanglement is nearly maximal",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ce4db36e145e",
+            "start_char": 269
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In the pseudo-random quantum states generated by the method, the degree of multipartite entanglement is nearly maximal.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b1a1851bc6f5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 16
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006320602090742082,
+          "nli_entailment_score": 0.840295637489607,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9fe54e239637",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:18Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "highlights the relevance of the qubits network architecture",
+          "predicate_span": {
+            "start_char": 770,
+            "end_char": 829,
+            "surface": "highlights the relevance of the qubits network architecture"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 763,
+            "end_char": 829
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6583005f5135",
+              "start_char": 763,
+              "end_char": 769,
+              "surface": "result"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9fe54e239637",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0895b32bf2745de0321f460005029cb110db83e07e8abe18e6f8c5e54f111e63",
+            "end_char": 866,
+            "exact_quote": "Our result highlights the relevance of the qubits network architecture to generate highly entangled states.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ce4db36e145e",
+            "start_char": 759
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The benchmark result highlights the relevance of the qubits network architecture to generate highly entangled states.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6583005f5135",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 22
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004800849471854506,
+          "nli_entailment_score": 0.7762917647511502,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f7b5c68164cb",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:20Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "for the digital annealer",
+          "predicate_span": {
+            "start_char": 698,
+            "end_char": 722,
+            "surface": "for the digital annealer"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 680,
+            "end_char": 722
+          },
+          "modality_marker": {
+            "start_char": 680,
+            "end_char": 689,
+            "surface": "promising"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-60a29947d696",
+              "start_char": 680,
+              "end_char": 697,
+              "surface": "promising results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f7b5c68164cb",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8b19639f650c892807a44b1dff15fa2f0ed9b9c06886a09f325bee358db0eb2e",
+            "end_char": 811,
+            "exact_quote": "We find promising results for the digital annealer and some opportunities for the hybrid quantum annealer in direct comparison with Gurobi.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1160e0c80f37",
+            "start_char": 672
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a transport robot scheduling case study, the authors find promising results for the digital annealer in direct comparison with Gurobi.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-60a29947d696",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00301029764955265,
+          "nli_entailment_score": 0.20214447237608898,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dd244d8f6ead",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:20Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "for the hybrid quantum annealer",
+          "predicate_span": {
+            "start_char": 746,
+            "end_char": 777,
+            "surface": "for the hybrid quantum annealer"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 727,
+            "end_char": 777
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-434d826a1675",
+              "start_char": 727,
+              "end_char": 745,
+              "surface": "some opportunities"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dd244d8f6ead",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8b19639f650c892807a44b1dff15fa2f0ed9b9c06886a09f325bee358db0eb2e",
+            "end_char": 810,
+            "exact_quote": "some opportunities for the hybrid quantum annealer in direct comparison with Gurobi",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1160e0c80f37",
+            "start_char": 727
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "A transport robot scheduling case study finds some opportunities for the hybrid quantum annealer in direct comparison with Gurobi.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-434d826a1675",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002249561190651633,
+          "nli_entailment_score": 0.05106558531961699,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-53adca2e48ab",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:22Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are in excellent agreement with CNEO-FCI",
+          "predicate_span": {
+            "start_char": 1012,
+            "end_char": 1052,
+            "surface": "are in excellent agreement with CNEO-FCI"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 993,
+            "end_char": 1073
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0126704e332b",
+              "start_char": 993,
+              "end_char": 1011,
+              "surface": "CNEO-UCCSD results"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 99,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1065,
+              "end_char": 1073,
+              "surface": "over 99%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-53adca2e48ab",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3cc60c9727aa569c9af25eb0fb010d46474ccb6878f00416eba63c908638306d",
+            "end_char": 1099,
+            "exact_quote": "The CNEO-UCCSD results are in excellent agreement with CNEO-FCI, recovering over 99% of the correlation energy",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aff170c5d609",
+            "start_char": 989
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the CNEO-UCCSD results are in excellent agreement with CNEO-FCI, recovering over 99% of the correlation energy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0126704e332b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017199163120163253,
+          "nli_entailment_score": 0.9267904343784608,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-712cbb97d878",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:22Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate the viability of CNEO-based quantum algorithms",
+          "predicate_span": {
+            "start_char": 1390,
+            "end_char": 1448,
+            "surface": "demonstrate the viability of CNEO-based quantum algorithms"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1382,
+            "end_char": 1448
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b16251016e53",
+              "start_char": 1382,
+              "end_char": 1389,
+              "surface": "results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-712cbb97d878",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3cc60c9727aa569c9af25eb0fb010d46474ccb6878f00416eba63c908638306d",
+            "end_char": 1486,
+            "exact_quote": "These results demonstrate the viability of CNEO-based quantum algorithms for capturing nuclear quantum effects",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aff170c5d609",
+            "start_char": 1376
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The study's results demonstrate the viability of CNEO-based quantum algorithms for capturing nuclear quantum effects.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b16251016e53",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 15
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004382247297484172,
+          "nli_entailment_score": 0.8548562882547871,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1beeffd45200",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:24Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "consistently underperform",
+          "predicate_span": {
+            "start_char": 1448,
+            "end_char": 1473,
+            "surface": "consistently underperform"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1416,
+            "end_char": 1511
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e1a67dfe79d8",
+              "start_char": 1416,
+              "end_char": 1447,
+              "surface": "hybrid quantum-classical models"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1494,
+              "end_char": 1511,
+              "surface": "approximately 10%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1beeffd45200",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5730653ba11d26bf04cd4b7dcccc5762147fe1e61704fde98566c68de11c8a29",
+            "end_char": 1591,
+            "exact_quote": "We observe that, in fully connected network settings, hybrid quantum-classical models consistently underperform, with median scores approximately 10% worse than their purely classical counterparts across different configurations.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-626f60ad533f",
+            "start_char": 1362
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in fully connected network settings, hybrid quantum-classical models consistently underperform, with median scores approximately 10% worse than their purely classical counterparts.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e1a67dfe79d8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005230693345598919,
+          "nli_entailment_score": 0.9648961186907886,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-40bfb2c74950",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:24Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved up to 5% better median scores",
+          "predicate_span": {
+            "start_char": 1691,
+            "end_char": 1729,
+            "surface": "achieved up to 5% better median scores"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1677,
+            "end_char": 1729
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-16f01ba3cdd2",
+              "start_char": 1677,
+              "end_char": 1690,
+              "surface": "hybrid models"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1700,
+              "end_char": 1708,
+              "surface": "up to 5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-40bfb2c74950",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5730653ba11d26bf04cd4b7dcccc5762147fe1e61704fde98566c68de11c8a29",
+            "end_char": 1767,
+            "exact_quote": "In contrast, recursive architectures with data re-uploading show the opposite trend: hybrid models achieved up to 5% better median scores under comparable complexity settings.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-626f60ad533f",
+            "start_char": 1592
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in recursive architectures with data re-uploading, hybrid models achieved up to 5% better median scores under comparable complexity settings.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-16f01ba3cdd2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007289246431398439,
+          "nli_entailment_score": 0.9603469188940892,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-501ab21f86f9",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:24Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "converged in fewer training epochs",
+          "predicate_span": {
+            "start_char": 1802,
+            "end_char": 1836,
+            "surface": "converged in fewer training epochs"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1788,
+            "end_char": 1836
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-16f01ba3cdd2",
+              "start_char": 1788,
+              "end_char": 1801,
+              "surface": "hybrid models"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-501ab21f86f9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5730653ba11d26bf04cd4b7dcccc5762147fe1e61704fde98566c68de11c8a29",
+            "end_char": 1878,
+            "exact_quote": "Additionally, these hybrid models converged in fewer training epochs, indicating improved training efficiency.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-626f60ad533f",
+            "start_char": 1768
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Recursive data re-uploading hybrid models converged in fewer training epochs, indicating improved training efficiency.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-16f01ba3cdd2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004076112733619472,
+          "nli_entailment_score": 0.07233844273186472,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-83145794ce6e",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:24Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieve competitive accuracy",
+          "predicate_span": {
+            "start_char": 1915,
+            "end_char": 1943,
+            "surface": "achieve competitive accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1901,
+            "end_char": 1943
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-16f01ba3cdd2",
+              "start_char": 1901,
+              "end_char": 1914,
+              "surface": "hybrid models"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-83145794ce6e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5730653ba11d26bf04cd4b7dcccc5762147fe1e61704fde98566c68de11c8a29",
+            "end_char": 2059,
+            "exact_quote": "Our results show that hybrid models achieve competitive accuracy with state-of-the-art classical methods, especially when the number of qubits and re-uploading blocks is increased.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-626f60ad533f",
+            "start_char": 1879
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "For urban traffic forecasting, hybrid models achieve competitive accuracy with state-of-the-art classical methods, especially when the number of qubits and re-uploading blocks is increased.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-16f01ba3cdd2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0018591073094293708,
+          "nli_entailment_score": 0.12796004341778325,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-684ade2ed753",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:26Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "introduces a level of spectral randomization",
+          "predicate_span": {
+            "start_char": 1230,
+            "end_char": 1274,
+            "surface": "introduces a level of spectral randomization"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1222,
+            "end_char": 1274
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-57693b8bbe89",
+              "start_char": 1222,
+              "end_char": 1229,
+              "surface": "process"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-684ade2ed753",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c74187fbf40b18bb880292235435f6fb549e351ff6b693a99e8caf97dcf6f4f1",
+            "end_char": 1348,
+            "exact_quote": "This process introduces a level of spectral randomization equivalent to thousands of hours of continuous low-temperature evolution.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6d2b60001cbc",
+            "start_char": 1217
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The thermal cycling process introduces a level of spectral randomization equivalent to thousands of hours of continuous low-temperature evolution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-57693b8bbe89",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 58
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0046630231805742575,
+          "nli_entailment_score": 0.42490045883310396,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cf5f5e239ca9",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:27Z",
+      "task_id": "DIP-TSK-20261221-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be controlled on-demand",
+          "predicate_span": {
+            "start_char": 771,
+            "end_char": 798,
+            "surface": "can be controlled on-demand"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 752,
+            "end_char": 798
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-632afc829b96",
+              "start_char": 752,
+              "end_char": 770,
+              "surface": "generation process"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cf5f5e239ca9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8a80465fc4d0803c3599030dba3d458ad7a414affaeacc3680299bdac484a5b6",
+            "end_char": 839,
+            "exact_quote": "Importantly, this generation process can be controlled on-demand by turning the qubit driving on and off.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4236fce6ddd1",
+            "start_char": 734
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The entanglement generation process can be controlled on-demand by turning the qubit driving on and off.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-632afc829b96",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 50
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0030761347697667515,
+          "nli_entailment_score": 0.5009664299012728,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:27Z"
+        }
+      }
     }
   ]
 }
