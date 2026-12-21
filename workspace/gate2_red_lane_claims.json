@@ -1652,6 +1652,633 @@
           "verified_at": "2026-12-21T00:40:11Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-3c2c6377d494",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:15Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "designed to mitigate",
+          "predicate_span": {
+            "start_char": 448,
+            "end_char": 468,
+            "surface": "designed to mitigate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 410,
+            "end_char": 468
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-49910dacb935",
+              "start_char": 410,
+              "end_char": 447,
+              "surface": "simple microfluidic T-junction device"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3c2c6377d494",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:be67505bac90f8916c11ef69735cac8fef5f74be43db4c4a344131f410210dcf",
+            "end_char": 562,
+            "exact_quote": "we present a simple microfluidic T-junction device designed to mitigate these effects by continuously flushing the regions near the electrodes with fresh electrolyte",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-08156a8b73f7",
+            "start_char": 397
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "A simple microfluidic T-junction device is designed to mitigate the effects of Faradaic reactions by continuously flushing the regions near the electrodes with fresh electrolyte.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-49910dacb935",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 54
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006971275858973024,
+          "nli_entailment_score": 0.46178309367748266,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3cf46a099fe2",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:17Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is reduced",
+          "predicate_span": {
+            "start_char": 709,
+            "end_char": 719,
+            "surface": "is reduced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 681,
+            "end_char": 839
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f6d17b3ae533",
+              "start_char": 681,
+              "end_char": 708,
+              "surface": "crystallization temperature"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 300,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 833,
+              "end_char": 839,
+              "surface": "300 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3cf46a099fe2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:98333009a19ed7bce10458a6a0697ea8fdb1bd84b561f5b9038afb3f86c5c84a",
+            "end_char": 909,
+            "exact_quote": "The crystallization temperature is reduced when in contact with a Ta layer, where partial crystallization at the IGZO back-channel occurs with annealing at 300 °C, while complete crystallization of the active layer occurs at 400 °C.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-02e671ef3006",
+            "start_char": 677
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the crystallization temperature is reduced when in contact with a Ta layer, where partial crystallization at the IGZO back-channel occurs with annealing at 300 °C, while complete crystallization of the active layer occurs at 400 °C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f6d17b3ae533",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002594734190419453,
+          "nli_entailment_score": 0.8940844471386443,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cabd662f7238",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:20Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaching up to",
+          "predicate_span": {
+            "start_char": 1082,
+            "end_char": 1096,
+            "surface": "reaching up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1068,
+            "end_char": 1132
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f2a186c153ed",
+              "start_char": 1068,
+              "end_char": 1081,
+              "surface": "aspect ratios"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15,
+              "unit": "aspect ratio",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1097,
+              "end_char": 1099,
+              "surface": "15"
+            },
+            {
+              "value": 35,
+              "unit": "nm",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 1127,
+              "end_char": 1132,
+              "surface": "35 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cabd662f7238",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:23c8894962226f9f4f372b786b9d5603e92444b121cb7cc3f413dc7121de3295",
+            "end_char": 1152,
+            "exact_quote": "We present UV-NIL replication of pillars with aspect ratios reaching up to 15 with tip diameters down to 35 nm for the first time.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f438cafd1add",
+            "start_char": 1022
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, UV-NIL replication of pillars with aspect ratios reaching up to 15 with tip diameters down to 35 nm is presented for the first time.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f2a186c153ed",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003137136990786065,
+          "nli_entailment_score": 0.9313944271442751,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1214e70d3aeb",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:20Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could be increased",
+          "predicate_span": {
+            "start_char": 1180,
+            "end_char": 1198,
+            "surface": "could be increased"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1170,
+            "end_char": 1247
+          },
+          "modality_marker": {
+            "start_char": 1180,
+            "end_char": 1185,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-78519b43dd74",
+              "start_char": 1170,
+              "end_char": 1179,
+              "surface": "stability"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 58,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1204,
+              "end_char": 1216,
+              "surface": "factor of 58"
+            },
+            {
+              "value": 20,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1242,
+              "end_char": 1247,
+              "surface": "20 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1214e70d3aeb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:23c8894962226f9f4f372b786b9d5603e92444b121cb7cc3f413dc7121de3295",
+            "end_char": 1333,
+            "exact_quote": "We show that the stability could be increased by a factor of 58 when coating them with a 20 nm gold layer and by a factor of 164 when adding an additional 20 nm thick layer of SiN.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f438cafd1add",
+            "start_char": 1153
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the stability of imprinted nanopillars could be increased by a factor of 58 when coating them with a 20 nm gold layer and by a factor of 164 when adding an additional 20 nm thick layer of SiN.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-78519b43dd74",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0035548821377627982,
+          "nli_entailment_score": 0.9008430566768003,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5a6b62ce597c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:23Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was",
+          "predicate_span": {
+            "start_char": 1226,
+            "end_char": 1229,
+            "surface": "was"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1145,
+            "end_char": 1235
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e91495e3624a",
+              "start_char": 1145,
+              "end_char": 1192,
+              "surface": "nonlinearity of the LTP and LTD characteristics"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6.77,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1230,
+              "end_char": 1235,
+              "surface": "6.77%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5a6b62ce597c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:191f3f5c2928ba644515cd467d2700b1dc244f748c200ccb27da41b15075b3db",
+            "end_char": 1341,
+            "exact_quote": "The nonlinearity of the LTP and LTD characteristics in a bi-layer IGZO/ZnO memristor was 6.77% and 11.49%, respectively, compared to those of 20.03% and 51.1% in a single IGZO memristor, respectively.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4f56431b413e",
+            "start_char": 1141
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the nonlinearity of the LTP and LTD characteristics in a bi-layer IGZO/ZnO memristor was 6.77% and 11.49%, respectively, compared to those of 20.03% and 51.1% in a single IGZO memristor, respectively.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e91495e3624a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004357039514836835,
+          "nli_entailment_score": 0.9786465109071094,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8a4d1a22ca81",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:25Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is found to be",
+          "predicate_span": {
+            "start_char": 1654,
+            "end_char": 1668,
+            "surface": "is found to be"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1605,
+            "end_char": 1674
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cfc24c664407",
+              "start_char": 1605,
+              "end_char": 1637,
+              "surface": "maximum static power consumption"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 90,
+              "unit": "fW",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1669,
+              "end_char": 1674,
+              "surface": "90 fW"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8a4d1a22ca81",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:228c9d1c3bdd6c6e548996a2e9678b1d00c6a71a4dab3c1a47d6d0ea79602d89",
+            "end_char": 1674,
+            "exact_quote": "the maximum static power consumption at read voltage is found to be 90 fW",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6fec447d0f0e",
+            "start_char": 1601
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the maximum static power consumption at read voltage is found to be 90 fW.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cfc24c664407",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001774075461678705,
+          "nli_entailment_score": 0.9169365583294344,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f247495499f3",
+      "kind": "claim",
+      "queued_at": "2026-12-21T00:40:30Z",
+      "task_id": "DIP-TSK-20261221-0005",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "suggests",
+          "predicate_span": {
+            "start_char": 1226,
+            "end_char": 1234,
+            "surface": "suggests"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1215,
+            "end_char": 1234
+          },
+          "modality_marker": {
+            "start_char": 1226,
+            "end_char": 1234,
+            "surface": "suggests"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-997e36b84ba4",
+              "start_char": 1215,
+              "end_char": 1218,
+              "surface": "XPS"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f247495499f3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9bfa3470d87701bd1622e9c4fd7148233bd98e39ad4675eee52a5c7f19aeae26",
+            "end_char": 1280,
+            "exact_quote": "Electronic states and oxidation states were calculated using XPS, which suggests the formation of oxygen vacancy defect states",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4726cce95a17",
+            "start_char": 1154
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T00:40:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "XPS suggests the formation of oxygen vacancy defect states.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-997e36b84ba4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003987783282768946,
+          "nli_entailment_score": 0.9661054111590537,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T00:40:30Z"
+        }
+      }
     }
   ]
 }
