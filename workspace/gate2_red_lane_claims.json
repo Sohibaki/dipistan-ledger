@@ -4408,6 +4408,1324 @@
           "verified_at": "2026-12-21T01:33:47Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-2e62f9e22ec8",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:52Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed a 70% drop in mass loss",
+          "predicate_span": {
+            "start_char": 1103,
+            "end_char": 1135,
+            "surface": "revealed a 70% drop in mass loss"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1094,
+            "end_char": 1135
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e04b250297cb",
+              "start_char": 1094,
+              "end_char": 1102,
+              "surface": "analysis"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 70,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1114,
+              "end_char": 1117,
+              "surface": "70%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2e62f9e22ec8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c604c605f2a6456ad0c31753ab14b91e88e5d312285f03a0876a0b4e5978e5e",
+            "end_char": 1163,
+            "exact_quote": "Wear analysis revealed a 70% drop in mass loss and coefficient of friction",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00a8b8cb16be",
+            "start_char": 1089
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, wear analysis of the optimized AA2219 hybrid composite revealed a 70% drop in mass loss and coefficient of friction.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e04b250297cb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032251112331150972,
+          "nli_entailment_score": 0.13173364180448466,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f32049f1fdcb",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:52Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enhanced nearly 4-fold",
+          "predicate_span": {
+            "start_char": 1247,
+            "end_char": 1269,
+            "surface": "enhanced nearly 4-fold"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1236,
+            "end_char": 1269
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e04b250297cb",
+              "start_char": 1236,
+              "end_char": 1246,
+              "surface": "resistance"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "fold",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1263,
+              "end_char": 1269,
+              "surface": "4-fold"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f32049f1fdcb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c604c605f2a6456ad0c31753ab14b91e88e5d312285f03a0876a0b4e5978e5e",
+            "end_char": 1323,
+            "exact_quote": "Corrosion resistance enhanced nearly 4-fold due to the formation of a dense protective oxide film",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00a8b8cb16be",
+            "start_char": 1226
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, corrosion resistance of the optimized AA2219 hybrid composite enhanced nearly 4-fold due to the formation of a dense protective oxide film.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e04b250297cb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 91
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017188797688405266,
+          "nli_entailment_score": 0.09148467215578986,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-28edcc1cbbc9",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:52Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "confirmed uniform distribution of reinforcements up to 6 wt % SiC",
+          "predicate_span": {
+            "start_char": 776,
+            "end_char": 841,
+            "surface": "confirmed uniform distribution of reinforcements up to 6 wt % SiC"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 762,
+            "end_char": 841
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e04b250297cb",
+              "start_char": 762,
+              "end_char": 775,
+              "surface": "investigation"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6,
+              "unit": "wt %",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 831,
+              "end_char": 837,
+              "surface": "6 wt %"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-28edcc1cbbc9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c604c605f2a6456ad0c31753ab14b91e88e5d312285f03a0876a0b4e5978e5e",
+            "end_char": 841,
+            "exact_quote": "Microstructural investigation confirmed uniform distribution of reinforcements up to 6 wt % SiC",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00a8b8cb16be",
+            "start_char": 746
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, microstructural investigation confirmed uniform distribution of reinforcements up to 6 wt % SiC.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e04b250297cb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0016509859824588916,
+          "nli_entailment_score": 0.9035071734404871,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6d4805a73d7b",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:55Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be enhanced by anchoring silane-based SAMs on the IGZO surface",
+          "predicate_span": {
+            "start_char": 747,
+            "end_char": 813,
+            "surface": "can be enhanced by anchoring silane-based SAMs on the IGZO surface"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 724,
+            "end_char": 813
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-63e6a824544d",
+              "start_char": 724,
+              "end_char": 746,
+              "surface": "electrical performance"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6d4805a73d7b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cea4a02832b271a41b8703ad986e561ddf244c7808647e8fea620425f1e9a33e",
+            "end_char": 814,
+            "exact_quote": "Instead of a complex doping process, the electrical performance can be enhanced by anchoring silane-based SAMs on the IGZO surface.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b3315208d297",
+            "start_char": 683
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Instead of a complex doping process, the electrical performance of IGZO thin-film transistors can be enhanced by anchoring silane-based SAMs on the IGZO surface.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-63e6a824544d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005925308612174533,
+          "nli_entailment_score": 0.28619467784186486,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4b405533f49a",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:57Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "experienced punch-through",
+          "predicate_span": {
+            "start_char": 1163,
+            "end_char": 1188,
+            "surface": "experienced punch-through"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1132,
+            "end_char": 1188
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-77bbb60afb44",
+              "start_char": 1132,
+              "end_char": 1162,
+              "surface": "bit-line contact (BLC) nitride"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4b405533f49a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b6c2d5a40091c3f36d05b4224dfa4bd45f206db1e27d5e90b916adc6469eaca4",
+            "end_char": 1189,
+            "exact_quote": "Under all three conditions, the bit-line contact (BLC) nitride experienced punch-through.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c2fa9a0c84d2",
+            "start_char": 1100
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Under all three tested metal-contact etching conditions, the bit-line contact (BLC) nitride experienced punch-through.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-77bbb60afb44",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 72
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013679875071683945,
+          "nli_entailment_score": 0.2755303739491697,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-12e1451d9515",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-21T01:33:57Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was implemented",
+          "predicate_span": {
+            "start_char": 1245,
+            "end_char": 1260,
+            "surface": "was implemented"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1220,
+            "end_char": 1260
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-77bbb60afb44",
+              "start_char": 1220,
+              "end_char": 1244,
+              "surface": "three-step etch sequence"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-12e1451d9515",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b6c2d5a40091c3f36d05b4224dfa4bd45f206db1e27d5e90b916adc6469eaca4",
+            "end_char": 1419,
+            "exact_quote": "a three-step etch sequence was implemented, in which the first two steps achieved the required etch depth and the final step utilized a high-selectivity over-etch to secure a sufficient stopping margin",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c2fa9a0c84d2",
+            "start_char": 1218
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "A three-step etch sequence was implemented, in which the first two steps achieved the required etch depth and the final step utilized a high-selectivity over-etch to secure a sufficient stopping margin.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-77bbb60afb44",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002143303269612321,
+          "nli_entailment_score": 0.9877175311814936,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-faf126436e7f",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:57Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated robust process windows",
+          "predicate_span": {
+            "start_char": 1435,
+            "end_char": 1470,
+            "surface": "demonstrated robust process windows"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1426,
+            "end_char": 1470
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-77bbb60afb44",
+              "start_char": 1426,
+              "end_char": 1434,
+              "surface": "approach"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-faf126436e7f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b6c2d5a40091c3f36d05b4224dfa4bd45f206db1e27d5e90b916adc6469eaca4",
+            "end_char": 1535,
+            "exact_quote": "This approach demonstrated robust process windows, favorable CD control, and reliable nitride stopping performance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c2fa9a0c84d2",
+            "start_char": 1421
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The three-step etch approach demonstrated robust process windows, favorable CD control, and reliable nitride stopping performance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-77bbb60afb44",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006026277624221263,
+          "nli_entailment_score": 0.01173328935659177,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1f0dc4cdc3a0",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-21T01:34:00Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "to predict the static and dynamic characteristics of the SBD-MOSFET",
+          "predicate_span": {
+            "start_char": 772,
+            "end_char": 839,
+            "surface": "to predict the static and dynamic characteristics of the SBD-MOSFET"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 740,
+            "end_char": 839
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-902f4b063c04",
+              "start_char": 740,
+              "end_char": 771,
+              "surface": "neural network machine learning"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1f0dc4cdc3a0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8ef70c3c576008c18a19c04456323b793cd827dc5be7a3003d9db6175c7ae10a",
+            "end_char": 840,
+            "exact_quote": "This study introduces a novel approach utilizing neural network machine learning to predict the static and dynamic characteristics of the SBD-MOSFET.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bbbc876c15c4",
+            "start_char": 691
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "A study introduces an approach utilizing neural network machine learning to predict the static and dynamic characteristics of the SBD-MOSFET, a SiC MOSFET with an integrated SBD.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-902f4b063c04",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 20,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0027472101073294764,
+          "nli_entailment_score": 0.8820723773945135,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-caea41a89a94",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:00Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is much higher than the machine learning methods",
+          "predicate_span": {
+            "start_char": 1558,
+            "end_char": 1606,
+            "surface": "is much higher than the machine learning methods"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1541,
+            "end_char": 1606
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-902f4b063c04",
+              "start_char": 1541,
+              "end_char": 1557,
+              "surface": "the CNN accuracy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-caea41a89a94",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8ef70c3c576008c18a19c04456323b793cd827dc5be7a3003d9db6175c7ae10a",
+            "end_char": 1606,
+            "exact_quote": "in the comparison of convolutional neural networks and machine learning, the CNN accuracy is much higher than the machine learning methods",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bbbc876c15c4",
+            "start_char": 1468
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In predicting SBD-MOSFET performance, the CNN accuracy is much higher than the machine learning methods.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-902f4b063c04",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.017644603664226897,
+          "nli_entailment_score": 0.060790415062758174,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1b6c525e326e",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:02Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "relies on template-assisted electrodeposition",
+          "predicate_span": {
+            "start_char": 624,
+            "end_char": 669,
+            "surface": "relies on template-assisted electrodeposition"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 617,
+            "end_char": 669
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-32f3a594465b",
+              "start_char": 617,
+              "end_char": 623,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1b6c525e326e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d72aaa6802a0457e6f62bd92c045d7e3cfbbce95e09dd87393a5e1a140c84a5b",
+            "end_char": 716,
+            "exact_quote": "Our method relies on template-assisted electrodeposition within a simple two-electrode plating chamber.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-52ff017598cf",
+            "start_char": 613
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The copper nanowire fabrication method relies on template-assisted electrodeposition within a simple two-electrode plating chamber.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-32f3a594465b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00118734207329241,
+          "nli_entailment_score": 0.0033708666506822318,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-99176860ea94",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:02Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "tunable from 100 to 1000 nm",
+          "predicate_span": {
+            "start_char": 1242,
+            "end_char": 1269,
+            "surface": "tunable from 100 to 1000 nm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1232,
+            "end_char": 1269
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-32f3a594465b",
+              "start_char": 1232,
+              "end_char": 1241,
+              "surface": "diameters"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 100,
+              "unit": "nm",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1255,
+              "end_char": 1269,
+              "surface": "100 to 1000 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-99176860ea94",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d72aaa6802a0457e6f62bd92c045d7e3cfbbce95e09dd87393a5e1a140c84a5b",
+            "end_char": 1269,
+            "exact_quote": "our charge-based electrodeposition provides excellent control over nanowire length and yields highly reproducible nanowires with diameters tunable from 100 to 1000 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-52ff017598cf",
+            "start_char": 1103
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, charge-based electrodeposition yields highly reproducible copper nanowires with diameters tunable from 100 to 1000 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-32f3a594465b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00353822371198988,
+          "nli_entailment_score": 0.014044877352329305,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1314c13e8c71",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:02Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "form robust and resilient electromechanical chip-to-chip bonding interfaces",
+          "predicate_span": {
+            "start_char": 1412,
+            "end_char": 1487,
+            "surface": "form robust and resilient electromechanical chip-to-chip bonding interfaces"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1405,
+            "end_char": 1487
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-32f3a594465b",
+              "start_char": 1405,
+              "end_char": 1411,
+              "surface": "arrays"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1314c13e8c71",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d72aaa6802a0457e6f62bd92c045d7e3cfbbce95e09dd87393a5e1a140c84a5b",
+            "end_char": 1528,
+            "exact_quote": "these arrays form robust and resilient electromechanical chip-to-chip bonding interfaces with excellent adhesion and conductivity",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-52ff017598cf",
+            "start_char": 1399
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The copper nanowire arrays form robust and resilient electromechanical chip-to-chip bonding interfaces with excellent adhesion and conductivity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-32f3a594465b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004688307668948726,
+          "nli_entailment_score": 0.004352245838666047,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0465e5e3869d",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:04Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "simultaneously affects the carrier density",
+          "predicate_span": {
+            "start_char": 1006,
+            "end_char": 1048,
+            "surface": "simultaneously affects the carrier density"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 999,
+            "end_char": 1048
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2b2b5b11824d",
+              "start_char": 999,
+              "end_char": 1005,
+              "surface": "tuning"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0465e5e3869d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7c61805ede5b0b3c69dc2ba7a5468cff80ac3a8e4dfb2c62d21adb19df0808ae",
+            "end_char": 1097,
+            "exact_quote": "Electrical tuning simultaneously affects the carrier density, dielectric environment, and optical confinement",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-413d5b1b5fc9",
+            "start_char": 988
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In the tungsten disulfide microdisk laser modulator, electrical tuning simultaneously affects the carrier density, dielectric environment, and optical confinement.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2b2b5b11824d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003502475788093755,
+          "nli_entailment_score": 0.04736219981124785,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5fa3947f10cb",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:04Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed a 3 dB intensity modulation bandwidth exceeding 120 MHz",
+          "predicate_span": {
+            "start_char": 1168,
+            "end_char": 1232,
+            "surface": "revealed a 3 dB intensity modulation bandwidth exceeding 120 MHz"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1155,
+            "end_char": 1232
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2b2b5b11824d",
+              "start_char": 1155,
+              "end_char": 1167,
+              "surface": "measurements"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 120,
+              "unit": "MHz",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1225,
+              "end_char": 1232,
+              "surface": "120 MHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5fa3947f10cb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7c61805ede5b0b3c69dc2ba7a5468cff80ac3a8e4dfb2c62d21adb19df0808ae",
+            "end_char": 1233,
+            "exact_quote": "Radiofrequency measurements revealed a 3 dB intensity modulation bandwidth exceeding 120 MHz.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-413d5b1b5fc9",
+            "start_char": 1140
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, radiofrequency measurements of a tungsten disulfide microdisk laser modulator revealed a 3 dB intensity modulation bandwidth exceeding 120 MHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2b2b5b11824d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009994476459938095,
+          "nli_entailment_score": 0.12608106331837635,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d3075ec15b36",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:06Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is a semiconductor with an indirect band gap of 2.20 eV",
+          "predicate_span": {
+            "start_char": 836,
+            "end_char": 891,
+            "surface": "is a semiconductor with an indirect band gap of 2.20 eV"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 819,
+            "end_char": 891
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d117420f3ce0",
+              "start_char": 819,
+              "end_char": 835,
+              "surface": "hexatetra-carbon"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.2,
+              "unit": "eV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 884,
+              "end_char": 891,
+              "surface": "2.20 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d3075ec15b36",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:03f5e53884f2817b30df9fa5921e7a59aa9b306b5cc2f9db26b4536a887524b0",
+            "end_char": 891,
+            "exact_quote": "our designed hexatetra-carbon is a semiconductor with an indirect band gap of 2.20 eV",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1b5504592a4d",
+            "start_char": 806
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the designed hexatetra-carbon is a semiconductor with an indirect band gap of 2.20 eV.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d117420f3ce0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002739393333138179,
+          "nli_entailment_score": 0.8764426898547294,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-30fb830d0463",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:06Z",
+      "task_id": "DIP-TSK-20261221-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "may be obtained from bilayer graphene",
+          "predicate_span": {
+            "start_char": 986,
+            "end_char": 1023,
+            "surface": "may be obtained from bilayer graphene"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 976,
+            "end_char": 1023
+          },
+          "modality_marker": {
+            "start_char": 986,
+            "end_char": 989,
+            "surface": "may"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d117420f3ce0",
+              "start_char": 976,
+              "end_char": 985,
+              "surface": "monolayer"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-30fb830d0463",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:03f5e53884f2817b30df9fa5921e7a59aa9b306b5cc2f9db26b4536a887524b0",
+            "end_char": 1067,
+            "exact_quote": "this novel monolayer may be obtained from bilayer graphene under external mechanical strain conditions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1b5504592a4d",
+            "start_char": 965
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The hexatetra-carbon monolayer may be obtained from bilayer graphene under external mechanical strain conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d117420f3ce0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0316841263161767,
+          "nli_entailment_score": 0.11179837477037222,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:06Z"
+        }
+      }
     }
   ]
 }
