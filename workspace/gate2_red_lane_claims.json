@@ -1,4 +1,837 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-d7b846a6026b",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:32Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "define key interactions responsible for carnitine transport",
+          "predicate_span": {
+            "start_char": 814,
+            "end_char": 873,
+            "surface": "define key interactions responsible for carnitine transport"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 803,
+            "end_char": 873
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8bb7f01ccb84",
+              "start_char": 803,
+              "end_char": 813,
+              "surface": "structures"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d7b846a6026b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:960c26664f10d873a5129aae58cf7996570b47357245199240a82d79f2fe4764",
+            "end_char": 873,
+            "exact_quote": "These structures define key interactions responsible for carnitine transport",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d4b7ae6df38e",
+            "start_char": 797
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The cryo-EM structures of the human carnitine transporter define key interactions responsible for carnitine transport.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8bb7f01ccb84",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002436338801283745,
+          "nli_entailment_score": 0.04905289855305497,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-53bf80ba8b3a",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:33Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly improves the cycle stability and energy density of the full cell",
+          "predicate_span": {
+            "start_char": 1879,
+            "end_char": 1957,
+            "surface": "significantly improves the cycle stability and energy density of the full cell"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1853,
+            "end_char": 1957
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-33e2a39779b8",
+              "start_char": 1853,
+              "end_char": 1878,
+              "surface": "composite-protected anode"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-53bf80ba8b3a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:094b3bea155edf4ced328cf58a0f915120414a99dedd84682b73ca0075206157",
+            "end_char": 1957,
+            "exact_quote": "the composite-protected anode significantly improves the cycle stability and energy density of the full cell",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-cf6c108c9ad6",
+            "start_char": 1849
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The chitosan/CNTs composite-protected anode significantly improves the cycle stability and energy density of the full cell.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-33e2a39779b8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0030910124245847347,
+          "nli_entailment_score": 0.02780192986798709,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-94e3fe498b64",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:35Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were within the normal range",
+          "predicate_span": {
+            "start_char": 654,
+            "end_char": 682,
+            "surface": "were within the normal range"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 581,
+            "end_char": 701
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f030ceff2715",
+              "start_char": 581,
+              "end_char": 653,
+              "surface": "blood lead levels of the children living near the secondary lead smelter"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "micrograms/dl",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 684,
+              "end_char": 701,
+              "surface": "\u003c 5 micrograms/dl"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-94e3fe498b64",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1b7dc1a1f662e2104f37ccc367f8c989b1b330f1ab48c54d6988cdfd9d740878",
+            "end_char": 703,
+            "exact_quote": "The blood lead levels of the children living near the secondary lead smelter were within the normal range (\u003c 5 micrograms/dl).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f7a63df881c2",
+            "start_char": 577
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the blood lead levels of the children living near the secondary lead smelter were within the normal range (\u003c 5 micrograms/dl).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f030ceff2715",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 36
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0031008415140877017,
+          "nli_entailment_score": 0.6438672277617986,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7b7c1b575d6a",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:35Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was associated with slightly increased blood lead levels",
+          "predicate_span": {
+            "start_char": 732,
+            "end_char": 788,
+            "surface": "was associated with slightly increased blood lead levels"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 708,
+            "end_char": 788
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f030ceff2715",
+              "start_char": 708,
+              "end_char": 731,
+              "surface": "absence of ground cover"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7b7c1b575d6a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1b7dc1a1f662e2104f37ccc367f8c989b1b330f1ab48c54d6988cdfd9d740878",
+            "end_char": 848,
+            "exact_quote": "The absence of ground cover was associated with slightly increased blood lead levels; however, this increase was not of biological significance.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f7a63df881c2",
+            "start_char": 704
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The absence of ground cover was associated with slightly increased blood lead levels in these children, but this increase was not of biological significance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f030ceff2715",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007759869928382021,
+          "nli_entailment_score": 0.11005774637998535,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9175ea6d031c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:38Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could soar to",
+          "predicate_span": {
+            "start_char": 894,
+            "end_char": 907,
+            "surface": "could soar to"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 869,
+            "end_char": 920
+          },
+          "modality_marker": {
+            "start_char": 894,
+            "end_char": 899,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f3b200d8c3e5",
+              "start_char": 869,
+              "end_char": 893,
+              "surface": "battery demand from PEVs"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 700,
+              "unit": "GWh",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 908,
+              "end_char": 920,
+              "surface": "over 700 GWh"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9175ea6d031c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7cb1ecaf91dcab11295d9eb0db18ae363be78fd17c52c8fd3928db17bc3f643e",
+            "end_char": 928,
+            "exact_quote": "Cumulative battery demand from PEVs could soar to over 700 GWh by 2050",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3b6097de81e2",
+            "start_char": 858
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, cumulative battery demand from PEVs could soar to over 700 GWh by 2050.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f3b200d8c3e5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018447689075420989,
+          "nli_entailment_score": 0.9160738152317578,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-81a2b74a555c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:38Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could satisfy about",
+          "predicate_span": {
+            "start_char": 962,
+            "end_char": 981,
+            "surface": "could satisfy about"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 938,
+            "end_char": 985
+          },
+          "modality_marker": {
+            "start_char": 962,
+            "end_char": 967,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5d11ea59a1e4",
+              "start_char": 938,
+              "end_char": 961,
+              "surface": "battery recycling alone"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 60,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 976,
+              "end_char": 985,
+              "surface": "about 60%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-81a2b74a555c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7cb1ecaf91dcab11295d9eb0db18ae363be78fd17c52c8fd3928db17bc3f643e",
+            "end_char": 1007,
+            "exact_quote": "battery recycling alone could satisfy about 60% of the demand by 2050",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3b6097de81e2",
+            "start_char": 938
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, battery recycling alone could satisfy about 60% of the demand by 2050.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5d11ea59a1e4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019319887053196301,
+          "nli_entailment_score": 0.8802140012070837,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2de801f9afb6",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:40Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is grown on the surface of carbon fibers",
+          "predicate_span": {
+            "start_char": 169,
+            "end_char": 209,
+            "surface": "is grown on the surface of carbon fibers"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 140,
+            "end_char": 209
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fa13ddc44468",
+              "start_char": 140,
+              "end_char": 168,
+              "surface": "reduced graphene oxide (rGO)"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2de801f9afb6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a9c130f8d193b8a6949251fe4cdc92c319fbe1f2f4e00605ca46b9d04a00fee1",
+            "end_char": 246,
+            "exact_quote": "reduced graphene oxide (rGO) is grown on the surface of carbon fibers by the hydrothermal reduction method",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c76f4aa40706",
+            "start_char": 140
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "To modify graphite felt electrodes, reduced graphene oxide (rGO) is grown on the surface of carbon fibers by the hydrothermal reduction method.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fa13ddc44468",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 91
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0016975831558211473,
+          "nli_entailment_score": 0.08910154786345226,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-62177ead85a0",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:40Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increases the reaction area and performance of the electrode",
+          "predicate_span": {
+            "start_char": 646,
+            "end_char": 706,
+            "surface": "increases the reaction area and performance of the electrode"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 622,
+            "end_char": 706
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fa13ddc44468",
+              "start_char": 622,
+              "end_char": 645,
+              "surface": "new modification method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-62177ead85a0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a9c130f8d193b8a6949251fe4cdc92c319fbe1f2f4e00605ca46b9d04a00fee1",
+            "end_char": 774,
+            "exact_quote": "the new modification method increases the reaction area and performance of the electrode, resulting in high current density and improved battery performance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c76f4aa40706",
+            "start_char": 618
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The new modification method for graphite felt electrodes increases the reaction area and performance of the electrode, resulting in high current density and improved battery performance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fa13ddc44468",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0024536711910784536,
+          "nli_entailment_score": 0.05108962725140888,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f878f7903497",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:43Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had higher or equivalent coulomb efficiencies",
+          "predicate_span": {
+            "start_char": 1429,
+            "end_char": 1474,
+            "surface": "had higher or equivalent coulomb efficiencies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1390,
+            "end_char": 1480
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-284b4be9cb4b",
+              "start_char": 1390,
+              "end_char": 1428,
+              "surface": "VRFB assembled with D-T-ABPBI membrane"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 97,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1476,
+              "end_char": 1480,
+              "surface": "\u003e97%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f878f7903497",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e91bf99cf6f7295251e27cb7041571b07abb6be9dec8d3cdb84e6b90b737bd67",
+            "end_char": 1481,
+            "exact_quote": "the VRFB assembled with D-T-ABPBI membrane had higher or equivalent coulomb efficiencies (\u003e97%)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0246ac92fc71",
+            "start_char": 1386
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the VRFB assembled with D-T-ABPBI membrane had higher or equivalent coulomb efficiencies (\u003e97%) than Nafion 115.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-284b4be9cb4b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0015208880771330601,
+          "nli_entailment_score": 0.03787317506970367,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0606c3882971",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:44Z",
+      "task_id": "DIP-TSK-20261221-0007",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "confirm the economic viability and environmental benefits",
+          "predicate_span": {
+            "start_char": 1584,
+            "end_char": 1641,
+            "surface": "confirm the economic viability and environmental benefits"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1526,
+            "end_char": 1641
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4cc6a719c194",
+              "start_char": 1526,
+              "end_char": 1583,
+              "surface": "Techno-economic analysis and product sustainability index"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0606c3882971",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:08568dac111e95878cc3971995cba50e986c9e80ad120555d748c22536e0d62c",
+            "end_char": 1657,
+            "exact_quote": "Techno-economic analysis and product sustainability index confirm the economic viability and environmental benefits of our strategy",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-ab5e3fa4393e",
+            "start_char": 1526
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Techno-economic analysis and product sustainability index confirm the economic viability and environmental benefits of the closed-loop OPE waste upcycling strategy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4cc6a719c194",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004580926947394407,
+          "nli_entailment_score": 0.031787361509877446,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:44Z"
+        }
+      }
+    }
+  ]
 }
