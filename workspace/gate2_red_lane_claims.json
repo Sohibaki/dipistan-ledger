@@ -5726,6 +5726,1389 @@
           "verified_at": "2026-12-21T01:34:06Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b0f080652f1a",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:12Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "merges the adaptability of Software Defined Radio (SDR) concepts",
+          "predicate_span": {
+            "start_char": 697,
+            "end_char": 761,
+            "surface": "merges the adaptability of Software Defined Radio (SDR) concepts"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 690,
+            "end_char": 761
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d0a6ca6afe2e",
+              "start_char": 690,
+              "end_char": 696,
+              "surface": "design"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b0f080652f1a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9052055000abf24c3e7abbc42c7ce5404a25cfeac30e8b64bc2eec4d18931f79",
+            "end_char": 761,
+            "exact_quote": "this design merges the adaptability of Software Defined Radio (SDR) concepts",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9b5521da3748",
+            "start_char": 685
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The high-sensitivity GNSS receiver design merges the adaptability of Software Defined Radio (SDR) concepts with the hardware processing capabilities of FPGAs.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d0a6ca6afe2e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001751842673090721,
+          "nli_entailment_score": 0.010392941551465874,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-468ceed9bb6c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:12Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enhances power efficiency",
+          "predicate_span": {
+            "start_char": 850,
+            "end_char": 875,
+            "surface": "enhances power efficiency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 841,
+            "end_char": 875
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d0a6ca6afe2e",
+              "start_char": 841,
+              "end_char": 849,
+              "surface": "approach"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-468ceed9bb6c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9052055000abf24c3e7abbc42c7ce5404a25cfeac30e8b64bc2eec4d18931f79",
+            "end_char": 946,
+            "exact_quote": "This innovative approach enhances power efficiency compared to conventional designs relying on general-purpose processors",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9b5521da3748",
+            "start_char": 825
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The SoC-FPGA receiver approach enhances power efficiency compared to conventional designs relying on general-purpose processors.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d0a6ca6afe2e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004543087224056871,
+          "nli_entailment_score": 0.07495574469445718,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-54847a4a9209",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:14Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had a 51 wt. % solid load",
+          "predicate_span": {
+            "start_char": 400,
+            "end_char": 425,
+            "surface": "had a 51 wt. % solid load"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 345,
+            "end_char": 425
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c2a2d68b4921",
+              "start_char": 345,
+              "end_char": 365,
+              "surface": "water-based slurries"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 51,
+              "unit": "wt. %",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 406,
+              "end_char": 414,
+              "surface": "51 wt. %"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-54847a4a9209",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5ef1095722e589919fd400c4370f74f08219a576d1c7556b6183a3de8d937841",
+            "end_char": 466,
+            "exact_quote": "We developed water-based slurries without the use of additives that had a 51 wt. % solid load resembling commercial porcelain slurries",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d304acf4b242",
+            "start_char": 332
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, water-based slurries of Martian soil simulant had a 51 wt. % solid load resembling commercial porcelain slurries.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c2a2d68b4921",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004977217281271061,
+          "nli_entailment_score": 0.0696993132842423,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0dd18112e017",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:14Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yields ceramics with complex shapes",
+          "predicate_span": {
+            "start_char": 951,
+            "end_char": 986,
+            "surface": "yields ceramics with complex shapes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 928,
+            "end_char": 986
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c2a2d68b4921",
+              "start_char": 928,
+              "end_char": 950,
+              "surface": "processing of minerals"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0dd18112e017",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5ef1095722e589919fd400c4370f74f08219a576d1c7556b6183a3de8d937841",
+            "end_char": 1039,
+            "exact_quote": "Our wet processing of minerals yields ceramics with complex shapes that show similar mechanical properties to porcelain",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d304acf4b242",
+            "start_char": 920
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Wet processing of minerals from Martian soil simulant yields ceramics with complex shapes that show similar mechanical properties to porcelain.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c2a2d68b4921",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0015023758373863376,
+          "nli_entailment_score": 0.002907581212303416,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8d460b2ebf68",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:14Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are obtained at 1130 °C",
+          "predicate_span": {
+            "start_char": 1199,
+            "end_char": 1222,
+            "surface": "are obtained at 1130 °C"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1106,
+            "end_char": 1232
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c2a2d68b4921",
+              "start_char": 1106,
+              "end_char": 1124,
+              "surface": "best quality parts"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1130,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1215,
+              "end_char": 1222,
+              "surface": "1130 °C"
+            },
+            {
+              "value": 10,
+              "unit": "h",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1228,
+              "end_char": 1232,
+              "surface": "10 h"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8d460b2ebf68",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5ef1095722e589919fd400c4370f74f08219a576d1c7556b6183a3de8d937841",
+            "end_char": 1243,
+            "exact_quote": "The best quality parts with completely vitrificated matrix supporting a few idiomorphic crystals are obtained at 1130 °C with 10 h dwell time",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d304acf4b242",
+            "start_char": 1102
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the best quality parts slip cast from Martian soil simulant are obtained at 1130 °C with 10 h dwell time.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c2a2d68b4921",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005852446803844173,
+          "nli_entailment_score": 0.031073218103045606,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-33c0840c1b0d",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:16Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were mostly within 0.5 m",
+          "predicate_span": {
+            "start_char": 2203,
+            "end_char": 2227,
+            "surface": "were mostly within 0.5 m"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2176,
+            "end_char": 2227
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ad3f0ed9afc3",
+              "start_char": 2176,
+              "end_char": 2202,
+              "surface": "maximum positioning errors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.5,
+              "unit": "m",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 2222,
+              "end_char": 2227,
+              "surface": "0.5 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-33c0840c1b0d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a8ec7c32168270a46d8bd29686126881a741a35be13c96be3f3c4983c37eef7e",
+            "end_char": 2304,
+            "exact_quote": "The maximum positioning errors were mostly within 0.5 m in the horizontal direction, even after three hours with GPS/Galileo/BeiDou.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5d23746dc8f5",
+            "start_char": 2172
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the maximum positioning errors of an improved time-relative positioning method were mostly within 0.5 m in the horizontal direction, even after three hours with GPS/Galileo/BeiDou.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ad3f0ed9afc3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 29
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032404654849375737,
+          "nli_entailment_score": 0.7086460322707354,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dfa170ac986c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:16Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could be used for positioning and navigation",
+          "predicate_span": {
+            "start_char": 2336,
+            "end_char": 2380,
+            "surface": "could be used for positioning and navigation"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2329,
+            "end_char": 2380
+          },
+          "modality_marker": {
+            "start_char": 2336,
+            "end_char": 2341,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ad3f0ed9afc3",
+              "start_char": 2329,
+              "end_char": 2335,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dfa170ac986c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a8ec7c32168270a46d8bd29686126881a741a35be13c96be3f3c4983c37eef7e",
+            "end_char": 2450,
+            "exact_quote": "It is expected that the method could be used for positioning and navigation for as long as several hours with decimeter level horizontal accuracy",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5d23746dc8f5",
+            "start_char": 2305
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "It is expected that the improved time-relative positioning method could be used for positioning and navigation for as long as several hours with decimeter level horizontal accuracy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ad3f0ed9afc3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 88
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010489115197669738,
+          "nli_entailment_score": 0.12232424073408003,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ad06f62c28ae",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:17Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveals performance limitations",
+          "predicate_span": {
+            "start_char": 1190,
+            "end_char": 1221,
+            "surface": "reveals performance limitations"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1174,
+            "end_char": 1221
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9bf5007a80d0",
+              "start_char": 1174,
+              "end_char": 1189,
+              "surface": "thermal cycling"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ad06f62c28ae",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5678cf79fac491b78eeefaea05669a5d90100f3c77c2baed19c0bb6e09c56509",
+            "end_char": 1335,
+            "exact_quote": "thermal cycling reveals performance limitations due to mismatched coefficients of thermal expansion between MWCNTs and the regolith matrix, causing microcracking",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5f5da3d1c9f9",
+            "start_char": 1174
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In lunar regolith composites with MWCNTs, thermal cycling reveals performance limitations due to mismatched coefficients of thermal expansion between MWCNTs and the regolith matrix, causing microcracking.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9bf5007a80d0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0028058779078874896,
+          "nli_entailment_score": 0.1680600582016974,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1fe0e5158be8",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:19Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is considered by incorporating the attitude into the estimated vector",
+          "predicate_span": {
+            "start_char": 340,
+            "end_char": 409,
+            "surface": "is considered by incorporating the attitude into the estimated vector"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 300,
+            "end_char": 409
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4d792bef6012",
+              "start_char": 300,
+              "end_char": 339,
+              "surface": "the attitude of the observer spacecraft"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1fe0e5158be8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6277a82e5830966b455169775e4b0f35701a63344e2a4f2b874e6048dd2221ca",
+            "end_char": 409,
+            "exact_quote": "the attitude of the observer spacecraft is considered by incorporating the attitude into the estimated vector",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d23f2e2a28db",
+            "start_char": 300
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In cooperative orbit determination using inter-spacecraft angle-only measurements, the attitude of the observer spacecraft is considered by incorporating the attitude into the estimated vector.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4d792bef6012",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 59
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007946374538613687,
+          "nli_entailment_score": 0.4078032296140516,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bfe9d5c98d48",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:20Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was verified using Monte Carlo simulations",
+          "predicate_span": {
+            "start_char": 861,
+            "end_char": 903,
+            "surface": "was verified using Monte Carlo simulations"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 851,
+            "end_char": 903
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-78519b43dd74",
+              "start_char": 851,
+              "end_char": 860,
+              "surface": "stability"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bfe9d5c98d48",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:495c0e8ad116ff7ba2b9add051c29c0ab7085e3a691c4e48a895c63dc89aef85",
+            "end_char": 947,
+            "exact_quote": "its stability was verified using Monte Carlo simulations for the linear quadratic regulator solution",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e04fa4095b01",
+            "start_char": 847
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The stability of a linearized dual-quaternion model for spacecraft proximity operations was verified using Monte Carlo simulations for the linear quadratic regulator solution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-78519b43dd74",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003790453269474088,
+          "nli_entailment_score": 0.18696483389090318,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9244f5097877",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:21Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was developed based on small error approximations",
+          "predicate_span": {
+            "start_char": 1045,
+            "end_char": 1094,
+            "surface": "was developed based on small error approximations"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 951,
+            "end_char": 1094
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-78519b43dd74",
+              "start_char": 951,
+              "end_char": 974,
+              "surface": "sub-optimal control law"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9244f5097877",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:495c0e8ad116ff7ba2b9add051c29c0ab7085e3a691c4e48a895c63dc89aef85",
+            "end_char": 1173,
+            "exact_quote": "A sub-optimal control law using generalized higher order feedback gains in dual-quaternion form was developed based on small error approximations for the proximity operation and also verified through Monte Carlo simulations.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e04fa4095b01",
+            "start_char": 949
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "A sub-optimal control law using generalized higher order feedback gains in dual-quaternion form was developed based on small error approximations for spacecraft proximity operation and also verified through Monte Carlo simulations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-78519b43dd74",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011340492101010433,
+          "nli_entailment_score": 0.03165548352851207,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c0781525c9ff",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:22Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is used to replace the covariance matrix in the classical UKF",
+          "predicate_span": {
+            "start_char": 1141,
+            "end_char": 1202,
+            "surface": "is used to replace the covariance matrix in the classical UKF"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1094,
+            "end_char": 1202
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-147c9709bd31",
+              "start_char": 1094,
+              "end_char": 1140,
+              "surface": "the square root of the state covariance matrix"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c0781525c9ff",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c8ce60c12d2d387b249586f9504a2ad3a249378d861adaa09902c17b71fb8bc",
+            "end_char": 1289,
+            "exact_quote": "the square root of the state covariance matrix is used to replace the covariance matrix in the classical UKF to avoid the filter divergence caused by the negative definite state covariance matrix",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0856712246a5",
+            "start_char": 1094
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the INS/GNSS neural network learning algorithm, the square root of the state covariance matrix is used to replace the covariance matrix in the classical UKF to avoid the filter divergence caused by the negative definite state covariance matrix.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-147c9709bd31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 59
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02040846808224966,
+          "nli_entailment_score": 0.4100720258310006,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d13beae605d0",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:23Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is effectively compensated",
+          "predicate_span": {
+            "start_char": 1824,
+            "end_char": 1850,
+            "surface": "is effectively compensated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1777,
+            "end_char": 1850
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-147c9709bd31",
+              "start_char": 1777,
+              "end_char": 1823,
+              "surface": "the error accumulation of INS/GNSS integration"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d13beae605d0",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c8ce60c12d2d387b249586f9504a2ad3a249378d861adaa09902c17b71fb8bc",
+            "end_char": 1850,
+            "exact_quote": "the error accumulation of INS/GNSS integration is effectively compensated",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0856712246a5",
+            "start_char": 1777
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "With the strong tracking and square root UKF neural network learning algorithm, the error accumulation of INS/GNSS integration is effectively compensated.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-147c9709bd31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004289755744578638,
+          "nli_entailment_score": 0.043187447570264256,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-34dff9258d76",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:24Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was tested in a real Satellite Communication Network",
+          "predicate_span": {
+            "start_char": 1107,
+            "end_char": 1159,
+            "surface": "was tested in a real Satellite Communication Network"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1097,
+            "end_char": 1159
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7e649dc9e14e",
+              "start_char": 1097,
+              "end_char": 1106,
+              "surface": "technique"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-34dff9258d76",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:87fb9e476a0233064512e4b0a8cc39be60e6e35b864fada3c42fb123ac145298",
+            "end_char": 1218,
+            "exact_quote": "The technique was tested in a real Satellite Communication Network, showing improved results compared to traditional methods.",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-3d721d266432",
+            "start_char": 1093
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The automatic hub station switching technique was tested in a real Satellite Communication Network, showing improved results compared to traditional methods.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7e649dc9e14e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 69
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013496570348882244,
+          "nli_entailment_score": 0.31435073022382276,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ad9490a12b8d",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:26Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are developed to generate",
+          "predicate_span": {
+            "start_char": 810,
+            "end_char": 835,
+            "surface": "are developed to generate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 798,
+            "end_char": 835
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5bd1d779d667",
+              "start_char": 798,
+              "end_char": 809,
+              "surface": "Two methods"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ad9490a12b8d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7d18f5c2856bc5f2ffaa5c21aaefa875c655056dfe43c50983ff3219d338a467",
+            "end_char": 907,
+            "exact_quote": "Two methods are developed to generate PHFBPA based on multi-classifier and distance techniques, respectively.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-306169efe41a",
+            "start_char": 798
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Two methods are developed to generate probabilistic hesitant fuzzy basic probability assignment (PHFBPA) based on multi-classifier and distance techniques, respectively.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5bd1d779d667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01863262921558509,
+          "nli_entailment_score": 0.2852765964229834,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9a21ba599e04",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:26Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "provides a compelling solution for handling ambiguous data",
+          "predicate_span": {
+            "start_char": 1408,
+            "end_char": 1466,
+            "surface": "provides a compelling solution for handling ambiguous data"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1402,
+            "end_char": 1466
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5bd1d779d667",
+              "start_char": 1402,
+              "end_char": 1407,
+              "surface": "PHFET"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9a21ba599e04",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7d18f5c2856bc5f2ffaa5c21aaefa875c655056dfe43c50983ff3219d338a467",
+            "end_char": 1555,
+            "exact_quote": "PHFET provides a compelling solution for handling ambiguous data in multi-source information fusion, thereby improving the evaluation of SCS capabilities",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-306169efe41a",
+            "start_char": 1402
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Probabilistic hesitant fuzzy evidence theory (PHFET) provides a compelling solution for handling ambiguous data in multi-source information fusion, thereby improving the evaluation of satellite communication system (SCS) capabilities.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5bd1d779d667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01045381500664001,
+          "nli_entailment_score": 0.16297257693822334,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-61a988681e36",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:34:28Z",
+      "task_id": "DIP-TSK-20261221-0012",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were worn during matches by 62 athletes",
+          "predicate_span": {
+            "start_char": 345,
+            "end_char": 384,
+            "surface": "were worn during matches by 62 athletes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 295,
+            "end_char": 384
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9b644060428f",
+              "start_char": 295,
+              "end_char": 344,
+              "surface": "Global navigation satellite system (GNSS) devices"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 62,
+              "unit": "athletes",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 373,
+              "end_char": 384,
+              "surface": "62 athletes"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-61a988681e36",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e3cd49c52608c125667bb82f7d449742e9c5fb577bea0ff26152236f5ef62673",
+            "end_char": 384,
+            "exact_quote": "Across a season, 10 Hz Global navigation satellite system (GNSS) devices were worn during matches by 62 athletes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a592fcc1bad6",
+            "start_char": 272
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:34:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, across a season, 10 Hz Global navigation satellite system (GNSS) devices were worn during matches by 62 athletes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9b644060428f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001791888146286867,
+          "nli_entailment_score": 0.9523058951669608,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:34:28Z"
+        }
+      }
     }
   ]
 }
