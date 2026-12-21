@@ -3290,6 +3290,1124 @@
           "verified_at": "2026-12-21T01:33:27Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-62b98b050345",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:32Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "minimized perturbations",
+          "predicate_span": {
+            "start_char": 1209,
+            "end_char": 1232,
+            "surface": "minimized perturbations"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1171,
+            "end_char": 1232
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d73510eb71a4",
+              "start_char": 1171,
+              "end_char": 1208,
+              "surface": "the integration of the stretch reflex"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-62b98b050345",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c434f2181f0fb2e6fefad18e82225fe4494558267706726eee0a8ac51b8c8bb6",
+            "end_char": 1299,
+            "exact_quote": "The results indicated that the integration of the stretch reflex minimized perturbations, thereby allowing the robot to perform double the continuous hops.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-273f7c83b686",
+            "start_char": 1144
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a musculoskeletal hopping robot, the integration of the stretch reflex minimized perturbations, thereby allowing the robot to perform double the continuous hops.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d73510eb71a4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004248372804103089,
+          "nli_entailment_score": 0.8766522456527094,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e181a7e31693",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:32Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "caused a shift in the angle",
+          "predicate_span": {
+            "start_char": 1359,
+            "end_char": 1386,
+            "surface": "caused a shift in the angle"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1317,
+            "end_char": 1386
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d73510eb71a4",
+              "start_char": 1317,
+              "end_char": 1358,
+              "surface": "adjusting the reflex strength equilibrium"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e181a7e31693",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c434f2181f0fb2e6fefad18e82225fe4494558267706726eee0a8ac51b8c8bb6",
+            "end_char": 1386,
+            "exact_quote": "adjusting the reflex strength equilibrium caused a shift in the angle",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-273f7c83b686",
+            "start_char": 1317
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In the hopping robot, adjusting the reflex strength equilibrium caused a shift in the angle.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d73510eb71a4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00263772779298106,
+          "nli_entailment_score": 0.03147723588451195,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3b2ddbe58377",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:34Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is established based on the Huxley muscle model",
+          "predicate_span": {
+            "start_char": 885,
+            "end_char": 932,
+            "surface": "is established based on the Huxley muscle model"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 842,
+            "end_char": 932
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ab686626caeb",
+              "start_char": 842,
+              "end_char": 884,
+              "surface": "an estimation method of the grasping force"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3b2ddbe58377",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4ccde08202eaf74b5528aca747574e7df15a9c6db4e8219225decca9eb5e29e9",
+            "end_char": 933,
+            "exact_quote": "First, an estimation method of the grasping force is established based on the Huxley muscle model.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-75b74196ffdf",
+            "start_char": 835
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For the prosthetic hand's compliant grasp control, an estimation method of the grasping force is established based on the Huxley muscle model.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ab686626caeb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0006778714722266675,
+          "nli_entailment_score": 0.012126644075970774,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-233c400ae45b",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:36Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is used to estimate the translation of the human hand",
+          "predicate_span": {
+            "start_char": 429,
+            "end_char": 482,
+            "surface": "is used to estimate the translation of the human hand"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 426,
+            "end_char": 482
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9bd020ba3659",
+              "start_char": 426,
+              "end_char": 428,
+              "surface": "PF"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-233c400ae45b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0ffc0f7358298e82e1cb8b64a9da464d2571e057bc4b5ba32245d524cd6170b0",
+            "end_char": 483,
+            "exact_quote": "PF is used to estimate the translation of the human hand.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-08864bcd2e5b",
+            "start_char": 426
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In the human-robot interface, a particle filter (PF) is used to estimate the translation of the human hand.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9bd020ba3659",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 50
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00574931338429481,
+          "nli_entailment_score": 0.4980059158355707,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ac00953c8e5f",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:37Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "on a motor imagery (MI) dataset",
+          "predicate_span": {
+            "start_char": 680,
+            "end_char": 711,
+            "surface": "on a motor imagery (MI) dataset"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 644,
+            "end_char": 735
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9896f5d2ec6a",
+              "start_char": 644,
+              "end_char": 679,
+              "surface": "Deep Learning classification models"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 80.9,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 723,
+              "end_char": 735,
+              "surface": "up to 80.90%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ac00953c8e5f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:acbe56a9122b18568966b96726b8565aeef6f08ec58d747095fab8285b159693",
+            "end_char": 745,
+            "exact_quote": "We evaluated multiple Deep Learning classification models on a motor imagery (MI) dataset, achieving up to 80.90% accuracy.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2a001bfec16b",
+            "start_char": 622
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, multiple Deep Learning classification models evaluated on a motor imagery (MI) dataset achieved up to 80.90% accuracy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9896f5d2ec6a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029280786721248707,
+          "nli_entailment_score": 0.9714826804567571,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b2b328026da7",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:37Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were accurately predicted several hundred milliseconds before execution",
+          "predicate_span": {
+            "start_char": 820,
+            "end_char": 891,
+            "surface": "were accurately predicted several hundred milliseconds before execution"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 812,
+            "end_char": 891
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1f427f638e18",
+              "start_char": 812,
+              "end_char": 819,
+              "surface": "actions"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b2b328026da7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:acbe56a9122b18568966b96726b8565aeef6f08ec58d747095fab8285b159693",
+            "end_char": 892,
+            "exact_quote": "These results were further validated in a pilot experiment, where actions were accurately predicted several hundred milliseconds before execution.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2a001bfec16b",
+            "start_char": 746
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a pilot experiment with EEG-based deep learning, actions were accurately predicted several hundred milliseconds before execution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1f427f638e18",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0021458342701270094,
+          "nli_entailment_score": 0.055471528712226145,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-623a42d83007",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:41Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showing a good performance",
+          "predicate_span": {
+            "start_char": 900,
+            "end_char": 926,
+            "surface": "showing a good performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 879,
+            "end_char": 926
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fea6dd708f47",
+              "start_char": 879,
+              "end_char": 899,
+              "surface": "experimental results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-623a42d83007",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:89d5e1c5dbae134d8a728379678cae5818d92506f89d5f2b628323216697df21",
+            "end_char": 993,
+            "exact_quote": "The performance of the control scheme is evaluated by means of numerical simulations and experimental results showing a good performance when compared with the corresponding integer order control scheme.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00b57664d0f6",
+            "start_char": 790
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The fractional order sliding mode control scheme was evaluated by numerical simulations and experimental results showing a good performance when compared with the corresponding integer order control scheme.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fea6dd708f47",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 55
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02665642191642839,
+          "nli_entailment_score": 0.44899916816627505,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9984951938a3",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:41Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is based on backstepping and passivity feedback equivalence techniques",
+          "predicate_span": {
+            "start_char": 332,
+            "end_char": 402,
+            "surface": "is based on backstepping and passivity feedback equivalence techniques"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 299,
+            "end_char": 402
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fea6dd708f47",
+              "start_char": 299,
+              "end_char": 331,
+              "surface": "The design of the control scheme"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9984951938a3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:89d5e1c5dbae134d8a728379678cae5818d92506f89d5f2b628323216697df21",
+            "end_char": 403,
+            "exact_quote": "The design of the control scheme is based on backstepping and passivity feedback equivalence techniques.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00b57664d0f6",
+            "start_char": 299
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The design of the control scheme for the wheeled mobile robot is based on backstepping and passivity feedback equivalence techniques.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fea6dd708f47",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0015345820070922823,
+          "nli_entailment_score": 0.010019201634846684,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9fa253352c8b",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:42Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can provide feedback for impedance control",
+          "predicate_span": {
+            "start_char": 1491,
+            "end_char": 1533,
+            "surface": "can provide feedback for impedance control"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1445,
+            "end_char": 1556
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c0c049e3da41",
+              "start_char": 1445,
+              "end_char": 1490,
+              "surface": "the measured force from the slave manipulator"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.15,
+              "unit": "s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1550,
+              "end_char": 1556,
+              "surface": "0.15 s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9fa253352c8b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7b82ae6180ab2208a9a97628c73193a123bcb86d610bf040cad180f8ed914e6c",
+            "end_char": 1557,
+            "exact_quote": "The experimental results show that the measured force from the slave manipulator can provide feedback for impedance control with a delay of 0.15 s.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e7893358cf9e",
+            "start_char": 1410
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the measured force from the slave manipulator of a master/slave surgical robot can provide feedback for impedance control with a delay of 0.15 s.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c0c049e3da41",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 68
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002924684522969149,
+          "nli_entailment_score": 0.3214150997695272,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-172eeb533e03",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:42Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was achieved",
+          "predicate_span": {
+            "start_char": 1127,
+            "end_char": 1139,
+            "surface": "was achieved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1075,
+            "end_char": 1139
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c0c049e3da41",
+              "start_char": 1075,
+              "end_char": 1126,
+              "surface": "control of the force from the slave manipulator end"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-172eeb533e03",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7b82ae6180ab2208a9a97628c73193a123bcb86d610bf040cad180f8ed914e6c",
+            "end_char": 1140,
+            "exact_quote": "The control of the force from the slave manipulator end was achieved.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e7893358cf9e",
+            "start_char": 1071
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a master/slave surgical robot, the control of the force from the slave manipulator end was achieved.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c0c049e3da41",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0019073101723603898,
+          "nli_entailment_score": 0.10749146744359137,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fd6e7cd88c83",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:42Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was designed to sense the strain induced by force interactions",
+          "predicate_span": {
+            "start_char": 775,
+            "end_char": 837,
+            "surface": "was designed to sense the strain induced by force interactions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 725,
+            "end_char": 837
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fb48754afbfc",
+              "start_char": 725,
+              "end_char": 774,
+              "surface": "elastic element with an orthogonal beam structure"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fd6e7cd88c83",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7b82ae6180ab2208a9a97628c73193a123bcb86d610bf040cad180f8ed914e6c",
+            "end_char": 838,
+            "exact_quote": "An elastic element with an orthogonal beam structure was designed to sense the strain induced by force interactions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e7893358cf9e",
+            "start_char": 722
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For a surgical robot force measurement device, an elastic element with an orthogonal beam structure was designed to sense the strain induced by force interactions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fb48754afbfc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001700584676040201,
+          "nli_entailment_score": 0.0689908576623049,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bb2752b52cca",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:44Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can realize both single and compound ankle rehabilitation training",
+          "predicate_span": {
+            "start_char": 651,
+            "end_char": 717,
+            "surface": "can realize both single and compound ankle rehabilitation training"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 645,
+            "end_char": 717
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f24381bbef14",
+              "start_char": 645,
+              "end_char": 650,
+              "surface": "robot"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bb2752b52cca",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:298eeca367a4cbdd8040a737f0eac9a7eaf7183ed5c10fee45ec05f1b25295b9",
+            "end_char": 718,
+            "exact_quote": "The robot can realize both single and compound ankle rehabilitation training.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-baccfed69b52",
+            "start_char": 641
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The parallel ankle rehabilitation robot can realize both single and compound ankle rehabilitation training.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f24381bbef14",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 26
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010498482417922794,
+          "nli_entailment_score": 0.7447162165882846,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-052030787281",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:47Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was proven by simulations and experimental results",
+          "predicate_span": {
+            "start_char": 1122,
+            "end_char": 1172,
+            "surface": "was proven by simulations and experimental results"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1088,
+            "end_char": 1172
+          },
+          "modality_marker": {
+            "start_char": 1106,
+            "end_char": 1114,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b470591d7e31",
+              "start_char": 1088,
+              "end_char": 1098,
+              "surface": "efficiency"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-052030787281",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:880bbe64b77d2cbc017a3336d1b8e463c0575669e3356118e836cbd9c4d24667",
+            "end_char": 1173,
+            "exact_quote": "The efficiency of the proposed method was proven by simulations and experimental results.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-001f2ac0f09c",
+            "start_char": 1084
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The efficiency of the proposed configuration design method for over-actuated underwater robots was proven by simulations and experimental results.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b470591d7e31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0028189266465759475,
+          "nli_entailment_score": 0.022904469803578086,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-db6eee9e808e",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:47Z",
+      "task_id": "DIP-TSK-20261221-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are introduced",
+          "predicate_span": {
+            "start_char": 713,
+            "end_char": 727,
+            "surface": "are introduced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 631,
+            "end_char": 727
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b470591d7e31",
+              "start_char": 631,
+              "end_char": 712,
+              "surface": "performance indices (manipulability, energetic, reactive, and robustness indices)"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-db6eee9e808e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:880bbe64b77d2cbc017a3336d1b8e463c0575669e3356118e836cbd9c4d24667",
+            "end_char": 727,
+            "exact_quote": "performance indices (manipulability, energetic, reactive, and robustness indices) are introduced",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-001f2ac0f09c",
+            "start_char": 631
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For optimizing over-actuated underwater robot configuration designs, performance indices (manipulability, energetic, reactive, and robustness indices) are introduced.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b470591d7e31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003837966761588658,
+          "nli_entailment_score": 0.03143616914790624,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:47Z"
+        }
+      }
     }
   ]
 }
