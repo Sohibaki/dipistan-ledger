@@ -832,6 +832,1079 @@
           "verified_at": "2026-12-21T01:32:44Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-3fa3a1327362",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:49Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "provided dual-mode detection",
+          "predicate_span": {
+            "start_char": 1303,
+            "end_char": 1331,
+            "surface": "provided dual-mode detection"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1290,
+            "end_char": 1398
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-488808e06fe0",
+              "start_char": 1290,
+              "end_char": 1302,
+              "surface": "the platform"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 85,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1394,
+              "end_char": 1398,
+              "surface": "\u003e85%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3fa3a1327362",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9ff0880bad24841360fb50db6019f9b50abadb383e6c097e4dad2ebf1f324e9e",
+            "end_char": 1461,
+            "exact_quote": "the platform provided dual-mode detection with selectivity against fifteen competing cations, achieving \u003e85% signal response compared to the other coexisting metal cations",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-399e9985d83f",
+            "start_char": 1290
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the platform provided dual-mode detection with selectivity against fifteen competing cations, achieving \u003e85% signal response compared to the other coexisting metal cations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-488808e06fe0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032532518015629995,
+          "nli_entailment_score": 0.9196201979327568,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dfbdc8c3245f",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:52Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were synthesized via a green, cost-effective route",
+          "predicate_span": {
+            "start_char": 376,
+            "end_char": 426,
+            "surface": "were synthesized via a green, cost-effective route"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 370,
+            "end_char": 426
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1a718452e119",
+              "start_char": 370,
+              "end_char": 375,
+              "surface": "AgNPs"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dfbdc8c3245f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a4264fe2fdbf3c079928fea50644c95953e5565ddb71c4f53428550c8dabd7be",
+            "end_char": 456,
+            "exact_quote": "AgNPs were synthesized via a green, cost-effective route using Camellia stamen extract",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a829c4b7ce3c",
+            "start_char": 370
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Silver nanoparticles (AgNPs) were synthesized via a green, cost-effective route using Camellia stamen extract.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1a718452e119",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006694115248194022,
+          "nli_entailment_score": 0.02472661596046473,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3c246984d4ac",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:56Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was applied to the full text of more than 120,000 articles",
+          "predicate_span": {
+            "start_char": 715,
+            "end_char": 773,
+            "surface": "was applied to the full text of more than 120,000 articles"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 681,
+            "end_char": 773
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-207362114987",
+              "start_char": 681,
+              "end_char": 714,
+              "surface": "Latent Dirichlet Allocation (LDA)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 120000,
+              "unit": "articles",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 747,
+              "end_char": 773,
+              "surface": "more than 120,000 articles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3c246984d4ac",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9131fc1073ce57d8d2465d95d27158a057cfd8f8aab6c9600a9a967b76064f47",
+            "end_char": 850,
+            "exact_quote": "Latent Dirichlet Allocation (LDA) was applied to the full text of more than 120,000 articles, enabling the identification of eight macro-domains within the GO literature",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7aa1b987345b",
+            "start_char": 681
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, Latent Dirichlet Allocation (LDA) was applied to the full text of more than 120,000 articles, enabling the identification of eight macro-domains within the GO literature.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-207362114987",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002700560750579905,
+          "nli_entailment_score": 0.9544661183807203,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-25bff745fe45",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:56Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was performed using Large Language Models (LLMs)",
+          "predicate_span": {
+            "start_char": 993,
+            "end_char": 1041,
+            "surface": "was performed using Large Language Models (LLMs)"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 982,
+            "end_char": 1080
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-50fae794c3a1",
+              "start_char": 982,
+              "end_char": 992,
+              "surface": "extraction"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8000,
+              "unit": "articles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1057,
+              "end_char": 1080,
+              "surface": "8000 full-text articles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-25bff745fe45",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9131fc1073ce57d8d2465d95d27158a057cfd8f8aab6c9600a9a967b76064f47",
+            "end_char": 1143,
+            "exact_quote": "Parameter extraction was performed using Large Language Models (LLMs) on a subset of 8000 full-text articles, with a proto-ontology incorporated into the extraction prompt",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7aa1b987345b",
+            "start_char": 972
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, parameter extraction was performed using Large Language Models (LLMs) on a subset of 8000 full-text articles, with a proto-ontology incorporated into the extraction prompt.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-50fae794c3a1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0013533145146876547,
+          "nli_entailment_score": 0.9614266191622843,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-af8abf7047bf",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:56Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was achieved against manual validation",
+          "predicate_span": {
+            "start_char": 1190,
+            "end_char": 1228,
+            "surface": "was achieved against manual validation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1171,
+            "end_char": 1228
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-50fae794c3a1",
+              "start_char": 1171,
+              "end_char": 1189,
+              "surface": "an F1 score of 94%"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 94,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1186,
+              "end_char": 1189,
+              "surface": "94%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-af8abf7047bf",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9131fc1073ce57d8d2465d95d27158a057cfd8f8aab6c9600a9a967b76064f47",
+            "end_char": 1229,
+            "exact_quote": "Even with a broad prompt, an F1 score of 94% was achieved against manual validation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7aa1b987345b",
+            "start_char": 1145
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, even with a broad prompt, an F1 score of 94% was achieved against manual validation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-50fae794c3a1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020793063558212296,
+          "nli_entailment_score": 0.9453223046490844,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7f90dc44e593",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:59Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increase with the critical current density and magnetization",
+          "predicate_span": {
+            "start_char": 717,
+            "end_char": 777,
+            "surface": "increase with the critical current density and magnetization"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 683,
+            "end_char": 777
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-52ef8d15fac4",
+              "start_char": 683,
+              "end_char": 716,
+              "surface": "levitation force and radial force"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7f90dc44e593",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6baee21593d8ee05bc3d932767fdd62c49c390aab3c5b6e8699cc6b9bb21288d",
+            "end_char": 778,
+            "exact_quote": "The results show that the levitation force and radial force increase with the critical current density and magnetization.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e71853dcd77d",
+            "start_char": 657
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The levitation force and radial force of a radial high-temperature superconductor bearing increase with the critical current density and magnetization.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-52ef8d15fac4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 79
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009410179422683998,
+          "nli_entailment_score": 0.21407194361812243,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f9ada4b5fe24",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:32:59Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "forms near the defect",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 861,
+            "surface": "forms near the defect"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 816,
+            "end_char": 861
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-da77cacbcc33",
+              "start_char": 816,
+              "end_char": 839,
+              "surface": "the circulating current"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f9ada4b5fe24",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6baee21593d8ee05bc3d932767fdd62c49c390aab3c5b6e8699cc6b9bb21288d",
+            "end_char": 951,
+            "exact_quote": "When the SMS contains a slot defect, the circulating current forms near the defect, increasing the temperature rise and electromagnetic losses in the corresponding regions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e71853dcd77d",
+            "start_char": 779
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:32:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "When the superconductor magnet stator (SMS) contains a slot defect, the circulating current forms near the defect, increasing the temperature rise and electromagnetic losses in the corresponding regions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-da77cacbcc33",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.021434144271314303,
+          "nli_entailment_score": 0.16335667768985415,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:32:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6cd7804c4bc4",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:00Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is proposed to construct a comprehensive three-dimensional model",
+          "predicate_span": {
+            "start_char": 470,
+            "end_char": 534,
+            "surface": "is proposed to construct a comprehensive three-dimensional model"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 438,
+            "end_char": 534
+          },
+          "modality_marker": {
+            "start_char": 473,
+            "end_char": 481,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e66b41724b92",
+              "start_char": 438,
+              "end_char": 469,
+              "surface": "transverse isotropic H-φ method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6cd7804c4bc4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6baee21593d8ee05bc3d932767fdd62c49c390aab3c5b6e8699cc6b9bb21288d",
+            "end_char": 552,
+            "exact_quote": "a transverse isotropic H-φ method is proposed to construct a comprehensive three-dimensional model for a radial HTSB",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e71853dcd77d",
+            "start_char": 436
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "A transverse isotropic H-φ method is proposed to construct a comprehensive three-dimensional model for a radial high-temperature superconductor bearing (HTSB).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e66b41724b92",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 33
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011391419384894963,
+          "nli_entailment_score": 0.6718127243489458,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d10e12c7c032",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:01Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "inadequately explains transformation temperatures",
+          "predicate_span": {
+            "start_char": 661,
+            "end_char": 710,
+            "surface": "inadequately explains transformation temperatures"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 617,
+            "end_char": 710
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ca13accb3823",
+              "start_char": 617,
+              "end_char": 660,
+              "surface": "energy density, a widely assumed predictor,"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d10e12c7c032",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:928ce15da548d351e112e2ebeccd52550b339a66165796ff43ca5452d16104af",
+            "end_char": 710,
+            "exact_quote": "It is demonstrated that energy density, a widely assumed predictor, inadequately explains transformation temperatures",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fc5fdb873724",
+            "start_char": 593
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "It is demonstrated that energy density, a widely assumed predictor, inadequately explains transformation temperatures of laser powder bed fused NiTi.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ca13accb3823",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001281586879024168,
+          "nli_entailment_score": 0.01289624642588342,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-71b416a2c560",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:01Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yet align linearly with scanning speed at fixed power",
+          "predicate_span": {
+            "start_char": 797,
+            "end_char": 850,
+            "surface": "yet align linearly with scanning speed at fixed power"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 683,
+            "end_char": 850
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ca13accb3823",
+              "start_char": 683,
+              "end_char": 796,
+              "surface": "transformation temperatures, which instead exhibit a nonlinear dependence on both laser power and scanning speed,"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-71b416a2c560",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:928ce15da548d351e112e2ebeccd52550b339a66165796ff43ca5452d16104af",
+            "end_char": 850,
+            "exact_quote": "transformation temperatures, which instead exhibit a nonlinear dependence on both laser power and scanning speed, yet align linearly with scanning speed at fixed power",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fc5fdb873724",
+            "start_char": 683
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In laser powder bed fused NiTi, transformation temperatures, which instead exhibit a nonlinear dependence on both laser power and scanning speed, yet align linearly with scanning speed at fixed power.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ca13accb3823",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 82
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.022090385297664335,
+          "nli_entailment_score": 0.18233104229509234,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0194c06453e4",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:03Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "facilitates the transfer of injected electrons from the dye to active sites",
+          "predicate_span": {
+            "start_char": 1120,
+            "end_char": 1195,
+            "surface": "facilitates the transfer of injected electrons from the dye to active sites"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1087,
+            "end_char": 1195
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9d7e18d2a407",
+              "start_char": 1087,
+              "end_char": 1103,
+              "surface": "carrier mobility"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0194c06453e4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f1a1ff61636d062c9a537b9337f0d584f625b005f05a3f799c9bc3295d897008",
+            "end_char": 1196,
+            "exact_quote": "The carrier mobility of the material facilitates the transfer of injected electrons from the dye to active sites.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2615946cc11d",
+            "start_char": 1083
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The carrier mobility of the topological semimetal photocatalyst facilitates the transfer of injected electrons from the dye to active sites.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9d7e18d2a407",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01636758434946389,
+          "nli_entailment_score": 0.056132433467213576,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c0fe9c09454c",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:03Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits enhanced stability and efficiency for solar hydrogen production",
+          "predicate_span": {
+            "start_char": 1248,
+            "end_char": 1320,
+            "surface": "exhibits enhanced stability and efficiency for solar hydrogen production"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1217,
+            "end_char": 1320
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9d7e18d2a407",
+              "start_char": 1217,
+              "end_char": 1242,
+              "surface": "topological photocatalyst"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c0fe9c09454c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f1a1ff61636d062c9a537b9337f0d584f625b005f05a3f799c9bc3295d897008",
+            "end_char": 1320,
+            "exact_quote": "we report a topological photocatalyst that exhibits enhanced stability and efficiency for solar hydrogen production",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2615946cc11d",
+            "start_char": 1205
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The Eosin Y-sensitized topological photocatalyst exhibits enhanced stability and efficiency for solar hydrogen production.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9d7e18d2a407",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 45
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.014798751505918925,
+          "nli_entailment_score": 0.5513570007129418,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-156565b2c2ca",
+      "kind": "claim",
+      "queued_at": "2026-12-21T01:33:05Z",
+      "task_id": "DIP-TSK-20261221-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was developed",
+          "predicate_span": {
+            "start_char": 943,
+            "end_char": 956,
+            "surface": "was developed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 882,
+            "end_char": 1014
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-194f6e094604",
+              "start_char": 882,
+              "end_char": 912,
+              "surface": "polyimide-encapsulated aerogel"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.4,
+              "unit": "kilopascals",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 999,
+              "end_char": 1014,
+              "surface": "1.4 kilopascals"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-156565b2c2ca",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:98dca17218777bfdb91f22f005e80ae5044fcffabba098448b9951d67ea635fc",
+            "end_char": 1057,
+            "exact_quote": "a polyimide-encapsulated aerogel with bioinspired architecture was developed, achieving a high compressive strength to 1.4 kilopascals while maintaining excellent TE performance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c25508dd7e97",
+            "start_char": 880
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-21T01:33:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a polyimide-encapsulated aerogel with bioinspired architecture was developed, achieving a high compressive strength to 1.4 kilopascals while maintaining excellent TE performance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-194f6e094604",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019186838043840694,
+          "nli_entailment_score": 0.8792358536452936,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-21T01:33:05Z"
+        }
+      }
     }
   ]
 }
