@@ -2495,6 +2495,574 @@
           "verified_at": "2026-12-22T21:00:06Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-2dc43c4d8be2",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:15Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is observed",
+          "predicate_span": {
+            "start_char": 1204,
+            "end_char": 1215,
+            "surface": "is observed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1184,
+            "end_char": 1215
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70079afc0ead",
+              "start_char": 1184,
+              "end_char": 1203,
+              "surface": "greater degradation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2dc43c4d8be2",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0972eed9df8461ef2eb6dc3c0d3af5b2ea6f36a6535c0906656fd0a04c669443",
+            "end_char": 1251,
+            "exact_quote": "at higher stress voltage, greater degradation is observed for a thicker SiO2 interface layer.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d6798f5d3e55",
+            "start_char": 1158
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a simulation study of negative bias temperature instability (NBTI) in high-k PMOSFET gate stacks, at higher stress voltage, greater degradation is observed for a thicker silicon dioxide interface layer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70079afc0ead",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006271259913043302,
+          "nli_entailment_score": 0.16193629501503393,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b707a2c03a46",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:16Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "remains stable and highly repeatable",
+          "predicate_span": {
+            "start_char": 987,
+            "end_char": 1023,
+            "surface": "remains stable and highly repeatable"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 968,
+            "end_char": 1071
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6b09d9326dc2",
+              "start_char": 968,
+              "end_char": 986,
+              "surface": "device performance"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 475,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1066,
+              "end_char": 1071,
+              "surface": "475 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b707a2c03a46",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:65738819089554e05ecfdc441e2adcdd25d3c6b1c6cd1e24e9b5d55f0370138e",
+            "end_char": 1072,
+            "exact_quote": "device performance remains stable and highly repeatable after a multitude of temperature ramps to 475 K.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-7d07f45437d6",
+            "start_char": 968
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the device performance of a hBN/Ga2O3 pn junction diode remains stable and highly repeatable after a multitude of temperature ramps to 475 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6b09d9326dc2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007540866603414633,
+          "nli_entailment_score": 0.14806805017106117,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-daf559a8a8b4",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:17Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is recorded",
+          "predicate_span": {
+            "start_char": 1216,
+            "end_char": 1227,
+            "surface": "is recorded"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1189,
+            "end_char": 1227
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6b09d9326dc2",
+              "start_char": 1189,
+              "end_char": 1205,
+              "surface": "built-in voltage"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.34,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1209,
+              "end_char": 1215,
+              "surface": "2.34 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-daf559a8a8b4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:65738819089554e05ecfdc441e2adcdd25d3c6b1c6cd1e24e9b5d55f0370138e",
+            "end_char": 1227,
+            "exact_quote": "a built-in voltage of 2.34 V is recorded",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-7d07f45437d6",
+            "start_char": 1187
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, a built-in voltage of 2.34 V is recorded for a hBN/Ga2O3 pn junction diode.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6b09d9326dc2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002021856321668863,
+          "nli_entailment_score": 0.062124699237986476,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-14561256073f",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T21:00:23Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "leads to successful substitutional doping of the final",
+          "predicate_span": {
+            "start_char": 922,
+            "end_char": 976,
+            "surface": "leads to successful substitutional doping of the final"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 861,
+            "end_char": 976
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f88accb56800",
+              "start_char": 861,
+              "end_char": 906,
+              "surface": "Substitutional doping of magic‐sized clusters"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-14561256073f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1e8fc49c7496f6a3cce7ca7ffe203b2853825ca92345f3a2471cf9a4008199d8",
+            "end_char": 993,
+            "exact_quote": "Substitutional doping of magic‐sized clusters with Mn2+ ions leads to successful substitutional doping of the final 2D nanocrystals.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f00d963b37a8",
+            "start_char": 861
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Substitutional doping of magic‐sized clusters with manganese ions leads to successful substitutional doping of the final two-dimensional nanocrystals.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-f88accb56800",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0038165881533741694,
+          "nli_entailment_score": 0.9476290302456043,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9824acb44dc1",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:26Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "effectively improves the environmental time stability",
+          "predicate_span": {
+            "start_char": 915,
+            "end_char": 968,
+            "surface": "effectively improves the environmental time stability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 896,
+            "end_char": 968
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-97ce947cb0de",
+              "start_char": 896,
+              "end_char": 914,
+              "surface": "h-BN encapsulation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9824acb44dc1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8b01e94fa350fc408a381efcb64b2f66887e26791a41fce8d4f4f7b919b9b60c",
+            "end_char": 984,
+            "exact_quote": "h-BN encapsulation effectively improves the environmental time stability of our devices.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5a5604aeb31f",
+            "start_char": 896
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The h-BN encapsulation effectively improves the environmental time stability of molybdenum disulfide artificial synapse transistors.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-97ce947cb0de",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001492640959910141,
+          "nli_entailment_score": 0.006582640726560249,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c8c4561595cc",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:32Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can accelerate solvent evaporation",
+          "predicate_span": {
+            "start_char": 745,
+            "end_char": 779,
+            "surface": "can accelerate solvent evaporation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 741,
+            "end_char": 779
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-050f9f624e6f",
+              "start_char": 741,
+              "end_char": 744,
+              "surface": "VTA"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c8c4561595cc",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:eba8ee61f277a585bfa1626ea5a7320148858eca20cdd62b2a548b481590be91",
+            "end_char": 905,
+            "exact_quote": "compared with the traditional thermal annealing (TA) treatment, VTA can accelerate solvent evaporation, promoting the crystallization of acceptor at the top surface and inhibiting excessive intermixing between donor and acceptor",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-26039bf562b8",
+            "start_char": 677
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Compared with the traditional thermal annealing (TA) treatment, VTA (combined vacuum and thermal annealing) of organic solar cell films can accelerate solvent evaporation, promoting the crystallization of acceptor at the top surface and inhibiting excessive intermixing between donor and acceptor.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-050f9f624e6f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007759492063656408,
+          "nli_entailment_score": 0.06422238250673531,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-875582495de9",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:00:33Z",
+      "task_id": "DIP-TSK-20261222-0018",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enhances carrier mobility",
+          "predicate_span": {
+            "start_char": 1041,
+            "end_char": 1066,
+            "surface": "enhances carrier mobility"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1019,
+            "end_char": 1066
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-050f9f624e6f",
+              "start_char": 1019,
+              "end_char": 1040,
+              "surface": "morphology modulation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-875582495de9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:eba8ee61f277a585bfa1626ea5a7320148858eca20cdd62b2a548b481590be91",
+            "end_char": 1189,
+            "exact_quote": "This morphology modulation enhances carrier mobility and suppresses charge recombination, culminating in a champion power conversion efficiency (PCE) of 20.5% for binary OSCs.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-26039bf562b8",
+            "start_char": 1014
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:00:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Combined vacuum and thermal annealing causes a morphology modulation that enhances carrier mobility and suppresses charge recombination in binary organic solar cells.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-050f9f624e6f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.03205233007957742,
+          "nli_entailment_score": 0.22743354034816646,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:00:33Z"
+        }
+      }
     }
   ]
 }
