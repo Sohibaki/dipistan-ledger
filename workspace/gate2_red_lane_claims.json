@@ -3797,6 +3797,711 @@
           "verified_at": "2026-12-22T20:10:11Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-69964fedf2b4",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:19Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "involves increasing",
+          "predicate_span": {
+            "start_char": 1113,
+            "end_char": 1132,
+            "surface": "involves increasing"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1084,
+            "end_char": 1132
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5b0859a87d1c",
+              "start_char": 1084,
+              "end_char": 1112,
+              "surface": "reducing the consumed energy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-69964fedf2b4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:abd42447465c635ff0b815c8c4e9af5cb9fadfa53ebd4e7adfc684c6a2e5b5d5",
+            "end_char": 1148,
+            "exact_quote": "This behavior represents a trade-off: reducing the consumed energy involves increasing the peak power.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7ed977ecc0e8",
+            "start_char": 1046
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For a collaborative robot of Universal Robots, reducing the consumed energy involves increasing the peak power, which represents a trade-off.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5b0859a87d1c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 58
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005518634078894212,
+          "nli_entailment_score": 0.4229206644939587,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-18725ac6323b",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:20Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 2021,
+            "end_char": 2023,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1991,
+            "end_char": 2085
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c6b68e7a9aab",
+              "start_char": 1991,
+              "end_char": 2020,
+              "surface": "average localization accuracy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.7,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2024,
+              "end_char": 2030,
+              "surface": "1.7 cm"
+            },
+            {
+              "value": 43,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2082,
+              "end_char": 2085,
+              "surface": "43%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-18725ac6323b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9a2d7bb5712a8e55c26c27a29be277d3fce8248f30657f5837e3c33ee715a0aa",
+            "end_char": 2086,
+            "exact_quote": "On real-world datasets, the average localization accuracy is 1.7 cm, which outperforms the state-of-the-art methods by 43%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0663fe75e782",
+            "start_char": 1963
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, on real-world datasets, the average localization accuracy of an RGB-D Visual Odometry system for indoor scenes is 1.7 cm, which outperforms the state-of-the-art methods by 43%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c6b68e7a9aab",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 64
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038318297725087633,
+          "nli_entailment_score": 0.3565438477618124,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a819b849562e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:21Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 1903,
+            "end_char": 1905,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1873,
+            "end_char": 1912
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c6b68e7a9aab",
+              "start_char": 1873,
+              "end_char": 1902,
+              "surface": "average localization accuracy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.5,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1906,
+              "end_char": 1912,
+              "surface": "1.5 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a819b849562e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9a2d7bb5712a8e55c26c27a29be277d3fce8248f30657f5837e3c33ee715a0aa",
+            "end_char": 1962,
+            "exact_quote": "On synthesized datasets, average localization accuracy is 1.5 cm, which is equivalent to state-of-the-art methods.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0663fe75e782",
+            "start_char": 1848
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, on synthesized datasets, the average localization accuracy of an RGB-D Visual Odometry system for indoor scenes is 1.5 cm, which is equivalent to state-of-the-art methods.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c6b68e7a9aab",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038161575604354157,
+          "nli_entailment_score": 0.16227471213554,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3b28c17a7981",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:28Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly reduced",
+          "predicate_span": {
+            "start_char": 1157,
+            "end_char": 1178,
+            "surface": "significantly reduced"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1132,
+            "end_char": 1224
+          },
+          "modality_marker": {
+            "start_char": 1123,
+            "end_char": 1131,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c5e2afbe046e",
+              "start_char": 1132,
+              "end_char": 1156,
+              "surface": "shared neural controller"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 21,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1218,
+              "end_char": 1224,
+              "surface": "21–51%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3b28c17a7981",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:00ef6260a4f44ff27da63c0ab370413ecb6115d3180a34333cab57e60518a06e",
+            "end_char": 1275,
+            "exact_quote": "compared to using a conventional passive prosthesis, the proposed shared neural controller significantly reduced muscle effort in both the intact limb (21–51% decrease) and the residual limb (38–48% decrease).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a94dbfaa3c31",
+            "start_char": 1066
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, compared to using a conventional passive prosthesis, the proposed shared neural controller for a robotic knee and ankle prosthesis significantly reduced muscle effort in the intact limb (21–51% decrease).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c5e2afbe046e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.015606917046317073,
+          "nli_entailment_score": 0.22535034889287353,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-537a8885ef8c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:28Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables",
+          "predicate_span": {
+            "start_char": 732,
+            "end_char": 739,
+            "surface": "enables"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 707,
+            "end_char": 739
+          },
+          "modality_marker": {
+            "start_char": 698,
+            "end_char": 706,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c5e2afbe046e",
+              "start_char": 707,
+              "end_char": 731,
+              "surface": "shared neural controller"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-537a8885ef8c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:00ef6260a4f44ff27da63c0ab370413ecb6115d3180a34333cab57e60518a06e",
+            "end_char": 869,
+            "exact_quote": "The proposed shared neural controller enables subjects to stand up and sit down under a variety of conditions, squat, lunge, walk, and seamlessly transition between activities",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a94dbfaa3c31",
+            "start_char": 694
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The proposed shared neural controller for a robotic knee and ankle prosthesis enables subjects to stand up and sit down under a variety of conditions, squat, lunge, walk, and seamlessly transition between activities.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c5e2afbe046e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0008531434526574623,
+          "nli_entailment_score": 0.015253638768636344,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-762c10a174b8",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:32Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit precise, controllable, and flexible autonomous motion, achieving",
+          "predicate_span": {
+            "start_char": 898,
+            "end_char": 970,
+            "surface": "exhibit precise, controllable, and flexible autonomous motion, achieving"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 886,
+            "end_char": 1000
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e494307da432",
+              "start_char": 886,
+              "end_char": 897,
+              "surface": "microrobots"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9.237,
+              "unit": "μm/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 990,
+              "end_char": 1000,
+              "surface": "9.237 μm/s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-762c10a174b8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6a5d6636c940f53e30a3463ff1b8e7584efb0a7e18d0eb9759a1b00071d3781e",
+            "end_char": 1001,
+            "exact_quote": "Therefore, a novel magnetic gelatin-hesperidin microrobots drug delivery system was developed using microfluidics. The morphology, motility characteristics, and drug release of the microrobot were assessed, along with its impact on the proliferation and migration of human dermal fibroblasts under high-glucose conditions. Subjected to a rotating magnetic field, the microrobots exhibit precise, controllable, and flexible autonomous motion, achieving a maximum speed of 9.237 μm/s.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-677a81a0c7fe",
+            "start_char": 519
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, subjected to a rotating magnetic field, the magnetic gelatin-hesperidin microrobots exhibit precise, controllable, and flexible autonomous motion, achieving a maximum speed of 9.237 μm/s.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e494307da432",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017758380560870585,
+          "nli_entailment_score": 0.9874940898615272,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a4a3c5b5238a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:33Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was released within",
+          "predicate_span": {
+            "start_char": 1080,
+            "end_char": 1099,
+            "surface": "was released within"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1064,
+            "end_char": 1106
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f93a85e943a4",
+              "start_char": 1071,
+              "end_char": 1079,
+              "surface": "the drug"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 78,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1064,
+              "end_char": 1067,
+              "surface": "78%"
+            },
+            {
+              "value": 30,
+              "unit": "min",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1100,
+              "end_char": 1106,
+              "surface": "30 min"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a4a3c5b5238a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6a5d6636c940f53e30a3463ff1b8e7584efb0a7e18d0eb9759a1b00071d3781e",
+            "end_char": 1107,
+            "exact_quote": "The morphology, motility characteristics, and drug release of the microrobot were assessed, along with its impact on the proliferation and migration of human dermal fibroblasts under high-glucose conditions. Subjected to a rotating magnetic field, the microrobots exhibit precise, controllable, and flexible autonomous motion, achieving a maximum speed of 9.237 μm/s. In vitro drug release experiments revealed that approximately 78% of the drug was released within 30 min.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-677a81a0c7fe",
+            "start_char": 634
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in vitro drug release experiments on magnetic gelatin-hesperidin microrobots revealed that approximately 78% of the drug was released within 30 min.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f93a85e943a4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005607796082669972,
+          "nli_entailment_score": 0.9611643776125839,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8a6ba73106e7",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:33Z",
+      "task_id": "DIP-TSK-20261222-0010",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was actively promoted by",
+          "predicate_span": {
+            "start_char": 1208,
+            "end_char": 1232,
+            "surface": "was actively promoted by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1166,
+            "end_char": 1232
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-da1ad57a3671",
+              "start_char": 1166,
+              "end_char": 1207,
+              "surface": "proliferation of human dermal fibroblasts"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8a6ba73106e7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6a5d6636c940f53e30a3463ff1b8e7584efb0a7e18d0eb9759a1b00071d3781e",
+            "end_char": 1321,
+            "exact_quote": "It was demonstrated through cellular experiments that the proliferation of human dermal fibroblasts was actively promoted by the nanorobot, the migration ability of fibroblasts in a high-glucose state was enhanced",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-677a81a0c7fe",
+            "start_char": 1108
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "It was demonstrated through cellular experiments that the proliferation of human dermal fibroblasts was actively promoted by the magnetic gelatin-hesperidin microrobot, and the migration ability of fibroblasts in a high-glucose state was enhanced.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-da1ad57a3671",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 88
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.024947740270610128,
+          "nli_entailment_score": 0.12026883132954709,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:33Z"
+        }
+      }
     }
   ]
 }
