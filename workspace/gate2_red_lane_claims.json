@@ -10337,6 +10337,941 @@
           "verified_at": "2026-12-22T23:05:16Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-3c24186f1b97",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:05:30Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "causes an immediate loss of positioning capability",
+          "predicate_span": {
+            "start_char": 1805,
+            "end_char": 1855,
+            "surface": "causes an immediate loss of positioning capability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1797,
+            "end_char": 1855
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a6f6a2eb5e0c",
+              "start_char": 1797,
+              "end_char": 1804,
+              "surface": "jamming"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3c24186f1b97",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:43e5fd651ca1712c7bad4d710a7ba76fd428964ff3eddd2064539cd4a73b0825",
+            "end_char": 1855,
+            "exact_quote": "Five commercial GNSS receivers were evaluated under identical conditions. The results show that jamming causes an immediate loss of positioning capability",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-786da238bfec",
+            "start_char": 1701
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:05:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In laboratory tests of commercial GNSS receivers, jamming causes an immediate loss of positioning capability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a6f6a2eb5e0c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0038690801668692047,
+          "nli_entailment_score": 0.9460102267588756,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5128b73b84c6",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:05:38Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can achieve 90% detection probability",
+          "predicate_span": {
+            "start_char": 1696,
+            "end_char": 1733,
+            "surface": "can achieve 90% detection probability"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1677,
+            "end_char": 1780
+          },
+          "modality_marker": {
+            "start_char": 1668,
+            "end_char": 1676,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3ea8efcfc2c5",
+              "start_char": 1677,
+              "end_char": 1695,
+              "surface": "acquisition method"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 90,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1708,
+              "end_char": 1711,
+              "surface": "90%"
+            },
+            {
+              "value": 15,
+              "unit": "dB-Hz",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1772,
+              "end_char": 1780,
+              "surface": "15 dB-Hz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5128b73b84c6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:50d445f9ab2ec3795f623bfcdf862450a0c16a0eafbdc75c950e45d4209746b2",
+            "end_char": 1780,
+            "exact_quote": "the proposed acquisition method can achieve 90% detection probability at a carrier-to-noise ratio (C/N0) of 15 dB-Hz",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a46215f190ac",
+            "start_char": 1664
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:05:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study using simulated signals, the proposed acquisition method for GNSS signals assisted by LEO satellites can achieve 90% detection probability at a carrier-to-noise ratio (C/N0) of 15 dB-Hz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3ea8efcfc2c5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034106932534835564,
+          "nli_entailment_score": 0.15922845744080638,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-51663903b76c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:05:40Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were observable for over 150 ms",
+          "predicate_span": {
+            "start_char": 970,
+            "end_char": 1001,
+            "surface": "were observable for over 150 ms"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 927,
+            "end_char": 1001
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ed380d4264f7",
+              "start_char": 927,
+              "end_char": 948,
+              "surface": "interference patterns"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 150,
+              "unit": "ms",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 995,
+              "end_char": 1001,
+              "surface": "150 ms"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-51663903b76c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b4ecb70c13aabfd393e0e5847b1308a1eea0c73aa8eba6fb74f786e4b077a80d",
+            "end_char": 1022,
+            "exact_quote": "We report on pathfinding experiments utilizing ultracold 87Rb atoms in the CAL AI. A three-pulse Mach–Zehnder interferometer was studied to understand the influence of ISS vibrations. Additionally, Ramsey shear-wave interferometry was used to manifest interference patterns in a single run that were observable for over 150 ms free-expansion time.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-520b95b67f13",
+            "start_char": 675
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:05:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study with ultracold atoms in the Cold Atom Lab onboard the International Space Station, Ramsey shear-wave interferometry gave interference patterns in a single run that were observable for over 150 ms free-expansion time.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ed380d4264f7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0022685245620814778,
+          "nli_entailment_score": 0.9559634846368144,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fd02ea7ef88f",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T23:05:49Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be significant",
+          "predicate_span": {
+            "start_char": 975,
+            "end_char": 993,
+            "surface": "can be significant"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 925,
+            "end_char": 993
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-61523a2907fa",
+              "start_char": 925,
+              "end_char": 974,
+              "surface": "the cost of a decentralised, competitive solution"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fd02ea7ef88f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:18a88dd1f4a1cfd0bae2f3f058dc0e9f0e96cc50955b6f42f3efa260a4f9a6fb",
+            "end_char": 993,
+            "exact_quote": "To this end, we improve on an existing high fidelity orbital simulator, and use this simulator to obtain a computationally efficient surrogate model that can be used for our subsequent game-theoretic analysis. We study both single- and multi-agent approaches using stochastic (Markov) games and reinforcement learning. The main finding is that the cost of a decentralised, competitive solution can be significant",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8215a50ea125",
+            "start_char": 581
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:05:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a game-theoretic model of space debris removal, the cost of a decentralised, competitive solution can be significant.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-61523a2907fa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0032102413796405733,
+          "nli_entailment_score": 0.9601333323876261,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-589aafd3510c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:00Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "ranged from −12.67% to 36.30%",
+          "predicate_span": {
+            "start_char": 1399,
+            "end_char": 1428,
+            "surface": "ranged from −12.67% to 36.30%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1353,
+            "end_char": 1428
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0a8c30d3f887",
+              "start_char": 1353,
+              "end_char": 1398,
+              "surface": "the mean relative percentage difference (RPD)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -12.67,
+              "unit": "%",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 1411,
+              "end_char": 1418,
+              "surface": "−12.67%"
+            },
+            {
+              "value": 36.3,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1422,
+              "end_char": 1428,
+              "surface": "36.30%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-589aafd3510c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:85ad1a913c34d1d46f2387d7c74ef6acdb4d825bd4168bce8cfe877adc53f64d",
+            "end_char": 1452,
+            "exact_quote": "The rice canopy reflectances were convoluted with the spectral response functions of various satellite instruments to simulate sensor-specific reflectances in the red and NIR channels. NDVI values were then calculated using the simulated red and NIR reflectances. The results showed that as compared to the Terra MODIS, the mean relative percentage difference (RPD) ranged from −12.67% to 36.30% for the red reflectance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c7f150ddb54f",
+            "start_char": 1033
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of rice canopy spectra simulated for other satellite sensors, as compared to the Terra MODIS, the mean relative percentage difference (RPD) ranged from −12.67% to 36.30% for the red reflectance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0a8c30d3f887",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004978822170530215,
+          "nli_entailment_score": 0.9790344706240697,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ff554d846421",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:10Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was found to be significantly constrained",
+          "predicate_span": {
+            "start_char": 1188,
+            "end_char": 1229,
+            "surface": "was found to be significantly constrained"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1130,
+            "end_char": 1229
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f9c62036a7a6",
+              "start_char": 1130,
+              "end_char": 1187,
+              "surface": "the process window for forming viable porous emitter tips"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ff554d846421",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f911976cb0d01ee8a03549fa109c3ea1fcdb8ef5ff46fa820748c9ab70267cfb",
+            "end_char": 1229,
+            "exact_quote": "the process window for forming viable porous emitter tips was found to be significantly constrained",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9bea8bae8ced",
+            "start_char": 1130
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In electrochemical discharge etching of porous tungsten, the process window for forming viable porous emitter tips was found to be significantly constrained.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f9c62036a7a6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00443749977603348,
+          "nli_entailment_score": 0.027119137012399274,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-794e95163550",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:13Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited a higher resistance",
+          "predicate_span": {
+            "start_char": 1078,
+            "end_char": 1107,
+            "surface": "exhibited a higher resistance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1054,
+            "end_char": 1107
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d0aa7d12baa1",
+              "start_char": 1054,
+              "end_char": 1077,
+              "surface": "cells of C. antarcticus"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-794e95163550",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2227bb8d24ac39f420b8579012a72ccffa6ada62dad8f31d4937c75c88b2aa8f",
+            "end_char": 1133,
+            "exact_quote": "The DNA and cells of C. antarcticus exhibited a higher resistance than those of C. minteri.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-57b174e601be",
+            "start_char": 1042
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In an experiment with space and Mars conditions at the International Space Station, the DNA and cells of C. antarcticus exhibited a higher resistance than those of C. minteri.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d0aa7d12baa1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011128293592758874,
+          "nli_entailment_score": 0.05292550906183319,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d75e6f0af7cb",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:18Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exist at Jupiter’s bow shock",
+          "predicate_span": {
+            "start_char": 933,
+            "end_char": 961,
+            "surface": "exist at Jupiter’s bow shock"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 922,
+            "end_char": 961
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-62b890ec7611",
+              "start_char": 922,
+              "end_char": 927,
+              "surface": "waves"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d75e6f0af7cb",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c763b4f6a3232b6e0e74b07e577c359795f92295973470a1148c8ea6293996b",
+            "end_char": 962,
+            "exact_quote": "Here we demonstrate, based on two case studies, that similar waves also exist at Jupiter’s bow shock.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e364793fa781",
+            "start_char": 861
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Based on two case studies, plasma waves similar to those at Earth’s bow shock also exist at Jupiter’s bow shock.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-62b890ec7611",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004739369804664449,
+          "nli_entailment_score": 0.026100298786524402,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-24e9d63881b6",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:23Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "show in average a 8–9% better consistency",
+          "predicate_span": {
+            "start_char": 1048,
+            "end_char": 1089,
+            "surface": "show in average a 8–9% better consistency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1027,
+            "end_char": 1089
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8605244f92c3",
+              "start_char": 1027,
+              "end_char": 1047,
+              "surface": "the reprocessed PSOs"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1066,
+              "end_char": 1070,
+              "surface": "8–9%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-24e9d63881b6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:05491740f9481af765ad9dffc2184fb6a9fdd4cfd5d1c13325b725a94db12930",
+            "end_char": 1103,
+            "exact_quote": "In this paper, we report on the employed precise orbit determination methods, with a focus on measures undertaken to mitigate ionosphere-induced artifacts in the kinematic orbits and thereof derived gravity field models. With respect to the PSOs computed during the operational phase of GOCE, the reprocessed PSOs show in average a 8–9% better consistency with GPS data",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5083ac694154",
+            "start_char": 734
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, with respect to the precise science orbits (PSOs) computed during the operational phase of GOCE, the reprocessed PSOs show in average a 8–9% better consistency with GPS data.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8605244f92c3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005582694751247961,
+          "nli_entailment_score": 0.9629692170182222,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d5b85490e51a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:24Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited an increased rate of growth",
+          "predicate_span": {
+            "start_char": 1394,
+            "end_char": 1431,
+            "surface": "exhibited an increased rate of growth"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1378,
+            "end_char": 1431
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-76836895bbca",
+              "start_char": 1378,
+              "end_char": 1393,
+              "surface": "The ISS isolate"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d5b85490e51a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:03ecb3c4533f59676a315b49af97fb8162d28daee968c7faa3b6d9dc4e8ef809",
+            "end_char": 1490,
+            "exact_quote": "The ISS isolate exhibited an increased rate of growth and pigment distribution compared to a terrestrial strain.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-5f821391535e",
+            "start_char": 1378
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The ISS isolate of Aspergillus niger exhibited an increased rate of growth and pigment distribution compared to a terrestrial strain.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-76836895bbca",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0015207495456324275,
+          "nli_entailment_score": 0.004579194241509671,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5b146122f1a2",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:06:40Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "releases 400–1,000 times more CO2",
+          "predicate_span": {
+            "start_char": 960,
+            "end_char": 993,
+            "surface": "releases 400–1,000 times more CO2"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 941,
+            "end_char": 993
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2b0005662d00",
+              "start_char": 941,
+              "end_char": 959,
+              "surface": "suborbital tourism"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 400,
+              "unit": "times",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 969,
+              "end_char": 984,
+              "surface": "400–1,000 times"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5b146122f1a2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:02f03890f120e553490392b0a4fcf0130674ff1094164879a747528d3450605c",
+            "end_char": 1058,
+            "exact_quote": "suborbital tourism releases 400–1,000 times more CO2 per passenger per hour compared with commercial aviation flights",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-b145d253d218",
+            "start_char": 941
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:06:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study based on an analytical model, suborbital tourism releases 400–1,000 times more CO2 per passenger per hour compared with commercial aviation flights.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2b0005662d00",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002577465040857175,
+          "nli_entailment_score": 0.892225157307183,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:06:40Z"
+        }
+      }
     }
   ]
 }
