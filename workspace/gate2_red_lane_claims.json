@@ -2384,6 +2384,2536 @@
           "verified_at": "2026-12-22T22:58:36Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-2b90461fac2e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:07Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have higher fracture cycles",
+          "predicate_span": {
+            "start_char": 1222,
+            "end_char": 1249,
+            "surface": "have higher fracture cycles"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1199,
+            "end_char": 1249
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-866409793c52",
+              "start_char": 1199,
+              "end_char": 1221,
+              "surface": "files with the R-phase"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2b90461fac2e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1b649c69e00a4101cf0a42d0db38d97165d427ef7f6498f2860c6f9015363e63",
+            "end_char": 1291,
+            "exact_quote": "files with the R-phase have higher fracture cycles than files with only the austenitic phase",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-32732dd6dd95",
+            "start_char": 1199
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "NiTi endodontic files with the R-phase have higher fracture cycles than files with only the austenitic phase.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-866409793c52",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003952016262104353,
+          "nli_entailment_score": 0.03632456483605653,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-320bff7917c5",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:07Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "depend on the angle of insertion in the root canal",
+          "predicate_span": {
+            "start_char": 1313,
+            "end_char": 1363,
+            "surface": "depend on the angle of insertion in the root canal"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1297,
+            "end_char": 1386
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c64e663805f5",
+              "start_char": 1297,
+              "end_char": 1312,
+              "surface": "fracture cycles"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 70,
+              "unit": "degree",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1383,
+              "end_char": 1386,
+              "surface": "70°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-320bff7917c5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1b649c69e00a4101cf0a42d0db38d97165d427ef7f6498f2860c6f9015363e63",
+            "end_char": 1446,
+            "exact_quote": "The results show that files with the R-phase have higher fracture cycles than files with only the austenitic phase. The fracture cycles depend on the angle of insertion in the root canal, with the angle of 70° being the one with the lowest fracture cycles in all cases.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-32732dd6dd95",
+            "start_char": 1177
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the fracture cycles of NiTi endodontic files depend on the angle of insertion in the root canal, with the angle of 70° being the one with the lowest fracture cycles in all cases.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c64e663805f5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.012129741723909739,
+          "nli_entailment_score": 0.9421940908628323,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5e6c70d84782",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:07Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "leads to significant increases",
+          "predicate_span": {
+            "start_char": 1663,
+            "end_char": 1693,
+            "surface": "leads to significant increases"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1644,
+            "end_char": 1693
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c64e663805f5",
+              "start_char": 1644,
+              "end_char": 1662,
+              "surface": "Mechanical cycling"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5e6c70d84782",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1b649c69e00a4101cf0a42d0db38d97165d427ef7f6498f2860c6f9015363e63",
+            "end_char": 1738,
+            "exact_quote": "Mechanical cycling leads to significant increases in the transformation temperatures Ms and Af",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-32732dd6dd95",
+            "start_char": 1644
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Mechanical cycling leads to significant increases in the transformation temperatures Ms and Af of NiTi endodontic files.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c64e663805f5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.000988536051002139,
+          "nli_entailment_score": 0.040300065210140616,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d159e1a209cc",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:11Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had better catalytic performance",
+          "predicate_span": {
+            "start_char": 562,
+            "end_char": 594,
+            "surface": "had better catalytic performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 545,
+            "end_char": 594
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-87c7c2b1bc56",
+              "start_char": 545,
+              "end_char": 561,
+              "surface": "Mn/Co@C aerogels"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d159e1a209cc",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b050d5e86aa977e6d882fc2a5b1a80e35a2c60809c6780235ec5edf753709dac",
+            "end_char": 635,
+            "exact_quote": "Mn/Co@C aerogels had better catalytic performance than the monometal-doped carbon catalyst",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-623b06f385c6",
+            "start_char": 545
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "For the thermal decomposition of ammonium perchlorate, Mn/Co@C aerogels had better catalytic performance than the monometal-doped carbon catalyst.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-87c7c2b1bc56",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004141231429475863,
+          "nli_entailment_score": 0.028694792509075986,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bcbb74474215",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:11Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was advanced by about",
+          "predicate_span": {
+            "start_char": 743,
+            "end_char": 764,
+            "surface": "was advanced by about"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 666,
+            "end_char": 771
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-87c7c2b1bc56",
+              "start_char": 706,
+              "end_char": 742,
+              "surface": "decomposition peak temperature of AP"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 115,
+              "unit": "°C",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 765,
+              "end_char": 771,
+              "surface": "115 °C"
+            },
+            {
+              "value": 2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 666,
+              "end_char": 668,
+              "surface": "2%"
+            },
+            {
+              "value": 10,
+              "unit": "°C/min",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 691,
+              "end_char": 700,
+              "surface": "10 °C/min"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bcbb74474215",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b050d5e86aa977e6d882fc2a5b1a80e35a2c60809c6780235ec5edf753709dac",
+            "end_char": 771,
+            "exact_quote": "When the addition amount was 2%, the heating rate was 10 °C/min, the decomposition peak temperature of AP was advanced by about 115 °C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-623b06f385c6",
+            "start_char": 637
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, when the addition amount of Mn/Co@C aerogel was 2% at a heating rate of 10 °C/min, the decomposition peak temperature of AP (ammonium perchlorate) was advanced by about 115 °C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-87c7c2b1bc56",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009345914123014743,
+          "nli_entailment_score": 0.09907581887393316,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-65b8ba5a6a2a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:13Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 1274,
+            "end_char": 1282,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1257,
+            "end_char": 1302
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70e6791fe6da",
+              "start_char": 1257,
+              "end_char": 1273,
+              "surface": "high‐power state"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "dB",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1297,
+              "end_char": 1302,
+              "surface": "10 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-65b8ba5a6a2a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0c8b03dedcf30970e1b64a82f3c27f05078df05dd3520f22f3cdad070758fdc0",
+            "end_char": 1341,
+            "exact_quote": "The equivalent high‐power state achieves approximately 10 dB RCS reduction over most of 2.0–4.0 GHz",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e057ac8c8bef",
+            "start_char": 1242
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the equivalent high‐power state of a physical intelligence asymmetric metasurface achieves approximately 10 dB radar cross section (RCS) reduction over most of 2.0–4.0 GHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70e6791fe6da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 16
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034096410090972387,
+          "nli_entailment_score": 0.8357687796047524,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b91f3c6776bf",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:20Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits",
+          "predicate_span": {
+            "start_char": 711,
+            "end_char": 719,
+            "surface": "exhibits"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 693,
+            "end_char": 804
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9170a2eb97e5",
+              "start_char": 693,
+              "end_char": 710,
+              "surface": "HEA/HCN composite"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1672,
+              "unit": "µmol·h−1·g−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 760,
+              "end_char": 777,
+              "surface": "1672 µmol·h−1·g−1"
+            },
+            {
+              "value": 98.35,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 794,
+              "end_char": 804,
+              "surface": "98.35‐fold"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b91f3c6776bf",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dc69dcf1d25a56c0d4f46a501fae13cedc37192880c0598734fb8f31fe71bd15",
+            "end_char": 841,
+            "exact_quote": "Protonation treatment enriches the surface of g‐C3N4 nanosheets with abundant active sites and enhances their interfacial charge separation capability. The optimal HEA/HCN composite exhibits a remarkable hydrogen evolution rate of 1672 µmol·h−1·g−1, representing a 98.35‐fold enhancement compared to pristine HCN",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8acf74d1399e",
+            "start_char": 529
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the optimal HEA/HCN composite exhibits a hydrogen evolution rate of 1672 µmol·h−1·g−1, representing a 98.35‐fold enhancement compared to pristine HCN (protonated graphitic carbon nitride nanosheets).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9170a2eb97e5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001655542479946148,
+          "nli_entailment_score": 0.9762002606657278,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-980f5b1f0e94",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:20Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaches",
+          "predicate_span": {
+            "start_char": 896,
+            "end_char": 903,
+            "surface": "reaches"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 847,
+            "end_char": 923
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9170a2eb97e5",
+              "start_char": 847,
+              "end_char": 895,
+              "surface": "apparent quantum efficiency of HEA/HCN composite"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.23,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 904,
+              "end_char": 909,
+              "surface": "3.23%"
+            },
+            {
+              "value": 370,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 917,
+              "end_char": 923,
+              "surface": "370 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-980f5b1f0e94",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dc69dcf1d25a56c0d4f46a501fae13cedc37192880c0598734fb8f31fe71bd15",
+            "end_char": 923,
+            "exact_quote": "The optimal HEA/HCN composite exhibits a remarkable hydrogen evolution rate of 1672 µmol·h−1·g−1, representing a 98.35‐fold enhancement compared to pristine HCN. The apparent quantum efficiency of HEA/HCN composite reaches 3.23% at λ = 370 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8acf74d1399e",
+            "start_char": 681
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the apparent quantum efficiency of HEA/HCN composite, a high-entropy alloy on protonated graphitic carbon nitride, reaches 3.23% at λ = 370 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9170a2eb97e5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0044083104193428976,
+          "nli_entailment_score": 0.9094662934316669,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e60fd2cfbf01",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:24Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit tensile failure in the CuCrZr region",
+          "predicate_span": {
+            "start_char": 1329,
+            "end_char": 1373,
+            "surface": "exhibit tensile failure in the CuCrZr region"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1319,
+            "end_char": 1382
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8eec31eda5cf",
+              "start_char": 1319,
+              "end_char": 1328,
+              "surface": "specimens"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 234,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1375,
+              "end_char": 1382,
+              "surface": "234 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e60fd2cfbf01",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3e8fdd8401359809bae0e4dacb9db534dceca010e90d638114276e64e033ed95",
+            "end_char": 1383,
+            "exact_quote": "Results show a sound metallurgical bond at the CuCrZr/GH4169 interface with minimal porosity and cracks (typical defects at the interface), achieved by exceeding a threshold laser energy density. Elemental interdiffusion forms a 100–200 μm transition zone, with a smooth hardness gradient (97 HV0.2 to 240 HV0.2). Optimized specimens exhibit tensile failure in the CuCrZr region (234 MPa)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9b223697e8dc",
+            "start_char": 995
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, optimized CuCrZr/GH4169 specimens exhibit tensile failure in the CuCrZr region (234 MPa).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8eec31eda5cf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002724006784871208,
+          "nli_entailment_score": 0.9780143536256006,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2575738b6dfe",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:29Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited a water contact angle",
+          "predicate_span": {
+            "start_char": 930,
+            "end_char": 961,
+            "surface": "exhibited a water contact angle"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 922,
+            "end_char": 971
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b628a1cdad22",
+              "start_char": 922,
+              "end_char": 929,
+              "surface": "aerogel"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 135.2,
+              "unit": "degree",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 965,
+              "end_char": 971,
+              "surface": "135.2°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2575738b6dfe",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:564ef50f0f58d86fdfb2b361b36be7cd45892cb57d37a5c38e5ff9d64e92b6a0",
+            "end_char": 1008,
+            "exact_quote": "After HDPE treatment, the aerogel exhibited a water contact angle of 135.2° while maintaining rapid oil wetting.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-82299738a6f0",
+            "start_char": 896
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, after HDPE treatment, the aerogel derived from unsaturated polyester resin exhibited a water contact angle of 135.2° while maintaining rapid oil wetting.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b628a1cdad22",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0010653500378971492,
+          "nli_entailment_score": 0.027659221262027526,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-912116485a47",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:30Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was retained",
+          "predicate_span": {
+            "start_char": 1183,
+            "end_char": 1195,
+            "surface": "was retained"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1150,
+            "end_char": 1195
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b628a1cdad22",
+              "start_char": 1164,
+              "end_char": 1182,
+              "surface": "initial oil uptake"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 89,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1150,
+              "end_char": 1156,
+              "surface": "89–96%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-912116485a47",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:564ef50f0f58d86fdfb2b361b36be7cd45892cb57d37a5c38e5ff9d64e92b6a0",
+            "end_char": 1217,
+            "exact_quote": "After HDPE treatment, the aerogel exhibited a water contact angle of 135.2° while maintaining rapid oil wetting. Its 5 min liquid uptake for the tested oils and organic solvents ranged from 20.14 to 38.31 g g−1. After ten adsorption–regeneration cycles, 89–96% of the initial oil uptake was retained, depending on the oil",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-82299738a6f0",
+            "start_char": 896
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, after ten adsorption–regeneration cycles of an HDPE-modified aerogel, 89–96% of the initial oil uptake was retained, depending on the oil.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b628a1cdad22",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001480317091324023,
+          "nli_entailment_score": 0.9896131680822186,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4a48aabf3dda",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:31Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit the highest turnover frequency",
+          "predicate_span": {
+            "start_char": 754,
+            "end_char": 792,
+            "surface": "exhibit the highest turnover frequency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 726,
+            "end_char": 792
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b91e1742028e",
+              "start_char": 726,
+              "end_char": 753,
+              "surface": "nitrogen-substituted MXenes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4a48aabf3dda",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8efb25c1a372bc552c0619d58620c5dce4c70eea7b82342edf768d2366f7e488",
+            "end_char": 845,
+            "exact_quote": "nitrogen-substituted MXenes exhibit the highest turnover frequency (TOF) for propane conversion and propylene formation",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-12a1fe46edae",
+            "start_char": 726
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In microkinetic simulations of propane dehydrogenation, nitrogen-substituted MXenes exhibit the highest turnover frequency (TOF) for propane conversion and propylene formation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b91e1742028e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004112578450818861,
+          "nli_entailment_score": 0.057747729769742004,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4d44f69b5106",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:33Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yielded",
+          "predicate_span": {
+            "start_char": 1298,
+            "end_char": 1305,
+            "surface": "yielded"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1291,
+            "end_char": 1366
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4b0a7023a334",
+              "start_char": 1291,
+              "end_char": 1297,
+              "surface": "design"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 135.9,
+              "unit": "GPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1357,
+              "end_char": 1366,
+              "surface": "135.9 GPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4d44f69b5106",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:44be87e04992e8d9aa013ed88e87b30182b15a053f93474af33e0518e24e5e7f",
+            "end_char": 1367,
+            "exact_quote": "Material properties, structural parameters, and geometric information are integrated into a multimodal model linking heterogeneous cross-scale information to macroscopic properties, achieving a cross-validated R2 of 0.997. Inverse design yielded a target composite with an experimental modulus of 135.9 GPa.",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-8c467f7e9f5a",
+            "start_char": 1060
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, inverse design yielded a target carbon fiber-reinforced liquid crystal polymer composite with an experimental modulus of 135.9 GPa.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4b0a7023a334",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018947345302780098,
+          "nli_entailment_score": 0.9509290001087358,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cefc68cc20ee",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:35Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed a substantial decrease in the tensile strength",
+          "predicate_span": {
+            "start_char": 926,
+            "end_char": 981,
+            "surface": "revealed a substantial decrease in the tensile strength"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 912,
+            "end_char": 1047
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7621a8bba975",
+              "start_char": 912,
+              "end_char": 925,
+              "surface": "tensile tests"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 481,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 994,
+              "end_char": 1006,
+              "surface": "481 ± 19 MPa"
+            },
+            {
+              "value": 34,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1044,
+              "end_char": 1047,
+              "surface": "34%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cefc68cc20ee",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6bf8db686107329dad51a7d8fd95b6a0c9a517851c3ebf56bf4500959724136f",
+            "end_char": 1047,
+            "exact_quote": "The hardness decreased from the BM to the WM, and the average hardness for the BM was 352 ± 5 HV, while it ranged between 275 and 307 HV and 265 and 287 HV for the HAZ and WM, respectively. Uni-axial tensile tests revealed a substantial decrease in the tensile strength of NiTi WM (481 ± 19 MPa), with a reduced joint efficiency of 34%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-599e76a127ee",
+            "start_char": 712
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, tensile tests revealed a substantial decrease in the tensile strength of NiTi WM (weld metal) (481 ± 19 MPa), with a reduced joint efficiency of 34%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7621a8bba975",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003690108811502658,
+          "nli_entailment_score": 0.9299649465480786,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5ecad5b0b723",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T22:59:35Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "decreased from the BM",
+          "predicate_span": {
+            "start_char": 725,
+            "end_char": 746,
+            "surface": "decreased from the BM"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 716,
+            "end_char": 746
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7621a8bba975",
+              "start_char": 716,
+              "end_char": 724,
+              "surface": "hardness"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5ecad5b0b723",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6bf8db686107329dad51a7d8fd95b6a0c9a517851c3ebf56bf4500959724136f",
+            "end_char": 756,
+            "exact_quote": "The microstructural characteristics and localized corrosion behavior of NiTi alloys in a simulated body fluid (SBF) environment are evaluated. A microstructural examination indicated the presence of fine and equiaxed grains with a B2 austenite phase in the base metal (BM), while the weld metal (WM) had a coarse dendritic microstructure with intermetallic precipitates including Ti2Ni and Ni4Ti3. The hardness decreased from the BM to the WM",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-599e76a127ee",
+            "start_char": 314
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In laser-welded NiTi, the hardness decreased from the BM (base metal) to the WM (weld metal).",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-7621a8bba975",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004756640393965773,
+          "nli_entailment_score": 0.9687196853142678,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-32b784b95d88",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:41Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can significantly increase the stacking fault energy",
+          "predicate_span": {
+            "start_char": 1134,
+            "end_char": 1186,
+            "surface": "can significantly increase the stacking fault energy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1110,
+            "end_char": 1186
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5504de085339",
+              "start_char": 1110,
+              "end_char": 1133,
+              "surface": "doping with C, N, and O"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-32b784b95d88",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:65d8347d5714ee90ba0479fa019f4dddbe9888af5b07e1b82181bbd1495e2124",
+            "end_char": 1203,
+            "exact_quote": "doping with C, N, and O can significantly increase the stacking fault energy of NiCoCr alloys",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d4947a5cd41f",
+            "start_char": 1110
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In first-principles calculations, doping with C, N, and O can significantly increase the stacking fault energy of NiCoCr alloys.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5504de085339",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0054986709380247965,
+          "nli_entailment_score": 0.11251545866623439,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2841cc42c3a9",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:44Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced cumulative",
+          "predicate_span": {
+            "start_char": 190,
+            "end_char": 208,
+            "surface": "reduced cumulative"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 181,
+            "end_char": 215
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e74528345b2b",
+              "start_char": 181,
+              "end_char": 189,
+              "surface": "ALD ZrO2"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 28,
+              "unit": "day",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 209,
+              "end_char": 215,
+              "surface": "28-day"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2841cc42c3a9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fe2b1dad671f308972aa27dab3dae196beac97a1504774819e1cf91f93cfb73d",
+            "end_char": 273,
+            "exact_quote": "ALD ZrO2 reduced cumulative 28-day Co and Cr release from Co–Cr alloys in artificial saliva.",
+            "role": "evidence",
+            "section_locator": "sec-003: Highlights",
+            "source_id": "DIP-SRC-5bd4f5cf9c7f",
+            "start_char": 181
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, ALD ZrO2 reduced cumulative 28-day Co and Cr release from Co–Cr alloys in artificial saliva.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e74528345b2b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001954367048861977,
+          "nli_entailment_score": 0.9372949856767337,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-42bbed7146cb",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:52Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shifts from",
+          "predicate_span": {
+            "start_char": 1380,
+            "end_char": 1391,
+            "surface": "shifts from"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1349,
+            "end_char": 1428
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f82be571f052",
+              "start_char": 1349,
+              "end_char": 1373,
+              "surface": "measured second band-gap"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 48,
+              "unit": "Hz",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1392,
+              "end_char": 1400,
+              "surface": "48–74 Hz"
+            },
+            {
+              "value": 35,
+              "unit": "Hz",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1412,
+              "end_char": 1420,
+              "surface": "35–68 Hz"
+            },
+            {
+              "value": 2,
+              "unit": "kg",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1404,
+              "end_char": 1408,
+              "surface": "2 kg"
+            },
+            {
+              "value": 6,
+              "unit": "kg",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1424,
+              "end_char": 1428,
+              "surface": "6 kg"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-42bbed7146cb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fd06f4c9fc72a433e09981587ccaa4861764fc0d8541e0be1b2a01cd2de8e772",
+            "end_char": 1428,
+            "exact_quote": "the measured second band-gap (BG2) shifts from 48–74 Hz at 2 kg to 35–68 Hz at 6 kg",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-3b08aacda9f0",
+            "start_char": 1345
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the measured second band-gap (BG2) of a mass-tunable seismic metasurface shifts from 48–74 Hz at 2 kg to 35–68 Hz at 6 kg of resonator mass.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f82be571f052",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004371511355916096,
+          "nli_entailment_score": 0.9009788223029066,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1a43baef24d3",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:52Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shifts all band-gaps toward lower frequencies",
+          "predicate_span": {
+            "start_char": 1099,
+            "end_char": 1144,
+            "surface": "shifts all band-gaps toward lower frequencies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1066,
+            "end_char": 1144
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f82be571f052",
+              "start_char": 1083,
+              "end_char": 1098,
+              "surface": "increasing mass"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "kg",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1066,
+              "end_char": 1072,
+              "surface": "2–6 kg"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1a43baef24d3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fd06f4c9fc72a433e09981587ccaa4861764fc0d8541e0be1b2a01cd2de8e772",
+            "end_char": 1144,
+            "exact_quote": "Three-dimensional Bloch eigenmode simulations over 2–6 kg show that increasing mass shifts all band-gaps toward lower frequencies",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-3b08aacda9f0",
+            "start_char": 1015
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, three-dimensional Bloch eigenmode simulations of a seismic metasurface over 2–6 kg show that increasing mass shifts all band-gaps toward lower frequencies.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f82be571f052",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024138512194313397,
+          "nli_entailment_score": 0.070893299772597,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1cc199e78cc5",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:55Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "grew from",
+          "predicate_span": {
+            "start_char": 592,
+            "end_char": 601,
+            "surface": "grew from"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 555,
+            "end_char": 624
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-979f355b286f",
+              "start_char": 577,
+              "end_char": 591,
+              "surface": "length of CNTs"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 200,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 602,
+              "end_char": 608,
+              "surface": "200 nm"
+            },
+            {
+              "value": 600,
+              "unit": "nm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 618,
+              "end_char": 624,
+              "surface": "600 nm"
+            },
+            {
+              "value": 600,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 555,
+              "end_char": 561,
+              "surface": "600 °C"
+            },
+            {
+              "value": 800,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 565,
+              "end_char": 571,
+              "surface": "800 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1cc199e78cc5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2416080f796a96017c7418bb17b8746e95d2755aeb38ac8d1e4c64f9cd22c023",
+            "end_char": 624,
+            "exact_quote": "The HEA@CNT composite was successfully prepared via a solvothermal method combined with a one-step pyrolysis process. With the pyrolysis temperature increasing from 600 °C to 800 °C, the length of CNTs grew from 200 nm to about 600 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c5a5bac96e10",
+            "start_char": 390
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, with the pyrolysis temperature increasing from 600 °C to 800 °C, the length of CNTs (carbon nanotubes) on a high-entropy alloy grew from 200 nm to about 600 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-979f355b286f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006962262102864438,
+          "nli_entailment_score": 0.8955589456747277,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-093ad98451a0",
+      "kind": "claim",
+      "queued_at": "2026-12-22T22:59:56Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited outstanding microwave absorption performances",
+          "predicate_span": {
+            "start_char": 844,
+            "end_char": 899,
+            "surface": "exhibited outstanding microwave absorption performances"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 823,
+            "end_char": 990
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dc859698fdfb",
+              "start_char": 831,
+              "end_char": 842,
+              "surface": "HEA@CNT-800"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -57.52,
+              "unit": "dB",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 948,
+              "end_char": 957,
+              "surface": "−57.52 dB"
+            },
+            {
+              "value": 2.3,
+              "unit": "mm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 984,
+              "end_char": 990,
+              "surface": "2.3 mm"
+            },
+            {
+              "value": 800,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 823,
+              "end_char": 829,
+              "surface": "800 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-093ad98451a0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2416080f796a96017c7418bb17b8746e95d2755aeb38ac8d1e4c64f9cd22c023",
+            "end_char": 990,
+            "exact_quote": "This structural evolution significantly improved the dielectric properties and impedance matching. Consequently, the sample prepared at 800 °C (HEA@CNT-800) exhibited outstanding microwave absorption performances, achieving a minimum reflection loss (RLmin) of −57.52 dB at a matched thickness of 2.3 mm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c5a5bac96e10",
+            "start_char": 687
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:59:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the high-entropy alloy and carbon nanotube sample prepared at 800 °C (HEA@CNT-800) exhibited outstanding microwave absorption performances, achieving a minimum reflection loss (RLmin) of −57.52 dB at a matched thickness of 2.3 mm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dc859698fdfb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006980133647091697,
+          "nli_entailment_score": 0.9184889390861739,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:59:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0b76b60d49db",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:06Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased from approximately",
+          "predicate_span": {
+            "start_char": 932,
+            "end_char": 960,
+            "surface": "increased from approximately"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 918,
+            "end_char": 1001
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-eefe3dcfaa5b",
+              "start_char": 918,
+              "end_char": 931,
+              "surface": "α′ lath width"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.28,
+              "unit": "μm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 961,
+              "end_char": 968,
+              "surface": "0.28 μm"
+            },
+            {
+              "value": 1.55,
+              "unit": "μm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 994,
+              "end_char": 1001,
+              "surface": "1.55 μm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0b76b60d49db",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:978d51d9ca9b7780bf8d4dd39c7120cef247ce5edf4f6dd73e20db0c1f778bb9",
+            "end_char": 1022,
+            "exact_quote": "The average α′ lath width increased from approximately 0.28 μm in the 0.5-T specimen to 1.55 μm in the 30-T specimen",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2d8a34709f22",
+            "start_char": 906
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the average α′ lath width of laser powder bed fused TA15 alloy walls increased from approximately 0.28 μm in the 0.5-T specimen to 1.55 μm in the 30-T specimen.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-eefe3dcfaa5b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 53
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011585045679880532,
+          "nli_entailment_score": 0.46721705003940084,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-06122464e616",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:06Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reached a maximum of",
+          "predicate_span": {
+            "start_char": 1043,
+            "end_char": 1063,
+            "surface": "reached a maximum of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1028,
+            "end_char": 1080
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-eefe3dcfaa5b",
+              "start_char": 1028,
+              "end_char": 1042,
+              "surface": "yield strength"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 972.3,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1064,
+              "end_char": 1080,
+              "surface": "972.3 ± 5.29 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-06122464e616",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:978d51d9ca9b7780bf8d4dd39c7120cef247ce5edf4f6dd73e20db0c1f778bb9",
+            "end_char": 1100,
+            "exact_quote": "The yield strength reached a maximum of 972.3 ± 5.29 MPa in the 1-T specimen",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2d8a34709f22",
+            "start_char": 1024
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the yield strength of laser powder bed fused TA15 alloy walls reached a maximum of 972.3 ± 5.29 MPa in the 1-T specimen.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-eefe3dcfaa5b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005568527744536672,
+          "nli_entailment_score": 0.16603272236267397,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-074fa22e5ac4",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:12Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had the most Cr-rich passive layer",
+          "predicate_span": {
+            "start_char": 931,
+            "end_char": 965,
+            "surface": "had the most Cr-rich passive layer"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 924,
+            "end_char": 1001
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d10155f37265",
+              "start_char": 924,
+              "end_char": 930,
+              "surface": "sample"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 60,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 998,
+              "end_char": 1001,
+              "surface": "60%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-074fa22e5ac4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d0ce7f736c128d1a32eccad4063e35cbfa7903b0f94e5b8a5f91451d2a5363cf",
+            "end_char": 1019,
+            "exact_quote": "XPS analysis showed this sample had the most Cr-rich passive layer, with Cr₂O₃ accounting for over 60% of oxide species.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c692bcaeb53b",
+            "start_char": 899
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, XPS analysis showed the CoCrWMo alloy sample printed at 90° had the most Cr-rich passive layer, with Cr₂O₃ accounting for over 60% of oxide species.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d10155f37265",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004656360414066462,
+          "nli_entailment_score": 0.17286199126421806,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-010f6d60d6b6",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:15Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "gives isolated GNSs",
+          "predicate_span": {
+            "start_char": 820,
+            "end_char": 839,
+            "surface": "gives isolated GNSs"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 797,
+            "end_char": 887
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-40e457868366",
+              "start_char": 797,
+              "end_char": 819,
+              "surface": "strain-assisted method"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 380,
+              "unit": "nanoscrolls per mm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 865,
+              "end_char": 887,
+              "surface": "380 nanoscrolls per mm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-010f6d60d6b6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fdc5c443263dc476d0b83311b209f364489e957bebb44398466265cb5c015670",
+            "end_char": 888,
+            "exact_quote": "The UV tape is stretched to apply tensile strain to graphene stacked on it, and releasing the applied strain by detaching the graphene from the tape results in the formation of GNSs. This strain-assisted method gives isolated GNSs of increased density ( ≈ 380 nanoscrolls per mm)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-27b40ef4f5e1",
+            "start_char": 609
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a strain-assisted method using UV-tunable adhesive tape gives isolated GNSs (graphene nanoscrolls) of increased density (≈ 380 nanoscrolls per mm).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-40e457868366",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0023599790680643154,
+          "nli_entailment_score": 0.979550877812424,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-285efc01f503",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:22Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can drive",
+          "predicate_span": {
+            "start_char": 972,
+            "end_char": 981,
+            "surface": "can drive"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 952,
+            "end_char": 981
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e1e19c4ecc5e",
+              "start_char": 952,
+              "end_char": 971,
+              "surface": "Coulomb interaction"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-285efc01f503",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:58dc1fbdcf96319200945ba9c467f91bbbc8392b6891487858a5373506ebefc3",
+            "end_char": 1080,
+            "exact_quote": "Coulomb interaction can drive the non-trivial Kramers’ minibands into the quantum anomalous Hall state when they are half-filled",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7a3a16625604",
+            "start_char": 952
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a model of topological insulator films under a moiré superlattice potential, Coulomb interaction can drive the non-trivial Kramers’ minibands into the quantum anomalous Hall state when they are half-filled.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e1e19c4ecc5e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005832571543572835,
+          "nli_entailment_score": 0.390393612826057,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0aaeb5595152",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:23Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits",
+          "predicate_span": {
+            "start_char": 1061,
+            "end_char": 1069,
+            "surface": "exhibits"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1042,
+            "end_char": 1152
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-500b6d1a138b",
+              "start_char": 1042,
+              "end_char": 1060,
+              "surface": "COF-OEG-4 membrane"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3650,
+              "unit": "GPU",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1144,
+              "end_char": 1152,
+              "surface": "3650 GPU"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0aaeb5595152",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:02d22fca67714dbf25ba9b021d9e72a7891921521b2431bf8968169fece5867a",
+            "end_char": 1198,
+            "exact_quote": "The resulting COF-OEG-4 membrane exhibits outstanding gas separation performance, with an ultrahigh H2 permeance of 3650 GPU and an H2/CO2 selectivity of 41.6, ranking it",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-46d973c5e758",
+            "start_char": 1028
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the COF-OEG-4 membrane, a covalent organic framework membrane, exhibits an H2 permeance of 3650 GPU.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-500b6d1a138b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003922291511377433,
+          "nli_entailment_score": 0.9558912541059624,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-14874822c38e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:27Z",
+      "task_id": "DIP-TSK-20261222-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is a combination of",
+          "predicate_span": {
+            "start_char": 1242,
+            "end_char": 1261,
+            "surface": "is a combination of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1223,
+            "end_char": 1261
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-554dab82d4f0",
+              "start_char": 1223,
+              "end_char": 1241,
+              "surface": "friction mechanism"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-14874822c38e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5ba0950b58a197d8ba8674ca8b7411f8e970f36acd9cc8d2cf7ff9cd61527170",
+            "end_char": 1298,
+            "exact_quote": "The friction mechanism is a combination of abrasive wear and delamination wear.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-87ca901015a3",
+            "start_char": 1219
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The friction mechanism of porous Cu–Ni–Sn alloy bearings fabricated through selective laser melting is a combination of abrasive wear and delamination wear.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-554dab82d4f0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0028355159517920595,
+          "nli_entailment_score": 0.04547308016314895,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:27Z"
+        }
+      }
     }
   ]
 }
