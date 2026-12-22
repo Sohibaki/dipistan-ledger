@@ -3250,6 +3250,318 @@
           "verified_at": "2026-12-22T21:49:53Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-bde4a242cc68",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:49:59Z",
+      "task_id": "DIP-TSK-20261222-0026",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were safe for consumption",
+          "predicate_span": {
+            "start_char": 1059,
+            "end_char": 1084,
+            "surface": "were safe for consumption"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1046,
+            "end_char": 1084
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6b86589fe19e",
+              "start_char": 1046,
+              "end_char": 1058,
+              "surface": "leafy greens"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bde4a242cc68",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a47a6e144a5a034ce6e8e84f243fbd00a64a928fb6f077c674a40bc77b4030c6",
+            "end_char": 1085,
+            "exact_quote": "Culture based enumeration and pathogen screening indicated the leafy greens were safe for consumption.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b7b2f6312dcf",
+            "start_char": 983
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:49:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Culture based enumeration and pathogen screening indicated the leafy greens were safe for consumption after growth in the Veggie units on the International Space Station.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6b86589fe19e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0013685187681938677,
+          "nli_entailment_score": 0.005738623420619977,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-789d739a2c5f",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:49:59Z",
+      "task_id": "DIP-TSK-20261222-0026",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed low counts of",
+          "predicate_span": {
+            "start_char": 1143,
+            "end_char": 1165,
+            "surface": "revealed low counts of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1086,
+            "end_char": 1165
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c304231a0443",
+              "start_char": 1086,
+              "end_char": 1142,
+              "surface": "Surface samples of the Veggie facility and plant pillows"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-789d739a2c5f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a47a6e144a5a034ce6e8e84f243fbd00a64a928fb6f077c674a40bc77b4030c6",
+            "end_char": 1184,
+            "exact_quote": "Surface samples of the Veggie facility and plant pillows revealed low counts of bacteria and fungi",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b7b2f6312dcf",
+            "start_char": 1086
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:49:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Surface samples of the Veggie facility and plant pillows on the International Space Station revealed low counts of bacteria and fungi.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c304231a0443",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00169380491355952,
+          "nli_entailment_score": 0.10816482511764441,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8257c1c3d1a5",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:50:03Z",
+      "task_id": "DIP-TSK-20261222-0026",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed the lowest levels of",
+          "predicate_span": {
+            "start_char": 1702,
+            "end_char": 1729,
+            "surface": "showed the lowest levels of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1686,
+            "end_char": 1729
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a42c368b8f2f",
+              "start_char": 1686,
+              "end_char": 1701,
+              "surface": "TMA/SA coatings"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8257c1c3d1a5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7edb8952f2a6ada01b860f0dba42485a0930ab0b0efa7468a4b2053dd8f6f746",
+            "end_char": 1778,
+            "exact_quote": "The TMA/SA coatings showed the lowest levels of bacteria adhesion and biofilm formation overall.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6c48299e73c3",
+            "start_char": 1682
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:50:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The TMA/SA coatings, a type of polyampholyte coating, showed the lowest levels of bacteria adhesion and biofilm formation overall among the coating types compared in microgravity and on Earth.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a42c368b8f2f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0072944354269255125,
+          "nli_entailment_score": 0.01698074586713387,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:50:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8af39c95e85c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:50:03Z",
+      "task_id": "DIP-TSK-20261222-0026",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed the largest reduction in",
+          "predicate_span": {
+            "start_char": 1800,
+            "end_char": 1831,
+            "surface": "showed the largest reduction in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1783,
+            "end_char": 1831
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-27d83fffafed",
+              "start_char": 1783,
+              "end_char": 1799,
+              "surface": "TMA/CAA coatings"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8af39c95e85c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7edb8952f2a6ada01b860f0dba42485a0930ab0b0efa7468a4b2053dd8f6f746",
+            "end_char": 1951,
+            "exact_quote": "The TMA/CAA coatings showed the largest reduction in bacteria adhesion and biofilm formation when comparing adhesion between the microgravity- and gravity-impacted samples.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6c48299e73c3",
+            "start_char": 1779
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:50:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The TMA/CAA coatings, a type of polyampholyte coating, showed the largest reduction in bacteria adhesion and biofilm formation when comparing adhesion between the microgravity- and gravity-impacted samples.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-27d83fffafed",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 37
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013349135741148682,
+          "nli_entailment_score": 0.6260599235342147,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:50:03Z"
+        }
+      }
     }
   ]
 }
