@@ -2703,6 +2703,874 @@
           "verified_at": "2026-12-22T18:11:36Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-95eb4d55fa7d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:41Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "circumvents",
+          "predicate_span": {
+            "start_char": 814,
+            "end_char": 825,
+            "surface": "circumvents"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 796,
+            "end_char": 825
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6d28a9ddc781",
+              "start_char": 796,
+              "end_char": 808,
+              "surface": "hopping gate"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-95eb4d55fa7d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2399d093aed64a62e2f2bd5b73566275c62cb145926fbd36f0c6a6697ce2b56c",
+            "end_char": 914,
+            "exact_quote": "The hopping gate also circumvents the transient pulse-induced resonance shift from heating observed during EDSR operation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ee9a4cff69d8",
+            "start_char": 792
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The hopping gate for silicon spin qubits circumvents the transient pulse-induced resonance shift from heating observed during electric-dipole spin resonance (EDSR) operation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6d28a9ddc781",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003033508969638947,
+          "nli_entailment_score": 0.03222902560521495,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ecee9ac9f5e3",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:42Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reconstructs",
+          "predicate_span": {
+            "start_char": 783,
+            "end_char": 795,
+            "surface": "reconstructs"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 774,
+            "end_char": 896
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ce5185519ba1",
+              "start_char": 774,
+              "end_char": 782,
+              "surface": "ML model"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 96.8,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 840,
+              "end_char": 845,
+              "surface": "96.8%"
+            },
+            {
+              "value": 85,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 893,
+              "end_char": 896,
+              "surface": "85%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ecee9ac9f5e3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:40d7f6b072aa243c36d8dc584c9adcc2ec4f2502990d65aac93b68466089311e",
+            "end_char": 932,
+            "exact_quote": "Our ML model reconstructs the noise power spectral density (PSD) with 96.8% accuracy, reducing routine calibration time by 85% compared to standard T1/T2* sweeps.",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-d8adb7413c5d",
+            "start_char": 770
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, an ML model reconstructs the noise power spectral density (PSD) with 96.8% accuracy, reducing routine calibration time by 85% compared to standard T1/T2* sweeps.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ce5185519ba1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018506462590403214,
+          "nli_entailment_score": 0.9737788514812361,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2ee5717667e9",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:44Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are potential qubits and qudits",
+          "predicate_span": {
+            "start_char": 871,
+            "end_char": 902,
+            "surface": "are potential qubits and qudits"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 829,
+            "end_char": 902
+          },
+          "modality_marker": {
+            "start_char": 875,
+            "end_char": 884,
+            "surface": "potential"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-37cb271d8663",
+              "start_char": 829,
+              "end_char": 851,
+              "surface": "Cu(II) and V(IV) spins"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2ee5717667e9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:10d4295f9ad050e7f3102c357d479ab255f401004e4e5ed1b619302c5dfe6ec6",
+            "end_char": 948,
+            "exact_quote": "Continuous-wave and time-domain EPR spectroscopy show that the Cu(II) and V(IV) spins in these particles are potential qubits and qudits, respectively, with robust quantum coherence.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-11c9a70dac1a",
+            "start_char": 766
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Continuous-wave and time-domain EPR spectroscopy show that the Cu(II) and V(IV) spins in metalloporphyrin Zr-MOF nanoparticles are potential qubits and qudits, respectively, with robust quantum coherence.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-37cb271d8663",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005426030525627601,
+          "nli_entailment_score": 0.024858064444177,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f4105b07bf25",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:44Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "form good dispersions",
+          "predicate_span": {
+            "start_char": 969,
+            "end_char": 990,
+            "surface": "form good dispersions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 955,
+            "end_char": 990
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-37cb271d8663",
+              "start_char": 955,
+              "end_char": 968,
+              "surface": "nanoparticles"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f4105b07bf25",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:10d4295f9ad050e7f3102c357d479ab255f401004e4e5ed1b619302c5dfe6ec6",
+            "end_char": 1120,
+            "exact_quote": "These nanoparticles form good dispersions in methanol-chloroform mixtures, which allows the formation of monolayers of densely packed particles at the air–water interface.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-11c9a70dac1a",
+            "start_char": 949
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Metalloporphyrin Zr-MOF nanoparticles form good dispersions in methanol-chloroform mixtures, which allows the formation of monolayers of densely packed particles at the air–water interface.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-37cb271d8663",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.029930009238552418,
+          "nli_entailment_score": 0.14663998571260697,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a466872224ae",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:44Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is maintained in",
+          "predicate_span": {
+            "start_char": 1373,
+            "end_char": 1389,
+            "surface": "is maintained in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1336,
+            "end_char": 1389
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-37cb271d8663",
+              "start_char": 1336,
+              "end_char": 1372,
+              "surface": "quantum coherence of the qubit nodes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a466872224ae",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:10d4295f9ad050e7f3102c357d479ab255f401004e4e5ed1b619302c5dfe6ec6",
+            "end_char": 1419,
+            "exact_quote": "the quantum coherence of the qubit nodes is maintained in the transferred nanoparticles",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-11c9a70dac1a",
+            "start_char": 1332
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The quantum coherence of the qubit nodes is maintained in metalloporphyrin Zr-MOF nanoparticles transferred to substrates as Langmuir films.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-37cb271d8663",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006685073548505187,
+          "nli_entailment_score": 0.03670237251594204,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e99aaa7d273a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:46Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have a typical bandwidth of",
+          "predicate_span": {
+            "start_char": 710,
+            "end_char": 737,
+            "surface": "have a typical bandwidth of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 684,
+            "end_char": 746
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4b9cf5c2f26",
+              "start_char": 684,
+              "end_char": 709,
+              "surface": "short-ranged fluctuations"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.0002,
+              "unit": "strain",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 738,
+              "end_char": 746,
+              "surface": "2 × 10–4"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e99aaa7d273a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3210422dbf991d5af56c599456a9eab272ba5b12bb3c7dd6870f328861b4df62",
+            "end_char": 860,
+            "exact_quote": "The short-ranged fluctuations have a typical bandwidth of 2 × 10–4 and can be quantitatively linked to the compressive stressing action of the metal electrodes defining the qubits.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-939c69a9505d",
+            "start_char": 680
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the short-ranged fluctuations of strain in a Ge quantum well hosting a spin qubit device have a typical bandwidth of 2 × 10–4.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4b9cf5c2f26",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0036000608560961896,
+          "nli_entailment_score": 0.1500344684528998,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0dcafa0661a9",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:46Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are of the",
+          "predicate_span": {
+            "start_char": 1033,
+            "end_char": 1043,
+            "surface": "are of the"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1006,
+            "end_char": 1048
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4b9cf5c2f26",
+              "start_char": 1006,
+              "end_char": 1032,
+              "surface": "longer-ranged fluctuations"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.001,
+              "unit": "strain",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1044,
+              "end_char": 1048,
+              "surface": "10–3"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0dcafa0661a9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3210422dbf991d5af56c599456a9eab272ba5b12bb3c7dd6870f328861b4df62",
+            "end_char": 1144,
+            "exact_quote": "The longer-ranged fluctuations are of the 10–3 order and are associated with misfit dislocations in the plastically relaxed virtual substrate.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-939c69a9505d",
+            "start_char": 1002
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the longer-ranged fluctuations of strain in a Ge quantum well hosting a spin qubit device are of the 10–3 order and are associated with misfit dislocations in the plastically relaxed virtual substrate.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4b9cf5c2f26",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029462135569221183,
+          "nli_entailment_score": 0.11350357670019452,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fcaaee263fa4",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:46Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is increased up to",
+          "predicate_span": {
+            "start_char": 948,
+            "end_char": 966,
+            "surface": "is increased up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 929,
+            "end_char": 975
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4b9cf5c2f26",
+              "start_char": 929,
+              "end_char": 947,
+              "surface": "strain fluctuation"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.0006,
+              "unit": "strain",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 967,
+              "end_char": 975,
+              "surface": "6 × 10–4"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-fcaaee263fa4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3210422dbf991d5af56c599456a9eab272ba5b12bb3c7dd6870f328861b4df62",
+            "end_char": 1001,
+            "exact_quote": "By finite element mechanical simulations, it is estimated that this strain fluctuation is increased up to 6 × 10–4 at cryogenic temperature.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-939c69a9505d",
+            "start_char": 861
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, by finite element mechanical simulations, it is estimated that the short-ranged strain fluctuation in a Ge quantum well hosting a spin qubit device is increased up to 6 × 10–4 at cryogenic temperature.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4b9cf5c2f26",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005847919371356258,
+          "nli_entailment_score": 0.226538802968887,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-00fde2dbff0a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:47Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is sufficient to distinguish",
+          "predicate_span": {
+            "start_char": 1016,
+            "end_char": 1044,
+            "surface": "is sufficient to distinguish"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 989,
+            "end_char": 1101
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c41e177aee31",
+              "start_char": 989,
+              "end_char": 1015,
+              "surface": "shallow circuit of depth-3"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3,
+              "unit": "circuit depth",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1008,
+              "end_char": 1015,
+              "surface": "depth-3"
+            },
+            {
+              "value": 24,
+              "unit": "spins",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1095,
+              "end_char": 1101,
+              "surface": "L = 24"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-00fde2dbff0a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f2e2e465dd806ac6f04a4ee7b5e056d09469f0ee514d736217bb0711247276ae",
+            "end_char": 1102,
+            "exact_quote": "a shallow circuit of depth-3 is sufficient to distinguish the above-mentioned two mixed-state phases, up to L = 24.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6c1b37a1543b",
+            "start_char": 987
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in simulation, a shallow circuit of depth-3 is sufficient to distinguish two mixed-state phases of the critical transverse field Ising model under different dephasing noise channels, up to L = 24 spins.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c41e177aee31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0075338109134672855,
+          "nli_entailment_score": 0.29063468575423057,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3af64653b928",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:49Z",
+      "task_id": "DIP-TSK-20261222-0003",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit high robustness against thermal stress",
+          "predicate_span": {
+            "start_char": 618,
+            "end_char": 664,
+            "surface": "exhibit high robustness against thermal stress"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 576,
+            "end_char": 734
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5d935036479c",
+              "start_char": 576,
+              "end_char": 617,
+              "surface": "the baseline energy relaxation times (T1)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.5,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 723,
+              "end_char": 734,
+              "surface": "within 0.5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3af64653b928",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c74187fbf40b18bb880292235435f6fb549e351ff6b693a99e8caf97dcf6f4f1",
+            "end_char": 734,
+            "exact_quote": "We find that the intrinsic device parameters determining the qubit frequency and the baseline energy relaxation times (T1) exhibit high robustness against thermal stress, characterized by frequency deviations typically confined within 0.5%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6d2b60001cbc",
+            "start_char": 495
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the intrinsic device parameters determining the qubit frequency and the baseline energy relaxation times (T1) exhibit high robustness against thermal stress, characterized by frequency deviations typically confined within 0.5%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5d935036479c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0036522508888546753,
+          "nli_entailment_score": 0.9546848769796068,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:49Z"
+        }
+      }
     }
   ]
 }
