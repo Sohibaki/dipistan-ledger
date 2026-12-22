@@ -3318,6 +3318,485 @@
           "verified_at": "2026-12-22T20:09:47Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-82c10a220310",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:53Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "approach",
+          "predicate_span": {
+            "start_char": 844,
+            "end_char": 852,
+            "surface": "approach"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 825,
+            "end_char": 852
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cc47f045f252",
+              "start_char": 825,
+              "end_char": 843,
+              "surface": "simulated circuits"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-82c10a220310",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c0cf446fad14f950955143a49860e7679e0891d69673d1ee9d40271a38f9a671",
+            "end_char": 953,
+            "exact_quote": "Our simulated circuits approach the benchmark results exponentially with a polynomial scaling in quantum resources for each nucleus.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c66ac0725751",
+            "start_char": 821
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:53Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The simulated circuits for finding nuclear ground states in the shell model approach the benchmark results exponentially with a polynomial scaling in quantum resources for each nucleus.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cc47f045f252",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004026932230970304,
+          "nli_entailment_score": 0.09756997517391547,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:53Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dfab4a854ea6",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:59Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperform",
+          "predicate_span": {
+            "start_char": 2010,
+            "end_char": 2020,
+            "surface": "outperform"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1985,
+            "end_char": 2020
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7c9beed08260",
+              "start_char": 1985,
+              "end_char": 2009,
+              "surface": "Results achieved by GASP"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dfab4a854ea6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4bd9644de89c2ffb87bb1cd3f16c1fb947448a4d25fe67131365c7b7ea413463",
+            "end_char": 2128,
+            "exact_quote": "Results achieved by GASP outperform Qiskit’s exact general circuit synthesis method on a variety of states such as Gaussian states and W-states",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6eceb31935cb",
+            "start_char": 1985
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Results achieved by GASP, a genetic algorithm for state preparation, outperform Qiskit’s exact general circuit synthesis method on a variety of states such as Gaussian states and W-states.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7c9beed08260",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 49
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009077344764084118,
+          "nli_entailment_score": 0.5142415472507537,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9e19128b0e6b",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T20:10:06Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is very robust against",
+          "predicate_span": {
+            "start_char": 704,
+            "end_char": 726,
+            "surface": "is very robust against"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 697,
+            "end_char": 726
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-79fde07a669b",
+              "start_char": 697,
+              "end_char": 703,
+              "surface": "scheme"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9e19128b0e6b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0ad06d1c9208bbb87b22cb5c7bec8c8d4260dcda88a4fd52250f98ba78e900b0",
+            "end_char": 769,
+            "exact_quote": "Furthermore, we numerically analyzed the influence of the decoherence on our scheme with the current experimental accessible systematical parameters. The result shows that our scheme is very robust against both the cavity decay and qubit relaxation",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d7eaa9d7c3f4",
+            "start_char": 521
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a numerical analysis, the adiabatic passage scheme for quantum state transfer and entanglement generation among transmon qubits is very robust against both the cavity decay and qubit relaxation.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-79fde07a669b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00382172663525124,
+          "nli_entailment_score": 0.9420458591503927,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8a885b01db7a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:10Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 659,
+            "end_char": 667,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 650,
+            "end_char": 721
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8992dd352d87",
+              "start_char": 650,
+              "end_char": 658,
+              "surface": "protocol"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.15,
+              "unit": "probability per shared qubit",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 717,
+              "end_char": 721,
+              "surface": "0.15"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8a885b01db7a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6954844f0da3ee9763b0c9304612abbd312952843b194454e7befed1ce9b4c6c",
+            "end_char": 745,
+            "exact_quote": "Here, we report an experimental proof-of-principle implementation of one such protocol, where we perform BB84-like quantum cryptography by placing Alice and Bob’s measurement-and-preparation operations in a photonic quantum SWITCH. By embedding Alice and Bob within the quantum SWITCH, the protocol achieves an average eavesdropper detection probability of 0.15 (0.02) per shared qubit",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a410896834a8",
+            "start_char": 360
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, by embedding Alice and Bob within the quantum SWITCH, the BB84-like protocol achieves an average eavesdropper detection probability of 0.15 per shared qubit.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8992dd352d87",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0026415755623825574,
+          "nli_entailment_score": 0.9842978182208386,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e0e69451ea89",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:11Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be exploited to detect",
+          "predicate_span": {
+            "start_char": 1401,
+            "end_char": 1427,
+            "surface": "can be exploited to detect"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1377,
+            "end_char": 1427
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-536045311e90",
+              "start_char": 1377,
+              "end_char": 1400,
+              "surface": "indefinite causal order"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e0e69451ea89",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6954844f0da3ee9763b0c9304612abbd312952843b194454e7befed1ce9b4c6c",
+            "end_char": 1441,
+            "exact_quote": "it provides a proof of principle that indefinite causal order can be exploited to detect eavesdropping",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a410896834a8",
+            "start_char": 1339
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "A photonic quantum SWITCH implementation provides a proof of principle that indefinite causal order can be exploited to detect eavesdropping.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-536045311e90",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003870439589017913,
+          "nli_entailment_score": 0.10203933627641958,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5691f1b1b4db",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:10:11Z",
+      "task_id": "DIP-TSK-20261222-0009",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "does not yet constitute",
+          "predicate_span": {
+            "start_char": 1194,
+            "end_char": 1217,
+            "surface": "does not yet constitute"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1171,
+            "end_char": 1217
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8992dd352d87",
+              "start_char": 1171,
+              "end_char": 1193,
+              "surface": "present implementation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5691f1b1b4db",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6954844f0da3ee9763b0c9304612abbd312952843b194454e7befed1ce9b4c6c",
+            "end_char": 1337,
+            "exact_quote": "the present implementation does not yet constitute a secure quantum key distribution protocol, owing to post-selection required for measurements within the quantum SWITCH",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a410896834a8",
+            "start_char": 1167
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:10:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The present implementation of quantum cryptography in a photonic quantum SWITCH does not yet constitute a secure quantum key distribution protocol, owing to post-selection required for measurements within the quantum SWITCH.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8992dd352d87",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01622209694509079,
+          "nli_entailment_score": 0.22813326028538625,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:10:11Z"
+        }
+      }
     }
   ]
 }
