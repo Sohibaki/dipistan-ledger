@@ -1,4 +1,1000 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-c21536e0c188",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0016",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 1624,
+              "entity_id": "DIP-ENT-6ef046a8ec77",
+              "role": "agent",
+              "start_char": 1609,
+              "surface": "the QLSTM model"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 1683,
+            "start_char": 1609
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [
+            {
+              "applies_to_role": "agent",
+              "comparator": "eq",
+              "end_char": 1683,
+              "start_char": 1677,
+              "surface": "0.0602",
+              "unit": "RMSE",
+              "value": 0.0602
+            }
+          ],
+          "polarity": "affirmative",
+          "predicate": "exhibited superior performance",
+          "predicate_span": {
+            "end_char": 1655,
+            "start_char": 1625,
+            "surface": "exhibited superior performance"
+          }
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c21536e0c188",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3fe68914a9fba7b719f9c2c160feb0ec1c19a0ee095552f16d319004f1cb939d",
+            "end_char": 1708,
+            "exact_quote": "while the classical LSTM model achieved an RMSE of 0.0693 and a prediction accuracy of 0.8815, the QLSTM model exhibited superior performance, achieving values of 0.0602 and 0.9736, respectively",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2166d44b7247",
+            "start_char": 1514
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:14:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the QLSTM model exhibited superior performance to the classical LSTM model in stock price prediction, achieving a root mean square error (RMSE) of 0.0602.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-6ef046a8ec77",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007920027991076304,
+          "nli_entailment_score": 0.9277996348031814,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:38Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 68,
+        "reason": "The figure 0.0602 comes from a noiseless simulator. On the real quantum computer the same model did worst of all (RMSE 0.1401, against 0.0693 for the classical LSTM).",
+        "evidence": [
+          "However, when predicting within the Actual environment, it has the lowest performance.",
+          "The QLSTM model is trained and simulated using the noiseless IBM simulator."
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-789d739a2c5f",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0026",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 1142,
+              "entity_id": "DIP-ENT-c304231a0443",
+              "role": "agent",
+              "start_char": 1086,
+              "surface": "Surface samples of the Veggie facility and plant pillows"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 1165,
+            "start_char": 1086
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [],
+          "polarity": "affirmative",
+          "predicate": "revealed low counts of",
+          "predicate_span": {
+            "end_char": 1165,
+            "start_char": 1143,
+            "surface": "revealed low counts of"
+          }
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-789d739a2c5f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a47a6e144a5a034ce6e8e84f243fbd00a64a928fb6f077c674a40bc77b4030c6",
+            "end_char": 1184,
+            "exact_quote": "Surface samples of the Veggie facility and plant pillows revealed low counts of bacteria and fungi",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b7b2f6312dcf",
+            "start_char": 1086
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:02:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Surface samples of the Veggie facility and plant pillows on the International Space Station revealed low counts of bacteria and fungi.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-c304231a0443",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00169380491355952,
+          "nli_entailment_score": 0.10816482511764441,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:59Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 60,
+        "reason": "Counts were low on the bellows, but the plant pillow surfaces had the highest counts of all, up to 4.0 × 10^6 per swab in one experiment.",
+        "evidence": [
+          "VEG-03F had the highest CFUs on the pillow surfaces ranging from",
+          "The pillow surfaces had the highest counts of all surfaces sampled"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-f1fd3132759e",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0030",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 794,
+              "entity_id": "DIP-ENT-72ee09ca5989",
+              "role": "agent",
+              "start_char": 765,
+              "surface": "grasp classification accuracy"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 849,
+            "start_char": 765
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [],
+          "polarity": "affirmative",
+          "predicate": "increased along the hand gradually grasping the object",
+          "predicate_span": {
+            "end_char": 849,
+            "start_char": 795,
+            "surface": "increased along the hand gradually grasping the object"
+          }
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f1fd3132759e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:feed8ae138745a3322c7ab115cd0d43e79e97f13b87633756365afeb2812bc31",
+            "end_char": 869,
+            "exact_quote": "the grasp classification accuracy increased along the hand gradually grasping the object till firmly grasped",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f04961e90e3c",
+            "start_char": 761
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:22:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "With surface electromyography (sEMG) for prosthetic hand control, the grasp classification accuracy increased along the hand gradually grasping the object till firmly grasped.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-72ee09ca5989",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0029901832601841806,
+          "nli_entailment_score": 0.046712676169554046,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:31Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 57,
+        "reason": "Accuracy rose while the hand was still reaching (42% to 84%), then stayed between 84% and 87% for the whole grasp. It did not keep rising until the object was firmly held.",
+        "evidence": [
+          "fluctuating between 84% and 87% during the rest of the grasp period"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-f2a94075837b",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0031",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 659,
+              "entity_id": "DIP-ENT-957f7654b70f",
+              "role": "agent",
+              "start_char": 642,
+              "surface": "perfect stability"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 744,
+            "start_char": 642
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [
+            {
+              "applies_to_role": "agent",
+              "comparator": "range",
+              "end_char": 744,
+              "start_char": 732,
+              "surface": "from 1 to 13",
+              "unit": "pH",
+              "value": 13
+            }
+          ],
+          "polarity": "affirmative",
+          "predicate": "demonstrated in acid–base environments",
+          "predicate_span": {
+            "end_char": 707,
+            "start_char": 669,
+            "surface": "demonstrated in acid–base environments"
+          }
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f2a94075837b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a1b8bf4b5dcb30a153caa36b0ad14b12c980a05acd16acd20f22707f6c71d011",
+            "end_char": 744,
+            "exact_quote": "In this study, a flexible sensor with excellent stability based on a GaN nanoplate was developed through a simple and controllable fabrication process, where the linearity and stability remained at almost 99% of the original performance for 40 days in an air atmosphere. Moreover, perfect stability was also demonstrated in acid–base environments, with pH values ranging from 1 to 13",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a8089f637911",
+            "start_char": 361
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:29:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, perfect stability of a flexible sensor based on a GaN nanoplate was demonstrated in acid–base environments, with pH values ranging from 1 to 13.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-957f7654b70f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003481488075541344,
+          "nli_entailment_score": 0.9885127416480487,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:05Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 56,
+        "reason": "The results say the voltage was nearly unchanged and the conclusion says the sensor almost kept its performance. 'Perfect stability' is stronger than that.",
+        "evidence": [
+          "the voltage remained nearly unchanged across a pH range from 1 to 13",
+          "the sensor almost kept the original performance with pH from 1 to 13"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-0ecb67fe60a9",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "harbor hardy non-spore-forming bacteria",
+          "predicate_span": {
+            "start_char": 2082,
+            "end_char": 2121,
+            "surface": "harbor hardy non-spore-forming bacteria"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2066,
+            "end_char": 2121
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3c4a10f301a9",
+              "start_char": 2066,
+              "end_char": 2081,
+              "surface": "NASA cleanrooms"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0ecb67fe60a9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:26f922605b282bb8f90992860fd85dc1e34fb49dfbe6cb222e8dedec5d52a1d4",
+            "end_char": 2178,
+            "exact_quote": "NASA cleanrooms harbor hardy non-spore-forming bacteria capable of surviving vacuum, ionizing radiation, and UV.",
+            "role": "evidence",
+            "section_locator": "sec-006: Discussion",
+            "source_id": "DIP-SRC-e06a077ef616",
+            "start_char": 2066
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:05:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "NASA cleanrooms harbor hardy non-spore-forming bacteria capable of surviving vacuum, ionizing radiation, and UV.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-3c4a10f301a9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002403901311018239,
+          "nli_entailment_score": 0.9786577176302702,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:27Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 66,
+        "reason": "All samples come from one NASA centre (Marshall), some from uncontrolled rooms, and UV light killed most of the bacteria tested. The claim speaks of NASA cleanrooms in general.",
+        "evidence": [
+          "While UV exposure was effective at killing most of the microbes tested, strain PPS120 (Erwinia sp.) exhibited minor survival.",
+          "Four cleanrooms at MSFC were selected for sampling together with two uncontrolled lab spaces."
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-3c24186f1b97",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0032",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 1804,
+              "entity_id": "DIP-ENT-a6f6a2eb5e0c",
+              "role": "agent",
+              "start_char": 1797,
+              "surface": "jamming"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 1855,
+            "start_char": 1797
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [],
+          "polarity": "affirmative",
+          "predicate": "causes an immediate loss of positioning capability",
+          "predicate_span": {
+            "end_char": 1855,
+            "start_char": 1805,
+            "surface": "causes an immediate loss of positioning capability"
+          }
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3c24186f1b97",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:43e5fd651ca1712c7bad4d710a7ba76fd428964ff3eddd2064539cd4a73b0825",
+            "end_char": 1855,
+            "exact_quote": "Five commercial GNSS receivers were evaluated under identical conditions. The results show that jamming causes an immediate loss of positioning capability",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-786da238bfec",
+            "start_char": 1701
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:30:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In laboratory tests of commercial GNSS receivers, jamming causes an immediate loss of positioning capability.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-a6f6a2eb5e0c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0038690801668692047,
+          "nli_entailment_score": 0.9460102267588756,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:05:30Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 58,
+        "reason": "With GPS alone the loss was almost immediate, but with Galileo added several receivers kept a fix for longer. Only narrowband jamming was tested.",
+        "evidence": [
+          "The increased number of tracked satellites provided greater measurement redundancy and delayed complete loss of navigation fix."
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-05e01e42c492",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0030",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 804,
+              "entity_id": "DIP-ENT-56d45218a682",
+              "role": "agent",
+              "start_char": 774,
+              "surface": "any constraint during learning"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 836,
+            "start_char": 774
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [],
+          "polarity": "affirmative",
+          "predicate": "can hinder the learning process",
+          "predicate_span": {
+            "end_char": 836,
+            "start_char": 805,
+            "surface": "can hinder the learning process"
+          }
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-05e01e42c492",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e85a64416b15afc3d76c6b6aba7528fe0712325a50da925f776b17dbb73f517b",
+            "end_char": 836,
+            "exact_quote": "An upper-limb exoskeleton controller that constrains individuals to this known coordination was also shown to significantly improve straight-line reaching task performance. This paper studies the impact of variations of this controller on novel skill acquisition. We quantify learning under three variations of the intervention (each group with N = 10 participants) against a control group (N = 13). Our results show that introducing any constraint during learning can hinder the learning process",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6bcde348b71e",
+            "start_char": 340
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:23:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For novel skill acquisition with an upper-limb exoskeleton, introducing any constraint during learning can hinder the learning process.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-56d45218a682",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0030753579046231944,
+          "nli_entailment_score": 0.9872587130413506,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:53Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 55,
+        "reason": "One virtual game was tested, and the group trained with its own preferred constraint still improved. 'Any constraint' may be too wide.",
+        "evidence": [
+          "The results show an improvement in success rate in the control group",
+          "The fixed constraint group does not show statistically significant improvement in success rate after training."
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-f4e180386760",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 1688,
+              "entity_id": "DIP-ENT-be7b5643359d",
+              "role": "agent",
+              "start_char": 1673,
+              "surface": "Ext-SQD results"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 1729,
+            "start_char": 1656
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [
+            {
+              "applies_to_role": "agent",
+              "comparator": "eq",
+              "end_char": 1667,
+              "start_char": 1656,
+              "surface": "27 orbitals",
+              "unit": "orbitals",
+              "value": 27
+            }
+          ],
+          "polarity": "affirmative",
+          "predicate": "exhibit prediction accuracy improvements",
+          "predicate_span": {
+            "end_char": 1729,
+            "start_char": 1689,
+            "surface": "exhibit prediction accuracy improvements"
+          }
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f4e180386760",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:870183564fec7a67c2c906eb16ad18ce339c1b4d5f77daaec0edae0d76589579",
+            "end_char": 1845,
+            "exact_quote": "At 27 orbitals, the Ext-SQD results exhibit prediction accuracy improvements with regard to the standard, quantum-chemical reference methods that remain computationally feasible at that scale.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a8eaf23629e7",
+            "start_char": 1653
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:20:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, at 27 orbitals, the Ext-SQD results for oxygen reduction reactions at the electrode surface in lithium batteries exhibit prediction accuracy improvements with regard to the standard quantum-chemical reference methods that remain computationally feasible at that scale.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-be7b5643359d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018896665884930437,
+          "nli_entailment_score": 0.01414958207804517,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:03Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 55,
+        "reason": "The body describes the improvement over the best classical method as slight and present only in some cases. The checker found no 27-orbital result outside the abstract.",
+        "evidence": [
+          "this is also the regime in which the Ext-SQD reaction energies begin to, in some cases, slightly improve upon"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-c465e8b0efe1",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0031",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "closely align with the",
+          "predicate_span": {
+            "start_char": 1630,
+            "end_char": 1652,
+            "surface": "closely align with the"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1584,
+            "end_char": 1652
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-59c35a291f0c",
+              "start_char": 1584,
+              "end_char": 1629,
+              "surface": "values extracted from the high-voltage regime"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c465e8b0efe1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f6bfe399af93867bf2373e1f08b9da547b5420488683bc7f72d3de41cf52d717",
+            "end_char": 1699,
+            "exact_quote": "At low perovskite ion densities, the minimum resolvable trap density is determined by Spiro-OMeTAD, while at high ion densities, space-charge effects are dominated by electric field screening from readily filled iodide interstitials rather than by trapping processes. Mobility values extracted from the high-voltage regime closely align with the CTL mobility, not with that of the perovskite.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8fbecd4576c8",
+            "start_char": 1307
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:04:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In multilayer perovskite devices, mobility values extracted from the high-voltage regime of space-charge-limited current measurements closely align with the charge-transporting layer (CTL) mobility, not with that of the perovskite.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-59c35a291f0c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00691446096473954,
+          "nli_entailment_score": 0.9579830247271583,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:04:07Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 58,
+        "reason": "This was simulated for one layer stack, and the paper says it stops holding when the transport layer's mobility is close to that of the other layers.",
+        "evidence": [
+          "when the mobility of Spiro-OMeTAD reaches a level comparable to the hole mobilities in perovskite"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-35c6ae0d29f8",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0027",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "causes severe resistance increase in composite anodes",
+          "predicate_span": {
+            "start_char": 717,
+            "end_char": 770,
+            "surface": "causes severe resistance increase in composite anodes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 645,
+            "end_char": 770
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6b74aa0b14e3",
+              "start_char": 645,
+              "end_char": 687,
+              "surface": "growth of the solid electrolyte interphase"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-35c6ae0d29f8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8e1a70203b37f62f75861347a9dd4018bc995d22e56323cad66d9d9522fc10a8",
+            "end_char": 770,
+            "exact_quote": "Here the chemo-mechanical failure mechanisms of composite Si/Li6PS5Cl and solid-electrolyte-free silicon anodes are revealed by combining structural and chemical characterizations with theoretical simulations. The growth of the solid electrolyte interphase at the Si|Li6PS5Cl interface causes severe resistance increase in composite anodes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9f5c7a611309",
+            "start_char": 431
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T22:58:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In solid-state batteries, the growth of the solid electrolyte interphase causes severe resistance increase in composite anodes of silicon and solid electrolyte.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-6b74aa0b14e3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 19,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003619175387111464,
+          "nli_entailment_score": 0.9029716420287622,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:58:28Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 57,
+        "reason": "The paper studied one electrolyte, Li6PS5Cl. The claim speaks of composites of silicon and solid electrolyte in general.",
+        "evidence": [
+          "Here the chemo-mechanical failure mechanisms of composite Si/Li6PS5Cl and solid-electrolyte-free silicon anodes are revealed"
+        ]
+      }
+    },
+    {
+      "id": "DIP-CLM-dbfdc06598ee",
+      "kind": "second_look",
+      "queued_at": "2026-12-22T23:51:32Z",
+      "task_id": "DIP-TSK-20261222-0027",
+      "reasons": [
+        "independent_check_found_a_problem"
+      ],
+      "record": {
+        "assertion": {
+          "arguments": [
+            {
+              "end_char": 1539,
+              "entity_id": "DIP-ENT-47f8cf35e81e",
+              "role": "agent",
+              "start_char": 1532,
+              "surface": "carbons"
+            }
+          ],
+          "binding": {
+            "anchor_index": 0,
+            "end_char": 1580,
+            "start_char": 1532
+          },
+          "modality": "asserted",
+          "modality_marker": null,
+          "numerics": [],
+          "polarity": "affirmative",
+          "predicate": "still show a lower specific surface area",
+          "predicate_span": {
+            "end_char": 1580,
+            "start_char": 1540,
+            "surface": "still show a lower specific surface area"
+          }
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dbfdc06598ee",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:80bb0349ba2546b20f986b6cbfabb6f0281651cc3ce8541d9bf05c32cec11cbf",
+            "end_char": 1669,
+            "exact_quote": "owing to the intrinsic limitations of the cattle-manure precursor, these carbons still show a lower specific surface area and a less developed pore structure than highly active carbon hosts such as Ketjen Black",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-db4f318388fe",
+            "start_char": 1459
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:09:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Owing to the intrinsic limitations of the cattle-manure precursor, cattle-manure-derived carbons still show a lower specific surface area and a less developed pore structure than highly active carbon hosts such as Ketjen Black.",
+        "status": "verified_human",
+        "subject_entity_id": "DIP-ENT-47f8cf35e81e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009576951155657933,
+          "nli_entailment_score": 0.9414871291067316,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T22:57:41Z"
+        }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 58,
+        "reason": "The paper speaks of its own four samples made by one route. The claim extends this to carbons from cattle manure in general.",
+        "evidence": [
+          "indicating that the present route establishes only a modest hierarchical pore framework"
+        ]
+      }
+    }
+  ]
 }
