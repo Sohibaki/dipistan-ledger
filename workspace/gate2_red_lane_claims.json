@@ -5484,6 +5484,709 @@
           "verified_at": "2026-12-22T20:10:59Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-e0f7861d959e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:07Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate mean jammer suppression levels",
+          "predicate_span": {
+            "start_char": 1356,
+            "end_char": 1398,
+            "surface": "demonstrate mean jammer suppression levels"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1331,
+            "end_char": 1414
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5d2c9b6d0703",
+              "start_char": 1331,
+              "end_char": 1355,
+              "surface": "four-element analog CRPA"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "dB",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1409,
+              "end_char": 1414,
+              "surface": "50 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e0f7861d959e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a7bebb9859d6f091ec5de87593fb70a837ee186f7cdac82f0c9b633b7f641daa",
+            "end_char": 1514,
+            "exact_quote": "Simulations with a four-element analog CRPA demonstrate mean jammer suppression levels of nearly 50 dB while reducing measurement complexity by approximately 96% on average compared to exhaustive search",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2882750a5fff",
+            "start_char": 1312
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, simulations with a four-element analog CRPA (Controlled Reception Pattern Antenna) using a hierarchical search framework demonstrate mean jammer suppression levels of nearly 50 dB.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5d2c9b6d0703",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003977593599209604,
+          "nli_entailment_score": 0.9074214308532147,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4e3e035daa41",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:09Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "remained structurally intact",
+          "predicate_span": {
+            "start_char": 1179,
+            "end_char": 1207,
+            "surface": "remained structurally intact"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1170,
+            "end_char": 1207
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fe342a733d7c",
+              "start_char": 1170,
+              "end_char": 1178,
+              "surface": "coatings"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4e3e035daa41",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cb1fd34c39b1338c7a5d6df9b2c4c0f96f35e6131604d0d67a2ec1c75f9982f9",
+            "end_char": 1283,
+            "exact_quote": "After exposure outside the ISS, all coatings remained structurally intact, with all exhibiting a uniform Zr-rich matrix and embedded Cu-rich clusters",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f00ffc37e38c",
+            "start_char": 1134
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "After exposure outside the ISS, all tested zirconium-based hybrid conversion coatings with Cu additives remained structurally intact, with all exhibiting a uniform Zr-rich matrix and embedded Cu-rich clusters.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fe342a733d7c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004693668757169079,
+          "nli_entailment_score": 0.09722084564573306,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e895d496ad39",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:13Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had an onset voltage",
+          "predicate_span": {
+            "start_char": 1504,
+            "end_char": 1524,
+            "surface": "had an onset voltage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1449,
+            "end_char": 1538
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e4b8f997e088",
+              "start_char": 1449,
+              "end_char": 1465,
+              "surface": "ion mode emitter"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1400,
+              "unit": "V",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1532,
+              "end_char": 1538,
+              "surface": "1400 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e895d496ad39",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b69f5cbaf5e1e046ce04b4f92c8f1db1d908817363d1751022e9f6054f06ae2e",
+            "end_char": 1538,
+            "exact_quote": "To characterize the multimodal thruster, a full beam and time-of-flight (ToF) experimental setup were developed at the RMC Advanced Propulsion and Plasma Exploration Laboratory (RAPPEL) and experiments were conducted using a custom vacuum chamber. The ion mode emitter, with a beam comprised purely of ions had an onset voltage around 1400 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f24eb3dbf2c1",
+            "start_char": 1197
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the ion mode emitter of a multimodal electrospray thruster, with a beam comprised purely of ions, had an onset voltage around 1400 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e4b8f997e088",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003064972966008816,
+          "nli_entailment_score": 0.9773268864014466,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7e9f21fc00dc",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:17Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improved by up to approximately",
+          "predicate_span": {
+            "start_char": 1410,
+            "end_char": 1441,
+            "surface": "improved by up to approximately"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1373,
+            "end_char": 1498
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7494d9f07621",
+              "start_char": 1373,
+              "end_char": 1409,
+              "surface": "measurement accuracy of each station"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 95.9,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1442,
+              "end_char": 1447,
+              "surface": "95.9%"
+            },
+            {
+              "value": 84.4,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1493,
+              "end_char": 1498,
+              "surface": "84.4%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7e9f21fc00dc",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5ae8f8148b95dfbaeeabf26a11f2ef6807a67f3b53ed2d4d11495606db4d8742",
+            "end_char": 1498,
+            "exact_quote": "After applying filtering methods, the measurement accuracy of each station improved by up to approximately 95.9%, with a minimum improvement of approximately 84.4%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-40dd139197c4",
+            "start_char": 1335
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, after applying filtering methods, the GNSS measurement accuracy of each station improved by up to approximately 95.9%, with a minimum improvement of approximately 84.4%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7494d9f07621",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005641189070914936,
+          "nli_entailment_score": 0.19290186758136874,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-55737ff0817d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:22Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improves accuracy by",
+          "predicate_span": {
+            "start_char": 2231,
+            "end_char": 2251,
+            "surface": "improves accuracy by"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2208,
+            "end_char": 2257
+          },
+          "modality_marker": {
+            "start_char": 2194,
+            "end_char": 2202,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ea0ba1b0b8f0",
+              "start_char": 2208,
+              "end_char": 2230,
+              "surface": "FGO-based PDR+GNSS–PPK"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 22.5,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2252,
+              "end_char": 2257,
+              "surface": "22.5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-55737ff0817d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4eb0c0fd51443bb5f35c216ce2be6fc4e3e2e62b280679a18484bc226f5ad4d7",
+            "end_char": 2294,
+            "exact_quote": "We improved the Google Pixel 4 smartphone GNSS using Post-Processed Kinematics (PPK) with the open-source RTKLIB 2.4.3 software, then fused it with PDR via KF and FGO for comparison in offline mode. Our findings indicate that FGO-based PDR+GNSS–PPK improves accuracy by 22.5% compared with FGO-based PDR+GNSS–SPP",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b40171f0169c",
+            "start_char": 1982
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, findings indicate that on a smartphone FGO-based PDR+GNSS–PPK improves accuracy by 22.5% compared with FGO-based PDR+GNSS–SPP, where PPK is Post-Processed Kinematics, SPP is Single-Point Positioning, PDR is Pedestrian Dead Reckoning and FGO is Factor Graph Optimization.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ea0ba1b0b8f0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034956044232232293,
+          "nli_entailment_score": 0.9756222253064992,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f9c6e06648be",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:23Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were clearly observed",
+          "predicate_span": {
+            "start_char": 687,
+            "end_char": 708,
+            "surface": "were clearly observed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 667,
+            "end_char": 748
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e359c5ade7c6",
+              "start_char": 667,
+              "end_char": 686,
+              "surface": "growth, and release"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "µm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 744,
+              "end_char": 748,
+              "surface": "5 µm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f9c6e06648be",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39020995d8733ca51d3a6fbc77587871e68db225eafbed5b3543bab1fc821716",
+            "end_char": 748,
+            "exact_quote": "Herein, we conduct the direct observation of the melting and rapid solidification of lunar particles returned by the Chang’E 5 mission. The melting temperature and melting sequence were obtained. Bubble generation, growth, and release were clearly observed, with a maximum bubble diameter of 5 µm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5736352e4372",
+            "start_char": 452
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, bubble generation, growth, and release were clearly observed in melting lunar particles returned by the Chang’E 5 mission, with a maximum bubble diameter of 5 µm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e359c5ade7c6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0033451352686416232,
+          "nli_entailment_score": 0.9811597522881546,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e8ccea28efeb",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:23Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "occurred with incremental crystal growth rate",
+          "predicate_span": {
+            "start_char": 903,
+            "end_char": 948,
+            "surface": "occurred with incremental crystal growth rate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 879,
+            "end_char": 973
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e359c5ade7c6",
+              "start_char": 879,
+              "end_char": 902,
+              "surface": "evident crystallization"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 27,
+              "unit": "nm/s",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 966,
+              "end_char": 973,
+              "surface": "27 nm/s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e8ccea28efeb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39020995d8733ca51d3a6fbc77587871e68db225eafbed5b3543bab1fc821716",
+            "end_char": 973,
+            "exact_quote": "During the solidification process, evident crystallization occurred with incremental crystal growth rate approximately of 27 nm/s",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5736352e4372",
+            "start_char": 844
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, during the solidification process of lunar particles returned by the Chang’E 5 mission, evident crystallization occurred with incremental crystal growth rate approximately of 27 nm/s.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e359c5ade7c6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032838793422088476,
+          "nli_entailment_score": 0.03508843218083786,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1966763c5d6e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:11:23Z",
+      "task_id": "DIP-TSK-20261222-0012",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "crystalizes first",
+          "predicate_span": {
+            "start_char": 1087,
+            "end_char": 1104,
+            "surface": "crystalizes first"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1067,
+            "end_char": 1104
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e359c5ade7c6",
+              "start_char": 1067,
+              "end_char": 1086,
+              "surface": "the Fe-rich mineral"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1966763c5d6e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39020995d8733ca51d3a6fbc77587871e68db225eafbed5b3543bab1fc821716",
+            "end_char": 1104,
+            "exact_quote": "Scanning electron microscopy and energy-dispersive x-ray spectroscopy results verified that the Fe-rich mineral crystalizes first",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5736352e4372",
+            "start_char": 975
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:11:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In rapidly solidified lunar regolith particles, scanning electron microscopy and energy-dispersive x-ray spectroscopy results verified that the Fe-rich mineral crystalizes first.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e359c5ade7c6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0018125540041430796,
+          "nli_entailment_score": 0.015590009306086856,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:11:23Z"
+        }
+      }
     }
   ]
 }
