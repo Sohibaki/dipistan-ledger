@@ -1723,6 +1723,244 @@
           "verified_at": "2026-12-22T21:48:54Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-66efef34e880",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:49:03Z",
+      "task_id": "DIP-TSK-20261222-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is the most influential error",
+          "predicate_span": {
+            "start_char": 1016,
+            "end_char": 1045,
+            "surface": "is the most influential error"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 997,
+            "end_char": 1045
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-76e328d18719",
+              "start_char": 997,
+              "end_char": 1015,
+              "surface": "Depolarizing error"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-66efef34e880",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19d148ebd721e4b3fa628896d23e1593e4118b034100c3ccc6cbb57d8f0cf6cd",
+            "end_char": 1046,
+            "exact_quote": "Depolarizing error is the most influential error.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-3e5b02108cf2",
+            "start_char": 997
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:49:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Depolarizing error is the most influential error in the quantum search-based comparison of two Markush structures.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-76e328d18719",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002937686133372442,
+          "nli_entailment_score": 0.01906032510388782,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9ea5d1833ea4",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:49:03Z",
+      "task_id": "DIP-TSK-20261222-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be increased by improving the connectivity",
+          "predicate_span": {
+            "start_char": 908,
+            "end_char": 954,
+            "surface": "can be increased by improving the connectivity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 862,
+            "end_char": 954
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9794d49de815",
+              "start_char": 862,
+              "end_char": 907,
+              "surface": "possibilities of measuring the correct states"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9ea5d1833ea4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19d148ebd721e4b3fa628896d23e1593e4118b034100c3ccc6cbb57d8f0cf6cd",
+            "end_char": 996,
+            "exact_quote": "The possibilities of measuring the correct states can be increased by improving the connectivity of the most computation intensive qubits.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-3e5b02108cf2",
+            "start_char": 858
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:49:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In the quantum search-based comparison of two Markush structures, the possibilities of measuring the correct states can be increased by improving the connectivity of the most computation intensive qubits.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9794d49de815",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004515374863621262,
+          "nli_entailment_score": 0.08079623739432587,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4c6c16cc0266",
+      "kind": "claim",
+      "queued_at": "2026-12-22T21:49:11Z",
+      "task_id": "DIP-TSK-20261222-0023",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can achieve the same optimal results",
+          "predicate_span": {
+            "start_char": 1390,
+            "end_char": 1426,
+            "surface": "can achieve the same optimal results"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1373,
+            "end_char": 1426
+          },
+          "modality_marker": {
+            "start_char": 1373,
+            "end_char": 1381,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3877188413c5",
+              "start_char": 1373,
+              "end_char": 1389,
+              "surface": "proposed methods"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4c6c16cc0266",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:49f35e1ded7af588a34f39343adfd1d5b0d41ad9cae569c9b326cfc6604a62ac",
+            "end_char": 1514,
+            "exact_quote": "Simulation results based on the test system show that the proposed methods can achieve the same optimal results with a faster speed compared with the classical higher-order solver provided by D-Wave.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b2b7aa7550ab",
+            "start_char": 1315
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T21:49:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "Simulation results based on the test system show that the proposed methods for power system fault diagnosis can achieve the same optimal results with a faster speed compared with the classical higher-order solver provided by D-Wave.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3877188413c5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00666618723977379,
+          "nli_entailment_score": 0.0705349937408358,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T21:49:11Z"
+        }
+      }
     }
   ]
 }
