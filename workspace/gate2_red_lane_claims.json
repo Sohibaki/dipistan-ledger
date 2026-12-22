@@ -966,6 +966,867 @@
           "verified_at": "2026-12-22T20:58:53Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-18c5ada7e167",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T20:59:01Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "display superior catalytic performance",
+          "predicate_span": {
+            "start_char": 1033,
+            "end_char": 1071,
+            "surface": "display superior catalytic performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1022,
+            "end_char": 1071
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9c1908ce98c7",
+              "start_char": 1022,
+              "end_char": 1032,
+              "surface": "nanoflakes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-18c5ada7e167",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2405e233e848fd07be76214dc8fdaa49d4511c03468e4c3f586339aef9a2eb6c",
+            "end_char": 1132,
+            "exact_quote": "Rh‐decorated nanoflakes display superior catalytic performance in acidic, basic, and neutral media compared to pure MXenes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6b286b446b68",
+            "start_char": 1009
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Rh-decorated MXene nanoflakes display superior catalytic performance in acidic, basic, and neutral media compared to pure MXenes.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-9c1908ce98c7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 19,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01710367524630985,
+          "nli_entailment_score": 0.9175721515650462,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-15f3165e5c5d",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T20:59:01Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is comparable to or exceeds",
+          "predicate_span": {
+            "start_char": 1212,
+            "end_char": 1239,
+            "surface": "is comparable to or exceeds"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1181,
+            "end_char": 1239
+          },
+          "modality_marker": {
+            "start_char": 1160,
+            "end_char": 1167,
+            "surface": "suggest"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-69c14de4c079",
+              "start_char": 1181,
+              "end_char": 1211,
+              "surface": "catalytic activity of Rh sites"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-15f3165e5c5d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2405e233e848fd07be76214dc8fdaa49d4511c03468e4c3f586339aef9a2eb6c",
+            "end_char": 1276,
+            "exact_quote": "Rh‐decorated nanoflakes display superior catalytic performance in acidic, basic, and neutral media compared to pure MXenes. Turnover frequencies (TOF) suggest that the HER catalytic activity of Rh sites is comparable to or exceeds that of pure platinum surface atoms.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6b286b446b68",
+            "start_char": 1009
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Turnover frequencies suggest that the hydrogen evolution reaction (HER) catalytic activity of Rh sites on MXenes is comparable to or exceeds that of pure platinum surface atoms.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-69c14de4c079",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 19,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.023845235561157377,
+          "nli_entailment_score": 0.898854181785902,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-993bb1c218d5",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:03Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is 705.05 MPa",
+          "predicate_span": {
+            "start_char": 1136,
+            "end_char": 1149,
+            "surface": "is 705.05 MPa"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1096,
+            "end_char": 1149
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-562fd9b626a7",
+              "start_char": 1096,
+              "end_char": 1135,
+              "surface": "maximum axial stress in the fiber phase"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 705.05,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1139,
+              "end_char": 1149,
+              "surface": "705.05 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-993bb1c218d5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1d1bcb0591fb95c7015bbfb80d64622df9ff7f5b37dad47282da753756fa0d1c",
+            "end_char": 1218,
+            "exact_quote": "The maximum axial stress in the fiber phase is 705.05 MPa when the SMA is fully austenitic and the pre-strain increases to 5%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9ffb07b64227",
+            "start_char": 1092
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in a stress transfer model of composites with embedded shape memory alloy (SMA) fibers, the maximum axial stress in the fiber phase is 705.05 MPa when the SMA is fully austenitic and the pre-strain increases to 5%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-562fd9b626a7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002897591654150289,
+          "nli_entailment_score": 0.893129066047214,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0fc810a84889",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:05Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves a prediction accuracy of",
+          "predicate_span": {
+            "start_char": 724,
+            "end_char": 757,
+            "surface": "achieves a prediction accuracy of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 718,
+            "end_char": 761
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-87567d26111d",
+              "start_char": 718,
+              "end_char": 723,
+              "surface": "model"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 87,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 758,
+              "end_char": 761,
+              "surface": "87%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0fc810a84889",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19f5f9a8255ddb5535e8fcb8c8945bba967269901e2bba72dff3880d3220586d",
+            "end_char": 789,
+            "exact_quote": "In the present study, we develop—using literature data—a Bayesian machine learning model based on Gaussian process classification for predicting the glass-forming ability (GFA) of metal-alloy compositions. The model incorporates a wide variety of descriptors computed based on the alloy compositions and physical properties of the constituent elements. With the optimal descriptor set the model achieves a prediction accuracy of 87% on an independent test set.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f19c9769487b",
+            "start_char": 329
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, with the optimal descriptor set, a Bayesian machine learning model for predicting the glass-forming ability of metal-alloy compositions achieves a prediction accuracy of 87% on an independent test set.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-87567d26111d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004297708829232649,
+          "nli_entailment_score": 0.99080790747304,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-640fb7e18614",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:06Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "tends to have better",
+          "predicate_span": {
+            "start_char": 1311,
+            "end_char": 1331,
+            "surface": "tends to have better"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1295,
+            "end_char": 1372
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8d8be6cbb310",
+              "start_char": 1295,
+              "end_char": 1310,
+              "surface": "Cu–Zr–Al system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 20,
+              "unit": "%",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1359,
+              "end_char": 1372,
+              "surface": "less than 20%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-640fb7e18614",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19f5f9a8255ddb5535e8fcb8c8945bba967269901e2bba72dff3880d3220586d",
+            "end_char": 1373,
+            "exact_quote": "Cu–Zr–Al system tends to have better GFA when the Al content is less than 20%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f19c9769487b",
+            "start_char": 1295
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the Cu–Zr–Al system tends to have better glass-forming ability (GFA) when the Al content is less than 20%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8d8be6cbb310",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005760216534718825,
+          "nli_entailment_score": 0.8874387897843173,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8bd9e9771891",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:09Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were",
+          "predicate_span": {
+            "start_char": 976,
+            "end_char": 980,
+            "surface": "were"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 902,
+            "end_char": 987
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3a8a3908e927",
+              "start_char": 902,
+              "end_char": 975,
+              "surface": "energy gaps for KPbBr3, RbPbBr3, and CsPbBr3 for GGA-PBE pseudopotentials"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.7436,
+              "unit": "eV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 981,
+              "end_char": 987,
+              "surface": "1.7436"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8bd9e9771891",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e39e7d32274fc2ca3fc7a4257700cf7df3cf7aca9ac0b83b10cb6520bac4c3f8",
+            "end_char": 1112,
+            "exact_quote": "The band gap, Density of States (DOS), Projected Density of States (PDOS), charge density, and charge difference caused by changing the charge of each element in the primary state or the lattice constant in one and three directions are estimated. The energy gaps for KPbBr3, RbPbBr3, and CsPbBr3 for GGA-PBE pseudopotentials were 1.7436, 1.7746, and 1.7815 eV and for CsPbBr3 with optimized and experimental lattice constants, 1.78 eV and 1.81 eV, respectively.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-a73212e2904c",
+            "start_char": 651
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in density functional theory calculations, the energy gaps for KPbBr3, RbPbBr3, and CsPbBr3 for GGA-PBE pseudopotentials were 1.7436, 1.7746, and 1.7815 eV, respectively.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3a8a3908e927",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005908275009218608,
+          "nli_entailment_score": 0.9687457072475223,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4383628a7470",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:15Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enabled simultaneous attainment of",
+          "predicate_span": {
+            "start_char": 745,
+            "end_char": 779,
+            "surface": "enabled simultaneous attainment of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 734,
+            "end_char": 813
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b7d8f91158ac",
+              "start_char": 734,
+              "end_char": 744,
+              "surface": "morphology"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1120,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 800,
+              "end_char": 813,
+              "surface": "1120 ± 12 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4383628a7470",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9d937b19f1717404dfcf3a2d60fb902fb3ca9880e8091766f9fdd774f7d0c7e7",
+            "end_char": 859,
+            "exact_quote": "In contrast, the EB-PBF specimens, owing to a substrate preheating temperature of 740 °C and a reduced cooling rate (103~105 K/s), exhibited a stable and coarse α + β lamellar structure. Combined with the high oxygen content (0.24 wt.%) that provided solid-solution strengthening, this morphology enabled simultaneous attainment of a yield strength of 1120 ± 12 MPa and an elongation at fracture of 11.1 ± 1.3%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a97dc40695bd",
+            "start_char": 448
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in Ti-6Al-4V made by electron beam powder bed fusion, the α + β lamellar morphology combined with the high oxygen content enabled simultaneous attainment of a yield strength of 1120 ± 12 MPa and an elongation at fracture of 11.1 ± 1.3%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b7d8f91158ac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004083434786934835,
+          "nli_entailment_score": 0.9711932173196658,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-146ad5f4197a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:17Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are evidenced through",
+          "predicate_span": {
+            "start_char": 625,
+            "end_char": 646,
+            "surface": "are evidenced through"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 513,
+            "end_char": 646
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-77c90a546013",
+              "start_char": 513,
+              "end_char": 624,
+              "surface": "Fiber bridging, kink band formation, dominance of interlaminar failure, and inter-fiber failure fracture planes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-146ad5f4197a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4dc7f7da858dc71766f5c94b5728969a038941e0cdc1a57ef6e6466ce394362f",
+            "end_char": 668,
+            "exact_quote": "Fiber bridging, kink band formation, dominance of interlaminar failure, and inter-fiber failure fracture planes are evidenced through post-mortem analysis.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-526668fe84a3",
+            "start_char": 513
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Fiber bridging, kink band formation, dominance of interlaminar failure, and inter-fiber failure fracture planes are evidenced through post-mortem analysis of a quasi-isotropic carbon-fiber-reinforced composite subjected to in-plane compressive loading.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-77c90a546013",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 60
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008685123730509017,
+          "nli_entailment_score": 0.39853737507743975,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-079a07deb471",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:20Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 1202,
+            "end_char": 1210,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1194,
+            "end_char": 1270
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6001534e5d54",
+              "start_char": 1194,
+              "end_char": 1201,
+              "surface": "aerogel"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -45.51,
+              "unit": "dB",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1261,
+              "end_char": 1270,
+              "surface": "−45.51 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-079a07deb471",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8dd84239d2fcdc0daa29ad2e446200d7f4b1ca8b85f693960055ae69ceacf037",
+            "end_char": 1354,
+            "exact_quote": "The resulting aerogel achieves an outstanding minimum reflection loss (RLmin) of −45.51 dB and an effective absorption bandwidth (EAB, ≤−10 dB) of 6.32 GHz at 10 wt% loading.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-78549f9b6043",
+            "start_char": 1180
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a sandwich-structured reduced graphene oxide aerogel decorated with Co-Ni oxide nanoparticles on N-doped carbon nanospheres achieves a minimum reflection loss (RLmin) of −45.51 dB at 10 wt% loading.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6001534e5d54",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00372638136951474,
+          "nli_entailment_score": 0.9412518182994475,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1fa8c452ec40",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:59:21Z",
+      "task_id": "DIP-TSK-20261222-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit",
+          "predicate_span": {
+            "start_char": 1421,
+            "end_char": 1428,
+            "surface": "exhibit"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1413,
+            "end_char": 1450
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6001534e5d54",
+              "start_char": 1413,
+              "end_char": 1420,
+              "surface": "samples"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -20,
+              "unit": "dB",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1438,
+              "end_char": 1450,
+              "surface": "below −20 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1fa8c452ec40",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8dd84239d2fcdc0daa29ad2e446200d7f4b1ca8b85f693960055ae69ceacf037",
+            "end_char": 1451,
+            "exact_quote": "The resulting aerogel achieves an outstanding minimum reflection loss (RLmin) of −45.51 dB and an effective absorption bandwidth (EAB, ≤−10 dB) of 6.32 GHz at 10 wt% loading. Additionally, over the thickness range of 2.6–3.8 mm, all samples exhibit an RLmin below −20 dB.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-78549f9b6043",
+            "start_char": 1180
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:59:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, over the thickness range of 2.6-3.8 mm, all samples of a sandwich-structured reduced graphene oxide aerogel exhibit a minimum reflection loss (RLmin) below −20 dB.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6001534e5d54",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038868592057704596,
+          "nli_entailment_score": 0.9474124375166749,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:59:21Z"
+        }
+      }
     }
   ]
 }
