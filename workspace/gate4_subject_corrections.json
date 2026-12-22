@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "claim_id": "DIP-CLM-e08c16a17b78",
+      "from_entity_id": "DIP-ENT-717ce67b3a3f",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "LORENTZ_TEM_FRESNEL",
+        "label_en": "Lorentz transmission electron microscopy (Fresnel mode)"
+      },
+      "reason": "The claim is about imaging skyrmions, not gene drives."
+    },
+    {
+      "claim_id": "DIP-CLM-0ecc38592aa8",
+      "from_entity_id": "DIP-ENT-32f3a594465b",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "TEMPLATE_ELECTRODEPOSITED_CU_NANOWIRE_ARRAYS",
+        "label_en": "Template-assisted electrodeposited copper nanowire arrays"
+      },
+      "reason": "The claim is about growing copper nanowires, not a quantum method."
+    },
+    {
+      "claim_id": "DIP-CLM-642b635e1d90",
+      "from_entity_id": "DIP-ENT-997e36b84ba4",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "BI3_DOPED_Y2ZR2O7_PHOSPHOR",
+        "label_en": "Bi3+-doped Y2Zr2O7 phosphor"
+      },
+      "reason": "The claim is about the phosphor; its band gap was not measured by XPS."
+    },
+    {
+      "claim_id": "DIP-CLM-36fd56505dfb",
+      "from_entity_id": "DIP-ENT-c4c1fde677ed",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "ORGANIC_THIN_FILM_TRANSISTOR",
+        "label_en": "Organic thin-film transistor"
+      },
+      "reason": "The claim is about the organic transistor dosimeter, not simulation as such."
+    },
+    {
+      "claim_id": "DIP-CLM-d5e472008c73",
+      "from_entity_id": "DIP-ENT-c4c1fde677ed",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "ORGANIC_THIN_FILM_TRANSISTOR",
+        "label_en": "Organic thin-film transistor"
+      },
+      "reason": "The claim is about the organic transistor dosimeter, not simulation as such."
+    },
+    {
+      "claim_id": "DIP-CLM-4fbd4cd1163f",
+      "from_entity_id": "DIP-ENT-c4c1fde677ed",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "ORGANIC_THIN_FILM_TRANSISTOR",
+        "label_en": "Organic thin-film transistor"
+      },
+      "reason": "The claim is about the organic transistor dosimeter, not simulation as such."
+    },
+    {
+      "claim_id": "DIP-CLM-264ae695becc",
+      "from_entity_id": "DIP-ENT-24d57e369c20",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "MACHINE_TRANSLATION",
+        "label_en": "Machine translation"
+      },
+      "reason": "The claim is about traditional machine translation tools, which are not language models."
+    },
+    {
+      "claim_id": "DIP-CLM-d48db180e5f8",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-7afb5a19c199",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-3544406b69cc",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-86cf65efb2bb",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-37818226122d",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-1e1278a7d29d",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-0f4f31aa28a8",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "CHATGPT_OPENAI_CHATBOT",
+        "label_en": "ChatGPT (OpenAI chatbot)"
+      },
+      "reason": "The claim is about ChatGPT, not GPT models in general."
+    },
+    {
+      "claim_id": "DIP-CLM-e02efbce16c9",
+      "from_entity_id": "DIP-ENT-48e73ab396b5",
+      "to": {
+        "node_type": "Technology",
+        "scheme": "DIP_INTERNAL",
+        "code": "GPT_4",
+        "label_en": "GPT-4"
+      },
+      "reason": "The claim is about GPT-4, not GPT models in general."
+    }
+  ]
+}

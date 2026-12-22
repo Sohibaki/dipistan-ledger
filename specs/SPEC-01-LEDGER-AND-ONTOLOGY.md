@@ -121,8 +121,8 @@ Every line appended to `/ledger/*.jsonl` MUST be wrapped in `event-envelope.sche
   "event_id": "evt_20261205T033000Z_9f8e7d",
   "recorded_at": "2026-12-05T03:30:00Z",
   "task_id": "DIP-TSK-20261205-0001",
-  "actor": "mcp:claude-code|human:gate1|human:gate2|human:gate3|system:freshness",
-  "operation": "REGISTER|UPDATE_STATUS|RETRACT_CASCADE",
+  "actor": "mcp:claude-code|human:gate1|human:gate2|human:gate3|human:gate4|system:freshness",
+  "operation": "REGISTER|UPDATE_STATUS|RETRACT_CASCADE|RECLASSIFY_DOMAINS|CORRECT_SUBJECT",
   "payload": {}
 }
 ```
@@ -137,6 +137,7 @@ Every line appended to `/ledger/*.jsonl` MUST be wrapped in `event-envelope.sche
 - **Paywall Numeric Ban:** If `access_type == "paywalled_abstract_only"`, extracting numeric, statistical, or methodological claims is a hard validation error.
 - **Two-Source Rule:** If `contains_numeric_or_historical_fact == true`, requires `>= 2` independent Tier 1/2 anchors UNLESS backed by an unambiguous primary Tier 1 patent or official regulatory/statistical record.
   - **Single-Study Result (ADR-0062, owner-approved 2026-12-20):** A numeric or historical claim MAY rest on one source only if it declares `evidence_scope: "single_study"`, cites exactly one anchor from a Tier 1 `peer_reviewed_paper`, and its `statement_en` says it is one study's result (e.g. "In a 2024 study, ..."). It is published with a visible "reported by one study, not yet confirmed by a second source" label. Every other numeric or historical claim still obeys the Two-Source Rule.
+- **Subject Correction (ADR-0064, owner-approved 2026-12-23):** A claim linked to the wrong subject entity is corrected only by a human Gate 4 approval, as an appended `CORRECT_SUBJECT` event. It may change `subject_entity_id` and the assertion arguments that named the old subject, and nothing else: `claim_id`, statement, evidence anchors, verification and status stay as they were, and the earlier subject stays in the history. Retired claims are not corrected.
 - **Future Claim Rule:** If `is_future_claim == true`, at least one anchor MUST be Tier 1; Tier 3/4 anchors are tagged `role: "market_signal"`.
 
 ### 4.3 Bi-Temporal Edge Invariants (`edge.schema.json`)

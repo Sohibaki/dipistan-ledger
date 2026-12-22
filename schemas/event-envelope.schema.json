@@ -37,7 +37,8 @@
         "REGISTER",
         "UPDATE_STATUS",
         "RETRACT_CASCADE",
-        "RECLASSIFY_DOMAINS"
+        "RECLASSIFY_DOMAINS",
+        "CORRECT_SUBJECT"
       ]
     },
     "payload": {
