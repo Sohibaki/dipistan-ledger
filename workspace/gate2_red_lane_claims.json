@@ -3571,6 +3571,739 @@
           "verified_at": "2026-12-22T18:11:49Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-6f996c86ba9f",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:55Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were observed for",
+          "predicate_span": {
+            "start_char": 1629,
+            "end_char": 1646,
+            "surface": "were observed for"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1544,
+            "end_char": 1690
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-371dbd63616e",
+              "start_char": 1585,
+              "end_char": 1628,
+              "surface": "within-subject reductions in tracking error"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 37.54,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1672,
+              "end_char": 1678,
+              "surface": "37.54%"
+            },
+            {
+              "value": 49.47,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1684,
+              "end_char": 1690,
+              "surface": "49.47%"
+            },
+            {
+              "value": 25,
+              "unit": "day",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1544,
+              "end_char": 1550,
+              "surface": "25-day"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6f996c86ba9f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3e489dd36e4da5e6a1fd89c1a98fb807cb8bd4c0c728f28e58a6a60b11ab01bd",
+            "end_char": 1714,
+            "exact_quote": "Over a 25-day experimental protocol, consistent within-subject reductions in tracking error were observed for the CP-affected subject (37.54% hip, 49.47% knee, and 16.29% ankle)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fd9639020724",
+            "start_char": 1537
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, over a 25-day experimental protocol with a gait exoskeleton, consistent within-subject reductions in tracking error were observed for the CP-affected subject (37.54% hip, 49.47% knee).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-371dbd63616e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 67
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.013140649925873694,
+          "nli_entailment_score": 0.3312753897375829,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-08143d0d1b2c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:56Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables sustained hopping",
+          "predicate_span": {
+            "start_char": 887,
+            "end_char": 912,
+            "surface": "enables sustained hopping"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 882,
+            "end_char": 912
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f0b960bcea7",
+              "start_char": 882,
+              "end_char": 886,
+              "surface": "limb"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-08143d0d1b2c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:615337942718bb74a986a3052d0050109030bf48d0404368df040160e309cfc2",
+            "end_char": 966,
+            "exact_quote": "Integrated into an untethered robot, this limb enables sustained hopping across wood, cloth, acrylic, leather, grass, and sand",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb7e7d16f3b8",
+            "start_char": 840
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Integrated into an untethered robot, a snap-actuated helical limb enables sustained hopping across wood, cloth, acrylic, leather, grass, and sand.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f0b960bcea7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.014090751579070658,
+          "nli_entailment_score": 0.3900587828159802,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bb81b2f0679b",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:57Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "drives the gains in",
+          "predicate_span": {
+            "start_char": 1124,
+            "end_char": 1143,
+            "surface": "drives the gains in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1111,
+            "end_char": 1143
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f0b960bcea7",
+              "start_char": 1111,
+              "end_char": 1123,
+              "surface": "snap-through"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-bb81b2f0679b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:615337942718bb74a986a3052d0050109030bf48d0404368df040160e309cfc2",
+            "end_char": 1186,
+            "exact_quote": "Controlled comparisons with a rigid-legged robot show that snap-through drives the gains in speed, efficiency, and terrain robustness.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb7e7d16f3b8",
+            "start_char": 1052
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Controlled comparisons with a rigid-legged robot show that snap-through drives the gains in speed, efficiency, and terrain robustness of a robot with a helical limb.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f0b960bcea7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 43
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007768347787133825,
+          "nli_entailment_score": 0.565417052730247,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-22f05d73da00",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:57Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enables",
+          "predicate_span": {
+            "start_char": 1219,
+            "end_char": 1226,
+            "surface": "enables"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1196,
+            "end_char": 1226
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f0b960bcea7",
+              "start_char": 1196,
+              "end_char": 1213,
+              "surface": "limb architecture"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-22f05d73da00",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:615337942718bb74a986a3052d0050109030bf48d0404368df040160e309cfc2",
+            "end_char": 1276,
+            "exact_quote": "The same limb architecture also enables agile turning, repeated back-flips, and swimming.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb7e7d16f3b8",
+            "start_char": 1187
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The snap-actuated helical limb architecture also enables agile turning, repeated back-flips, and swimming.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f0b960bcea7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 57
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.035830427325805325,
+          "nli_entailment_score": 0.42826586274603134,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f2c8d213d6d2",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:58Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "actuates",
+          "predicate_span": {
+            "start_char": 930,
+            "end_char": 938,
+            "surface": "actuates"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 922,
+            "end_char": 985
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3d473a650997",
+              "start_char": 922,
+              "end_char": 929,
+              "surface": "gripper"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 80,
+              "unit": "kPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 961,
+              "end_char": 967,
+              "surface": "80 kPa"
+            },
+            {
+              "value": 6,
+              "unit": "N",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 982,
+              "end_char": 985,
+              "surface": "6 N"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f2c8d213d6d2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39e8ba9f7f8385271ff478b29b61ee1c5c434271ae8df195b96c75b592028dc2",
+            "end_char": 1067,
+            "exact_quote": "The gripper actuates within two seconds at 80 kPa, exerts up to 6 N of pulling force, and lifts objects up to 1 kg—more than 16 times its own weight.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bc4f3a04d58b",
+            "start_char": 918
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a five-finger soft robotic gripper actuates within two seconds at 80 kPa and exerts up to 6 N of pulling force.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3d473a650997",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006555400056131354,
+          "nli_entailment_score": 0.09977718027648749,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-33c517f4b2bc",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:58Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "bends up to",
+          "predicate_span": {
+            "start_char": 1193,
+            "end_char": 1204,
+            "surface": "bends up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1186,
+            "end_char": 1209
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3d473a650997",
+              "start_char": 1186,
+              "end_char": 1192,
+              "surface": "finger"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 240,
+              "unit": "degree",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1205,
+              "end_char": 1209,
+              "surface": "240°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-33c517f4b2bc",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39e8ba9f7f8385271ff478b29b61ee1c5c434271ae8df195b96c75b592028dc2",
+            "end_char": 1272,
+            "exact_quote": "Each finger bends up to 240°, with performance closely matching finite element predictions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bc4f3a04d58b",
+            "start_char": 1181
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, each finger of a soft robotic gripper bends up to 240°, with performance closely matching finite element predictions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3d473a650997",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002233402983135502,
+          "nli_entailment_score": 0.04818797822547748,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7110023e526e",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:59Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "expands from",
+          "predicate_span": {
+            "start_char": 1082,
+            "end_char": 1094,
+            "surface": "expands from"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1072,
+            "end_char": 1116
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3d473a650997",
+              "start_char": 1072,
+              "end_char": 1081,
+              "surface": "workspace"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 200,
+              "unit": "mm²",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1095,
+              "end_char": 1102,
+              "surface": "200 mm²"
+            },
+            {
+              "value": 14000,
+              "unit": "mm²",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1106,
+              "end_char": 1116,
+              "surface": "14,000 mm²"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7110023e526e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:39e8ba9f7f8385271ff478b29b61ee1c5c434271ae8df195b96c75b592028dc2",
+            "end_char": 1180,
+            "exact_quote": "Its workspace expands from 200 mm² to 14,000 mm², enabling the handling of fruits with diverse shapes and sizes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bc4f3a04d58b",
+            "start_char": 1068
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the workspace of a soft robotic gripper expands from 200 mm² to 14,000 mm², enabling the handling of fruits with diverse shapes and sizes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3d473a650997",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 69
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004260866868399365,
+          "nli_entailment_score": 0.3093979227029488,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-301748e50913",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:12:00Z",
+      "task_id": "DIP-TSK-20261222-0004",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are recorded as",
+          "predicate_span": {
+            "start_char": 1232,
+            "end_char": 1247,
+            "surface": "are recorded as"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1149,
+            "end_char": 1317
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-16929c7e44e1",
+              "start_char": 1184,
+              "end_char": 1205,
+              "surface": "normalized velocities"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.31,
+              "unit": "body length per second",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1248,
+              "end_char": 1275,
+              "surface": "0.31 body length per second"
+            },
+            {
+              "value": 1.88,
+              "unit": "body length per second",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1290,
+              "end_char": 1317,
+              "surface": "1.88 body length per second"
+            },
+            {
+              "value": 1,
+              "unit": "Hz",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1149,
+              "end_char": 1153,
+              "surface": "1-Hz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-301748e50913",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3457a4980a8aa3b46a325769ce6b05ba7dc369476f432958416b5f8b9eb7e50a",
+            "end_char": 1376,
+            "exact_quote": "Under the influence of a 1-Hz actuation magnetic field, the normalized velocities for these modes of motion are recorded as 0.31 body length per second for crawling, 1.88 body length per second for rolling, and 0.14 body length per second for swimming.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-37a5d6d924a5",
+            "start_char": 1124
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:12:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, under the influence of a 1-Hz actuation magnetic field, the normalized velocities of a magnetic soft robot are recorded as 0.31 body length per second for crawling and 1.88 body length per second for rolling.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-16929c7e44e1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 27
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005109975126596924,
+          "nli_entailment_score": 0.7338562446684717,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:12:00Z"
+        }
+      }
     }
   ]
 }
