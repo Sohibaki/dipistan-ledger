@@ -2087,6 +2087,1237 @@
           "verified_at": "2026-12-22T20:09:23Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-d6232a2aa70d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:29Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "compensates for intrinsic Sn vacancies",
+          "predicate_span": {
+            "start_char": 946,
+            "end_char": 984,
+            "surface": "compensates for intrinsic Sn vacancies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 911,
+            "end_char": 984
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f1d064f6bdf8",
+              "start_char": 922,
+              "end_char": 945,
+              "surface": "SnCl2 in SnS0.475Se0.45"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.03,
+              "unit": "mol %",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 911,
+              "end_char": 921,
+              "surface": "0.03 mol %"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d6232a2aa70d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a5379521fe3491caf379dd10c4025bae4460031310f01d2d650ec45a7f6eb0a3",
+            "end_char": 1055,
+            "exact_quote": "Additionally, incorporating 0.03 mol % SnCl2 in SnS0.475Se0.45 compensates for intrinsic Sn vacancies, optimizing the power factor and lowering lattice thermal conductivity",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3b222fe8eda9",
+            "start_char": 883
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, incorporating 0.03 mol % SnCl2 in SnS0.475Se0.45 compensates for intrinsic Sn vacancies, optimizing the power factor and lowering lattice thermal conductivity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f1d064f6bdf8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002897254795998815,
+          "nli_entailment_score": 0.9045583073103441,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c02c4b72caa2",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:31Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed a notable enhancement in electrical conductivity",
+          "predicate_span": {
+            "start_char": 1103,
+            "end_char": 1158,
+            "surface": "showed a notable enhancement in electrical conductivity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1090,
+            "end_char": 1221
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7fab16a7c893",
+              "start_char": 1090,
+              "end_char": 1102,
+              "surface": "measurements"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.000437,
+              "unit": "S/cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1176,
+              "end_char": 1192,
+              "surface": "4.37 × 10−4 S/cm"
+            },
+            {
+              "value": 46.67,
+              "unit": "S/cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1211,
+              "end_char": 1221,
+              "surface": "46.67 S/cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c02c4b72caa2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5e340c53244459fbf000ad43c55743bf4b47fd96a2c8dbdb2945607c8ce5310b",
+            "end_char": 1264,
+            "exact_quote": "Thermoelectric measurements showed a notable enhancement in electrical conductivity, increasing from 4.37 × 10−4 S/cm (undoped film) to 46.67 S/cm for the P40-doped film at room temperature",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1844706029a5",
+            "start_char": 1075
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, thermoelectric measurements showed a notable enhancement in electrical conductivity, increasing from 4.37 × 10−4 S/cm (undoped film) to 46.67 S/cm for the P40-doped P3HT film at room temperature.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7fab16a7c893",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025036943064899175,
+          "nli_entailment_score": 0.9318513450152411,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9e3555e3dffb",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:31Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited a high Seebeck coefficient",
+          "predicate_span": {
+            "start_char": 1286,
+            "end_char": 1322,
+            "surface": "exhibited a high Seebeck coefficient"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1270,
+            "end_char": 1334
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7fab16a7c893",
+              "start_char": 1270,
+              "end_char": 1280,
+              "surface": "P40 sample"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 164,
+              "unit": "µV/K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1326,
+              "end_char": 1334,
+              "surface": "164 µV/K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9e3555e3dffb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5e340c53244459fbf000ad43c55743bf4b47fd96a2c8dbdb2945607c8ce5310b",
+            "end_char": 1334,
+            "exact_quote": "Thermoelectric measurements showed a notable enhancement in electrical conductivity, increasing from 4.37 × 10−4 S/cm (undoped film) to 46.67 S/cm for the P40-doped film at room temperature. The P40 sample also exhibited a high Seebeck coefficient of 164 µV/K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1844706029a5",
+            "start_char": 1075
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the P40 sample of FeCl3 doped P3HT exhibited a high Seebeck coefficient of 164 µV/K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7fab16a7c893",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006400684541351758,
+          "nli_entailment_score": 0.9189203378155537,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cbda1e60dfc6",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:32Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "indicated a transition",
+          "predicate_span": {
+            "start_char": 722,
+            "end_char": 744,
+            "surface": "indicated a transition"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 709,
+            "end_char": 744
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7fab16a7c893",
+              "start_char": 709,
+              "end_char": 721,
+              "surface": "XRD analysis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cbda1e60dfc6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5e340c53244459fbf000ad43c55743bf4b47fd96a2c8dbdb2945607c8ce5310b",
+            "end_char": 793,
+            "exact_quote": "XRD analysis indicated a transition from a crystalline to a more amorphous structure",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1844706029a5",
+            "start_char": 709
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "XRD analysis of the doped polymer films indicated a transition from a crystalline to a more amorphous structure.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7fab16a7c893",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00198046906525253,
+          "nli_entailment_score": 0.022211559299921742,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c2d09e6159f8",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:33Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "regulates the hydration characteristics",
+          "predicate_span": {
+            "start_char": 925,
+            "end_char": 964,
+            "surface": "regulates the hydration characteristics"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 916,
+            "end_char": 964
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b2730f0be20a",
+              "start_char": 916,
+              "end_char": 924,
+              "surface": "pressure"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c2d09e6159f8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a93f2e47dc0bdc5a99f9adb3abd319f929d3ce1195adbc1785c02b2cb5b73df1",
+            "end_char": 1037,
+            "exact_quote": "the pressure regulates the hydration characteristics and the subsequent crystallization behaviors of the synthesized ceramics",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f67e9f276609",
+            "start_char": 912
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In ceramics produced by compressing purely inorganic gels, the pressure regulates the hydration characteristics and the subsequent crystallization behaviors of the synthesized ceramics.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b2730f0be20a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 72
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010519032735938518,
+          "nli_entailment_score": 0.27515892996316615,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b34775ef21d1",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:33Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "appears to be a key",
+          "predicate_span": {
+            "start_char": 1115,
+            "end_char": 1134,
+            "surface": "appears to be a key"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1080,
+            "end_char": 1134
+          },
+          "modality_marker": {
+            "start_char": 1115,
+            "end_char": 1122,
+            "surface": "appears"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-451ce454d51a",
+              "start_char": 1080,
+              "end_char": 1114,
+              "surface": "moderately bound and ordered water"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b34775ef21d1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a93f2e47dc0bdc5a99f9adb3abd319f929d3ce1195adbc1785c02b2cb5b73df1",
+            "end_char": 1173,
+            "exact_quote": "Among the various hydration species, the moderately bound and ordered water appears to be a key in regulating the crystallization rate",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f67e9f276609",
+            "start_char": 1039
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Among the various hydration species in ceramics made from purely inorganic gels, the moderately bound and ordered water appears to be a key in regulating the crystallization rate.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-451ce454d51a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0029774393701085897,
+          "nli_entailment_score": 0.009843102740549477,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4537e91dfe00",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:37Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits",
+          "predicate_span": {
+            "start_char": 1341,
+            "end_char": 1349,
+            "surface": "exhibits"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1312,
+            "end_char": 1384
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f5402033e15",
+              "start_char": 1312,
+              "end_char": 1340,
+              "surface": "3.0 wt.% TiH2 addition group"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3,
+              "unit": "wt.%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1312,
+              "end_char": 1320,
+              "surface": "3.0 wt.%"
+            },
+            {
+              "value": 28.5,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1376,
+              "end_char": 1384,
+              "surface": "28.5 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4537e91dfe00",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:700d63cc67f22be57476f32c89f811bc64d1dfa6f829176bd97bd6baca43003e",
+            "end_char": 1385,
+            "exact_quote": "The underlying mechanism is that the L12-structured Al3Ti particles, generated by the in situ decomposition of TiH2 in the melt pool, provide high-density heterogeneous nucleation sites. This leads to a drastic decrease in the average grain size from 30.46 μm to 0.75 μm (a reduction of 97.5%), achieving a remarkable columnar-to-equiaxed transition (CET). In terms of mechanical properties, the 3.0 wt.% TiH2 addition group exhibits excellent plateau stress (28.5 MPa)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-58dc905de9ae",
+            "start_char": 916
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the 3.0 wt.% TiH2 addition group of 6063 aluminum alloy porous structures exhibits a plateau stress of 28.5 MPa.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f5402033e15",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004802777941212065,
+          "nli_entailment_score": 0.9468907093734513,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2266ee9cf28b",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:37Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaches",
+          "predicate_span": {
+            "start_char": 1609,
+            "end_char": 1616,
+            "surface": "reaches"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1566,
+            "end_char": 1638
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f5402033e15",
+              "start_char": 1566,
+              "end_char": 1608,
+              "surface": "thermal conductivity of the 3.0 wt.% group"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 123,
+              "unit": "W/(m·K)",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1617,
+              "end_char": 1628,
+              "surface": "123 W/(m·K)"
+            },
+            {
+              "value": 100,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1632,
+              "end_char": 1638,
+              "surface": "100 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2266ee9cf28b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:700d63cc67f22be57476f32c89f811bc64d1dfa6f829176bd97bd6baca43003e",
+            "end_char": 1638,
+            "exact_quote": "the thermal conductivity of the 3.0 wt.% group reaches 123 W/(m·K) at 100 °C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-58dc905de9ae",
+            "start_char": 1562
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the thermal conductivity of the 3.0 wt.% group of TiH2-modified 6063 aluminum alloy porous structures reaches 123 W/(m·K) at 100 °C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f5402033e15",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 49
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003471621384925954,
+          "nli_entailment_score": 0.5116706413712493,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7a41069ef316",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:37Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reconstructs the macroscopic heat conduction paths",
+          "predicate_span": {
+            "start_char": 1662,
+            "end_char": 1712,
+            "surface": "reconstructs the macroscopic heat conduction paths"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1644,
+            "end_char": 1712
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6f5402033e15",
+              "start_char": 1644,
+              "end_char": 1661,
+              "surface": "healing of cracks"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7a41069ef316",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:700d63cc67f22be57476f32c89f811bc64d1dfa6f829176bd97bd6baca43003e",
+            "end_char": 1811,
+            "exact_quote": "The healing of cracks reconstructs the macroscopic heat conduction paths, resulting in a significant improvement in thermal conductivity compared with the unmodified group",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-58dc905de9ae",
+            "start_char": 1640
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The healing of cracks in the Ti-modified aluminum alloy reconstructs the macroscopic heat conduction paths, resulting in a significant improvement in thermal conductivity compared with the unmodified group.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6f5402033e15",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0018197975895842754,
+          "nli_entailment_score": 0.022432371357966233,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f97a7e3635f1",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:41Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal nanometer‐scale variations in dye‐surface distances",
+          "predicate_span": {
+            "start_char": 909,
+            "end_char": 967,
+            "surface": "reveal nanometer‐scale variations in dye‐surface distances"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 852,
+            "end_char": 1017
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-253e1cb4a621",
+              "start_char": 852,
+              "end_char": 908,
+              "surface": "FRET experiments performed on lead halide perovskite QDs"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.81,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1003,
+              "end_char": 1017,
+              "surface": "0.81 ± 0.22 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f97a7e3635f1",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d85c8427f7d45e47de5b526f76e26c1c82add689f615546c72c34d17f26d65be",
+            "end_char": 1029,
+            "exact_quote": "FRET experiments performed on lead halide perovskite QDs reveal nanometer‐scale variations in dye‐surface distances, both within individual particles (0.81 ± 0.22 nm on average)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-936bee970ae5",
+            "start_char": 852
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, FRET experiments performed on lead halide perovskite QDs reveal nanometer‐scale variations in dye‐surface distances within individual particles (0.81 ± 0.22 nm on average).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-253e1cb4a621",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029068490279164725,
+          "nli_entailment_score": 0.9428501743060298,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-73033a742dda",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:44Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can self-heal after being strained to failure",
+          "predicate_span": {
+            "start_char": 948,
+            "end_char": 993,
+            "surface": "can self-heal after being strained to failure"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 938,
+            "end_char": 993
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ae823c3b2f00",
+              "start_char": 938,
+              "end_char": 947,
+              "surface": "hydrogels"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-73033a742dda",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d8a401f03394e46884470d5cb279a29f85f495fc11a1567a859fd4c4a726045f",
+            "end_char": 1056,
+            "exact_quote": "the hydrogels can self-heal after being strained to failure, in most cases recovering all of their original storage moduli",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b812799d5063",
+            "start_char": 934
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The β-sheet peptide and poly(γ-glutamic acid) hybrid hydrogels can self-heal after being strained to failure, in most cases recovering all of their original storage moduli.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ae823c3b2f00",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005628438953766982,
+          "nli_entailment_score": 0.15938829860066836,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8ba67ed25792",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:44Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "requires",
+          "predicate_span": {
+            "start_char": 1262,
+            "end_char": 1270,
+            "surface": "requires"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1245,
+            "end_char": 1286
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ae823c3b2f00",
+              "start_char": 1245,
+              "end_char": 1261,
+              "surface": "polymer backbone"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15,
+              "unit": "%",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1283,
+              "end_char": 1286,
+              "surface": "15%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8ba67ed25792",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d8a401f03394e46884470d5cb279a29f85f495fc11a1567a859fd4c4a726045f",
+            "end_char": 1368,
+            "exact_quote": "Since the polymer backbone requires less than a 15% functionalization of its repeating units with β-sheet peptides to form a hydrogel",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b812799d5063",
+            "start_char": 1235
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the poly(γ-glutamic acid) polymer backbone requires less than a 15% functionalization of its repeating units with β-sheet peptides to form a hydrogel.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ae823c3b2f00",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00399395433910111,
+          "nli_entailment_score": 0.882558817279871,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1f02ed81b280",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:46Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is obtained under TE polarization",
+          "predicate_span": {
+            "start_char": 985,
+            "end_char": 1018,
+            "surface": "is obtained under TE polarization"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 947,
+            "end_char": 1018
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9ee67286bcac",
+              "start_char": 960,
+              "end_char": 984,
+              "surface": "Fano resonance (Q = 606)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.227,
+              "unit": "THz",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 947,
+              "end_char": 956,
+              "surface": "1.227 THz"
+            },
+            {
+              "value": 606,
+              "unit": "Q factor",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 976,
+              "end_char": 983,
+              "surface": "Q = 606"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1f02ed81b280",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:98bcb1b1a6ddbe8469f4355532a66dc09ceaf6f97f48e326b166da86750b49d9",
+            "end_char": 1018,
+            "exact_quote": "at the same frequency of 1.227 THz, a Fano resonance (Q = 606) is obtained under TE polarization",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fef7a2416170",
+            "start_char": 922
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in numerical simulations of an all-dielectric germanium terahertz metasurface, at the frequency of 1.227 THz, a Fano resonance (Q = 606) is obtained under TE polarization.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9ee67286bcac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 47
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006292229804067401,
+          "nli_entailment_score": 0.5290131204922554,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3044ad33ae9d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T20:09:47Z",
+      "task_id": "DIP-TSK-20261222-0008",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be continuously tuned",
+          "predicate_span": {
+            "start_char": 1332,
+            "end_char": 1357,
+            "surface": "can be continuously tuned"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1320,
+            "end_char": 1374
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9ee67286bcac",
+              "start_char": 1320,
+              "end_char": 1331,
+              "surface": "group delay"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 259,
+              "unit": "ps",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1363,
+              "end_char": 1374,
+              "surface": "0 to 259 ps"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3044ad33ae9d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:98bcb1b1a6ddbe8469f4355532a66dc09ceaf6f97f48e326b166da86750b49d9",
+            "end_char": 1409,
+            "exact_quote": "under TM polarization, the group delay can be continuously tuned from 0 to 259 ps by controlling the Ge conductivity",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fef7a2416170",
+            "start_char": 1293
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T20:09:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in numerical simulations of an all-dielectric germanium terahertz metasurface, under TM polarization, the group delay can be continuously tuned from 0 to 259 ps by controlling the Ge conductivity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9ee67286bcac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 78
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004347632779280636,
+          "nli_entailment_score": 0.2217388547481691,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T20:09:47Z"
+        }
+      }
     }
   ]
 }
