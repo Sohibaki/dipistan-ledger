@@ -4914,6 +4914,1288 @@
           "verified_at": "2026-12-22T23:00:27Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-c3acd7f80a1d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:38Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is observed in T2E",
+          "predicate_span": {
+            "start_char": 1029,
+            "end_char": 1047,
+            "surface": "is observed in T2E"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1003,
+            "end_char": 1047
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f0274a81302b",
+              "start_char": 1003,
+              "end_char": 1021,
+              "surface": "moderate reduction"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 35,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1025,
+              "end_char": 1028,
+              "surface": "35%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c3acd7f80a1d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c6b3de9c3d0089efde28667a23df0c6d724f0f1979d55cb6332fe019829083d5",
+            "end_char": 1095,
+            "exact_quote": "By incorporating our Josephson-based isolator into a superconducting qubit setup, we demonstrate fast, high-fidelity, QND measurements of the qubit while providing 20 dB of protection within a bandwidth of 10 MHz against amplified noise reflected off the Josephson amplifier in the output chain. A moderate reduction of 35% is observed in T2E when the Josephson-based isolator is turned on.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9f6c265d078f",
+            "start_char": 705
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study of a superconducting qubit, a moderate reduction of 35% is observed in T2E, a coherence time of the qubit, when the Josephson-based isolator is turned on.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f0274a81302b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020345413144966357,
+          "nli_entailment_score": 0.9815338646158261,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-289139b9d2f1",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:52Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can help the performance of quantum annealing",
+          "predicate_span": {
+            "start_char": 767,
+            "end_char": 812,
+            "surface": "can help the performance of quantum annealing"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 756,
+            "end_char": 812
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-494ef915da18",
+              "start_char": 756,
+              "end_char": 766,
+              "surface": "degeneracy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-289139b9d2f1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:701c227b221ac43afa084f30c4354630f2a903d245561e9e0048dec10a24fb84",
+            "end_char": 902,
+            "exact_quote": "degeneracy can help the performance of quantum annealing, especially for instances with a higher number of faults in their minimum fault diagnosis",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-11be55ecb230",
+            "start_char": 756
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In closed system simulations of circuit fault diagnosis, degeneracy can help the performance of quantum annealing, especially for instances with a higher number of faults in their minimum fault diagnosis.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-494ef915da18",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0035672138545678952,
+          "nli_entailment_score": 0.06386444434817144,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6e730f7f72e5",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:00:54Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit improvement factors of 4–6×",
+          "predicate_span": {
+            "start_char": 1557,
+            "end_char": 1592,
+            "surface": "exhibit improvement factors of 4–6×"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1532,
+            "end_char": 1592
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-973c9fc86c8f",
+              "start_char": 1532,
+              "end_char": 1556,
+              "surface": "three extended molecules"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "fold",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1588,
+              "end_char": 1592,
+              "surface": "4–6×"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6e730f7f72e5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0cc0812a920a0f55222474ed9f522565ad4a37f95ed5481cfc1695c3f8554f52",
+            "end_char": 1614,
+            "exact_quote": "Absolute energy errors fall from a range of 0.02–0.79 Ha (raw VQE) to 0.0007–0.094 Ha after correction, corresponding to improvement factors of 3× to 640× relative to CASCI reference values. Zero-shot generalization tests yield factors of 9–58×, and including molecules in training improves results by a further order of magnitude in several cases. The three extended molecules exhibit improvement factors of 4–6× in untrained settings",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2d07bb1fe5c7",
+            "start_char": 1179
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:00:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the three extended molecules CO2, N2 and HCN exhibit improvement factors of 4–6× in untrained settings when a ridge regression correction is applied to variational quantum eigensolver energies.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-973c9fc86c8f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.015022168471861143,
+          "nli_entailment_score": 0.8975712497164504,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:00:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f4e180386760",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:01:03Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit prediction accuracy improvements",
+          "predicate_span": {
+            "start_char": 1689,
+            "end_char": 1729,
+            "surface": "exhibit prediction accuracy improvements"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1656,
+            "end_char": 1729
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-be7b5643359d",
+              "start_char": 1673,
+              "end_char": 1688,
+              "surface": "Ext-SQD results"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 27,
+              "unit": "orbitals",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1656,
+              "end_char": 1667,
+              "surface": "27 orbitals"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f4e180386760",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:870183564fec7a67c2c906eb16ad18ce339c1b4d5f77daaec0edae0d76589579",
+            "end_char": 1845,
+            "exact_quote": "At 27 orbitals, the Ext-SQD results exhibit prediction accuracy improvements with regard to the standard, quantum-chemical reference methods that remain computationally feasible at that scale.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a8eaf23629e7",
+            "start_char": 1653
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, at 27 orbitals, the Ext-SQD results for oxygen reduction reactions at the electrode surface in lithium batteries exhibit prediction accuracy improvements with regard to the standard quantum-chemical reference methods that remain computationally feasible at that scale.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-be7b5643359d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018896665884930437,
+          "nli_entailment_score": 0.01414958207804517,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-43028935a20f",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:01:10Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "attains 0.7790 accuracy",
+          "predicate_span": {
+            "start_char": 646,
+            "end_char": 669,
+            "surface": "attains 0.7790 accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 640,
+            "end_char": 669
+          },
+          "modality_marker": {
+            "start_char": 631,
+            "end_char": 639,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a492b8e8e835",
+              "start_char": 640,
+              "end_char": 645,
+              "surface": "Q-SVM"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.779,
+              "unit": "accuracy",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 654,
+              "end_char": 660,
+              "surface": "0.7790"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-43028935a20f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:43ca2b3072ac8b35d5847b586e17b16d6b45076b4b2ffaf5317d3712c56d97c0",
+            "end_char": 669,
+            "exact_quote": "Hyperparameters were selected via nested cross-validation on the training partition and then fixed for test evaluation; under these settings, the proposed Q-SVM attains 0.7790 accuracy",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c53a0af07204",
+            "start_char": 485
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the proposed Q-SVM (quantum-kernel Support Vector Machine) attains 0.7790 accuracy in simulation on a consumer classification task.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a492b8e8e835",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0035322331825490545,
+          "nli_entailment_score": 0.9436691481008073,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-19611d4a901e",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T23:01:13Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has little impact on the performance of single- and two-qubit gates",
+          "predicate_span": {
+            "start_char": 1243,
+            "end_char": 1310,
+            "surface": "has little impact on the performance of single- and two-qubit gates"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1222,
+            "end_char": 1310
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-47da011a2c04",
+              "start_char": 1222,
+              "end_char": 1242,
+              "surface": "milli-kelvin control"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-19611d4a901e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b5808bffb081e4aac9e73296d5ff8b4c73de0febb6b7c2e147fd53f1139f7855",
+            "end_char": 1310,
+            "exact_quote": "Here we benchmark silicon metal-oxide-semiconductor (MOS)-style electron spin qubits controlled by heterogeneously integrated cryo-complementary metal-oxide-semiconductor (cryo-CMOS) circuits with a power density sufficiently low to enable scale-up. Demonstrating that cryo-CMOS can efficiently perform universal logic operations for spin qubits, we go on to show that milli-kelvin control has little impact on the performance of single- and two-qubit gates",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bcb40f413738",
+            "start_char": 853
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "For silicon spin qubits controlled by a cryo-CMOS chip, milli-kelvin control has little impact on the performance of single- and two-qubit gates.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-47da011a2c04",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005513619142498895,
+          "nli_entailment_score": 0.9801148623923707,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8482361dca38",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:01:20Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "preserving the encoded quantum state with an average fidelity of 97.1%",
+          "predicate_span": {
+            "start_char": 642,
+            "end_char": 712,
+            "surface": "preserving the encoded quantum state with an average fidelity of 97.1%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 602,
+            "end_char": 712
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d43b7038ab45",
+              "start_char": 602,
+              "end_char": 620,
+              "surface": "routing procedures"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 97.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 707,
+              "end_char": 712,
+              "surface": "97.1%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8482361dca38",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b899bc89b79d1eaccf2b112203f7f2497193495f42b0095d88262126f27cadfd",
+            "end_char": 748,
+            "exact_quote": "Here we report on the implementation of the perfect state transfer protocol applied to a photonic qubit entangled with another qubit at a different location. On a single device we perform three routing procedures on entangled states, preserving the encoded quantum state with an average fidelity of 97.1%, measuring in the coincidence basis",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-863f110045f3",
+            "start_char": 408
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, three routing procedures were performed on entangled states of a photonic qubit on a single device, preserving the encoded quantum state with an average fidelity of 97.1%, measured in the coincidence basis.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d43b7038ab45",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025631660187807746,
+          "nli_entailment_score": 0.9801495248776531,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-15477ef89ebd",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:01:27Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving a maximum squeezing degree of 14.6 dB",
+          "predicate_span": {
+            "start_char": 892,
+            "end_char": 939,
+            "surface": "achieving a maximum squeezing degree of 14.6 dB"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 778,
+            "end_char": 939
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-14862f64213e",
+              "start_char": 778,
+              "end_char": 809,
+              "surface": "quantum squeezing amplification"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 14.6,
+              "unit": "dB",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 932,
+              "end_char": 939,
+              "surface": "14.6 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-15477ef89ebd",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cc4ce9261171057d225bb76e011c3b1c5e5ab32f9822c4c842cbbd4a4b11f89a",
+            "end_char": 939,
+            "exact_quote": "Here, we demonstrate the generation and amplification of squeezed states in a superconducting microwave cavity with weak Kerr nonlinearity. By subtly engineering an off-resonant microwave drive, we observe cyclic dynamics of the quantum squeezing evolution in a displaced frame of the cavity. Furthermore, we deterministically realize quantum squeezing amplification by alternately displacing the Kerr oscillator using the Trotterization technique, achieving a maximum squeezing degree of 14.6 dB",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-845712da102f",
+            "start_char": 443
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, quantum squeezing amplification was realized in a superconducting microwave cavity by alternately displacing the Kerr oscillator, achieving a maximum squeezing degree of 14.6 dB.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-14862f64213e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020928409992809604,
+          "nli_entailment_score": 0.984414795493393,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:27Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-05502e55fd68",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:01:56Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be reliably mitigated, giving rise to readout fidelities of ≳99.9%",
+          "predicate_span": {
+            "start_char": 1251,
+            "end_char": 1321,
+            "surface": "can be reliably mitigated, giving rise to readout fidelities of ≳99.9%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1244,
+            "end_char": 1321
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5ba69dd88d58",
+              "start_char": 1244,
+              "end_char": 1250,
+              "surface": "errors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 99.9,
+              "unit": "%",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 1315,
+              "end_char": 1321,
+              "surface": "≳99.9%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-05502e55fd68",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:21e2d0aedf3365f8db96b5df459c0f298f23e004252e8d97c97a12ddcd324fc9",
+            "end_char": 1322,
+            "exact_quote": "By modeling the properties of the combined electron–nuclear spin system as a function of magnetic field, contact hyperfine strength, and electron tunnel rate, we show how these errors can be reliably mitigated, giving rise to readout fidelities of ≳99.9%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1bfa5c9ec13a",
+            "start_char": 1067
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:01:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, modeling of the combined electron–nuclear spin system in silicon showed how coupling errors can be reliably mitigated, giving rise to readout fidelities of ≳99.9%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5ba69dd88d58",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005108823252623122,
+          "nli_entailment_score": 0.08180287740690777,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:01:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-738aa70b367f",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:02:02Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "produces results with a high probability of success",
+          "predicate_span": {
+            "start_char": 838,
+            "end_char": 889,
+            "surface": "produces results with a high probability of success"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 830,
+            "end_char": 889
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-83008389c0de",
+              "start_char": 830,
+              "end_char": 837,
+              "surface": "circuit"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-738aa70b367f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8711acbed2a4d0feaaa0977318d56dab2a3bbaee7988b8583a11203a90d9ab27",
+            "end_char": 926,
+            "exact_quote": "the circuit produces results with a high probability of success for arbitrary combinations of inputs",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-50406e45b2f6",
+            "start_char": 826
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a quantum annealing experiment on basic logic gate operations, the superconducting flux qubit circuit produces results with a high probability of success for arbitrary combinations of inputs.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-83008389c0de",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0023436147422352767,
+          "nli_entailment_score": 0.033352048120277145,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-66f163245c48",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:02:07Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "becomes noncontextual",
+          "predicate_span": {
+            "start_char": 987,
+            "end_char": 1008,
+            "surface": "becomes noncontextual"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 980,
+            "end_char": 1008
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4252fdd2ac7d",
+              "start_char": 980,
+              "end_char": 986,
+              "surface": "system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-66f163245c48",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c90771be44657827dae1a218d54debf89d931fa5c7bfad5fcbba2e738ab6949",
+            "end_char": 1045,
+            "exact_quote": "In finite time, the system becomes noncontextual and hence loses its nonclassicality.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-86d74f43dd57",
+            "start_char": 960
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In finite time, the superconducting qubit system becomes noncontextual and hence loses its nonclassicality.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4252fdd2ac7d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005598681189159293,
+          "nli_entailment_score": 0.00796290721399004,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f8eed19e78b7",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:02:07Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "undergoes non-Markovian evolution at late times",
+          "predicate_span": {
+            "start_char": 1115,
+            "end_char": 1162,
+            "surface": "undergoes non-Markovian evolution at late times"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1108,
+            "end_char": 1162
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4252fdd2ac7d",
+              "start_char": 1108,
+              "end_char": 1114,
+              "surface": "system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f8eed19e78b7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6c90771be44657827dae1a218d54debf89d931fa5c7bfad5fcbba2e738ab6949",
+            "end_char": 1162,
+            "exact_quote": "the system undergoes non-Markovian evolution at late times",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-86d74f43dd57",
+            "start_char": 1104
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The superconducting qubit system undergoes non-Markovian evolution at late times.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4252fdd2ac7d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 100
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001459824071995457,
+          "nli_entailment_score": 0.0019365282002199785,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5b029c3a5025",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T23:02:12Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are shown to solve NP-hard problems",
+          "predicate_span": {
+            "start_char": 502,
+            "end_char": 537,
+            "surface": "are shown to solve NP-hard problems"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 487,
+            "end_char": 537
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-54cb446ec8b0",
+              "start_char": 487,
+              "end_char": 501,
+              "surface": "LQC algorithms"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5b029c3a5025",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2279d357819fc65ba0828d443f44c95a9be3c0e1aa9e7b84e2a7b2d4855dddb1",
+            "end_char": 600,
+            "exact_quote": "We define the complexity class BLQP (bounded-error Lorentz quantum polynomial-time) and demonstrate its equivalence to the complexity class P♯P (the class of problems solvable by a deterministic polynomial-time Turing machine with access to a ♯P oracle). LQC algorithms are shown to solve NP-hard problems, such as the maximum independent set (MIS), in polynomial time",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e0e791fa0c02",
+            "start_char": 232
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "For the Lorentz quantum computer (LQC), a theoretical model, LQC algorithms are shown to solve NP-hard problems, such as the maximum independent set (MIS), in polynomial time.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-54cb446ec8b0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033998166246516893,
+          "nli_entailment_score": 0.9471919721568309,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-01989b8030ef",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:02:21Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yielded an overall mean of ∼700 visible photons per shot",
+          "predicate_span": {
+            "start_char": 924,
+            "end_char": 980,
+            "surface": "yielded an overall mean of ∼700 visible photons per shot"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 889,
+            "end_char": 980
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bc88fddaa0c7",
+              "start_char": 889,
+              "end_char": 923,
+              "surface": "conversion of \u003e400 frequency modes"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 700,
+              "unit": "photons per shot",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 951,
+              "end_char": 955,
+              "surface": "∼700"
+            },
+            {
+              "value": 400,
+              "unit": "frequency modes",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 903,
+              "end_char": 907,
+              "surface": "\u003e400"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-01989b8030ef",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0eebc7c4d8ca1844537db4e46c68570b0ef4d0a00dcb7d5fe091ebbf3fad75b9",
+            "end_char": 980,
+            "exact_quote": "The parametric amplification and conversion of \u003e400 frequency modes yielded an overall mean of ∼700 visible photons per shot",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-28a08d09db61",
+            "start_char": 856
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the parametric amplification and conversion of \u003e400 frequency modes yielded an overall mean of ∼700 visible photons per shot.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bc88fddaa0c7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001627239141414197,
+          "nli_entailment_score": 0.925340500124585,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-388ce85b1552",
+      "kind": "claim",
+      "queued_at": "2026-12-22T23:02:24Z",
+      "task_id": "DIP-TSK-20261222-0029",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduces the error when preparing a seven-qubit graph state",
+          "predicate_span": {
+            "start_char": 1217,
+            "end_char": 1275,
+            "surface": "reduces the error when preparing a seven-qubit graph state"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1210,
+            "end_char": 1283
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-44167e8db87b",
+              "start_char": 1210,
+              "end_char": 1216,
+              "surface": "method"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.5,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1279,
+              "end_char": 1283,
+              "surface": "3.5x"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-388ce85b1552",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:875e994fa9139cabaf9fb9edf854b4e8d47685d2a069e298e6de87ad60ecf355",
+            "end_char": 1343,
+            "exact_quote": "We quantify the quality of a generated state by performing stabilizer measurements and determining its fidelity. We show that our new method reduces the error when preparing a seven-qubit graph state by 3.5x on average compared to the state-of-the-art Qiskit solution",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d35d8bacd897",
+            "start_char": 1076
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T23:02:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, a new compilation method reduces the error when preparing a seven-qubit graph state by 3.5x on average compared to the state-of-the-art Qiskit solution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-44167e8db87b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0045250335850095915,
+          "nli_entailment_score": 0.9363468575344215,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T23:02:24Z"
+        }
+      }
     }
   ]
 }
