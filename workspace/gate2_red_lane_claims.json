@@ -1,4 +1,1187 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-b10625f9d11d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:00Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "in-situ transforms to",
+          "predicate_span": {
+            "start_char": 642,
+            "end_char": 663,
+            "surface": "in-situ transforms to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 639,
+            "end_char": 663
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2deb3ce336b9",
+              "start_char": 639,
+              "end_char": 641,
+              "surface": "KF"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b10625f9d11d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d73403f3474ec754528ce26b9ee4611183ca27fe68a4c0bccad2c75600e8785c",
+            "end_char": 756,
+            "exact_quote": "After reacting with melted lithium metal, KF in-situ transforms to KF/LiF interlayer, which can block the electron leakage and inhibit lithium dendrite growth.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-317581349389",
+            "start_char": 597
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "After reacting with melted lithium metal, KF (potassium fluoride) in-situ transforms to KF/LiF interlayer, which can block the electron leakage and inhibit lithium dendrite growth.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2deb3ce336b9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 78
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.08774032532223687,
+          "nli_entailment_score": 0.21685930425499622,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a423689f566c",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:00Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "present a specific capacity",
+          "predicate_span": {
+            "start_char": 1066,
+            "end_char": 1093,
+            "surface": "present a specific capacity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1042,
+            "end_char": 1140
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4fd358fc28aa",
+              "start_char": 1042,
+              "end_char": 1065,
+              "surface": "Li|KF-LLZTO | NCM cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 109.3,
+              "unit": "mAh g−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1097,
+              "end_char": 1110,
+              "surface": "109.3 mAh g−1"
+            },
+            {
+              "value": 3500,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1129,
+              "end_char": 1140,
+              "surface": "3500 cycles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a423689f566c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d73403f3474ec754528ce26b9ee4611183ca27fe68a4c0bccad2c75600e8785c",
+            "end_char": 1202,
+            "exact_quote": "The Li|KF-LLZTO | NCM cells present a specific capacity of 109.3 mAh g−1, long lifespan of 3500 cycles and capacity retention of 72.5% at 25 °C and 2 C (380 mA g−1)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-317581349389",
+            "start_char": 1038
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the Li|KF-LLZTO | NCM cells present a specific capacity of 109.3 mAh g−1, long lifespan of 3500 cycles and capacity retention of 72.5% at 25 °C and 2 C (380 mA g−1).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4fd358fc28aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003437649756034417,
+          "nli_entailment_score": 0.9287204636725634,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9a0b880cc0ee",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:00Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "show a long cycle life",
+          "predicate_span": {
+            "start_char": 801,
+            "end_char": 823,
+            "surface": "show a long cycle life"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 761,
+            "end_char": 838
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-494f00ee352d",
+              "start_char": 761,
+              "end_char": 779,
+              "surface": "Li symmetric cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3000,
+              "unit": "hours",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 827,
+              "end_char": 838,
+              "surface": "~3000 hours"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9a0b880cc0ee",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d73403f3474ec754528ce26b9ee4611183ca27fe68a4c0bccad2c75600e8785c",
+            "end_char": 853,
+            "exact_quote": "The Li symmetric cells using the interlayer show a long cycle life of ~3000 hours at 0.2 mA cm−2",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-317581349389",
+            "start_char": 757
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the Li symmetric cells using the KF/LiF interlayer on a garnet electrolyte show a long cycle life of ~3000 hours at 0.2 mA cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-494f00ee352d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001697274195349468,
+          "nli_entailment_score": 0.018927239831187576,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b09664dc22ce",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:03Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "contributes a 33-fold increase",
+          "predicate_span": {
+            "start_char": 664,
+            "end_char": 694,
+            "surface": "contributes a 33-fold increase"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 655,
+            "end_char": 694
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-24956023a5a0",
+              "start_char": 655,
+              "end_char": 663,
+              "surface": "additive"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 33,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 678,
+              "end_char": 685,
+              "surface": "33-fold"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b09664dc22ce",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f3fa4566e516d87fcbe2250b9195ee974c81603a191f717c2953f9767ca6e926",
+            "end_char": 768,
+            "exact_quote": "The additive contributes a 33-fold increase of the discharge capacity in comparison to a pure ether-based electrolyte",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-53b29fff2ed4",
+            "start_char": 651
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a TEMPO-bearing ionic liquid additive for lithium–oxygen batteries contributes a 33-fold increase of the discharge capacity in comparison to a pure ether-based electrolyte.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-24956023a5a0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 63
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008125790231708317,
+          "nli_entailment_score": 0.36803204884759033,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d71d9806f7a2",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:03Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "influences the reaction mechanism",
+          "predicate_span": {
+            "start_char": 1064,
+            "end_char": 1097,
+            "surface": "influences the reaction mechanism"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1018,
+            "end_char": 1097
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-24956023a5a0",
+              "start_char": 1018,
+              "end_char": 1063,
+              "surface": "proportion of ionic liquid in the electrolyte"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d71d9806f7a2",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f3fa4566e516d87fcbe2250b9195ee974c81603a191f717c2953f9767ca6e926",
+            "end_char": 1173,
+            "exact_quote": "the proportion of ionic liquid in the electrolyte influences the reaction mechanism, and a high proportion leads to the formation of amorphous lithium peroxide",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-53b29fff2ed4",
+            "start_char": 1014
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In lithium–oxygen batteries, the proportion of ionic liquid in the electrolyte (a TEMPO-bearing ionic liquid) influences the reaction mechanism, and a high proportion leads to the formation of amorphous lithium peroxide.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-24956023a5a0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 78
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007586515242969694,
+          "nli_entailment_score": 0.224166555325037,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0fd38b77ea21",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:05Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "decrease at the lithium anode",
+          "predicate_span": {
+            "start_char": 846,
+            "end_char": 875,
+            "surface": "decrease at the lithium anode"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 819,
+            "end_char": 933
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f75cf65f00c9",
+              "start_char": 819,
+              "end_char": 845,
+              "surface": "trisulfur radicals (S3 •–)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.3,
+              "unit": "m",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 924,
+              "end_char": 933,
+              "surface": "0.3–7.0 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0fd38b77ea21",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c790f264d65efba739bcc4eaadf1b53337d327db480fee55a515ba2dfc7b7b4c",
+            "end_char": 987,
+            "exact_quote": "We find that both PS dianions (S4–8 2–) and trisulfur radicals (S3 •–) decrease at the lithium anode with increasing electrolyte salt concentration (0.3–7.0 m), indicating reduced solubility and slower transport.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2319c7266586",
+            "start_char": 775
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, both PS (polysulfide) dianions (S4–8 2–) and trisulfur radicals (S3 •–) decrease at the lithium anode with increasing electrolyte salt concentration (0.3–7.0 m), indicating reduced solubility and slower transport.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f75cf65f00c9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008483910391948683,
+          "nli_entailment_score": 0.94894810278477,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6cb82a8c5740",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:06Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "hold significant size advantage",
+          "predicate_span": {
+            "start_char": 751,
+            "end_char": 782,
+            "surface": "hold significant size advantage"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 721,
+            "end_char": 825
+          },
+          "modality_marker": {
+            "start_char": 707,
+            "end_char": 715,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9fd7dc65ac03",
+              "start_char": 721,
+              "end_char": 750,
+              "surface": "hydride‐based storage systems"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 65,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 822,
+              "end_char": 825,
+              "surface": "65%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6cb82a8c5740",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7406f9ce46ed787946985d8d5f65c1fc6e14935923423d64384ed2bb3cf727d3",
+            "end_char": 872,
+            "exact_quote": "Our findings indicate that hydride‐based storage systems hold significant size advantage in physical footprint, requiring up to 65% less land than 170‐bar compressed gas storage.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e2d01868cd03",
+            "start_char": 694
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, findings of a design and cost analysis indicate that hydride‐based storage systems hold significant size advantage in physical footprint, requiring up to 65% less land than 170‐bar compressed gas storage.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9fd7dc65ac03",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 19
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006640116675545681,
+          "nli_entailment_score": 0.8051063832011888,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cef029a86681",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:06Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be cost competitive",
+          "predicate_span": {
+            "start_char": 895,
+            "end_char": 918,
+            "surface": "can be cost competitive"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 879,
+            "end_char": 995
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9fd7dc65ac03",
+              "start_char": 879,
+              "end_char": 894,
+              "surface": "hydride systems"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.45,
+              "unit": "USD/kWh",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 986,
+              "end_char": 995,
+              "surface": "$0.45/kWh"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cef029a86681",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7406f9ce46ed787946985d8d5f65c1fc6e14935923423d64384ed2bb3cf727d3",
+            "end_char": 995,
+            "exact_quote": "Metal hydride systems can be cost competitive with 350‐bar compressed gas systems, with TiFe0.85Mn0.05 achieving $0.45/kWh",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e2d01868cd03",
+            "start_char": 873
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a design and cost analysis found that metal hydride systems can be cost competitive with 350‐bar compressed gas systems, with TiFe0.85Mn0.05 achieving $0.45/kWh.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9fd7dc65ac03",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002701555421927772,
+          "nli_entailment_score": 0.881914877175111,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f907fac4c7e9",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:06Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly reduce",
+          "predicate_span": {
+            "start_char": 1111,
+            "end_char": 1131,
+            "surface": "significantly reduce"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1083,
+            "end_char": 1131
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9fd7dc65ac03",
+              "start_char": 1083,
+              "end_char": 1110,
+              "surface": "increasing operating cycles"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f907fac4c7e9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7406f9ce46ed787946985d8d5f65c1fc6e14935923423d64384ed2bb3cf727d3",
+            "end_char": 1186,
+            "exact_quote": "Extending charging times and increasing operating cycles significantly reduce levelized cost of storage, especially for complex MHs.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e2d01868cd03",
+            "start_char": 1054
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Extending charging times and increasing operating cycles significantly reduce levelized cost of storage, especially for complex MHs (metal hydrides).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9fd7dc65ac03",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 20
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00685178966112272,
+          "nli_entailment_score": 0.8049615139734826,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e01850d65d85",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:08Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "strongly affect",
+          "predicate_span": {
+            "start_char": 1095,
+            "end_char": 1110,
+            "surface": "strongly affect"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1068,
+            "end_char": 1110
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b86dd0b8dbd7",
+              "start_char": 1068,
+              "end_char": 1093,
+              "surface": "stress relaxation ability"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e01850d65d85",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:68b842d531e03d66585092b3f0041bf170e24ce82fc31483c51d453565b8d16c",
+            "end_char": 1152,
+            "exact_quote": "it is demonstrated that the mechanical properties of polymer binders, such as elasticity, toughness, and stress relaxation ability, strongly affect the cycling performance of Si electrodes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6e20df4c6ce7",
+            "start_char": 963
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "It is demonstrated that the mechanical properties of polymer binders, such as elasticity, toughness, and stress relaxation ability, strongly affect the cycling performance of Si (silicon) electrodes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b86dd0b8dbd7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 14
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.017230604934410976,
+          "nli_entailment_score": 0.8617320313327638,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fda7f1902231",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-22T18:11:10Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "leads to",
+          "predicate_span": {
+            "start_char": 752,
+            "end_char": 760,
+            "surface": "leads to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 723,
+            "end_char": 760
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b387bb6efdc4",
+              "start_char": 723,
+              "end_char": 751,
+              "surface": "poly(n‐pentyl maleate) (PPM)"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fda7f1902231",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:542aa100353d164c58b98b4c66f4d8e9b8e049b906091d2326ae0b1ca0cd7a6e",
+            "end_char": 838,
+            "exact_quote": "The distorted conformation of poly(n‐pentyl maleate) (PPM) leads to sparsely crosslinked structures, preserving efficient Li+ transport pathways.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-df3200bcdd30",
+            "start_char": 693
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "The distorted conformation of poly(n‐pentyl maleate) (PPM) leads to sparsely crosslinked structures, preserving efficient Li+ transport pathways.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-b387bb6efdc4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007453988910263257,
+          "nli_entailment_score": 0.9254239888753262,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9ee7ca2d878d",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:10Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enhances interfacial stability",
+          "predicate_span": {
+            "start_char": 875,
+            "end_char": 905,
+            "surface": "enhances interfacial stability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 852,
+            "end_char": 905
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bb9ff7c76090",
+              "start_char": 852,
+              "end_char": 874,
+              "surface": "end‐group fluorination"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9ee7ca2d878d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:542aa100353d164c58b98b4c66f4d8e9b8e049b906091d2326ae0b1ca0cd7a6e",
+            "end_char": 979,
+            "exact_quote": "end‐group fluorination enhances interfacial stability by facilitating the formation of a LiF‐rich solid electrolyte interphase.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-df3200bcdd30",
+            "start_char": 852
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In crosslinkable polyester-based solid polymer electrolytes, end‐group fluorination enhances interfacial stability by facilitating the formation of a LiF‐rich solid electrolyte interphase.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bb9ff7c76090",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009833312953311857,
+          "nli_entailment_score": 0.06330727632412629,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-789b615c6798",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:11Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited a thermal decomposition temperature of",
+          "predicate_span": {
+            "start_char": 592,
+            "end_char": 640,
+            "surface": "exhibited a thermal decomposition temperature of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 574,
+            "end_char": 647
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fdc66cf39300",
+              "start_char": 574,
+              "end_char": 591,
+              "surface": "Fe0.5Co0.2Ni0.3S2"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 591,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 641,
+              "end_char": 647,
+              "surface": "591 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-789b615c6798",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:50135bc278b914821dd8941693c529cb4bae442a2c7cf892a80e83477fc339b6",
+            "end_char": 697,
+            "exact_quote": "Fe0.5Co0.2Ni0.3S2 exhibited a thermal decomposition temperature of 591 °C, which was significantly higher than that of FeS2",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5c0f4200d147",
+            "start_char": 574
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, Fe0.5Co0.2Ni0.3S2 exhibited a thermal decomposition temperature of 591 °C, which was significantly higher than that of FeS2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fdc66cf39300",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0022417397526891428,
+          "nli_entailment_score": 0.9592540334093382,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-49b20d95d84a",
+      "kind": "claim",
+      "queued_at": "2026-12-22T18:11:13Z",
+      "task_id": "DIP-TSK-20261222-0001",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "effectively facilitates desolvation",
+          "predicate_span": {
+            "start_char": 1314,
+            "end_char": 1349,
+            "surface": "effectively facilitates desolvation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1285,
+            "end_char": 1349
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1d20aa1081de",
+              "start_char": 1285,
+              "end_char": 1313,
+              "surface": "solid electrolyte interphase"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-49b20d95d84a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:08568dac111e95878cc3971995cba50e986c9e80ad120555d748c22536e0d62c",
+            "end_char": 1414,
+            "exact_quote": "the electrochemical depolymerization generated Zn3(PO4)2‑rich solid electrolyte interphase effectively facilitates desolvation and homogenizes ion flux, thereby enhancing the cyclic stability",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-ab5e3fa4393e",
+            "start_char": 1223
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-22T18:11:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a zinc metal battery, the electrochemical depolymerization generated zinc phosphate-rich solid electrolyte interphase effectively facilitates desolvation and homogenizes ion flux, thereby enhancing the cyclic stability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1d20aa1081de",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 33
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006951903988649754,
+          "nli_entailment_score": 0.6748059100462438,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-22T18:11:13Z"
+        }
+      }
+    }
+  ]
 }
