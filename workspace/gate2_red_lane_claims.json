@@ -9195,6 +9195,1386 @@
           "verified_at": "2026-12-23T03:45:38Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-cd353e643dff",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:02Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "optimizes assistance",
+          "predicate_span": {
+            "start_char": 355,
+            "end_char": 375,
+            "surface": "optimizes assistance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 343,
+            "end_char": 398
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cb60d5dd5db7",
+              "start_char": 343,
+              "end_char": 349,
+              "surface": "method"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "min",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 383,
+              "end_char": 388,
+              "surface": "2 min"
+            },
+            {
+              "value": 16,
+              "unit": "times",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 390,
+              "end_char": 398,
+              "surface": "16 times"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cd353e643dff",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e7dc7655908645025468639d4603453b2f8de0107b40361d0df773e390ee360b",
+            "end_char": 431,
+            "exact_quote": "a method that optimizes assistance within 2 min, 16 times faster than the state-of-the-art",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c388a95c27f6",
+            "start_char": 341
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a method that optimizes assistance of an ankle exoskeleton within 2 min was 16 times faster than the state-of-the-art.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cb60d5dd5db7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006651880452927199,
+          "nli_entailment_score": 0.04287031581879327,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8fba98ebe47d",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:05Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "effectively suppresses both primary and metastatic tumours",
+          "predicate_span": {
+            "start_char": 1264,
+            "end_char": 1322,
+            "surface": "effectively suppresses both primary and metastatic tumours"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1257,
+            "end_char": 1322
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b4db0a269438",
+              "start_char": 1257,
+              "end_char": 1263,
+              "surface": "system"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8fba98ebe47d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d3554fb9ba6537db5e40e7b5e6819cbc395e04796d9e5ecd2d24489721b7ce21",
+            "end_char": 1338,
+            "exact_quote": "this system effectively suppresses both primary and metastatic tumours in mouse models",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ae1e356e832b",
+            "start_char": 1252
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "A red blood cell‐derived microrobot system effectively suppresses both primary and metastatic tumours in mouse models.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b4db0a269438",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010667983436652798,
+          "nli_entailment_score": 0.3879820075797184,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8c608f802ae2",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:07Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be driven at a voltage",
+          "predicate_span": {
+            "start_char": 558,
+            "end_char": 584,
+            "surface": "can be driven at a voltage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 547,
+            "end_char": 607
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c824a717404a",
+              "start_char": 547,
+              "end_char": 557,
+              "surface": "film robot"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 604,
+              "end_char": 607,
+              "surface": "5 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8c608f802ae2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:84fdc9f05c537919e05933b831172d1648f93b468c96c6355605e89036ed258f",
+            "end_char": 646,
+            "exact_quote": "The 45 µg/mm2 lightweight film robot can be driven at a voltage of CMOS compatible 5 V with 0.15 mm−1 large curvature changes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1370864b0ad3",
+            "start_char": 521
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the lightweight film robot can be driven at a voltage of CMOS compatible 5 V with large curvature changes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c824a717404a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0027655915825471455,
+          "nli_entailment_score": 0.9323412646659044,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3ce3e6f7522d",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:10Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "suppresses overshooting",
+          "predicate_span": {
+            "start_char": 1514,
+            "end_char": 1537,
+            "surface": "suppresses overshooting"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1477,
+            "end_char": 1537
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-22636fb5dd8b",
+              "start_char": 1477,
+              "end_char": 1513,
+              "surface": "anisotropic variable impedance force"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3ce3e6f7522d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:23b489684137f322a4c2a829cd44a79c1c9cfaff6429c86a8ddad9f238651055",
+            "end_char": 1537,
+            "exact_quote": "the anisotropic variable impedance force suppresses overshooting",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0443c1022ddc",
+            "start_char": 1473
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In robot-to-human handovers, the anisotropic variable impedance force suppresses overshooting.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-22636fb5dd8b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0034599789951148593,
+          "nli_entailment_score": 0.047086987218589574,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d874c94bdd5d",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:11Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving an assembly success rate",
+          "predicate_span": {
+            "start_char": 1288,
+            "end_char": 1322,
+            "surface": "achieving an assembly success rate"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1193,
+            "end_char": 1329
+          },
+          "modality_marker": {
+            "start_char": 1184,
+            "end_char": 1192,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-249fb99f5cd7",
+              "start_char": 1193,
+              "end_char": 1201,
+              "surface": "approach"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 80,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1326,
+              "end_char": 1329,
+              "surface": "80%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d874c94bdd5d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:61e12952c655b17626cc3fb950258abdf017d2f35ad86c783175bf5e86a1f4bd",
+            "end_char": 1329,
+            "exact_quote": "Finally, the robustness of the proposed approach is demonstrated by successfully completing an assembly task on a real robot platform, achieving an assembly success rate of 80%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-87a5b2d04c38",
+            "start_char": 1153
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the proposed Single-Camera Multi-View (SCMV) pose estimation approach completed an assembly task on a real robot platform, achieving an assembly success rate of 80%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-249fb99f5cd7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007091065585237105,
+          "nli_entailment_score": 0.8913498763672818,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-35b0c90e908a",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:19Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was associated with",
+          "predicate_span": {
+            "start_char": 1930,
+            "end_char": 1949,
+            "surface": "was associated with"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1924,
+            "end_char": 2026
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6a3fd462900f",
+              "start_char": 1924,
+              "end_char": 1929,
+              "surface": "ExoON"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "repetitions",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2012,
+              "end_char": 2026,
+              "surface": "+2 repetitions"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-35b0c90e908a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c498ca56a49f95fdbba697299264d44536e5761ca78a3ca8df67a61a1b0791e1",
+            "end_char": 2026,
+            "exact_quote": "Compared with ExoOFF, ExoON was associated with more STS repetitions (median within-participant difference of +2 repetitions",
+            "role": "evidence",
+            "section_locator": "sec-006: Results",
+            "source_id": "DIP-SRC-5451ec1cc42e",
+            "start_char": 1902
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, compared with ExoOFF (assistance disabled), ExoON (active soft hip exosuit assistance) was associated with more STS (sit-to-stand) repetitions in older adults, with a median within-participant difference of +2 repetitions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6a3fd462900f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038034603345456224,
+          "nli_entailment_score": 0.18630517409637623,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-aa5de76a2098",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:19Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "did not differ significantly between",
+          "predicate_span": {
+            "start_char": 2807,
+            "end_char": 2843,
+            "surface": "did not differ significantly between"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2788,
+            "end_char": 2843
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7deecea1a4b9",
+              "start_char": 2788,
+              "end_char": 2806,
+              "surface": "Perceived exertion"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-aa5de76a2098",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c498ca56a49f95fdbba697299264d44536e5761ca78a3ca8df67a61a1b0791e1",
+            "end_char": 2863,
+            "exact_quote": "Perceived exertion did not differ significantly between conditions (P=.14).",
+            "role": "evidence",
+            "section_locator": "sec-006: Results",
+            "source_id": "DIP-SRC-5451ec1cc42e",
+            "start_char": 2788
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Perceived exertion did not differ significantly between conditions with and without assistance from a soft hip exosuit in older adults.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7deecea1a4b9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007949829722444233,
+          "nli_entailment_score": 0.022475362714068758,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f80001b86b24",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:25Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly increased propulsive forces",
+          "predicate_span": {
+            "start_char": 1655,
+            "end_char": 1696,
+            "surface": "significantly increased propulsive forces"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1632,
+            "end_char": 1752
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c6f3b02e7007",
+              "start_char": 1632,
+              "end_char": 1654,
+              "surface": "sagittal plane torques"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.83,
+              "unit": "% BW",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1737,
+              "end_char": 1752,
+              "surface": "0.83 ± 0.32% BW"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f80001b86b24",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fc1e3349bb20fa75e6bdc5bd1a3bc1a3b845eb1df4095502579869c697f9615d",
+            "end_char": 1752,
+            "exact_quote": "Compared to steady-state walking without the exoskeleton, the application of sagittal plane torques significantly increased propulsive forces at push-off for the non-paretic limb by 0.83 ± 0.32% BW",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-573d3bb4a1a4",
+            "start_char": 1555
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, compared to unassisted steady-state walking, the application of sagittal plane torques significantly increased propulsive forces at push-off for the non-paretic limb by 0.83 ± 0.32% BW in individuals with hemiparesis.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c6f3b02e7007",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 63
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007446705022917994,
+          "nli_entailment_score": 0.37319906850534745,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bf46fd8550f1",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:25Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly increased step width",
+          "predicate_span": {
+            "start_char": 1889,
+            "end_char": 1923,
+            "surface": "significantly increased step width"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1867,
+            "end_char": 1942
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7d93c148887b",
+              "start_char": 1867,
+              "end_char": 1888,
+              "surface": "hip abduction torques"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.053,
+              "unit": "m",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1927,
+              "end_char": 1942,
+              "surface": "0.053 ± 0.011 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bf46fd8550f1",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fc1e3349bb20fa75e6bdc5bd1a3bc1a3b845eb1df4095502579869c697f9615d",
+            "end_char": 1942,
+            "exact_quote": "In the transient period following onset, hip abduction torques significantly increased step width by 0.053 ± 0.011 m",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-573d3bb4a1a4",
+            "start_char": 1826
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in the transient period following onset, exoskeleton hip abduction torques significantly increased step width by 0.053 ± 0.011 m in individuals with hemiparesis.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7d93c148887b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004915017693444277,
+          "nli_entailment_score": 0.02076288358816742,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2c4c9e0c0509",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:26Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "allows a reduction of the feedback gain",
+          "predicate_span": {
+            "start_char": 1153,
+            "end_char": 1192,
+            "surface": "allows a reduction of the feedback gain"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1136,
+            "end_char": 1192
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e64e7d264fdf",
+              "start_char": 1136,
+              "end_char": 1152,
+              "surface": "surface friction"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2c4c9e0c0509",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f1cf6e2ebd66506dbc539aa418a456143b5a54d2f5f4db0ac2a359c7b4d3351d",
+            "end_char": 1192,
+            "exact_quote": "Increased surface friction allows a reduction of the feedback gain",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-25f7adf332ef",
+            "start_char": 1126
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For a lightweight humanoid robot walking on inclined surfaces, increased surface friction allows a reduction of the feedback gain.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e64e7d264fdf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0006690374121935558,
+          "nli_entailment_score": 0.016086099057002784,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a9a484898c85",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:28Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved a mean translational RMSE of",
+          "predicate_span": {
+            "start_char": 1380,
+            "end_char": 1417,
+            "surface": "achieved a mean translational RMSE of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1367,
+            "end_char": 1426
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-04d71916ddb0",
+              "start_char": 1367,
+              "end_char": 1379,
+              "surface": "Meta Quest 3"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.346,
+              "unit": "mm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1418,
+              "end_char": 1426,
+              "surface": "0.346 mm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a9a484898c85",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1de3966b0426553e1a28b383ab1af36c2df70826e36ee02fdb02b96c0548659d",
+            "end_char": 1426,
+            "exact_quote": "Coordinate-frame alignment was achieved using Singular Value Decomposition (SVD)-based rigid-body Procrustes analysis. Over 2848 synchronized samples spanning 151.46 s, the Meta Quest 3 achieved a mean translational RMSE of 0.346 mm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6a2e8202249c",
+            "start_char": 1194
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the Meta Quest 3 achieved a mean translational RMSE of 0.346 mm in robot-driven tracking tests.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-04d71916ddb0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024453963951123142,
+          "nli_entailment_score": 0.9520940222705673,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c2efc9944afb",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:29Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows",
+          "predicate_span": {
+            "start_char": 1231,
+            "end_char": 1236,
+            "surface": "shows"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1224,
+            "end_char": 1272
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f32396ff254f",
+              "start_char": 1224,
+              "end_char": 1230,
+              "surface": "muscle"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 40,
+              "unit": "days",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1265,
+              "end_char": 1272,
+              "surface": "40 days"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c2efc9944afb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:13474f7aebd00fd6faf5a8f92c56f987fbae98b7e4ce4df47d82ba2747e192fb",
+            "end_char": 1299,
+            "exact_quote": "Especially, the ionic surfaces of these micelles combine together during casting process and form a continuous ionic conducting phase needed for high ionic conductivity, which boosts the performance of electro-ionic soft actuators by 10-time faster response and 36-time higher bending displacement. Furthermore, the developed muscle shows exceptional durability over 40 days under continuous actuation",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-71aacaee5a23",
+            "start_char": 898
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the developed electro-ionic soft muscle shows durability over 40 days under continuous actuation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f32396ff254f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0021159969796404423,
+          "nli_entailment_score": 0.9707423798991723,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-27f7d59dcb49",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:39Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "generating an instantaneous angular velocity",
+          "predicate_span": {
+            "start_char": 1240,
+            "end_char": 1284,
+            "surface": "generating an instantaneous angular velocity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1211,
+            "end_char": 1314
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b95586d3b897",
+              "start_char": 1211,
+              "end_char": 1228,
+              "surface": "bistable actuator"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 300,
+              "unit": "°/s",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1295,
+              "end_char": 1302,
+              "surface": "300 °/s"
+            },
+            {
+              "value": 3.75,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1308,
+              "end_char": 1314,
+              "surface": "3.75-V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-27f7d59dcb49",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19bd0931d5f1f714ef5f4bc16a2fe18cdaf15cdc213ebf399546f14801146ba6",
+            "end_char": 1322,
+            "exact_quote": "A low-voltage ionic polymer–metal composites artificial muscle is employed, yielding a bistable actuator capable of generating an instantaneous angular velocity exceeding 300 °/s by a 3.75-V voltage",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2a6680320fa1",
+            "start_char": 1124
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a bistable actuator with a low-voltage ionic polymer–metal composites artificial muscle was capable of generating an instantaneous angular velocity exceeding 300 °/s by a 3.75-V voltage.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b95586d3b897",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029152205681206083,
+          "nli_entailment_score": 0.9666351934454732,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5a4e72c69843",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:44Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "partially corrected dropfoot",
+          "predicate_span": {
+            "start_char": 935,
+            "end_char": 963,
+            "surface": "partially corrected dropfoot"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 915,
+            "end_char": 963
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-40ed0ee6ec01",
+              "start_char": 915,
+              "end_char": 934,
+              "surface": "powered exoskeleton"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5a4e72c69843",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:57aa20e1bd624d971a51469a1567cf5067d21a401156cb4efccaeb19877830f8",
+            "end_char": 1135,
+            "exact_quote": "Compared with only shoes, the powered exoskeleton partially corrected dropfoot by increasing dorsiflexion angle and foot clearance height in swing, facilitating heel contact, neutralizing ankle inversion, and increasing step length symmetry slightly.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fc42ffb45fad",
+            "start_char": 885
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Compared with only shoes, a soft ankle powered exoskeleton partially corrected dropfoot in people post-stroke by increasing dorsiflexion angle and foot clearance height in swing.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-40ed0ee6ec01",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 60
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008183580075980655,
+          "nli_entailment_score": 0.4025642089933608,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-29104cf2dfb4",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:46:50Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was reduced to",
+          "predicate_span": {
+            "start_char": 2342,
+            "end_char": 2356,
+            "surface": "was reduced to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2315,
+            "end_char": 2361
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5300bae31e4b",
+              "start_char": 2315,
+              "end_char": 2341,
+              "surface": "average head-tilting angle"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.7,
+              "unit": "°",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2357,
+              "end_char": 2361,
+              "surface": "2.7°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-29104cf2dfb4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3642511acdc4c29b741515d998ec5b4a9d93b697bc9326a5af62a7a2dd5e5532",
+            "end_char": 2388,
+            "exact_quote": "at higher speeds (\u003e5 mm/s) and 5 mm horizontal motion trajectory, the average head-tilting angle was reduced to 2.7° with the ruled-based model",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7338d2caccff",
+            "start_char": 2245
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:46:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, at higher speeds the average head-tilting angle of a magnetically levitated microrobot was reduced to 2.7° with the ruled-based model.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5300bae31e4b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004393091646290485,
+          "nli_entailment_score": 0.08309617595317831,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:46:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fbf88fb24486",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:47:07Z",
+      "task_id": "DIP-TSK-20261223-0061",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated high correlations with the hand-held device",
+          "predicate_span": {
+            "start_char": 1148,
+            "end_char": 1204,
+            "surface": "demonstrated high correlations with the hand-held device"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1125,
+            "end_char": 1204
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9afa8bc329d2",
+              "start_char": 1125,
+              "end_char": 1147,
+              "surface": "automated penetrometer"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fbf88fb24486",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4d3482a9b0cfc58d2fe7168579676889b09bb1ec44184d48eb63b151e87a29f2",
+            "end_char": 1321,
+            "exact_quote": "The automated penetrometer demonstrated high correlations with the hand-held device under controlled conditions, though the correlation was somewhat lower in the field due to the soil’s heterogeneity.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7a31e263cbef",
+            "start_char": 1121
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:47:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "The automated penetrometer demonstrated high correlations with the hand-held device under controlled conditions, though the correlation was somewhat lower in the field.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9afa8bc329d2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010558541628302798,
+          "nli_entailment_score": 0.9448257975641355,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:47:07Z"
+        }
+      }
     }
   ]
 }
