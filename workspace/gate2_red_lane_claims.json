@@ -13395,6 +13395,1383 @@
           "verified_at": "2026-12-23T03:48:36Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-41a676939758",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:48:43Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "cannot be explained by",
+          "predicate_span": {
+            "start_char": 903,
+            "end_char": 925,
+            "surface": "cannot be explained by"
+          },
+          "polarity": "negative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 874,
+            "end_char": 925
+          },
+          "modality_marker": {
+            "start_char": 836,
+            "end_char": 843,
+            "surface": "suggest"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-73476c3975da",
+              "start_char": 874,
+              "end_char": 902,
+              "surface": "surface roughness variations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-41a676939758",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:60f47cd3e093bf5d0eac68326a7c3902fa1107bab1992a846a9d31d0124e4c6e",
+            "end_char": 951,
+            "exact_quote": "Our results suggest that unlike the Moon, Vesta’s surface roughness variations cannot be explained by cratering processes only.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-8459577b8543",
+            "start_char": 824
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:48:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Dawn radar results suggest that unlike the Moon, Vesta’s surface roughness variations cannot be explained by cratering processes only.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-73476c3975da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0070353682634611186,
+          "nli_entailment_score": 0.02683450121603281,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:48:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-12f3225ea151",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:48:51Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improves the PPP convergence time",
+          "predicate_span": {
+            "start_char": 2054,
+            "end_char": 2087,
+            "surface": "improves the PPP convergence time"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2006,
+            "end_char": 2094
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-58a26e232ee4",
+              "start_char": 2006,
+              "end_char": 2025,
+              "surface": "BeiDou observations"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 25,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2091,
+              "end_char": 2094,
+              "surface": "25%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-12f3225ea151",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f19acec12565ffcd82a08bcfa1c0cd272b9acc88a652b712cc1e3949ea727aa7",
+            "end_char": 2133,
+            "exact_quote": "It is shown that combining the GPS, Galileo, and BeiDou observations in the post-processing mode improves the PPP convergence time by 25% compared with the GPS-only counterpart",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-41637358282e",
+            "start_char": 1957
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:48:51Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, combining the GPS, Galileo, and BeiDou observations in the post-processing mode improves the PPP convergence time (precise point positioning) by 25% compared with the GPS-only counterpart.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-58a26e232ee4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003981932100839203,
+          "nli_entailment_score": 0.9297713034127215,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:48:51Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-094a0422eb77",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:48:51Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improves the precision of the estimated positioning parameters",
+          "predicate_span": {
+            "start_char": 2213,
+            "end_char": 2275,
+            "surface": "improves the precision of the estimated positioning parameters"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2189,
+            "end_char": 2288
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-43bad938bad8",
+              "start_char": 2189,
+              "end_char": 2212,
+              "surface": "BSSD linear combination"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 25,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 2285,
+              "end_char": 2288,
+              "surface": "25%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-094a0422eb77",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f19acec12565ffcd82a08bcfa1c0cd272b9acc88a652b712cc1e3949ea727aa7",
+            "end_char": 2334,
+            "exact_quote": "It is shown that combining the GPS, Galileo, and BeiDou observations in the post-processing mode improves the PPP convergence time by 25% compared with the GPS-only counterpart, regardless of the linear combination used. The use of BSSD linear combination improves the precision of the estimated positioning parameters by about 25% in comparison with the GPS-only PPP solution.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-41637358282e",
+            "start_char": 1957
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:48:51Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the use of BSSD linear combination (between-satellite single-difference) improves the precision of the estimated positioning parameters by about 25% in comparison with the GPS-only PPP solution.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-43bad938bad8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003781266033887361,
+          "nli_entailment_score": 0.9709196885490751,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:48:51Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9e2b4cdfd93b",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:48:55Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reveal field-aligned electrons",
+          "predicate_span": {
+            "start_char": 1172,
+            "end_char": 1202,
+            "surface": "reveal field-aligned electrons"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1131,
+            "end_char": 1241
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-99c0d4b5c817",
+              "start_char": 1131,
+              "end_char": 1171,
+              "surface": "observations within Callisto’s flux tube"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "keV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1235,
+              "end_char": 1241,
+              "surface": "10 keV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9e2b4cdfd93b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:38095d09309b1f80892cf7f74ba8e7ea611d71cc08a6186ccb720de6a392aff5",
+            "end_char": 1241,
+            "exact_quote": "Concurrent observations within Callisto’s flux tube reveal field-aligned electrons with a characteristic energy of 10 keV",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-82916f4948cb",
+            "start_char": 1120
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:48:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, concurrent observations within Callisto’s flux tube reveal field-aligned electrons with a characteristic energy of 10 keV.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-99c0d4b5c817",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0016344417198825888,
+          "nli_entailment_score": 0.9425281714880162,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:48:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5edccd985cd1",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:48:59Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "took longer to reach",
+          "predicate_span": {
+            "start_char": 920,
+            "end_char": 940,
+            "surface": "took longer to reach"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 881,
+            "end_char": 940
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a3b0449afc4b",
+              "start_char": 881,
+              "end_char": 919,
+              "surface": "grains grown in simulated microgravity"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5edccd985cd1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9742158adfc9d3e1cd868a97ac09280f7758a3fbc1fbe757027335938f521f2a",
+            "end_char": 980,
+            "exact_quote": "the grains grown in simulated microgravity took longer to reach the full development stage of the plant",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-026acfc1c9ce",
+            "start_char": 877
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:48:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The Lepidium sativum grains grown in simulated microgravity took longer to reach the full development stage of the plant.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a3b0449afc4b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 39
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007428832363087497,
+          "nli_entailment_score": 0.6076426793630004,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:48:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a856a4a231ce",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:01Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "do not readily neutralize with cathode electrons",
+          "predicate_span": {
+            "start_char": 987,
+            "end_char": 1035,
+            "surface": "do not readily neutralize with cathode electrons"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 968,
+            "end_char": 1035
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-62ecaed7d038",
+              "start_char": 968,
+              "end_char": 986,
+              "surface": "thruster beam ions"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a856a4a231ce",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9b0982706a69d27cb0c17296d436de36931fcf8ce00e074a34c603699ba6a9c3",
+            "end_char": 1120,
+            "exact_quote": "thruster beam ions do not readily neutralize with cathode electrons and instead neutralize with the free electrons provided by the metallic chamber wall",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3aaffe118c6c",
+            "start_char": 968
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a ground-based vacuum test facility, Hall effect thruster beam ions do not readily neutralize with cathode electrons and instead neutralize with the free electrons provided by the metallic chamber wall.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-62ecaed7d038",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02084540323075605,
+          "nli_entailment_score": 0.17162189247329804,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ab3bdda06293",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:04Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "converging to",
+          "predicate_span": {
+            "start_char": 1814,
+            "end_char": 1827,
+            "surface": "converging to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1798,
+            "end_char": 1846
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-364f07aa74f8",
+              "start_char": 1798,
+              "end_char": 1813,
+              "surface": "tracking errors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "mm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1842,
+              "end_char": 1846,
+              "surface": "5 mm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ab3bdda06293",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2b4a5c6f36564726b32dd1dba4f4e864a81728fd9cc803a2d32d336f6086a314",
+            "end_char": 1846,
+            "exact_quote": "Simulation results demonstrate the controller’s superior tracking accuracy compared to a conventional PID controller, while strictly adhering to the prescribed error constraints. Experimental results further confirm its effectiveness, showing that the simulator can track a desired trajectory with high precision, with tracking errors converging to approximately 5 mm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b1e2b550d48e",
+            "start_char": 1479
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, a ground-based simulator with the RBFNN-based prescribed performance controller can track a desired trajectory with tracking errors converging to approximately 5 mm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-364f07aa74f8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003433424317555575,
+          "nli_entailment_score": 0.9732626899391976,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3c706162ddad",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:09Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperforms SVM",
+          "predicate_span": {
+            "start_char": 1356,
+            "end_char": 1371,
+            "surface": "outperforms SVM"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1351,
+            "end_char": 1417
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e5d0c73eeacd",
+              "start_char": 1351,
+              "end_char": 1355,
+              "surface": "LSTM"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 92,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1414,
+              "end_char": 1417,
+              "surface": "92%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3c706162ddad",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:87e145f83d0fb7c0ce11da9e7a5c0d94917a6a1002aaea464d4d90a79996a567",
+            "end_char": 1426,
+            "exact_quote": "LSTM outperforms SVM for LEO light curve classification with a 92% accuracy",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-254898a17945",
+            "start_char": 1351
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, LSTM outperforms SVM for LEO light curve classification with a 92% accuracy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e5d0c73eeacd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0014703774570101577,
+          "nli_entailment_score": 0.9329906994007292,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3a99987cdb6f",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:13Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had only a small change in phase angle",
+          "predicate_span": {
+            "start_char": 1054,
+            "end_char": 1092,
+            "surface": "had only a small change in phase angle"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1038,
+            "end_char": 1092
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-63a98ff55fd3",
+              "start_char": 1038,
+              "end_char": 1053,
+              "surface": "Galileo dataset"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3a99987cdb6f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:89d1e8724f70188d1fdcf61c95b52956bb3a5da6d60dc8333792f06ea3ad577d",
+            "end_char": 1162,
+            "exact_quote": "the Galileo dataset had only a small change in phase angle (sun-satellite position) which reduced the observed anisotropy signal",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a8cde7ed3aa5",
+            "start_char": 1034
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For detecting vegetation structure on Earth, the Galileo dataset had only a small change in phase angle (sun-satellite position), which reduced the observed anisotropy signal.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-63a98ff55fd3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0022852885098852164,
+          "nli_entailment_score": 0.05159709313444106,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-35b29fed55cd",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:14Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed no differences in chromosomal aberrations",
+          "predicate_span": {
+            "start_char": 1189,
+            "end_char": 1237,
+            "surface": "showed no differences in chromosomal aberrations"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1180,
+            "end_char": 1237
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7c4e5bfd3617",
+              "start_char": 1180,
+              "end_char": 1188,
+              "surface": "ES cells"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-35b29fed55cd",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2b75961f3aff11cf2f8547873da304e8345a6a563296c3bb2b169bb467c9a8a9",
+            "end_char": 1282,
+            "exact_quote": "The wild-type ES cells showed no differences in chromosomal aberrations between the ground control and ISS exposures",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02f0e0f59d52",
+            "start_char": 1166
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Wild-type ES cells (mouse embryonic stem cells) showed no differences in chromosomal aberrations between the ground control and ISS (International Space Station) exposures.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7c4e5bfd3617",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009508759981812985,
+          "nli_entailment_score": 0.06733093700793151,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eb172f0f6c72",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:14Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was 1.54-fold of proton irradiation",
+          "predicate_span": {
+            "start_char": 1476,
+            "end_char": 1511,
+            "surface": "was 1.54-fold of proton irradiation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1433,
+            "end_char": 1511
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e083b7670a23",
+              "start_char": 1433,
+              "end_char": 1449,
+              "surface": "rate of increase"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.54,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1480,
+              "end_char": 1489,
+              "surface": "1.54-fold"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-eb172f0f6c72",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2b75961f3aff11cf2f8547873da304e8345a6a563296c3bb2b169bb467c9a8a9",
+            "end_char": 1529,
+            "exact_quote": "The wild-type ES cells showed no differences in chromosomal aberrations between the ground control and ISS exposures. However, we detected an increase of chromosome aberrations in radio-sensitized histone H2AX heterozygous-deficient mouse ES cells and found that the rate of increase against the absorbed dose was 1.54-fold of proton irradiation at an accelerator",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02f0e0f59d52",
+            "start_char": 1166
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, for radio-sensitized histone H2AX heterozygous-deficient mouse ES cells kept on the International Space Station, the rate of increase of chromosome aberrations against the absorbed dose was 1.54-fold of proton irradiation at an accelerator.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e083b7670a23",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003360674705533687,
+          "nli_entailment_score": 0.9766739747981312,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-37ef7f42e7db",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:16Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved accuracy",
+          "predicate_span": {
+            "start_char": 927,
+            "end_char": 944,
+            "surface": "achieved accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 910,
+            "end_char": 967
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b04fabc52095",
+              "start_char": 910,
+              "end_char": 926,
+              "surface": "GNSS-R altimetry"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.01,
+              "unit": "m",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 961,
+              "end_char": 967,
+              "surface": "0.01 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-37ef7f42e7db",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:de7906c1b27656003b2ed1b6760d268401a59de27fe9c780497e9f353a06f04e",
+            "end_char": 1052,
+            "exact_quote": "Although the height estimated by the GNSS-R altimeter included large short-term noises up to 8 m amplitude, it agreed well with the UAV altitude measured by the post-processed kinematic positioning. By selecting better weight functions in the least square method and using sufficient temporal averaging, the GNSS-R altimetry achieved accuracy in the order of 0.01 m if a sufficient number of GNSS satellites with high elevation angles were available.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7ffb6f0e358c",
+            "start_char": 602
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, by selecting better weight functions in the least square method and using sufficient temporal averaging, the GNSS-R altimetry on a UAV achieved accuracy in the order of 0.01 m if a sufficient number of GNSS satellites with high elevation angles were available.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b04fabc52095",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0028941238989146256,
+          "nli_entailment_score": 0.9625605830225887,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d6478619cd1b",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:32Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can estimate the mass of the acquired regolith",
+          "predicate_span": {
+            "start_char": 787,
+            "end_char": 833,
+            "surface": "can estimate the mass of the acquired regolith"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 780,
+            "end_char": 877
+          },
+          "modality_marker": {
+            "start_char": 759,
+            "end_char": 767,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0a54dfee7e6f",
+              "start_char": 780,
+              "end_char": 786,
+              "surface": "sensor"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 874,
+              "end_char": 877,
+              "surface": "15%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d6478619cd1b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d16967687b187ae5aeaad4e461ab00fd68275b096543e78afbb58aab12a75443",
+            "end_char": 877,
+            "exact_quote": "The RCE successfully passed an environmental test campaign, demonstrating its suitability for future lunar missions. The test results indicate that the RF sensor can estimate the mass of the acquired regolith with reasonable accuracy, approximately 15%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1d2b4e0d1c98",
+            "start_char": 625
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, test results indicate that a radiofrequency sensor in an excavator can estimate the mass of the acquired regolith with reasonable accuracy, approximately 15%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0a54dfee7e6f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0037828409865547966,
+          "nli_entailment_score": 0.8880634284010418,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-71b415b2edfe",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:48Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 1644,
+            "end_char": 1646,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1594,
+            "end_char": 1654
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-748cc1fb8521",
+              "start_char": 1594,
+              "end_char": 1643,
+              "surface": "average RMS along the station-satellite direction"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.94,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1647,
+              "end_char": 1654,
+              "surface": "1.94 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-71b415b2edfe",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e189268e64ec055b738de3c1fea38b8a70877ab0bb36c1df9668c51cf0f5d486",
+            "end_char": 1654,
+            "exact_quote": "SLR data are used to validate the reduced-dynamic orbits, and the average RMS along the station-satellite direction is 1.94 cm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c3b415dbe4bb",
+            "start_char": 1528
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, SLR (satellite laser ranging) data are used to validate the reduced-dynamic orbits of the TG02 (Tiangong-2) spacecraft, and the average RMS along the station-satellite direction is 1.94 cm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-748cc1fb8521",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 59
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004479735533473223,
+          "nli_entailment_score": 0.4129031692568464,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7173181f30e0",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:52Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 778,
+            "end_char": 786,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 770,
+            "end_char": 820
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b35f36154fad",
+              "start_char": 770,
+              "end_char": 777,
+              "surface": "PPP-B2b"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.07,
+              "unit": "m",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 814,
+              "end_char": 820,
+              "surface": "0.07 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7173181f30e0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5604250ace1220f8c8e69cd001d3f08055f4e4886eec7700de0678adfc6945ea",
+            "end_char": 820,
+            "exact_quote": "For BDS-3 satellites, PPP-B2b achieves a radial orbit accuracy of 0.07 m",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-99048782c10f",
+            "start_char": 748
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, for BDS-3 satellites, PPP-B2b achieves a radial orbit accuracy of 0.07 m.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b35f36154fad",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002990065550538241,
+          "nli_entailment_score": 0.8945491449908641,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1e30318b01ae",
+      "kind": "claim",
+      "queued_at": "2026-12-23T03:49:52Z",
+      "task_id": "DIP-TSK-20261223-0063",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaches",
+          "predicate_span": {
+            "start_char": 1334,
+            "end_char": 1341,
+            "surface": "reaches"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1314,
+            "end_char": 1348
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b35f36154fad",
+              "start_char": 1314,
+              "end_char": 1333,
+              "surface": "estimation accuracy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.8,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1342,
+              "end_char": 1348,
+              "surface": "1.8 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1e30318b01ae",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5604250ace1220f8c8e69cd001d3f08055f4e4886eec7700de0678adfc6945ea",
+            "end_char": 1375,
+            "exact_quote": "Kinematic PPP experiments using combined GPS and BDS-3 observations yield horizontal and vertical accuracies of 4.3 cm and 2.8 cm, respectively, comparable to CNES results, while the BDS-3-only solution performs better than CNES but is still slightly inferior to the CODE. The ZTD estimation accuracy reaches 1.8 cm for GPS+BDS-3 combinations",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-99048782c10f",
+            "start_char": 1033
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T03:49:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the tropospheric zenith total delay (ZTD) estimation accuracy of PPP-B2b reaches 1.8 cm for GPS+BDS-3 combinations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b35f36154fad",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.016196660266588746,
+          "nli_entailment_score": 0.9418961566291559,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T03:49:52Z"
+        }
+      }
     }
   ]
 }
