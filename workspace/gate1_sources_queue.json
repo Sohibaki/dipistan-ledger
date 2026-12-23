@@ -1,4 +1,44 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-SRC-86504c62a12d",
+      "kind": "source",
+      "queued_at": "2026-12-23T01:25:02Z",
+      "task_id": "DIP-TSK-20261223-0037",
+      "reasons": [
+        "borderline_credibility_score"
+      ],
+      "record": {
+        "access_type": "paywalled_abstract_only",
+        "archive_url": null,
+        "canonical_id": "10.1038/s41586-023-05742-0",
+        "canonical_scheme": "DOI",
+        "country": "GB",
+        "credibility_rubric": {
+          "doc_index_score": 27,
+          "methodology_quality": 10,
+          "publisher_neutrality": 18,
+          "recency": 15,
+          "reproducibility": 0
+        },
+        "credibility_score": 70,
+        "document_hash": "sha256:cd1811d49b0e753d19f95dca6b6fa9f4cbfa208b813742e90a6c30baa6da7801",
+        "language": "en",
+        "pub_year": 2023,
+        "publisher": "Springer Science and Business Media LLC",
+        "retraction_check": {
+          "authority": "crossref",
+          "checked_at": "2026-12-23T01:25:01Z",
+          "is_retracted": true,
+          "retraction_doi": "10.1038/s41586-023-06774-2"
+        },
+        "source_id": "DIP-SRC-86504c62a12d",
+        "source_type": "peer_reviewed_paper",
+        "status": "retracted",
+        "tier": 1,
+        "title": "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride"
+      }
+    }
+  ]
 }
