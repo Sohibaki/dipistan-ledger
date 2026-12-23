@@ -1248,6 +1248,162 @@
           "verified_at": "2026-12-23T01:01:50Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-8e9105dc7b41",
+      "kind": "claim",
+      "queued_at": "2026-12-23T01:02:02Z",
+      "task_id": "DIP-TSK-20261223-0014",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "had to discontinue",
+          "predicate_span": {
+            "start_char": 29830,
+            "end_char": 29848,
+            "surface": "had to discontinue"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 29796,
+            "end_char": 29848
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8f3b5de8a4f1",
+              "start_char": 29796,
+              "end_char": 29802,
+              "surface": "Optane"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8e9105dc7b41",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:baf9b79e6e955da5378f67385be5dcefbfaec57a6f863bfa929f24e2d0d7467c",
+            "end_char": 29901,
+            "exact_quote": "Intel introduced their phase-change-based 3D XPoint memory ‘Optane’, which they unfortunately had to discontinue in 2022, as the economies of scale did not take off.",
+            "role": "evidence",
+            "section_locator": "sec-008: Company details",
+            "source_id": "DIP-SRC-6e8c63b902ee",
+            "start_char": 29736
+          }
+        ],
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T01:02:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Intel introduced its phase-change-based memory ‘Optane’, which it had to discontinue.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8f3b5de8a4f1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003982125103348796,
+          "nli_entailment_score": 0.9847016512794844,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T01:02:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-53d50e8f1f22",
+      "kind": "claim",
+      "queued_at": "2026-12-23T01:02:03Z",
+      "task_id": "DIP-TSK-20261223-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were not competitive",
+          "predicate_span": {
+            "start_char": 2451,
+            "end_char": 2471,
+            "surface": "were not competitive"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2403,
+            "end_char": 2471
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8022b4289fba",
+              "start_char": 2403,
+              "end_char": 2418,
+              "surface": "bubble memories"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-53d50e8f1f22",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8359f4515a2546639267d2efcbf8032093192e11b254212942f4ba2490592d01",
+            "end_char": 2557,
+            "exact_quote": "Though such bubble memories were later commercialised, they were not competitive against the hard disk drive and the emerging random access memory (RAM) technologies.",
+            "role": "evidence",
+            "section_locator": "sec-003: 1. Introduction",
+            "source_id": "DIP-SRC-a4ee86707a6e",
+            "start_char": 2391
+          }
+        ],
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-23T01:02:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Though magnetic bubble memories were later commercialised, they were not competitive against the hard disk drive and the emerging random access memory (RAM) technologies.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8022b4289fba",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 82
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.03241010162970427,
+          "nli_entailment_score": 0.1769414602831149,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-23T01:02:03Z"
+        }
+      }
     }
   ]
 }
