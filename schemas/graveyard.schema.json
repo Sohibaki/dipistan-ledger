@@ -70,6 +70,15 @@
       "minimum": 1000,
       "maximum": 2100
     },
+    "approximate_years": {
+      "description": "Which of the two years are estimates: the sources give only a decade or a period (ADR-0066).",
+      "type": "array",
+      "items": {
+        "enum": ["peak_year", "decline_year"]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "primary_cause": {
       "enum": [
         "technical",

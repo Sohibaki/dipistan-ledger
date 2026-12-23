@@ -110,6 +110,7 @@ To guarantee **Idempotency** across agent restarts, IDs are derived deterministi
 - **Claim Lifecycle States:** `draft`, `verified_auto`, `verified_human`, `contested`, `stale`, `retired`.
 - **Graveyard States:** `extinct`, `dormant_revived`, `niche_branch`, `retracted`, `contested`.
 - **Graveyard Causes:** `technical`, `economic`, `regulatory`, `competitive`, `ethical`.
+- **Graveyard Years (ADR-0066, owner-approved 2026-12-23):** If the sources give only a decade or a period for `peak_year` or `decline_year`, the record names that year in `approximate_years` and every page shows it with "c.".
 
 ---
 
