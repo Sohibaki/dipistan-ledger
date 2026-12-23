@@ -1,1 +1,1 @@
-{"domain_id":"DIP-DOM-ENERGY","events":[]}
+{"domain_id":"DIP-DOM-ENERGY","events":[{"claim_ids":[],"date":"1975","edge_id":"DIP-EDG-b89815f2e8aa","is_analytical_only":true,"kind":"edge_start","label_en":"Mercury-zinc pacemaker battery ANALYTICAL LINK Nickel-cadmium battery","relation_type":"ANALYTICAL_LINK"},{"claim_ids":[],"date":"1989","edge_id":"DIP-EDG-6cc1bb32c7a2","is_analytical_only":true,"kind":"edge_start","label_en":"Moli Energy lithium-metal (Li/MoS2) battery ANALYTICAL LINK Solid-state batteries and solid electrolytes","relation_type":"ANALYTICAL_LINK"}]}

@@ -1,1 +1,1 @@
-{"domain_id":"DIP-DOM-SEMICON","events":[]}
+{"domain_id":"DIP-DOM-SEMICON","events":[{"claim_ids":[],"date":"1981","edge_id":"DIP-EDG-6ced34769e4a","is_analytical_only":true,"kind":"edge_start","label_en":"Magnetic bubble memory ANALYTICAL LINK Magnetic bubblecade memory","relation_type":"ANALYTICAL_LINK"},{"claim_ids":[],"date":"2022","edge_id":"DIP-EDG-233be9c5fa8b","is_analytical_only":true,"kind":"edge_start","label_en":"3D XPoint memory (Intel Optane) ANALYTICAL LINK Semiconductor memory","relation_type":"ANALYTICAL_LINK"}]}
