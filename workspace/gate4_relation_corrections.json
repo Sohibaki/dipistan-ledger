@@ -1,20 +1,4 @@
 {
   "version": 1,
-  "items": [
-    {
-      "edge_id": "DIP-EDG-445f2fbfa4aa",
-      "claim_id": "DIP-CLM-1ff19ec9b725",
-      "reason": "The link holds; this claim states it, the old one did not."
-    },
-    {
-      "edge_id": "DIP-EDG-9e4871f9ed37",
-      "claim_id": "DIP-CLM-b2b8f74633b0",
-      "reason": "The link holds; this claim states it, the old one did not."
-    },
-    {
-      "edge_id": "DIP-EDG-aba27fb6f923",
-      "claim_id": "DIP-CLM-ede6fb8f02e3",
-      "reason": "The link holds; this claim states it, the old one did not."
-    }
-  ]
+  "items": []
 }
