@@ -39,7 +39,8 @@
         "RETRACT_CASCADE",
         "RECLASSIFY_DOMAINS",
         "CORRECT_SUBJECT",
-        "CORRECT_TYPE"
+        "CORRECT_TYPE",
+        "CORRECT_EDGE"
       ]
     },
     "payload": {

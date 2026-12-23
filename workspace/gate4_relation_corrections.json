@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "edge_id": "DIP-EDG-a87150c81955",
+      "reason": "Detecting AI-generated text studies these models; it is not built on them."
+    },
+    {
+      "edge_id": "DIP-EDG-4f933602045d",
+      "reason": "Alignment is a goal set for these models; it is not built on them."
+    },
+    {
+      "edge_id": "DIP-EDG-964727991b75",
+      "reason": "Hallucination is a problem of these models, not something built on them."
+    },
+    {
+      "edge_id": "DIP-EDG-bc19c8af0286",
+      "reason": "Too general: only some genetic circuits use CRISPR."
+    },
+    {
+      "edge_id": "DIP-EDG-ac66657c26d6",
+      "reason": "Protocells are membrane vesicles; cell-free protein synthesis is not their basis."
+    },
+    {
+      "edge_id": "DIP-EDG-10d6f1ffe00b",
+      "reason": "CAR-T design does not rest on cancer genomics."
+    },
+    {
+      "edge_id": "DIP-EDG-508b6f0005ac",
+      "reason": "Unrelated: photosynthesis is not based on comparative genomics."
+    },
+    {
+      "edge_id": "DIP-EDG-c7f98242dbdf",
+      "reason": "Unrelated: engineering cyanobacteria is not based on agricultural genomics."
+    },
+    {
+      "edge_id": "DIP-EDG-1ae83bc47356",
+      "reason": "Unrelated: metabolic engineering is not based on comparative genomics."
+    },
+    {
+      "edge_id": "DIP-EDG-d35bb492b330",
+      "reason": "Structural biology does not rest on computational genomics."
+    },
+    {
+      "edge_id": "DIP-EDG-2cc8ddeb7ed6",
+      "reason": "Copy-number changes occur in tumours; they are not based on cytogenetics."
+    },
+    {
+      "edge_id": "DIP-EDG-7967c4a7a7fa",
+      "reason": "Unrelated: telomere biology is not based on sequencing chemistry."
+    },
+    {
+      "edge_id": "DIP-EDG-0d1647af8c0b",
+      "reason": "Impossible in time: directed evolution (source from 2007) predates deep learning for proteins."
+    },
+    {
+      "edge_id": "DIP-EDG-304a5ac3590b",
+      "reason": "Unrelated: biocontainment is not based on engineered probiotics."
+    },
+    {
+      "edge_id": "DIP-EDG-305cb5ccbfdc",
+      "reason": "Bias is a problem of these models, not something built on them."
+    },
+    {
+      "edge_id": "DIP-EDG-b85e74395607",
+      "reason": "Privacy is a concern about these models, not something built on them."
+    },
+    {
+      "edge_id": "DIP-EDG-99a3fc99988d",
+      "reason": "Reversed: genetics uses PCR; PCR rests on DNA polymerase, not on genetics as a field."
+    },
+    {
+      "edge_id": "DIP-EDG-44f7e57c0ad4",
+      "reason": "HLA variation is not based on genome-wide association studies."
+    },
+    {
+      "edge_id": "DIP-EDG-a08fabbdf719",
+      "reason": "A field of study, not something built on this method."
+    },
+    {
+      "edge_id": "DIP-EDG-098e1f662a72",
+      "reason": "Reversed: association studies rest on population genetics, which is far older."
+    },
+    {
+      "edge_id": "DIP-EDG-9155046a927d",
+      "reason": "Reversed: the evidence says biobanks make association studies possible."
+    },
+    {
+      "edge_id": "DIP-EDG-aa4e6d6685c1",
+      "reason": "Impossible in time: the source (2003) predates high-throughput sequencing."
+    },
+    {
+      "edge_id": "DIP-EDG-0114f3b9b80f",
+      "reason": "The evidence names language models and tools, not alignment."
+    },
+    {
+      "edge_id": "DIP-EDG-d58263dea14c",
+      "reason": "Unrelated: engineered probiotics are made by gene editing, not metagenomics."
+    },
+    {
+      "edge_id": "DIP-EDG-7d5dfd8ed8da",
+      "reason": "Unrelated: synthetic consortia are not based on metagenomics."
+    },
+    {
+      "edge_id": "DIP-EDG-1a4c3228f88f",
+      "reason": "Unrelated: quantum advantage is a property, not based on silicon processors."
+    },
+    {
+      "edge_id": "DIP-EDG-517dc38fe696",
+      "reason": "Impossible in time: genome comparison software from 2004 predates nanopore sequencing."
+    },
+    {
+      "edge_id": "DIP-EDG-0e8a7d30c08d",
+      "reason": "Reversed: nanopore is one kind of high-throughput sequencing."
+    },
+    {
+      "edge_id": "DIP-EDG-8bef03dea2d8",
+      "reason": "Too narrow: metagenomics is not based on nanopore sequencing; the evidence does not mention it."
+    },
+    {
+      "edge_id": "DIP-EDG-1c45bb0ea581",
+      "reason": "Too narrow: single-cell genomics is not based on nanopore sequencing; the evidence does not mention it."
+    },
+    {
+      "edge_id": "DIP-EDG-37cbce3b99ea",
+      "reason": "Model compression is not based on open-weight models; the evidence does not mention them."
+    },
+    {
+      "edge_id": "DIP-EDG-fde49554294d",
+      "reason": "Reversed: quantum circuits run on transmon qubits."
+    },
+    {
+      "edge_id": "DIP-EDG-b934b6ec3216",
+      "reason": "Phylogenetics is not based on population genetics; the evidence does not say so."
+    },
+    {
+      "edge_id": "DIP-EDG-5d8bcca87f96",
+      "reason": "The evidence names language models and tools, not prompt engineering."
+    },
+    {
+      "edge_id": "DIP-EDG-dded5fa76029",
+      "reason": "Unrelated: neutral-atom arrays are not based on decoherence."
+    },
+    {
+      "edge_id": "DIP-EDG-ed1e872e9fc8",
+      "reason": "Reversed: error correction protects against decoherence; it is not based on it."
+    },
+    {
+      "edge_id": "DIP-EDG-efd25a75aea0",
+      "reason": "Unrelated: trapped-ion processors are not based on decoherence."
+    },
+    {
+      "edge_id": "DIP-EDG-d1a567dfd42a",
+      "reason": "Boson sampling needs indistinguishable photons; the evidence names no entanglement."
+    },
+    {
+      "edge_id": "DIP-EDG-38a4aefa1c56",
+      "reason": "The cited protocol does not need entanglement; the evidence does not mention it."
+    },
+    {
+      "edge_id": "DIP-EDG-1b6a7e6ff4e4",
+      "reason": "The evidence is about tracking qubit parameters, not error correction."
+    },
+    {
+      "edge_id": "DIP-EDG-9ade8b419bb0",
+      "reason": "Reversed: some error-correction ideas use topological phases, not the other way round."
+    },
+    {
+      "edge_id": "DIP-EDG-6ecf05f744f6",
+      "reason": "Unrelated: parametrized circuits are not based on error-correcting codes."
+    },
+    {
+      "edge_id": "DIP-EDG-df382e44fcb4",
+      "reason": "Unrelated: quantum annealing is not based on error-correcting codes."
+    },
+    {
+      "edge_id": "DIP-EDG-ac1f440f009b",
+      "reason": "Retrieval is one remedy for hallucination, not its basis."
+    },
+    {
+      "edge_id": "DIP-EDG-e7218f736c9b",
+      "reason": "Cell-fate research is not based on single-cell genomics; the evidence does not mention it."
+    },
+    {
+      "edge_id": "DIP-EDG-2b151c9c7e2e",
+      "reason": "Reversed: genetic circuits are tested in cell-free systems, not the basis of them."
+    },
+    {
+      "edge_id": "DIP-EDG-954cd4da706b",
+      "reason": "Reversed: genetic circuits are built from inducible control parts."
+    },
+    {
+      "edge_id": "DIP-EDG-82d5e6844e92",
+      "reason": "Interpretability studies these models; it is not built on the architecture."
+    },
+    {
+      "edge_id": "DIP-EDG-ac54f1f948f2",
+      "reason": "Too general: only some quantum machine learning uses variational algorithms."
+    },
+    {
+      "edge_id": "DIP-EDG-8bf70c4c068e",
+      "claim_id": "DIP-CLM-3a435831a6d5",
+      "reason": "True, but the present evidence does not name CRISPR."
+    },
+    {
+      "edge_id": "DIP-EDG-d0e2ee0e8642",
+      "claim_id": "DIP-CLM-85d2be177671",
+      "reason": "True, but the present evidence does not name BERT."
+    }
+  ]
+}
