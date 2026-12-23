@@ -38,7 +38,8 @@
         "UPDATE_STATUS",
         "RETRACT_CASCADE",
         "RECLASSIFY_DOMAINS",
-        "CORRECT_SUBJECT"
+        "CORRECT_SUBJECT",
+        "CORRECT_TYPE"
       ]
     },
     "payload": {

@@ -1,0 +1,810 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "entity_id": "DIP-ENT-60a29947d696",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-af42cc100ffd",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-58bf9ad9a650",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-99e61150e97b",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-6e8d06ccf59d",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-41f5d5a1c1f3",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-71641bba95ce",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-0c050b037480",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-353a1eb2c15c",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-1a1326fe20a6",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-434d826a1675",
+      "from_type": "Technology",
+      "to_type": "Product"
+    },
+    {
+      "entity_id": "DIP-ENT-dfde073dc7aa",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-bbd7911c5600",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2a664d2a8b30",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-b3db4cb4847f",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-97b11e77dfe0",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-76836895bbca",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0c8dd2fa5cc5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-692656170198",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2465738f69dd",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e359c5ade7c6",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-06d2b766e02b",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-ee3bea85a775",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f030ceff2715",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-5bce1e12b77b",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-213c34de90bd",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-9544a08bf155",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f7e1d9633c2c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f1524bd46511",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-37dcbd2b1e9d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7c31223e39cf",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-20a2740edffc",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-d0aa7d12baa1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-1cf0eff81495",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-a018799f2f8f",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-494ef915da18",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-76e328d18719",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-da9e9417bf4d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8a0b932ffab1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-5ba69dd88d58",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c654b6b091eb",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-637ee4ca40f9",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-64f1ad5e664b",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7366c3527e82",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0e481bbdfce3",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f5399f891af1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-ad2f5a623f1c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-3330ea32fa85",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-5b0859a87d1c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7586ac675bad",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-632afc829b96",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0e2b280e10c2",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-26326e69fadf",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-ca35e661bb16",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6bf39ddd65cc",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2430362ba2ea",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-fec566210de2",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6bea748da6c5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-717ce67b3a3f",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c5bdb9cf0cf1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-42fc645410b1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-a6f6a2eb5e0c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f7e48e8de53a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-d4f5ca6e80a1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-da1ad57a3671",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-151578a22528",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-972062ac03a0",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-a93e8e7b08c8",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-216323a95fd9",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f6d17b3ae533",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-96c8f93379bc",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-536045311e90",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-da264ace8c3c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-513e2c783176",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-07b9fe064e68",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-05870d06f802",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-9fcd817aa166",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6b86589fe19e",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e2eb134e8e46",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e31d9018c086",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-253e1cb4a621",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-25c1a747cebf",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-3d999dfe8cb7",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0799743c7b11",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-db150f315247",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-356afe033e37",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7dd4bd15e77d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-b86dd0b8dbd7",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2bacf6a871a8",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0f5c57af87d3",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f53792639013",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-451ce454d51a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-95e97d2fdecf",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c7fa640a5ed4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e3b167ccc57f",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-70079afc0ead",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-9ae5e276032d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6de44456d1b7",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-df8a1869887a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-80a6b659cb23",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8bb7f01ccb84",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c215df9be7ba",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-d43b7038ab45",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-75a54e89efcf",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-5a54dd4a19ad",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-62b890ec7611",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f3b200d8c3e5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-f75cf65f00c9",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c80b24de98a5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0dd2cca7cfe0",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-43be8a33e74e",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-4f9a29b4b33c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7ac8cbb0185a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-7e6d5e09cfca",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-9cd543037a6a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-1607d85d56d8",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8660858f22c5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-14862f64213e",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8efb7416dbd8",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8f5e5dd929f6",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-42579b09c5f5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c8258aebc15e",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6b229470b3c5",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-0a8c30d3f887",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2bf003493f6f",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-3845f11f7ad4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-113c1c489098",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-2cdb31c0ab1b",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-72ee09ca5989",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-48e3a94057b4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-926452414782",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-a809054312d1",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6b74aa0b14e3",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-6742f8967452",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c0a8f070304b",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-59c35a291f0c",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-67ac7098c531",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c748131f4d07",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-78519b43dd74",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-1913afedb9a4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-c4b9cf5c2f26",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-d73510eb71a4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e8a2f32a911d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8828020b6039",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-b617a930c527",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-d6041d6e1c07",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-231c83528fcb",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-62e3fc16ec1d",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-04f39ab2e0fd",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-4120f5397cbd",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-3f5d1beeeff6",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-e1e19c4ecc5e",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-a061b486f272",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-5746d6088ca0",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-ff8c00b35743",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-561777647cd7",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-3e4129a89714",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-b97630c4a5a6",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-cf5176f30f11",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-8ed781c1f8d4",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    },
+    {
+      "entity_id": "DIP-ENT-07a20e4fc04a",
+      "from_type": "Technology",
+      "to_type": "Concept"
+    }
+  ]
+}
