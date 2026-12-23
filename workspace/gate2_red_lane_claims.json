@@ -97,6 +97,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:48Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The long-term electrochemical stability of the optimized Nd2O3-P2 electrode was further evaluated through extended GCD cycling of 12,000 cycles at a high current density of 80 mA/cm2 (Figure 8d).",
+          "The electrode demonstrates remarkable durability, retaining a substantial percentage of its initial capacitance (87.08%) even after prolonged cycling, along with consistently high coulombic efficiency (92.53%), indicative of highly reversible redox processes and minimal energy dissipation."
+        ]
       }
     },
     {
@@ -175,6 +185,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:49Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The extended dataset (Figure S3) further shows that both Rct and DLi+ progressively deteriorate from LFP–Ni2 onward, indicating that the transition from beneficial to detrimental effects occurs between 1 and 2 mol% Ni."
+        ]
       }
     },
     {
@@ -253,6 +272,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In contrast, Cr substitution yields a substantially higher formation energy of 1.214 eV, implying that Cr incorporation into the olivine framework is thermodynamically unfavorable and energetically costly.",
+          "Taken together, these structural analyses consistently demonstrate that Cr is not incorporated into the LFP lattice but instead segregates as Cr2O3 secondary phases, leading to increasing structural deviation from the ideal olivine framework."
+        ]
       }
     },
     {
@@ -342,6 +371,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:51Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The discharge retention is over 94.2% after 100 cycles and above 50% after 950 cycles."
+        ]
       }
     },
     {
@@ -449,6 +487,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "At a higher specific current of 5 C (Supplementary Fig. 40), the full cell still remains stable for over 1600 cycles with an average areal capacity of 9.6 mAh cm−2.",
+          "Under stringent conditions with an N/P ratio of ~1.53 (using an electrodeposited zinc negative electrode) and a limited E/C ratio of 15.3 mL Ah−1, the pouch cell can still deliver a capacity of 0.8 Ah and cycled stably for over 200 cycles"
+        ]
       }
     },
     {
@@ -527,6 +575,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After COD treatment, the SEI thickness decreased significantly to 2.9 nm (Figure 3b), indicating partial decomposition of the SEI.",
+          "The reactivation of Li+ through SEI decomposition is likely less effective in the deeper regions of the thick electrodes, thereby reducing overall efficiency."
+        ]
       }
     },
     {
@@ -616,6 +674,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "By contrast, the proposed COD method, which relies solely on electricity, produced merely 168 g kg−1 of GHG emissions, making it the environmentally friendly pathway."
+        ]
       }
     },
     {
@@ -723,6 +790,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Under a high sulfur content of 75 wt% with an areal loading of 3.2 mg cm−2, the AmLA electrode delivered a discharge capacity of 777 mAh g−1 after 200 cycles at 0.5 C, corresponding to an exceptional capacity retention of 83.2%."
+        ]
       }
     },
     {
@@ -801,6 +877,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The detection of these components in the N.C. state again shows spontaneous reactions between the electrolyte and electrode prior to electrochemical cycling.",
+          "In the N.C. state, lattice oxide intensities are 57, 55, and 25% for NMC111, NMC532, and NMC811, respectively, and these values decrease in the S.C. state to 54, 41, and 13%."
+        ]
       }
     },
     {
@@ -899,6 +985,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:41:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The cell with the MoS2-NG/PP separator delivers specific capacities of 1269, 1047, 918, 798, and 714 mAh g−1 at 0.2, 0.5, 1, 2, and 3 C, respectively.",
+          "After 500 cycles, the specific capacities were maintained at 722, 482, and 494 mAh g−1, with capacity decay rates of 0.085%, 0.104%, and 0.115% per cycle, respectively."
+        ]
       }
     },
     {
@@ -988,6 +1084,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The addition of HNT significantly affected the pore structure of the separators, with the highest porosity reaching 69.08%, which exceeded that of the pure CNF-based separator (33.61%).",
+          "As seen in Figure 5b, the tensile strength of C/H-0 film was 49.88 MPa; with the addition of different amounts of HNTs, the tensile strengths of the composite films were 60.06, 31.85, 25, and 24.39 MPa, respectively."
+        ]
       }
     },
     {
@@ -1077,6 +1183,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:04Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "From the results, it was confirmed that the PFIEMs fabricated in this work had superior mechanical strength despite having a thickness of about 1/6 of the commercial membranes."
+        ]
       }
     },
     {
@@ -1184,6 +1299,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The representative 0.5 M Li||Tri-TEMPO flow battery exhibited a capacity retention rate of 81% after 100 cycles over ~45 days, with its CE and EE values being 96% and 82%, respectively."
+        ]
       }
     },
     {
@@ -1273,6 +1397,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After the addition of Cu and Fe to alloys 7L, 8A, and 8B, the exchange current density (I0) of the alloy electrodes is lower compared with that of alloys 4SC and 7D."
+        ]
       }
     },
     {
@@ -1351,6 +1484,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Interestingly, the hydrogen diffusivity (D) values of alloys 7D, 8A, and 8B are comparable, primarily because Cu, Fe, and Ni are neighboring elements with similar chemical properties within the same period of the periodic table.",
+          "Kinetic performance analysis of the hydrogen storage alloys indicates that alloys 4SC and 7D exhibit outstanding performance, with I0 values of 302.97 mA g−1 and 317.70 mA g−1 and D values of 5.88 × 10−10 cm2 s−1 and 9.4 × 10−10 cm2 s−1, respectively."
+        ]
       }
     },
     {
@@ -1449,6 +1592,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:10Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The unmodified dense membrane, fabricated without any porogen, displayed a conductivity of merely 6.73 mS/cm.",
+          "The measured strength drops from 34.72 MPa for the non-porous membrane to 14.96 MPa for the sample with 50% porogen."
+        ]
       }
     },
     {
@@ -1527,6 +1680,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:10Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This optimal performance stems from its better balance between maintaining acceptably high CE (through moderate vanadium blocking) and achieving significantly improved VE (through enhanced conductivity) compared to the dense or highly porous membranes."
+        ]
       }
     },
     {
@@ -1616,6 +1778,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The specific volumetric capacitance of the EG‐PANI‐3 electrode is calculated from both CV and GCD results, yielding outstanding values of 424.58 and 360.76 F/cm3 at a scan rate of 1 mV/s and a current density of 0.2 mA/cm2, respectively.",
+          "With increasing film thickness, the hybrid architecture displays a declined volumetric capacitance."
+        ]
       }
     },
     {
@@ -1694,6 +1866,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "With increasing capacity, however, pore filling becomes the prevailing storage mechanism, accounting for more than 80% of the total Na uptake.",
+          "As a result, the absolute storage capacities reported here may represent an upper bound of experimentally achievable values."
+        ]
       }
     },
     {
@@ -1792,6 +1974,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The TiO2/C-N electrode delivers an initial discharge capacity of 431.63 mAh g−1 and a charge capacity of 233.64 mAh g−1, corresponding to an initial Coulombic efficiency of 54.13%."
+        ]
       }
     },
     {
@@ -1890,6 +2081,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Even at a lower temperature of −30 °C, TNO-Sb/Nb can still exhibit a high capacity of 102.6 mAh g−1 at 1 C, which is superior to TNO (92.3 mAh g−1)."
+        ]
       }
     },
     {
@@ -1997,6 +2197,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The cycling performances of TNO-Sb/Nb and TNO are also researched at high current density, as highlighted in Fig. 3g, where a respectable cycling stability for TNO-Sb/Nb can be achieved with 89.8% capacity retention at the end of 700 cycles at 10 C."
+        ]
       }
     },
     {
@@ -2086,6 +2295,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The full cell was tested at 0.1 C within the voltage window of 1.6–3.8 V, a reversible discharge capacity of 115 mA h g−1 along with an average working voltage of ≈2.45 V (based on the cathode active mass) can be acquired (Figure 6b), enabling a remarkable energy density of 177.4 Wh kg−1 based on the total mass of cathode and anode active materials."
+        ]
       }
     },
     {
@@ -2202,6 +2420,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For FeS2 cathodes with chelating-type binders [40], 76.9% retention over 100 cycles at 0.2 C was reported; in contrast, our battery retains 61.5% over 120 cycles at a higher current density (0.5 C) without relying on specialized ether-based electrolytes or Li metal anodes, instead using a polymer matrix cathode and coated separator for stability."
+        ]
       }
     },
     {
@@ -2309,6 +2536,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:31Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "With 6.86 M LA at the same conditions, 100% of all metals were leached out (Figure S3)."
+        ]
       }
     },
     {
@@ -2398,6 +2634,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:31Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Notably, the washing pretreatment of CAMs manifested a remarkable positive effect on leaching, improving the total leaching efficiency from 35.0 ± 5.0% (200 L/kg and 1.2 h) to 49.2 ± 1.3% (200 L/kg and 0.5 h) for one-step wash.",
+          "Whereas there seemed no improvement of leaching between one-step and two-step washing pretreatment, suggesting one-step wash was enough for pretreating CAMs."
+        ]
       }
     },
     {
@@ -2487,6 +2733,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:34Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Using a 1 V/s voltage variation rate for the parallel-cell voltage as the reference criterion for fault warning in the conventional BMS, the proposed framework achieves a maximum thermal-runaway early-warning lead time of 706 s at the lab-scale module level and up to 554 s under real-world vehicle operational data.",
+          "Furthermore, in real-world vehicle scenarios, the proposed framework achieves a relative warning lead time of 554 s for “Vehicle 1”, substantially longer than the 25 s obtained for “Vehicle 4”."
+        ]
       }
     },
     {
@@ -2576,6 +2832,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:35Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The cell equipped with a polyacrylonitrile film exhibited stable and smooth lithium plating and stripping behavior for 1000 h, which was significantly longer (indicative of greater lithium-metal stability) than that of the cell equipped with a commercial separator (368 h).",
+          "Figure 3e shows the lithium plating and stripping behavior of symmetrical lithium cells equipped with a polyacrylonitrile film and a commercial separator at a current density of 1 mA cm−2."
+        ]
       }
     },
     {
@@ -2683,6 +2949,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In stark contrast, the MPTMS-coated LPSCBr with a 10:1 mass ratio (LPSCBr/MPTMS) exhibits a drastically reduced H2S emission of 0.33 cm3 g−1, corresponding to 93.0% suppression efficiency.",
+          "As shown in Fig. 2d, the H2S release of bare LPSCBr reaches 5 cm3 g−1 after 35 min of exposure, indicative of severe hydrolysis-driven structural decomposition."
+        ]
       }
     },
     {
@@ -2781,6 +3057,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In terms of capacity retention, the MPTMS@LPSCBr cell maintains 84.6% of its initial capacity after 1000 cycles at 0.1 C, while the exposed bare LPSCBr cell retains only 49.5% of its capacity after 200 cycles."
+        ]
       }
     },
     {
@@ -2859,6 +3144,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:38Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "on microscopic level strongly suggests that a “knock-off” mechanism should be dominant for Li+ transport across SEIs though both knock-off and “direct hopping” mechanisms may coexist (more details can be seen in SI Appendix)",
+          "However, using a lower salt concentration would not affect change the reported conclusions since the results shown here mainly depend on the Li transport through the amorphous Li-oxide phase."
+        ]
       }
     },
     {
@@ -2937,6 +3232,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:39Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "a continuous dropping of Li+ self-diffusivity from the SEI–electrolyte side to the SEI–electrode side (6.7 × 10−19 to 1.0 × 10−20 m2/s), revealing that the SEI–electrode interface is a critical bottleneck for ion transport."
+        ]
       }
     },
     {
@@ -3035,6 +3339,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:40Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The temperature of the battery increases by approximately 20 K during the 4 C-rate discharge, as illustrated in Fig. 4b."
+        ]
       }
     },
     {
@@ -3142,6 +3455,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:40Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The results indicate that liquid cooling can lower the maximum temperature by approximately 15 K, enabling the battery to function effectively under 4 C-rate conditions."
+        ]
       }
     },
     {
@@ -3220,6 +3542,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "the high-temperature insulation performance may experience diminishing marginal utility as the bandgap increases beyond a critical point (about 3.3 eV in the PI-derived polymers) where the predominant conduction mechanism changes from Poole-Frenkel emission to hopping, and then the dihedral angle between adjacent plane of conjugation would become the decisive factor."
+        ]
       }
     },
     {
@@ -3309,6 +3640,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:43Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure 5B demonstrates that it is possible to boost the specific energy of the system up to 436 Wh kg−1 through the simultaneous reduction of the E/C ratio to 3.0 µl mAh−1 and ASL increase to 5.3 mgs cm−2."
+        ]
       }
     },
     {
@@ -3416,6 +3756,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:46Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "At a specific current of 50 A g−1, CPE-K electrode of mass loading 2.8 mg cm–2, exhibited a capacitance retention of 75% (68 F g–1, 190 mF cm–2)."
+        ]
       }
     },
     {
@@ -3494,6 +3843,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "4) With continued charge, this layer partially oxidizes to higher‐valence Mn, and some Mn reintegrates, but reconstitution is not complete; a fraction of Mn remains in an altered state, and the original MnO2 framework at the surface is not fully restored.",
+          "In our cell, even though the electrolyte is mostly organic, the addition of 5% water can enable similar chemistry."
+        ]
       }
     },
     {
@@ -3592,6 +3951,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "CityU-47 delivers rate capacities of 286.31, 234.73, 199.43, 169.12, 143.56, 112.79 and 81.12 mA h g−1 at current densities of 0.1, 0.2, 0.5, 1, 2, 5 and 10 A g−1, respectively (Fig. 3a).",
+          "For operations at high current densities, a pre-cyclic process for activation was implemented.55 After this process, the specific capacity remained stable at around 170 mA h g−1 for 500 cycles at a current density of 500 mA g−1 (Fig. 3e)."
+        ]
       }
     },
     {
@@ -3681,6 +4050,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As shown in Figure 7a and Figure S7, after 5 consecutive AB hydrolysis cycles, the catalytic rate of this catalyst slightly decreases, but it can still rapidly catalyze AB to achieve 100% hydrolysis for hydrogen production.",
+          "Among all the catalysts, Cu1Co1@P25 exhibited the best H2 generation rate in the AB hydrolysis reaction, with a TOF of 90.9 min−1 (Figure 4b, Table S2)."
+        ]
       }
     },
     {
@@ -3770,6 +4149,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In particular, when the molar ratio of Cu to Co in the catalyst is about 1:1, the TOF reaches its maximum value of 90.9 min−1, indicating the strongest synergistic effect."
+        ]
       }
     },
     {
@@ -3877,6 +4265,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Notably, ZIF-67@rGO demonstrated an encouraging reversible specific capacity of 1826 mAh g–1 with a Coulombic efficiency (CE) of 88.74% in the initial cycle, as shown in Figure 3c.",
+          "In contrast, pure ZIF-67, ZIF-67-A, and rGO only exhibited relatively low capacities of 1102, 230, and 763.2 mAh g–1 during the initial cycle, which sharply dropped to 793, 96.9, and 476.5 mAh g–1 post 150 cycles, respectively."
+        ]
       }
     },
     {
@@ -3975,6 +4373,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:58Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "To evaluate the electrochemical stability of the capacitor, 2500 charge–discharge cycles were performed at a high current density of 10 mA cm−2 (Figure 5c).",
+          "The capacitance fading during long-term cycling was mainly attributed to the structural instability of MnO2 during redox reactions, the weakening of non-covalent interactions in the CNF-CNT conductive network, the dehydration and delamination at the electrode–electrolyte interface, and the minor dissolution of Mn ions in the acidic PVA/H2SO4 electrolyte."
+        ]
       }
     },
     {
@@ -4053,6 +4461,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This observation is consistent with the preferential transfer of Cu from the alloy into a sulfide-containing liquid during the sulfidation stage.",
+          "This trend suggests that excessive FeS does not necessarily enhance net Cu removal, but may instead promote formation and stabilization of the Cu2S–FeO mixed liquid (Liquid#1), increasing the likelihood of Cu repartitioning or re-dissolution between coexisting molten phases."
+        ]
       }
     },
     {
@@ -4151,6 +4569,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:42:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The reference alloy consisted primarily of Fe (85.89 wt.%), with P and Cu contents of 7.57 wt.% and 6.44 wt.%, respectively.",
+          "The most favorable result was achieved at 1400 °C with Cu:FeS = 2:1, where the recovered metal exhibited the highest Fe content (90.80 wt.%) and the lowest residual Cu (1.47 wt.%)."
+        ]
       }
     },
     {
@@ -4249,6 +4677,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The HC@g-ZnPIm electrode delivers 371.1 mAh g−1 specific capacity after 4000 cycles at 1 A g−1, and 331.5 mAh g−1 specific capacity after 8000 cycles at 2 A g−1.",
+          "Consequently, the HC@g-ZnPIm negative electrode achieves a reversible capacity of 462.2 mAh g−1 at 0.02 A g−1, maintains 89.1% initial capacity after 4000 cycles at 1 A g−1, and exhibits 95.3% capacity retention after 8000 cycles at 2 A g−1."
+        ]
       }
     },
     {
@@ -4347,6 +4785,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Although GAC1.25 and GAC1.5 maintained higher uptake capacities than GAC0, GAC2.0 exhibited lower capacities than the pristine aerogel for all three investigated oils."
+        ]
       }
     },
     {
@@ -4425,6 +4872,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:07Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In summary, extending the annealing time from 10 min to 60 min at 900 °C promotes partial recrystallization, reduces dislocation density, and induces the intragranular precipitation of nanoscale γ′ phase."
+        ]
       }
     },
     {
@@ -4503,6 +4959,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:07Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This discrepancy may arise because the intragranular γ′ phase in the HA900-60 specimen is primarily distributed within the incompletely recrystallized grains, rather than uniformly throughout the entire alloy microstructure."
+        ]
       }
     },
     {
@@ -4581,6 +5046,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:09Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Such “pop-in” events were observed to be more in CR0 and a smoother flow curve was achieved in CR specimens, as depicted in Figure 6 at Pmax = 500 mN for the NR, RW, and NW planes."
+        ]
       }
     },
     {
@@ -4663,6 +5137,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:09Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "3D optical surface profilometry studies on the NR plane suggest that the shear band spacing decreases from 57.7 μm (CR4.5) to 24.6 μm (CR31), and the shear band offset height increases from 2.4 μm (CR4.5) to 4.4 μm (CR31) with the increase in the extent of cold rolling."
+        ]
       }
     },
     {
@@ -4761,6 +5244,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As the ε increases from 0% to 40%, the ring number decreases from 8 to 0; with the ε releasing back to 0%, it fully recovers to 8, confirming excellent reversibility."
+        ]
       }
     },
     {
@@ -4843,6 +5335,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "A combined assessment indicates that carbide-based motifs, especially V2C-SAC and Cr2C-SAC, remain the most hydrazine-competitive candidates within the series, whereas V2N-SAC is positioned closest to the ideal hydrazine-selective regime in descriptor space despite an overall selectivity still favoring N2 formation.",
+          "Nevertheless, pH may still influence catalyst behavior through changes in surface protonation equilibria, solvation structure, and interfacial effects not explicitly considered in the present treatment."
+        ]
       }
     },
     {
@@ -4941,6 +5443,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:15Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In addition, as shown in Figure 3d, the sensor exhibits a hysteresis loop during loading and unloading to a maximum strain of 50%.",
+          "At low strain, the loading and unloading traces are relatively close, whereas the hysteresis becomes more apparent at larger strain."
+        ]
       }
     },
     {
@@ -5039,6 +5551,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The bottom region exhibited an ultimate tensile strength (UTS) of approximately 550 MPa with an elongation of 9.5%, while the middle region showed 576 MPa and 12.3%, respectively.",
+          "The top region demonstrated the highest tensile performance, with an UTS of about 615 MPa and an elongation of 14.6%."
+        ]
       }
     },
     {
@@ -5128,6 +5650,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Cytotoxicity assessment using MG-63 cells showed a cell viability of 91.18% at the highest extract concentration (1:1), demonstrating that the WAAM-fabricated NiTi alloy exhibits favorable cytocompatibility."
+        ]
       }
     },
     {
@@ -5226,6 +5757,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "When MNA 2 skins and a deployable core were integrated to maximize the recovery moment of the sandwich-structured SMPC bending actuator, the largest width-normalized recovery moment (51.2 N·m/m) and the smallest bending radius (15 mm) were obtained compared to those of previous studies on SMPC bending actuators."
+        ]
       }
     },
     {
@@ -5315,6 +5855,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:20Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Four-point bending tests conducted according to ASTM D790 revealed a 9.45% decrease in Young’s modulus for GFRP and a 3.48% decrease for CFRP."
+        ]
       }
     },
     {
@@ -5393,6 +5942,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:20Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "SEM images revealed that delamination, matrix cracking, and adhesion loss were more intense in GFRP joints under the influence of seawater."
+        ]
       }
     },
     {
@@ -5471,6 +6029,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:23Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In the case of PdCuPtNiCo/C, the dissolution of Pt and Pd does not trigger additional Co, Ni, or Cu dissolution in alkaline electrolyte, except for Ni dissolution during contact (Figures S16,S17).",
+          "PdCuPtNiCo/C is the most stable alloy, which makes it useful for applications in fuel cells during start-up/shut-down operations."
+        ]
       }
     },
     {
@@ -5560,6 +6128,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:25Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As the waveguide length increases from 10 to 100 μm, the peak displacement increases from 7.9 to 49.2 nm.",
+          "Therefore, the measured displacement of 7.9–49.2 nm represents the total additional spectral modification introduced by Bi2Se3 integration, rather than a separately isolated contribution from each individual mechanism."
+        ]
       }
     },
     {
@@ -5649,6 +6227,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:27Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In the present K2AgSbX₆ series, the improved ZT of K2AgSbI₆ at elevated temperature can similarly be associated with its narrower band gap, enhanced carrier activation, and reduced total thermal conductivity."
+        ]
       }
     },
     {
@@ -5738,6 +6325,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:27Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As summarized in Table 6, K₂AgSbI₆ exhibits the lowest effective mass among the studied compounds, with values of 0.204 m0, 0.226 m0, and 0.231 m0 using GGA, mBJ, and mBJ + SOC, respectively."
+        ]
       }
     },
     {
@@ -5836,6 +6432,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This trend culminates in a maximum FE of 51.6% for C2H4 at a current density of 200 mA cm–2.",
+          "In contrast, salt precipitation is irreversible and accumulates overtime, causing a progressive loss of C2H4 selectivity and eventual cell failure over hours."
+        ]
       }
     },
     {
@@ -5925,6 +6531,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:30Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "At −100 °C, the substrate-bottom hardness recovered to 85~95 HV0.3 while sound bonding between the AMZ and the substrate was still maintained.",
+          "Although relatively high hardness values were also observed at −140 °C and −180 °C, these two conditions caused poor interfacial bonding due to frost/condensate formation."
+        ]
       }
     },
     {
@@ -6003,6 +6619,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Surprisingly, our results demonstrate that the magnetic gap survives up to at least 175 K, well above the Néel temperature of 145 K for this material.",
+          "Unexpectedly, the RIXS data displayed in Fig. 3c reveal that the spin gap persists well above TN to at least 175 K, the highest temperature measured due to increased intensity of the elastic line with temperature."
+        ]
       }
     },
     {
@@ -6092,6 +6718,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:38Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "By fitting the model to reproduce the experimentally reported lattice thermal conductivity of SnSe (2.25 W/mK), the optimal calibration yielded δ = 7 K.",
+          "In contrast, the corresponding maximum values for holes are 0.69, 0.80, and 0.71 for the same temperature conditions."
+        ]
       }
     },
     {
@@ -6190,6 +6826,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:41Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The scratches of the EP encapsulant can be completely self-healed within 6 min at 50°C (normal working temperature of solar module; Fig. 2B) and repaired at 85°C in merely 50 s."
+        ]
       }
     },
     {
@@ -6279,6 +6924,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The observed phase transformation pressure of 3 GPa is significantly lower than the 21 GPa observed in L-PBF synthesized EHEA indicating key role of the initial phases in suction cast samples.",
+          "The transformed FCC phase is retained on decompression from 73 GPa to ambient pressure."
+        ]
       }
     },
     {
@@ -6357,6 +7012,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The FCC phase is retained on decompression to ambient pressure.",
+          "The transmission electron microscopy of the pressure recovered samples show that no specific orientation relationship is maintained between the FCC and the transformed B2 phases."
+        ]
       }
     },
     {
@@ -6455,6 +7120,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:44Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "When α = 60°, 70 °, 80° and 90°, the bending failure load with H = 10 mm is 90%, 97%, 72% and 85% higher than that of the sandwich composites with H = 6 mm."
+        ]
       }
     },
     {
@@ -6553,6 +7227,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:46Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure d presents the flexural strength of the TBCHA 30 groups, with flexural strengths of 4.3, 9.53, 9.9, and 17.46 MPa for TBCHA 30 BG 0, 1, 2, and 3.",
+          "In the TBCHA 10 groups, the flexural strength could not be measured even with the addition of 3 wt % Bioglass 45S5 due to insufficient strength."
+        ]
       }
     },
     {
@@ -6631,6 +7315,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "While in general low sphericity pores tend to have a higher densification rate, no clear tendency can be inferred from the sphericity.",
+          "This evaluation was restricted to the defects near the center of the sample, to remove any potential effect of position within the sample on the densification rate."
+        ]
       }
     },
     {
@@ -6729,6 +7423,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:58Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The inclusion of Cs2SnCl6 significantly enhanced the cycling stability of the symmetric cells, achieving remarkable stability up to 5000 h at 1 mA cm−2 and 1 mA h cm−2 (Figure 4d), 2000 h at 3 mA cm−2 and 3 mA h cm−2, 800 h at 5 mA cm−2 and 5 mA h cm−2, and 450 h at 10 mA cm−2 and 5 mA h cm−2 (Figure S21, Supporting Information)."
+        ]
       }
     },
     {
@@ -6827,6 +7530,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:43:58Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "At a current density of 1 A g−1, the full cell exhibited enhanced cycling stability, reaching a peak discharge capacity of 107 mA h g−1 and retaining 99.96% of the initial capacity after 1000 cycles (Figure 4f)."
+        ]
       }
     },
     {
@@ -6916,6 +7628,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After ResNet optimization, the sub‐aperture area ratios were adjusted according to the optimization results, and the intensity fluctuation was reduced to below 33% (Table 1).",
+          "Although our current work is a numerical design study, these references confirm that the proposed device architecture is experimentally realizable with existing technologies."
+        ]
       }
     },
     {
@@ -7005,6 +7727,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As a result, the as‐prepared CoNiCuMoW quinary alloy demonstrates a significantly lowered overpotential (65 mV in alkaline, 28 mV in acidic, and 155 mV in neutral) than ternary CoNiCu alloy (163 mV in alkaline, 214 mV in acidic, and 195 mV in neutral) at 100 mA cm−2"
+        ]
       }
     },
     {
@@ -7112,6 +7843,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:05Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Specifically, for wavelengths between 5 μm and 9 μm, the dominant optoelectronic relaxation time τmean remains nearly constant at ∼ 2 ps (Figure b and Supporting Figure 9), indicating a fast and wavelength-independent relaxation pathway of photoexcited charge carriers in this spectral range.",
+          "Beyond 9 μm, however, the photocurrent relaxation time increases steadily, suggesting a slowdown of the dominant relaxation mechanism of the photoexcited charge carriers."
+        ]
       }
     },
     {
@@ -7201,6 +7942,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The metasurface sample basically maintains an overall average EA of more than 86% in the measured wavelength range of 1.28–14 μm."
+        ]
       }
     },
     {
@@ -7299,6 +8049,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The shear strength of PEEK/CCF-PAEK is 56 MPa, 65 MPa, 70 MPa, and 68 MPa, respectively, whereas the shear strength of SCF-PEEK/CCF-PAEK is 77 MPa, 79 MPa, 85 MPa, and 71 MPa, respectively."
+        ]
       }
     },
     {
@@ -7388,6 +8147,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "A healthy beagle dog (1‐year‐old, female) was provided by Orient Bio Co., Ltd., (Seongnam, Republic of Korea) and acclimatized to the animal facility for at least 2 weeks before surgery.",
+          "Further studies are required to examine other types of shape memory polymers, bacterial strains, and animal models beyond the current limitations."
+        ]
       }
     },
     {
@@ -7477,6 +8246,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:15Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In Figure 2a, the minimum density of fibrous aerogel can reach 8 mg·cm− 3."
+        ]
       }
     },
     {
@@ -7575,6 +8353,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As shown in Figure 2a, the ternary heterostructure achieves a photocurrent density of 4.25 mA cm−2 at 1.23 V vs. the reversible hydrogen electrode (RHE), representing a 6.6‐fold enhancement over pristine Ti‐Fe2O3.",
+          "The composite retained approximately 85% of its initial photocurrent at the end of the 15 h protocol, which included the electrolyte refresh marked in Figure 2e."
+        ]
       }
     },
     {
@@ -7673,6 +8461,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In the presence of CO2 flux, the water breakthrough curves indicate a shorter breakthrough time for the waterfront, demonstrating effective competition between CO2 and H2O for adsorption sites. , Water uptakes of 2.14, 2.5, 3.04, 3.49, and 3.54 mmol/g were obtained using N2 as carrier gas at RH = 5, 11, 21, 32, and 53%, respectively, which are comparable to the water loading of the isotherm collected at 318 K of CALF-20-Cl@PVDF (Figure B).",
+          "Even at a higher humidity of 21%, the water loading decreased to approximately 1.32 mmol/g (a reduction factor of 2.3, −56%), thereby preserving available sorption sites for CO2 capture (Figure B)."
+        ]
       }
     },
     {
@@ -7771,6 +8569,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:24Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure 2b shows the result of the experiment; it can be seen that the hybrid model achieves an accuracy of 97%, while the classical one only reaches 95.2%."
+        ]
       }
     },
     {
@@ -7860,6 +8667,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We find that d = 5 has a 2.14(13)× lower error per round than d = 3, indicating below-threshold behaviour for this four-round characterization circuit",
+          "Although our observations show below-threshold behaviour for repeated QEC rounds, theoretically the threshold can get worse by about 1.15× in the limit of many repeated rounds and by around 1.1× when incorporating about 1 transversal gate per QEC round"
+        ]
       }
     },
     {
@@ -7949,6 +8766,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Sustained performance of 216.9 PFLOPS is achieved in double precision with 606,208 processes (39,403,520 cores) for the system with 2368 qubits.",
+          "As a result, our largest simulation which uses the MPS-VQE simulator scales up to 1000 qubits for one-shot energy evaluation and to 92 qubits for fully converged VQE emulation, with a two-qubit gate count of up to 105."
+        ]
       }
     },
     {
@@ -8027,6 +8854,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:34Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "we observed that ergotropy can be significantly enhanced through particle transport."
+        ]
       }
     },
     {
@@ -8116,6 +8952,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:44Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We now quantify the solution quality of the Qjump algorithm within a quantum-classical hybrid workflow, in comparison with the popular QAOA and SA algorithms, based on 20 problem instances of the 104-qubit Ising model.",
+          "We further envision a quantum hardware with specifications to realize quantum speedup against SA running on a single-core CPU, which is feasible on the basis of available superconducting-qubit technologies."
+        ]
       }
     },
     {
@@ -8205,6 +9051,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On the basis of these assumptions we estimate that, on average, it would take Fugaku 9,000 years to generate one sample, or 9 billion years for the million samples we collected from Borealis.",
+          "We leave as an open question to the community whether better polynomial-time algorithms for spoofing can be developed."
+        ]
       }
     },
     {
@@ -8283,6 +9139,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In contrast, the long-lived TLS environment appears to be uncoupled to the spin ensemble, as evidenced by the fit in Fig.",
+          "The signatures of TLS hyperpolarization on qubit relaxation in magnetic fields exceeding 1 T are comparable to zero field, indicating a very low susceptibility of the long-lived TLSs to magnetic field."
+        ]
       }
     },
     {
@@ -8361,6 +9227,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Therefore, we are still able to hyperpolarize the long-lived TLSs, but not the paramagnetic spins."
+        ]
       }
     },
     {
@@ -8459,6 +9334,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:44:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The evaluation relies on noiseless, idealized quantum-circuit simulation with parameter-shift-rule training.",
+          "As shown in the table, although the 3-filter MF-QCNN uses only about 19.3% of the CNN trainable parameters, its simulated inference cost is roughly two orders of magnitude higher, because each quantum-circuit evaluation involves preparing and propagating a full quantum state rather than a single classical forward pass."
+        ]
       }
     },
     {
@@ -8548,6 +9433,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We obtain very similar gate fidelities of 99.68(2)% and 99.63(7)% with Xπ gate durations of 327 ns and 500 ns for the bare and dressed qubits, respectively, while the dressed qubit coherence time is improved by an order of magnitude."
+        ]
       }
     },
     {
@@ -8637,6 +9531,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Furthermore, qubit rotations in the dressed system, implemented via a frequency-modulated driving signal, show a fidelity of 99.63(7)%, which is within the error margin compared with the bare ST qubit."
+        ]
       }
     },
     {
@@ -8715,6 +9618,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "If there are T terms in a function, we would need T ancilla qubits."
+        ]
       }
     },
     {
@@ -8793,6 +9705,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Our comprehensive application to electron transfer in the European robin cryptochrome ErCRY4 protein yielded transfer rates (0.944 × 1010 s−1 for HEA and 0.864 × 1010 s−1 for ROUCCSD) that aligned well with experimental ultrafast spectroscopy measurements (0.709 × 1010 s−1), validating our quantum-classical approach for this complex biological environment.",
+          "Finally, as a proof-of-concept hardware validation within this quantum-classical multiscale framework, we executed the reduced-density-matrix measurements for a single ErCRY4 protein conformation on a 13-qubit superconducting device and obtained an estimated electron transfer rate (2.62 × 108 s−1) that aligned well with noiseless simulations, even in the presence of hardware noise."
+        ]
       }
     },
     {
@@ -8871,6 +9793,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The Support Vector Machine (SVM) Regressor also performs well, but the CatBoost Regressor shows the strongest performance.",
+          "Furthermore, compared to the corresponding classical models, the training of the quantum models was slower by factors ranging from 3 to 29."
+        ]
       }
     },
     {
@@ -8949,6 +9881,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The complexity of the encoding method, being linear in the number of pixels, becomes significantly high for high-resolution images."
+        ]
       }
     },
     {
@@ -9027,6 +9968,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "However, on FSP_med, MOQA produces zero feasible solutions across all runs.",
+          "This failure stems from the high constraint density of the medium-scale FSP instance: the penalty terms required to encode constraints into the QUBO objective overwhelm the original optimization landscape, preventing the annealer from reaching feasible regions."
+        ]
       }
     },
     {
@@ -9116,6 +10067,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:35Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Strikingly, at kabs = 109 s–1 and kdecoh = 104 s–1, a high ODMR contrast of −27.29% is observed with an optically induced spin polarization of 62.76%.",
+          "Notably, the ODMR contrast for this novel spin polarization pathway is expected to be around 30% with more than 25% of the population being in the triplet manifold at steady state, an unequivocal improvement from earlier theoretical52 and experimental53,54 works."
+        ]
       }
     },
     {
@@ -9194,6 +10155,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:45:38Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "However, UCCSD showed a wider variance than k-UpCCGSD in Qulacs-based arbitrary noise simulations, which indicates that UCCSD is more susceptible to quantum noise than k-UpCCGSD.",
+          "In the noiseless quantum simulation of the SN2 reaction, UCCSD was more accurate than the k-UpCCGSD, where both UCCSD and k-UpCCGSD are also chemically accurate compared to FCI/STO-3G with the same active space."
+        ]
       }
     },
     {
@@ -9292,6 +10263,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:02Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In optimizing the plantarflexion assistance of a similar unilateral exoskeleton, the rapid optimization here lasted 1/32 of the duration using CMA-ES to minimize metabolic consumption for a 4-parameter assistance5, 1/24 of that for a 2-parameter one34, and 1/16 of that to minimize motion changes17.",
+          "We optimized assistance of the unilateral ankle exoskeleton for 10 participants (P1–P10, Supplementary Table 1) while they walked on a treadmill at a moderate speed (1.25 m s−1) in the main study."
+        ]
       }
     },
     {
@@ -9370,6 +10351,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:05Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The H\u0026E and Indian ink staining results revealed the presence of evident metastatic nodules in the lungs of the control mice, while the “HDPM@CRBCs (M + L)” treatment substantially inhibited the metastasis of primary tumours (Figure S8a).",
+          "Collectively, the above data demonstrate that HDPM@CRBCs can inhibit both primary and metastatic tumours under the control of dual external fields and possess desirable biosafety profiles."
+        ]
       }
     },
     {
@@ -9459,6 +10450,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:07Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The film robot can be driven by a low voltage of 5 V using PWM control.",
+          "During the initial 2000 repetitive motions, the amplitude decreased monotonically."
+        ]
       }
     },
     {
@@ -9537,6 +10538,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:10Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Compared to CLI and HI, AVI exhibited a significantly lower maximum overshoot (p\u003c0.001), shorter trajectory length (p\u003c0.001), and less receiver effort (p\u003c0.001).",
+          "The Friedman test result showed no significant difference in Task completion time (χ2(2)=3.364,p=0.186\u003e0.05)."
+        ]
       }
     },
     {
@@ -9630,6 +10641,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "It is easy to see from the table that some assembly combinations have a high success rate, with an assembly success rate of 90% for assembly combination 2, while the assembly success rate of some other combinations is not so high.",
+          "For each assembly combination, we tested it 30 times."
+        ]
       }
     },
     {
@@ -9719,6 +10740,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "First, the sample size was small (n=11); participants were recruited via convenience sampling; and they were all healthy, nonfrail older adults (mean CFS score 2.3).",
+          "Participants were also not blinded to the condition, which may have influenced effort or perceived exertion."
+        ]
       }
     },
     {
@@ -9797,6 +10828,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This distinction is relevant because perceived exertion in the present study was assessed only after completion of the 1MinSTS and therefore reflects end-task exertion rather than the immediate perceptual response to assistance during the early repetitions."
+        ]
       }
     },
     {
@@ -9886,6 +10926,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:25Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Sagittal-plane assistance significantly increased non-paretic propulsion from 14.5 ± 1.6% BW to 15.4 ± 1.8% BW (p = 0.0373).",
+          "Paretic propulsion did not significantly change between the No Exoskeleton (7.95 ± 1.3% BW) and Sagittal (8.62 ± 1.5% BW) conditions."
+        ]
       }
     },
     {
@@ -9975,6 +11025,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:25Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "While step width increases with abduction assistance, further studies are needed to determine whether this increase is sufficient to improve stability and balance in response to perturbations."
+        ]
       }
     },
     {
@@ -10053,6 +11112,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Though the robot was able to walk on the surface rather stably only with KA = 18 for the low friction surface, the robot could walk stably even with KA = 12 in the case of increased friction.",
+          "First, we were successful to achieve, a stable walking with a lower KH value of 12, having a peak at a lower frequency of 7.33 Hz (compared to 8.40 Hz at KH = 14 for the lower friction case)."
+        ]
       }
     },
     {
@@ -10142,6 +11211,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:28Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Accordingly, the present results should be interpreted as a best-case benchmark under well-defined laboratory conditions, whereas the results of Banaszczyk et al. reflect performance under more dynamic, multi-axis, and ecologically valid conditions.",
+          "Performance in more demanding settings—such as highly dynamic motions, complex multi-axis paths, cluttered environments, or degraded visual texture and lighting—remains outside the scope of this study and may exhibit larger errors."
+        ]
       }
     },
     {
@@ -10231,6 +11310,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For durability, the A-membrane actuator was continuously activated with a harmonic excitation of 0.3 V and 3.0 Hz over 40 days."
+        ]
       }
     },
     {
@@ -10329,6 +11417,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:39Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "It shows that the lifetime of the actuator under voltages of 3.5, 3.75, and 4.0 V are 17, 15, and 7 min, and the average actuation period during the corresponding lifetime are 40 s, 29 s and 47 s, respectively."
+        ]
       }
     },
     {
@@ -10407,6 +11504,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:44Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Five participants with chronic stroke (2 M/3F (median [min, max]) height: 168 [159, 184] cm, weight: 93 [73, 100] kg, age: 46 [42, 58] yrs) were recruited to and participated in this feasibility study (Table 1).",
+          "The plantarflexion angle in the pre-swing phase was slightly decreased, which is caused by the residual resistance in the system during push-off."
+        ]
       }
     },
     {
@@ -10496,6 +11603,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:46:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As expected, high head-tilting angles that increase with microrobot speed are observed for the uncontrolled case."
+        ]
       }
     },
     {
@@ -10574,6 +11690,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:07Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The Pearson correlation is high (r = 0.99), indicating a strong relationship between their values, although deviations from the 1:1 line are observed.",
+          "A linear regression yielded a Pearson correlation coefficient of r = 0.89 across all plots, with coefficients of 0.85, 0.90, 0.93, and 0.85 for plots B1, B3, D1, and D4, respectively, indicating a good correlation in each case."
+        ]
       }
     },
     {
@@ -10672,6 +11798,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As equivalent LET rises from 3.1 to 68.3 MeV·cm2/mg, the SEB threshold drops steeply from 1100 V to a saturated floor of approximately 500 V, reached once LET exceeds 25 MeV·cm2/mg.",
+          "At low-to-medium LET (\u003c15 MeV·cm2/mg), our TPA-derived SEB thresholds run slightly above the heavy-ion values—the gap stays within 15%."
+        ]
       }
     },
     {
@@ -10750,6 +11886,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We also make explicit what the laser method cannot do: it does not generate the displacement damage that heavy ions produce through nuclear collisions."
+        ]
       }
     },
     {
@@ -10828,6 +11973,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The selective heating capability of the material enables annealing of only the a-IGZO channels without thermal damage to the PI substrate, which is transparent to microwaves."
+        ]
       }
     },
     {
@@ -10906,6 +12060,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure 8 shows threshold voltage shift (∆VTH) when PBTS (VG = VTH0 + 2 V, VD = 0 V) and NBTS (VG = VTH0 − 2 V, VD = 0 V) are applied for 1000 s at a temperature of 25, 55 and 85 °C each, where VTH0 is the initial VTH without gate stress.",
+          "In addition, MWA reduces the threshold voltage shift for PBTS and NBTS tests under the same measurement temperature, resulting in improved stability of a-IGZO TFTs."
+        ]
       }
     },
     {
@@ -10995,6 +12159,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Besides, symmetry between the orthogonal directions was best achieved, and sub-10nm resolution is verified with the pulsed tSPL, just as expected with the standard tSPL 16, but with the advantage of expanding material compatibility with insulating substrates.",
+          "Although the pulsed tSPL presents a lower throughput, this technique allows finer resolution combined with material flexibility when compared to the standard operation."
+        ]
       }
     },
     {
@@ -11084,6 +12258,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:28Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The average classification accuracy of 93.5% is achieved for N = 100 (maximum classification accuracy of 94.6%).",
+          "To obtain the average classification accuracy, the performance evaluation was conducted on five distinct untrained networks for each N."
+        ]
       }
     },
     {
@@ -11177,6 +12361,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:30Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The VG-HEMT exhibits a Vth of 3.1 V and a high peak gm of 213 mS/mm compared with 3.6 V and 114 mS/mm in the LG-HEMT, respectively.",
+          "To verify this design, a conventional HEMT was fabricated and its output characteristics were utilized to extract the physical parameters for the subsequent TCAD simulations for the VG-HEMT design which finally exhibits a much higher output current and transconductance (gm) while displaying a better off-state electric field profile."
+        ]
       }
     },
     {
@@ -11266,6 +12460,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:33Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Compared to the PBE method, the HSE06 method provides higher bandgap values.",
+          "The other two monolayers have narrower HSE06 bandgaps, which are 0.32 eV and 0.11 eV for Ge2STe and Ge2SeTe, respectively."
+        ]
       }
     },
     {
@@ -11344,6 +12548,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:35Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Although TAS resolves the initial charge-transfer processes, the TAS signal amplitudes do not correlate with photocatalytic activity.",
+          "In contrast, the steady-state charge accumulation probed by PIAS shows a direct correspondence with hydrogen evolution, suggesting that these accumulated charges are more closely associated with the catalytically active population."
+        ]
       }
     },
     {
@@ -11433,6 +12647,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure (h) shows the transfer characteristics of β-Ga2O3 FinFETs at 300 and 2 K, showing high I ON /I OFF of 107 and 3 × 106 at a drain–source voltage (V DS ) of 5 V with the V TH of 0.74 and 1.87 V, respectively, from fitting in linear scale, as shown on the right side."
+        ]
       }
     },
     {
@@ -11522,6 +12745,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The voltage transfer characteristics (V TC ) of the inverter, as illustrated in Figure (a), reveal a high-level output voltage (V OH ) of 4.93 and 4.90 V, with a low-level output voltage (V OL ) of 0.003 and 0.02 V, respectively, resulting in a large voltage swing of about 98.5% (4.927 V/5 V) and 97.6% (4.88 V/5 V) at 300 and 2 K, respectively."
+        ]
       }
     },
     {
@@ -11600,6 +12832,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Note that the observed absorption enhancement depends on the mode characters of the reference silicon waveguide.",
+          "this measured value of 0.8 cm−1 of our BIC waveguide is ~32% of the bulk crystal absorption, aligning with the simulated 45% field penetration in the YSO crystal (see section S9)."
+        ]
       }
     },
     {
@@ -11698,6 +12940,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:45Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "With increased substrate temperatures from 25 to 300 °C, n- and p-channels still exhibit stable operation with a steady reduction of electron and hole currents, suggesting robust high-temperature operation.",
+          "While testing the device above 300 °C, the PDMS substrate suddenly deteriorates, causing the device to exhibit poor electrical characteristics."
+        ]
       }
     },
     {
@@ -11787,6 +13039,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:45Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As can be seen in this figure, with the help of the results from the three transistor parameters, we can infer that these ambipolar transistors exhibit decent long-term stability.",
+          "The threshold voltage shift (ΔVTH) after negative bias stressing for a period of 3500 s is around 11.52 V (p-channel) and 10.21 V (n-channel), respectively (Figure S5b)."
+        ]
       }
     },
     {
@@ -11885,6 +13147,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:49Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The present front-side optical model does not explicitly describe texture, light trapping, rear reflection, or rear illumination [50]; therefore, the thickness scenarios are used to test the transport and optimization framework under controlled geometrical changes.",
+          "The calibrated reference gives Jsc=39.20mA/cm2, Voc=653.1mV, a fill factor of 0.783, and an efficiency of 20.05%."
+        ]
       }
     },
     {
@@ -11967,6 +13239,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Two-dimensional (2D) device simulations were performed using the Silvaco technology computer-aided design (TCAD) toolset to analyze the device characteristics."
+        ]
       }
     },
     {
@@ -12056,6 +13337,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "When operating as a memristor, the processed device demonstrated a 70-fold improvement in DR ratio and a 4-fold increase in maximum current."
+        ]
       }
     },
     {
@@ -12145,6 +13435,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:47:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We therefore carried out iterative RESET programming on the 4 nm‐thick Sb device, achieving 12 resistance levels with ultralow drift v values (Figure 1) ranging from ≈0.0001 to ≈0.0030 (Figure 3f).",
+          "It is interesting to note that both the deeply‐aged film sample and the melt‐quenched device exhibited ultralow‐drift performances with the well‐matched v of ≈10−4–10−3 (Figure 3b,f), which is in contrast with the much larger v (≈10−3–10−1) for the as‐sputtered film sample at the initial ≈2 h aging stage."
+        ]
       }
     },
     {
@@ -12223,6 +13523,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The distinguishable resistance distributions indicate that the two resistance states can be reliably differentiated across the tested devices, although a finite device-to-device variation remains."
+        ]
       }
     },
     {
@@ -12312,6 +13621,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "the device exhibited a lower ON/OFF ratio and less stable resistance states than the Cu/Cu-DTPA/Ag device, highlighting the influence of the electrode/active-layer interface on switching performance."
+        ]
       }
     },
     {
@@ -12390,6 +13708,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As with nitrogen impurities, the CN–:C– ratio increases as the metal precursor purge time decreases.",
+          "The exact cause of the o-I phase stabilization by carbon and nitrogen impurities remains unclear and will need to be investigated further, likely driven by computation."
+        ]
       }
     },
     {
@@ -12468,6 +13796,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Increasing the metal precursor purge time reduces carbon and nitrogen impurity levels and results in larger fractions of the o-III phase and higher remanent polarizations.",
+          "When the metal precursor purge time was reduced from 90 to 3 s, the electrical properties changed from ferroelectric to antiferroelectric."
+        ]
       }
     },
     {
@@ -12546,6 +13884,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Experimental results confirm a distinct transmission response for LCP and RCP light, yielding a high extinction ratio of 21.16 dB at approximately 653 nm."
+        ]
       }
     },
     {
@@ -12635,6 +13982,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Under the assumption that the transmitted light is fully polarized, the measured maximum-to-minimum intensity ratio corresponds to an estimated DOCPest of 99.68%"
+        ]
       }
     },
     {
@@ -12724,6 +14080,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:09Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The sensor shows a linear increase in sensitivity at a low concentration (0.2–1 ng/mL) of MC-LR in 1 mM PBS.",
+          "Despite the reduced sensitivity for MC-LR observed in FTW and FYW, the data suggest that the developed EG-FET sensor is capable of selectively detecting MC-LR in actual water samples."
+        ]
       }
     },
     {
@@ -12817,6 +14183,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:15Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As indicated in the figure, the set/reset voltage of the BL memristor is +2 V/–2 V, which has been reduced by 67% compared to the SL memristor, whose set/reset voltage is +6 V/–6 V."
+        ]
       }
     },
     {
@@ -12895,6 +14270,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The photocurrent density decreased from 19.3 to 19.2 μA/cm2, demonstrating resistance to decay and oxygen degradation.",
+          "It had nearly the same current density after three months of storage in open air, indicating resistance to decay and water and oxygen degradation."
+        ]
       }
     },
     {
@@ -12973,6 +14358,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Our simulations show that PBG resonant cavities, both regular PhC cavities and the HUDS embedded cavities, featuring a 100 nm wide rectangular air slot along the waveguide can reduce the TDRWS to 0.04 nm per Kelvin.",
+          "A TDRWS of about 0.1 nm per degree temperature is hard to be avoided46."
+        ]
       }
     },
     {
@@ -13071,6 +14466,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:20Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Photocurrent retention values of 74.8, 80.6, 90.4, and 93.4% were recorded for BVO, E-BVO, MXene/BVO and MXene/E-BVO, respectively."
+        ]
       }
     },
     {
@@ -13160,6 +14564,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The sensor exhibits minimal hysteresis of 5.5%, confirming its reversibility and stability under cyclic humidity variations."
+        ]
       }
     },
     {
@@ -13238,6 +14651,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:27Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "By reducing the oxygen co-reactant pulse time from 10 s to 1 s, ALD selectivity is substantially improved for all the studied passivation layers on the NGA at the cost of a GPC reduction from 1.6 Å/cycle to 0.95 Å/cycle."
+        ]
       }
     },
     {
@@ -13316,6 +14738,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Type 1 shows the highest NL value because of the abrupt transition for the set process.",
+          "Type 3 shows a nearly similar NL, but the variation of weight update is higher than that of type 2."
+        ]
       }
     },
     {
@@ -13394,6 +14826,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:36Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The time histories and spatial distributions of final radiolysis products are readily compared for all five polymer structures, and it is clear that whether the polymer chain is random or a defined sequence has no significant influence on the spatial characteristics of the image that is formed.",
+          "If the influence of polymer spatial distributions is not discernible for a collection of 64 spurs, they will be even less so when such a large number of events accumulates to form a nanoscale image."
+        ]
       }
     },
     {
@@ -13476,6 +14918,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:43Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The lack of observable correlation between cratering and radar-wavelength surface texture is further evidenced by high-resolution Dawn FC images of Vesta at the sites of strongest and weakest BSR surface-echo reflections—i.e., the smoothest and roughest sites observed by BSR, respectively, at centimeter-to-decimeter scales.",
+          "We do not observe a correlation between surface topography at the scale of meters to tens of meters with the centimeter-to-decimeter-scale surface roughness that is observed by Dawn’s BSR investigation."
+        ]
       }
     },
     {
@@ -13565,6 +15017,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:51Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As shown in Figure 3, the convergence time of the combined GNSS post-processed PPP solutions takes about 15 min to reach the decimeter level precision, which represent a 25% improvement in comparison with the GPS-only post-processed PPP solution."
+        ]
       }
     },
     {
@@ -13654,6 +15115,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:51Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On the other hand, the use of BSSD linear combinations in post-processing mode improves the precision of the estimated positioning parameters by about 25% in comparison with the GPS-only counterpart.",
+          "As shown in Figure 6, the standard deviations of the GNSS BSSD post-processed PPP solutions are improved compared to the un-differenced post-processed PPP solutions."
+        ]
       }
     },
     {
@@ -13743,6 +15214,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Analysis of the electron measurements during this crossing revealed a downward field-aligned electron beam, with a 10 keV characteristic energy which can account for the excitation of the UV spot."
+        ]
       }
     },
     {
@@ -13821,6 +15301,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:48:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In total, 32 seeds were investigated: 16 cress seeds in the RPM device (simulated microgravity) and 16 reference seeds (1 g gravity).",
+          "For the experiments carried out at 1 g, each of the distinguished stages lasted much shorter than those for the experiments carried out with the RPM (Figure 5)."
+        ]
       }
     },
     {
@@ -13899,6 +15389,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:01Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As a result, we provide evidence that HET beam ions are less likely to recombine with cathode electrons in the plume and are instead effectively neutralized by the metal vacuum chamber walls.",
+          "That is, the recombination of beam and CEX ions with the metal chamber wall free electrons are the primary neutralization pathways in ground-based testing facilities."
+        ]
       }
     },
     {
@@ -13988,6 +15488,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:04Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After 1000 s, the tracking becomes stable, and the errors in both axes can be controlled to about 5 mm, satisfying the given 50 mm error boundary."
+        ]
       }
     },
     {
@@ -14077,6 +15586,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:09Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Although we removed one dimension from the data which decreased computation time and simplified the inputs, the accuracy has increased significantly to 87%.",
+          "Although this algorithm is slower than the mean features SVM approach, LSTM has the best performance as compared to both SVM approaches with regards to all five performance metrics."
+        ]
       }
     },
     {
@@ -14155,6 +15674,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:13Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The problem with the Galileo data is that the Galileo flight path was not planned with the goal of identifying vegetation structure and therefore had a very small phase angle."
+        ]
       }
     },
     {
@@ -14233,6 +15761,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For wild-type ES cells stored on the ISS as well as BU on the ground, the rates of total chromosome aberrations from 443 days to 1,584 days were almost at basal levels.",
+          "Since DNA repair was thought not to occur in the cells while they were frozen, DNA damage induced by space radiation would be accumulated equally both in wild-type cells and histone H2AX gene heterozygous-deficient cells."
+        ]
       }
     },
     {
@@ -14322,6 +15860,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As shown in Figure 2, assuming that the low LET proton (LET = 0.415 keV/μm) was defined as a unit of the quality factor \u003c Q \u003e = 1 (ICRP60), the RBE in MELFI on the ISS was estimated to be 1.54 acting as a surrogate for quality factor of space radiation.",
+          "The value of the quality factor as 1.54 in MELFI was lower than those measured in many points in the ISS."
+        ]
       }
     },
     {
@@ -14411,6 +15959,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "If the best weight functions are selected for both higher and lower UAV altitudes in the better-quality second flight, the mean discrepancy between the measured and estimated heights archives an accuracy of the order of 0.01 m, namely -0.02 m and -0.03 m, which is well compatible with that of the 5 Hz PPK positioning of the UAV height (Ha) [7].",
+          "The results depend on the weight functions in the least square method and the available number of GNSS satellites of better quality, so that further studies are necessary for the use in other areas and conditions, e.g., rough seas."
+        ]
       }
     },
     {
@@ -14504,6 +16062,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The average PRD across all the samples was found to be 15.0%, indicating the relative accuracy of the mass estimation using the described sensor.",
+          "While the resulting accuracy, measured as the percentage relative difference (PDR), decreased to 15.0%, the application of vibration enables the determination of the captured mass across the entire considered acquisition range."
+        ]
       }
     },
     {
@@ -14593,6 +16161,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:48Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Table 2 shows that some residuals are large and reach up to the meter-level.",
+          "The Figure 12a illustrates the distribution of the SLR residuals computed by the reduced-dynamic orbit (reject those of larger than 50 cm), and the Figure 12b illustrates the RMS values of the SLR residuals."
+        ]
       }
     },
     {
@@ -14682,6 +16260,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As is shown in Table 1 and Figure 3, Figure 4 and Figure 5, the PPP-B2b orbit correction products demonstrate good performance in the radial direction, with RMS errors of 0.063 m and 0.068 m for the GPS and BDS-3 systems, respectively.",
+          "In the along-track and cross-track directions, the orbit errors of PPP-B2b are still significantly larger than those of orbit products derived from global GNSS tracking networks."
+        ]
       }
     },
     {
@@ -14771,6 +16359,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-23T03:49:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The CNES RTS product also shows good performance, with ZTD errors within 1.7 cm for all three configurations, consistently outperforming PPP-B2b.",
+          "Among them, the GPS-only solution of PPP-B2b shows the largest estimation error, with accuracy maintained within 3 cm."
+        ]
       }
     }
   ]
