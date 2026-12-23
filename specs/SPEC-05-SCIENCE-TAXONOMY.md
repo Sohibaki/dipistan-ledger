@@ -118,6 +118,8 @@ Two new shards per build (compiled by `dipistan compile-shards`, signed by the s
   "edges": [{ "edge_id": "...", "from_entity_id": "...", "to_entity_id": "...", "relation_type": "SUBFIELD_OF", "valid_from": "2001", "valid_to": null, "claim_ids": [...] }] }
 ```
 
+`cross_domain_edges` in `taxonomy.json` lists the active relations of any type whose two entities share no domain; a domain `subgraph.json` cannot hold them, and the global graph draws them.
+
 The layout is the same deterministic ring layout as a domain subgraph: the fields are ordered by degree and then by id, so two compilations from one commit produce byte-identical shards. `degree` counts the taxonomy edges touching the field.
 
 Web routes (SPEC-03 extension):

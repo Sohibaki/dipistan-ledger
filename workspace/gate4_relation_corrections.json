@@ -1,4 +1,172 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "edge_id": "DIP-EDG-90ecb8e7e166",
+      "claim_id": "DIP-CLM-54b230d15ed2",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-2fd51f7b9352",
+      "claim_id": "DIP-CLM-229bc88657d0",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-f0441d30d56b",
+      "claim_id": "DIP-CLM-dbc5f7eee0a6",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-ad8417c7963d",
+      "claim_id": "DIP-CLM-bf52c7dd058f",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-445f2fbfa4aa",
+      "claim_id": "DIP-CLM-1ff19ec9b725",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-5ac278584d5f",
+      "claim_id": "DIP-CLM-1b53c394e6b7",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-f5d2642ce1c4",
+      "claim_id": "DIP-CLM-6f3b20e7f5b6",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-b04d2136aa6d",
+      "claim_id": "DIP-CLM-eede83b0deb2",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-9e4871f9ed37",
+      "claim_id": "DIP-CLM-b2b8f74633b0",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-aba27fb6f923",
+      "claim_id": "DIP-CLM-ede6fb8f02e3",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-6b8caafcac26",
+      "claim_id": "DIP-CLM-07b6864f4f52",
+      "reason": "The link holds; this claim states it, the old one did not."
+    },
+    {
+      "edge_id": "DIP-EDG-ce4a52cd14e2",
+      "reason": "The evidence names large language models in general, not GPT. A link to \"Large language model\" replaces this one."
+    },
+    {
+      "edge_id": "DIP-EDG-ac06bb3aa79f",
+      "reason": "The paper does not name GPT as the basis. A link to \"Large language model\" replaces this one."
+    },
+    {
+      "edge_id": "DIP-EDG-f50f54df6957",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-00df6062333a",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-69be83d2d506",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-e799fbb711a2",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-8034ed563861",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-0c5720f355d2",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-3e31360643cf",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-6b2b40bee0f4",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-c90b9e836883",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-30515d4a7e2a",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-c8fcff1f2a8b",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-f13a9dc9fe55",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-56c8fdf4db86",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-ca792a5b2a54",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-22b1083bca61",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-ac28cbc8ca9d",
+      "reason": "The paper names the transformer architecture as the basis. A link to it replaces this one."
+    },
+    {
+      "edge_id": "DIP-EDG-9ce12c8001e0",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-0d6e03738d97",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-d0133902af89",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-a42a501b8588",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-607e4c09b133",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-2e66c4156bd6",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-3e99bb4e443a",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-5e23a5454e89",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    },
+    {
+      "edge_id": "DIP-EDG-96c0e6959af2",
+      "reason": "Both ends cover liquid biopsy, so the link says nothing."
+    },
+    {
+      "edge_id": "DIP-EDG-299f84a16476",
+      "reason": "Plausible, but no sentence in its paper states this link."
+    }
+  ]
 }
