@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-1e009bfbe586",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:41Z",
-      "task_id": "DIP-TSK-20261224-0059",
-      "reasons": [
-        "every_patent_needs_a_human",
-        "name corrected: \"George C. Devol Jr.\" is listed as \"Jr George C Devol\" (source: https://en.wikipedia.org/wiki/George_Devol)"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US2988237A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B25J9/1679",
-          "B65G61/00",
-          "Y10S700/90",
-          "Y10T409/300896",
-          "Y10T409/30112"
-        ],
-        "document_hash": "sha256:4d8679fede84db794da14035b953cef1822c6f6a3a3b5639e104bd04d1de3c7b",
-        "document_kind": "granted_patent",
-        "filing_date": "1954-12-10",
-        "inventors": [
-          "George C. Devol Jr."
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1954-12-10",
-        "pub_year": 1961,
-        "publication_date": "1961-06-13",
-        "source_id": "DIP-SRC-1e009bfbe586",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Programmed article transfer",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:41Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-7b979822779f",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:45Z",
