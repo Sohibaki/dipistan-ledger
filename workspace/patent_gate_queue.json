@@ -2,55 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-796b42bb6e15",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:20Z",
-      "task_id": "DIP-TSK-20261224-0057",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US5910382A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H01M4/5825",
-          "C01B25/45",
-          "H01M10/052",
-          "H01M10/0525",
-          "H01M2004/028",
-          "Y02E60/10"
-        ],
-        "document_hash": "sha256:5766b9dd4aa91713b14366748abd2dec6c9b91404223a6aa01ccd7b789768978",
-        "document_kind": "granted_patent",
-        "filing_date": "1997-04-21",
-        "inventors": [
-          "John B. Goodenough",
-          "Akshaya K. Padhi",
-          "K. S. Nanjundaswamy",
-          "Christian Masquelier"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "The University of Texas System"
-        ],
-        "priority_date": "1996-04-23",
-        "pub_year": 1999,
-        "publication_date": "1999-06-08",
-        "source_id": "DIP-SRC-796b42bb6e15",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Cathode materials for secondary (rechargeable) lithium batteries",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:20Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-fd7bd8446af3",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:23Z",
