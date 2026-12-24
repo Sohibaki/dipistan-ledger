@@ -2,51 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-af1b5b107a99",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:37Z",
-      "task_id": "DIP-TSK-20261224-0058",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US7109593B2",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "G06N99/00",
-          "B82Y10/00",
-          "G06N10/20"
-        ],
-        "document_hash": "sha256:a47d8ce86e740a167ba2ed9baab9a39b17316307080c4ab5004e952b6bae7a72",
-        "document_kind": "granted_patent",
-        "filing_date": "2004-07-30",
-        "inventors": [
-          "Michael Freedman",
-          "Chetan Nayak",
-          "Kirill Shtengel"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Microsoft Corp"
-        ],
-        "priority_date": "2004-07-30",
-        "pub_year": 2006,
-        "publication_date": "2006-09-19",
-        "source_id": "DIP-SRC-af1b5b107a99",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Systems and methods for performing quantum computations",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:37Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-1e009bfbe586",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:41Z",
