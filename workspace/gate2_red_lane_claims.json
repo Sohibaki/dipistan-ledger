@@ -97,6 +97,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:35:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In addition, the TpPB-Fe-MSC displays an impedance phase angle of −71.3° at a frequency of 120 Hz."
+        ]
       }
     },
     {
@@ -186,6 +195,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "the electronic effect of para-substituent is mostly confined to the TS stabilization, while the energy gap between the nitrone and oxaziridine remains largely unaffected.",
+          "We note that the DSC measurements were performed in DMSO-d6 for compounds 1, 2, and 4 to prevent thermal decomposition"
+        ]
       }
     },
     {
@@ -284,6 +303,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:04Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "N-1 to N-3 present significant isomerization quantum yields of 46–49% in acetonitrile",
+          "O-3, on the other hand, exhibits rapid thermal reversion even at room temperature in solution, limiting an accurate measurement of the thermal reversion process by DSC."
+        ]
       }
     },
     {
@@ -382,6 +411,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:07Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The first discharge capacity of ARLB with HVO/G is about 271 mA h g−1 and it still maintains 73.4% after 50 cycles (199 mA h g−1)."
+        ]
       }
     },
     {
@@ -480,6 +518,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:10Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In particular, stress-limited configurations (≈40 µm) experience peak von Mises stresses approaching ∼0.7 GPa, nearing the yield thresholds of Sn-based alloy systems, which directly limits electrochemical utilization and accelerates degradation.",
+          "All simulations were performed under isothermal conditions at 298 K, while electrolyte depletion, side reactions, and SEI formation were neglected."
+        ]
       }
     },
     {
@@ -569,6 +617,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The data used is based on the University of Maryland public dataset, with a test temperature of 25 °C, relative humidity of 40 %, initial voltage of 4.16V, end voltage of 2.50V, and discharge capacity attenuation rate of 100 %."
+        ]
       }
     },
     {
@@ -658,6 +715,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:13Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The OCV at 50% SOC is 1.341 V, which is in line with the CV results in Fig. 2A."
+        ]
       }
     },
     {
@@ -765,6 +831,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:15Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After 110 cycles, the electrode maintains a high capacity of 681 mA h g−1, underscoring its robust performance under high-rate cycling conditions."
+        ]
       }
     },
     {
@@ -863,6 +938,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The supercapacitor electrode exhibited a high gravimetric capacitance of 300.7 F g–1 at 5 mV s–1."
+        ]
       }
     },
     {
@@ -961,6 +1045,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The discharge capacity even at a high rate at 3 C is observed to be 425 mAh g−1, which is five times larger than the value (81 mAh g−1) from the nano-composite cathode by simple ball milling of sulfur and carbon black [9], although they have similar initial discharge capacities at low rate of C/10."
+        ]
       }
     },
     {
@@ -1059,6 +1152,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The capacities were calculated corresponding to the total mass of the cathodes slurry described in the experimental section."
+        ]
       }
     },
     {
@@ -1157,6 +1259,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:23Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This can be seen that the MG-II composite has greater capacitance 366.3 F g−1 than other composite MG-I (328.9 F g−1), MG-III (247.5 F g−1) and the bare materials graphene (124.8 F g−1) and MXene (138.8 F g−1)"
+        ]
       }
     },
     {
@@ -1246,6 +1357,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Consequently, the Li–MgH2 (4H2) system can be expected to produce a remarkable Gtheor of 6 wt%."
+        ]
       }
     },
     {
@@ -1344,6 +1464,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:28Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This enabled the specific capacity to be increased from 50 to 90 mA h g−1 at a current density of 20 C."
+        ]
       }
     },
     {
@@ -1442,6 +1571,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:30Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For x exceeding 4, we obtained brittle solids because of an overabundance of Li(DME)TFSI crystals and phase separation."
+        ]
       }
     },
     {
@@ -1540,6 +1678,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The initial discharge capacity of the S/MoO2–CNF cathodes with MoO2–CNFs calcined at 550, 650, 750, and 850 °C were recorded as 816, 1082, 1079, and 1095 mAh g−1, respectively."
+        ]
       }
     },
     {
@@ -1638,6 +1785,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:34Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Starting from 6.4 g of the added n-Octadecane, the actual core content levelled off at around 66%."
+        ]
       }
     },
     {
@@ -1716,6 +1872,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "It can be seen that the water uptake for the simulated time increased with the increasing side chain length."
+        ]
       }
     },
     {
@@ -1814,6 +1979,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The undoped sample exhibits an initial capacity of 116.5 mAh g−1 at 1C, which decreases to 71.2 mAh g−1 after 200 cycles, corresponding to a retention of 61.1%.",
+          "The retention increases to 75.3% at x = 0.025."
+        ]
       }
     },
     {
@@ -1912,6 +2087,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:44Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "the galvanostatic cycling profiles of symmetric batteries with artificial CoSAs-CPF SEI exhibited a prominent cycling stability for 3500 h and a low voltage fluctuation of ∼40 mV."
+        ]
       }
     },
     {
@@ -1990,6 +2174,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:46Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Both hydrogen absorption and desorption processes exhibit a three-stage evolution, shifting from reaction kinetics dominance to transfer limitation.",
+          "Specifically, the validations for both temperature and hydrogen storage capacity were performed under the absorption regime with a constant inlet pressure of 0.8 MPa"
+        ]
       }
     },
     {
@@ -2097,6 +2291,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:48Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After 100 cycles, the nanosheets show a reversible capacity of 179 mA h g−1 with a capacity retention of 85%, while the agglomerated nanoparticles only have a reversible capacity of 154 mA h g−1 with 20% capacity loss."
+        ]
       }
     },
     {
@@ -2186,6 +2389,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As a result, the SDBC‐PAA‐PANI device shows a high ionic conductivity of 112.0 mS cm−1 compared to the post‐assembled construct (23.8 mS cm−1), achieving a favorable balance between the ionic conductivity and mechanical strength (Figure 5c)."
+        ]
       }
     },
     {
@@ -2293,6 +2505,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:52Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure 10(a) shows a negligible change of DSC curves compared before and after the 500th thermal cycles, where the TM and ΔHM decreased only 0.2 °C and 0.5% after the operations, respectively (Table 2)."
+        ]
       }
     },
     {
@@ -2391,6 +2612,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Future investigation should therefore involve transient simulations, including absorption kinetics, experimental validation of additively manufactured TPMS heat exchangers"
+        ]
       }
     },
     {
@@ -2480,6 +2710,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "These results indicate that the oxides are only partially removed, yet this still enhances hydrogen uptake."
+        ]
       }
     },
     {
@@ -2558,6 +2797,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:36:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The thickened 1 mm top plate, the 1 mm thick E80S20 coating, and the 1 mm thick E85S15B3 coating reduce the maximum temperature of the battery pack top plate by 16.77%, 52.16%, and 55.80%, respectively."
+        ]
       }
     },
     {
@@ -2656,6 +2904,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:02Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The Li|WSGPE | NCM811 cell delivers discharge capacities of 160.1, 147.9 and 121.4 mAh g−1 at −10 °C, −20 °C and −30 °C, respectively (Fig. 3e)."
+        ]
       }
     },
     {
@@ -2749,6 +3006,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:04Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We found that the proposed model performance on SOC estimation accuracy of the RMSE in terms of training, validation and testing are 1.1087%, 0.8661%, 0.9056% and the MAE are 0.3289%, 0.4059%, and 0.4459%, respectively."
+        ]
       }
     },
     {
@@ -2838,6 +3104,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The elastic modulus (Eg) of the pure polymer phase (PL) is only 15.6 MPa, while the incorporation of MOF particles raises the Eg of PLM to 87.6 MPa."
+        ]
       }
     },
     {
@@ -2936,6 +3211,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The electrochemical dealloying in 1 M HCl is optimized to 30 minutes, and the overpotential is reduced to 128 mV.",
+          "The overpotential for standard Pt/C electrocatalyst is also measured for comparison and has an overpotential, η10 of 42 mV."
+        ]
       }
     },
     {
@@ -3025,6 +3310,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As the Galinstan content increased from 100 wt% to 400 wt%, the crack-resistant strain increased from 380.21 ± 34.17% to 1541.75 ± 61.32% and then decreased to 1201.48 ± 81.29%; the fracture toughness increased from 21.51 ± 3.58 to 111.16 ± 8.76 and then decreased to 69.05 ± 15.47 kJ m-2"
+        ]
       }
     },
     {
@@ -3103,6 +3397,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "All three formation energies relative to the ideal phase-separation limit are positive, with values of 0.185, 0.131, and 0.077 eV per atom for BNC4, BNC6, and BNC12, respectively.",
+          "Thus, the ordered monolayers are metastable relative to the phase separation limit at 0 K, meaning that a suitable choice of molecular precursors is important to synthesize target materials."
+        ]
       }
     },
     {
@@ -3181,6 +3485,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:24Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Reducing the interlayer spacing from the equilibrium value of d = 3.50 Å down to 2.90 Å facilitates a transition from Schottky contact to Ohmic contact by effectively reducing the Φp Schottky barrier to zero."
+        ]
       }
     },
     {
@@ -3270,6 +3583,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The curve shows a well-defined peak at α = 24° (CD = 0.74), with monotonic rise and decline on either side.",
+          "As summarized in Figure , the CD reaches a maximum of 0.74 at α = 24° and decreases monotonically with increasing interlayer distance, with both trends evaluated at λ = 1000 nm."
+        ]
       }
     },
     {
@@ -3348,6 +3671,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:31Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Comparative analysis of these two cases shows that water condensation within the hexagonal pores of the COF network is responsible for the transition from the strong to weak light–matter coupling regime, the former being characterized by the presence of two polariton absorption peaks and the latter by the selective enhancement of the intrinsic absorption of the COF at the optical cavity resonant mode frequencies."
+        ]
       }
     },
     {
@@ -3426,6 +3758,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:34Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Our main result is found when tracking the thickness-dependence of the out-of-plane upper critical field Hc2, which sharply increases towards the thinner samples.",
+          "Excluding two outlying points, the dependence appears linear"
+        ]
       }
     },
     {
@@ -3542,6 +3884,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:38Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As the laser power increased from 1400 W to 1800 W, the average thickness of the FCC lamellae (λFCC) increased from 240.6 nm to 387.0 nm and 566.4 nm, respectively.",
+          "As laser power increases from 1400 W to 1600 W and 1800 W, the average microhardness decreases sequentially from 337 HV to 316 HV and 309 HV."
+        ]
       }
     },
     {
@@ -3649,6 +4001,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:43Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After 20 h of cavitation testing, the coating surface exhibited exposed BCC-phase dendritic structures due to the preferential removal of interdendritic regions, providing direct evidence that phase morphology governs cavitation erosion resistance.",
+          "Notably, all coatings demonstrate significantly higher microhardness values compared to the substrate material, with a clear trend of increasing hardness corresponding to a higher Ti content."
+        ]
       }
     },
     {
@@ -3747,6 +4109,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:49Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The optimized OPD-treated PSC with negligible hysteresis exhibits an improved PCE from 21.12% to 24.13% (Supplementary Figs. 33, 34), which is accompanied by a high fill factor (FF) of 83.78% and JSC of 22.72 mA cm−2 (Fig. 4f).",
+          "The OPD-treated device still maintains 90% of the initial PCE (T90) for more than 800 h, while the control and AD-treated devices quickly decay to 40% and 66% of their initial PCE in a very short time."
+        ]
       }
     },
     {
@@ -3836,6 +4208,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The true SAFsk size is the smallest reported in a SAF system, with a minimum diameter of dsk=12nm, substantially smaller than skyrmions in comparable multilayer systems [17, 19, 20, 31].",
+          "Using high‐sensitivity qMFM [35] and micromagnetic simulations, we confirm that the SAFsk achieved here are substantially smaller than their FM counterparts, reaching sub‐20 nm diameters, the smallest SAFsk observed to date."
+        ]
       }
     },
     {
@@ -3943,6 +4325,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:55Z"
         }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "missing_condition",
+        "confidence": 55,
+        "reason": "The 95.68% is confirmed, but only under visible light from a 350 W Xe lamp, after 60 min of dark adsorption with marked uptake, at 10 mg/L; the statement mentions neither the light nor the pre-adsorption.",
+        "evidence": [
+          "Prior to illumination, each suspension was stirred in the dark for 60 min to establish adsorption–desorption equilibrium; the pronounced dark-stage uptake by the composites"
+        ]
       }
     },
     {
@@ -4050,6 +4441,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The BET surface areas of GO, rGO-1, rGO-2, rGO-3, and rGO-4 are 325.87, 391.40, 459.12, 472.40, and 472.89 m2 g–1, respectively"
+        ]
       }
     },
     {
@@ -4148,6 +4548,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As the scan rate increases, the specific capacitance gradually decreases from 370 F g–1 at 20 mV s–1 to 290 F g–1 at 120 mV s–1, corresponding to a capacitance retention of 78.4%"
+        ]
       }
     },
     {
@@ -4246,6 +4655,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:37:59Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The maximum average ZT values of Bi2LaO4Cl and Bi3O4Cl are 1.74 and 2.20, respectively, indicating good TE conversion ability, and the out-of-plane ZT of Bi2LaO4Cl is over 4."
+        ]
       }
     },
     {
@@ -4324,6 +4742,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "During tribo-corrosion testing at 25 °C, 50 °C and 100 °C, AlCoCrFeNi2.1 HEA exhibited stable depassivation–repassivation behavior, lower COF, and an approximately one order-of-magnitude lower wear rate than DS2205 across all temperatures, loads, and frequencies investigated.",
+          "The trend in wear volume loss during tribo-corrosion was 50 °C \u003c 25 °C \u003c 100 °C for both alloys, consistent with an optimum passivation and tribological stability window near 50 °C under the present DI water conditions."
+        ]
       }
     },
     {
@@ -4413,6 +4841,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:13Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In particular, due to hardware faults, some of the qubits, and some connections between them are inactive and cannot be tuned during annealing."
+        ]
       }
     },
     {
@@ -4491,6 +4928,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Namely, we show that for such systems and at any constant temperature T \u003e 0, there exists a constant maximal interaction strength below which the corresponding purified Gibbs states can be prepared efficiently."
+        ]
       }
     },
     {
@@ -4573,6 +5019,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As expected, the speedup is more pronounced for smaller problem sizes, as in this case more problems can be solved in parallel.",
+          "For DW Advantage, a considerable speedup (on average around 20-fold) is observed over all problem sizes considered."
+        ]
       }
     },
     {
@@ -4655,6 +5111,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We observe that, on average across the graph densities considered, solving problems simultaneously causes D-Wave to find a ground state slightly less frequently than when solving them sequentially.",
+          "For DW Advantage, this phenomenon is even more pronounced."
+        ]
       }
     },
     {
@@ -4733,6 +5199,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:20Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The results are the average of multiple tests conducted for each embedding technique and topology.",
+          "This approach typically uses fewer qubits and shorter chains, making it more efficient for smaller problems."
+        ]
       }
     },
     {
@@ -4822,6 +5298,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:23Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We present a real-time decoded QEC experiment on 8 qubits with logical branching that measures the full decoding response time to be 9.6 μs, including 6.5 μs decoding time and 3.1 μs communication and control latency times, per 9 measurement rounds."
+        ]
       }
     },
     {
@@ -4900,6 +5385,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:25Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On the other side, if the error rate is above the threshold, no benefit is obtained from the fault-tolerant implementation."
+        ]
       }
     },
     {
@@ -4978,6 +5472,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:25Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On the other side, if the error rate is above the threshold, no benefit is obtained from the fault-tolerant implementation."
+        ]
       }
     },
     {
@@ -5067,6 +5570,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We observe an average SPAM fidelity of 99.98% ± 0.01% (Fig. 3e), conditional on the photon being detected (Supplementary Information).",
+          "The system exhibits high loss associated with fibre-to-chip coupling by grating couplers (about 3 dB loss), which will be overcome in future systems using edge-coupled devices (discussed below)."
+        ]
       }
     },
     {
@@ -5145,6 +5658,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:28Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We argue that the multi-exponential energy decay in our system is caused by resonant interaction of the mechanics with a handful of rapidly dephasing TLS.",
+          "Neither quasiparticles nor mechanical nonlinearity can plausibly lead to the nonexponential decay observed in our experiments."
+        ]
       }
     },
     {
@@ -5223,6 +5746,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "However, we note that, in general, extrapolating the performance of shuttling experiments over few sites to predict the performance of practical shuttling links requires caution."
+        ]
       }
     },
     {
@@ -5321,6 +5853,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:30Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The small effective mass and high uniformity of strained germanium allow for a comparatively large quantum dot spacing of 140 nm.",
+          "By including echo pulses we can extend the effective length scale to lcoh = 49 μm."
+        ]
       }
     },
     {
@@ -5410,6 +5952,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:31Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We determine a fidelity of 90.0(16)% and a purity of 91(3)%, which confirms the successful transmission of a maximally entangled state from one chip to another."
+        ]
       }
     },
     {
@@ -5488,6 +6039,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:33Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We remark that certain transformations, namely local isometries or complex conjugation of the states and measurement, do not affect the observed measurement statistics."
+        ]
       }
     },
     {
@@ -5577,6 +6137,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:35Z"
         }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "missing_condition",
+        "confidence": 68,
+        "reason": "The 22-hour jump-free run is the dataset with the extra lead shield closed (22.075 h livetime); Table 2 lists non-zero correlated rates for some pairs more than 3 mm apart with the shield open at the same underground site.",
+        "evidence": [
+          "Despite this unexplained excess, our lowest background dataset is free of correlated charge jumps at length scales above 3 mm, during approximately one day of continuous operation."
+        ]
       }
     },
     {
@@ -5666,6 +6235,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:40Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The experimental results indicate that with a 0.3-s interval time and a motion cycle time of 1.2 s, the optimal robot crawling speed is 6.65 mm/s, resulting in a relative crawling speed of 36.0×10−3 bl/s."
+        ]
       }
     },
     {
@@ -5755,6 +6333,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "While this work focused on validating connectivity and decentralized coordination through simulation, the behavior of the proposed mechanism under real-world communication constraints, such as signal interference, latency variability, and hardware limitations, remains to be investigated."
+        ]
       }
     },
     {
@@ -5848,6 +6435,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:43Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The results presented in Tables 2, 3 demonstrate that when compared with the ORB-SLAM3 system, the average improvement rates of RMSE, Median, and Mean for the four high dynamic test datasets are up to 85.70, 95.58 and 95.45%, respectively."
+        ]
       }
     },
     {
@@ -5930,6 +6526,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:46Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In terms of clarity regarding whom the robot was addressing, the proposed method scored significantly higher than the orientation-only condition, where the person was indicated solely by the robot’s orientation.",
+          "One limitation is that the participant sample in this study was skewed toward male students with information science backgrounds, which may limit the generalizability of our findings."
+        ]
       }
     },
     {
@@ -6037,6 +6643,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:48Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In Scene 3, as illustrated in Fig 18, planning time and the number of sampling points decreased by approximately 21.3% and 15.9% respectively compared to RRT*."
+        ]
       }
     },
     {
@@ -6115,6 +6730,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We could observe a similar dynamic in our simulations, but only in the absence of aggressive agents—as the latter would enforce territories that impede the resource collection of social agents."
+        ]
       }
     },
     {
@@ -6193,6 +6817,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Our results, however, do not support this scenario: we found that in scarce environments, sociality is only advantageous in the short-term.",
+          "However, in the long term, aggressive agents develop a stronger in-group bias, enabling their group members to freely explore, while protecting resources from other groups."
+        ]
       }
     },
     {
@@ -6300,6 +6934,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:51Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We obtain a positioning error of 9 cm (by making a 14 cm voxelization) in an environment with a maximum length of 45 m, which corresponds to a relative error of 0.2%."
+        ]
       }
     },
     {
@@ -6382,6 +7025,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We do not provide an empirical analysis comparing our proposed method and baseline performances to traditional navigation stack behaviors.",
+          "We expect that traditional methods would have a near-perfect navigation completion success ratio."
+        ]
       }
     },
     {
@@ -6480,6 +7133,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "A 55.56% increase in arrayed radius would enhance the lateral stiffness by 25.18% and a bending moment by 55.59% while resulting in a smaller workspace."
+        ]
       }
     },
     {
@@ -6573,6 +7235,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:38:58Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "t-tests revealed statistically significant difference (average improvement over 45%) in mean task completion times between V1 (M = 11.28, SE = 0.71) and V2 (M = 6.15, SE = 0.38) interfaces, t(15) = 6.34, p \u003c 0.00001, Figure 14."
+        ]
       }
     },
     {
@@ -6662,6 +7333,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Electrical measurements were conducted on In2O3 transistors with a planar ultrathin-body structure, where the channel thickness was first reduced from 4 to 1 nm through atomic-scale wet etching and then regrown to 4 nm by ALD, as shown in Figure a."
+        ]
       }
     },
     {
@@ -6740,6 +7420,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The V T shows a positive shift as thickness is reduced during the thinning cycles and a negative shift as thickness is increased during regrowth cycles.",
+          "The extracted V T and field-effect mobility, summarized in Figure c, show a positive V T shift from −29.7 to +26.4 V and a concurrent decrease in mobility (Figure S5a), consistent with enhanced surface and interface scattering in the ultrathin regime."
+        ]
       }
     },
     {
@@ -6838,6 +7528,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "It was found that the peak-to-peak amplitude and the frequency of the output signal at 40 V were 36.1 V and 2.63 kHz, respectively."
+        ]
       }
     },
     {
@@ -6936,6 +7635,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The energy consumption of a single pulse is less than 3 fJ at 200°C, orders of magnitude lower than those of previously reported high-temperature synaptic devices, even reaching levels equivalent to the values of room-temperature devices."
+        ]
       }
     },
     {
@@ -7025,6 +7733,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:13Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On this basis, we turn to helicity-modulated excitation, which is equivalent to unpolarized excitation, to prevent stimulated and allow spontaneous nuclear polarization only."
+        ]
       }
     },
     {
@@ -7114,6 +7831,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:14Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We reach nuclear spin temperatures as low as 200 nK, about six orders of magnitude below the bath temperature."
+        ]
       }
     },
     {
@@ -7203,6 +7929,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "From the analysis, it is evident that the crystallite size of the films increases with a rise in Sb-doping concentration and the highest crystallite size of 73 nm is obtained for 2 wt% Sb-doping.",
+          "The crystallite size of CdS film deteriorates for 3 wt% Sb-doping."
+        ]
       }
     },
     {
@@ -7281,6 +8017,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The input two-terminal measurement showed that the HEMTs processed on the heterostructure nanomembrane transferred to sapphire exhibited slightly decreased leakage current."
+        ]
       }
     },
     {
@@ -7370,6 +8115,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:23Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "We observed a shift of 19 meV between the measured peaks."
+        ]
       }
     },
     {
@@ -7557,6 +8311,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:31Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The combined effect of high α2σ and low κtot led to the maximum zT of 0.35 at 423 K for Mg1.78Cu0.02Zn1.2Sb2.",
+          "An improved PF and reduced thermal conductivity via Yb alloying showed an enhanced zT of ∼0.95 at 673 K for the Mg1.18Cu0.02Yb0.6Zn1.2Sb2."
+        ]
       }
     },
     {
@@ -7646,6 +8410,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:32Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "When the temperature ranges from −55 °C to 85 °C, the receive gain variation is limited to less than 0.8 dB, and the transmit gain variation is within 0.4 dB."
+        ]
       }
     },
     {
@@ -7753,6 +8526,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:34Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "These factors collectively result in a slightly reduced output power compared to the bare chip measurement, while still maintaining a high coupling efficiency of approximately 95%.",
+          "Before the encapsulation and coupling system was implemented, at a temperature of 298 K, the device exhibited a threshold current of approximately 1.2 A and a continuous output power of 10.1 W."
+        ]
       }
     },
     {
@@ -7842,6 +8625,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:36Z"
         }
+      },
+      "check": {
+        "by": "an independent AI checker (Claude)",
+        "code": "overstated",
+        "confidence": 66,
+        "reason": "The \u003e1000-fold gain was measured only against control devices with evaporated nickel electrodes (Figure 2c), not against conventional metal electrodes in general.",
+        "evidence": [
+          "Consistent with this picture, monolayer WSe2 p‐type FETs employing SnSe2 as the source‐side injector exhibit more than three orders of magnitude higher on‐current (I ON) than control devices with evaporated Ni electrodes, despite their similar work functions."
+        ]
       }
     },
     {
@@ -7920,6 +8712,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:37Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The initial failure modes of both cathode and anode, as well as the failure mode after 1000 h, were single neck fractures.",
+          "After 3000 h, detachment at the chip side became the primary failure mode for both the cathode and anode."
+        ]
       }
     },
     {
@@ -8009,6 +8811,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:39Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "It is found that under the size-condition of 265 nm in electrode width (equal to the wavelength of incident light) and a DR of 0.5, the anisotropy ratio (AR, defined as the ratio of the maximum to minimum polarization photocurrent) of this polarization detection reaches the optimum value of 28.8 by OR (Fig. 3f)."
+        ]
       }
     },
     {
@@ -8107,6 +8918,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:41Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Importantly, all programmed levels remain stable for more than 27 h (∼105 s) without noticeable decay (Fig. 2e), demonstrating long retention and confirming that the emission is stored as a non-volatile memristive state rather than a transient modulation effect."
+        ]
       }
     },
     {
@@ -8205,6 +9025,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:42Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Measuring the distance between the p-type (potassium content less than 3%) and n-type (potassium content more than 5%) revealed an extremely fine p–n patterning of 1 μm."
+        ]
       }
     },
     {
@@ -8294,6 +9123,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:44Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This transition was attributed to the excessive oxygen supply, which overcompensated vacancies and prevented effective rupture of conductive filaments, thereby suppressing the HRS recovery."
+        ]
       }
     },
     {
@@ -8383,6 +9221,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:46Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Figure 15b shows that the VBD of the HfO2 PP structure exhibited the highest VBD value of 564.27 V, while the Si3N4 EP and Al2O3 PP structures exhibited comparable values of 519.97 and 532.08 V, respectively.",
+          "Notably, the use of a high-k material as the 1st passivation layer at the drain–gate region, where the electric field peak occurs, resulted in a slight decrease in VBD for the PP structure compared to the HP structure."
+        ]
       }
     },
     {
@@ -8472,6 +9320,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "When the device turns on from the off state, the latch effect manifests as a subthreshold slope (SS) that is steeper than the Boltzmann limit of 60 mV per decade at 300 K.",
+          "Latching occurs during high electric field operation when the channel switches from an off-state value to a high on-state value with an almost infinite slope."
+        ]
       }
     },
     {
@@ -8550,6 +9408,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:50Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Electroluminescent (EL) micrography shows a localized latching mechanism, occurring at the widest fin among more than 1,000 fins."
+        ]
       }
     },
     {
@@ -8639,6 +9506,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:53Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For the vapor doping method, the σ of Pg32T-TT and Pg32T-2T achieved the maximum values of 1173.9 S cm−1 and 741.2 S cm−1, respectively, when exposed in vapor atmosphere for 2 minutes."
+        ]
       }
     },
     {
@@ -8728,6 +9604,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Similar data were collected for all amines tested with replicated OFET devices and measured sensitivities and a calculated limit of detection (LOD) are given in Table 1.",
+          "It is observed that the highest sensitivity among amines is to dibutylamine and the lowest is to triethylamine, while the sensitivity to alcohols was much lower."
+        ]
       }
     },
     {
@@ -8817,6 +9703,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Notably, the PCE of the INBrBCDT-b8-treated cells demonstrates an average value of 21.37 ± 0.45% for 40 cells, indicating the reproducibility of the high efficiency.",
+          "Note that all six passivators can increase the PCE of the corresponding cells, and among these, the INBrBCDT-b8 (3a)-treated cell has a PCE up to 22.20% (vs 18.09% for the reference cell)."
+        ]
       }
     },
     {
@@ -8915,6 +9811,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:39:58Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The pristine film exhibited rapid PCE decay, losing 45% of its original PCE after 1500 h.",
+          "The reference devices decayed completely (PCE ∼ 0) after 216 h of storage in an ambient atmosphere at 50% relative humidity, whereas the devices based on 3a-PSK retained 40% of their initial PCE (Figure S11b)."
+        ]
       }
     },
     {
@@ -8993,6 +9899,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "There was a non-significant effect when gravity conditions were compared (ANOVA: F(2,369) = 0.202, p = 0.818).",
+          "Although the S. desiccabilis microgravity samples reached higher mean concentrations than the microgravity non-biological controls for all REEs, the difference was not statistically significant."
+        ]
       }
     },
     {
@@ -9071,6 +9987,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:03Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "C. metallidurans did not enhance leaching of REEs."
+        ]
       }
     },
     {
@@ -9160,6 +10085,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:05Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Two of the smaller events lie outside of this range."
+        ]
       }
     },
     {
@@ -9258,6 +10192,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:06Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "After correction, the median RMSE for outboard sensor measurements is reduced from 0.457 nT to 0.014 nT",
+          "A limitation of the supervised 1D-CNN is its reliance on comprehensive training data; interference types absent from the training set may reduce correction accuracy"
+        ]
       }
     },
     {
@@ -9360,6 +10304,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "To quantitatively evaluate the fault detection capabilities for both ARAIM and IFCV, the false alarm rate (FAR) is assessed under fault-free conditions (Scheme A), while the missed detection rate (MDR) is assessed after introducing artificial faults (Schemes C and D)."
+        ]
       }
     },
     {
@@ -9449,6 +10402,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Conservativism is recommended for contingency EVA Standards with regards to allowable PICO2 to account for unknown yet possible impacts of altered gravity, reduced atmospheric pressure, and increased metabolic workload."
+        ]
       }
     },
     {
@@ -9538,6 +10500,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The peak degradation value of 3.25 dB in (C/N0)deg occurs at 32.9° N, 118.4° E (a location proximate to Nanjing, Jiangsu Province)."
+        ]
       }
     },
     {
@@ -9627,6 +10598,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Both methods provide statistically identical results for the post-impact orbital period."
+        ]
       }
     },
     {
@@ -9725,6 +10705,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The convergence time can be shorted to 1 min 9 s from 28 min 35 s.",
+          "Figure 5 shows the positioning error in north, east, and up direction for the two solutions of the selected station."
+        ]
       }
     },
     {
@@ -9803,6 +10793,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:19Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "However, limited improvement is identified in low latitude region of north and south Americas as well as the pole regions."
+        ]
       }
     },
     {
@@ -9892,6 +10891,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Here the regolith grains are considered to be equal-sized and the grain size is also assumed to be constant over depth.",
+          "Hence, the estimated grain size should have the same significance as the number-weighted grain size."
+        ]
       }
     },
     {
@@ -9981,6 +10990,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:23Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Furthermore, it was found that the smallest fraction \u003c25 µm exhibits a significantly lower flowability for both materials.",
+          "However, in comparison to ring shear measurements (Figure 9), the results are contradictory, because according to HR, the size fractions of TUBS-M show an overall more cohesive behavior."
+        ]
       }
     },
     {
@@ -10074,6 +11093,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:24Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Despite the reduction in resolution, the 2796 Å MTF satisfies the resolution criteria out to 0.41 cycles/pixel (2.47 cycles/arcsec) and the 2814 Å MTF does slightly better at 0.42 cycles/pixel (2.55 cycles/arcsec)."
+        ]
       }
     },
     {
@@ -10163,6 +11191,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:26Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "C33 and C34 displayed a bias of about 8 cm, and their STDs were both about 4 cm, as shown in Figure 6."
+        ]
       }
     },
     {
@@ -10261,6 +11298,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:27Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The 6-kW thruster operating condition did not display the same resonant characteristics at its breathing mode due to its more quiescent-like behavior"
+        ]
       }
     },
     {
@@ -10359,6 +11405,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-24T07:40:29Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "There were 241,920 epochs in estimation, and about 12.97% (31,385) epochs had a PDOP larger than 4."
+        ]
       }
     }
   ]
