@@ -2,56 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-cf5d2ecd6994",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:02Z",
-      "task_id": "DIP-TSK-20261224-0060",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3138743A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H03K3/286",
-          "H03K3/281",
-          "H10D1/43",
-          "H10D1/62",
-          "H10D1/64",
-          "H10D1/66",
-          "H10D84/00",
-          "H10D84/01",
-          "H10D84/0112",
-          "H10D84/0158"
-        ],
-        "document_hash": "sha256:5c6eb9d26e3e322e39b0163297edffa67e0b567057b1f85734e8ea56c4860793",
-        "document_kind": "granted_patent",
-        "filing_date": "1959-02-06",
-        "inventors": [
-          "Jack S Kilby"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Texas Instruments Inc"
-        ],
-        "priority_date": "1959-02-06",
-        "pub_year": 1964,
-        "publication_date": "1964-06-23",
-        "source_id": "DIP-SRC-cf5d2ecd6994",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Miniaturized electronic circuits",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:02Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-8054345075f2",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:05Z",
