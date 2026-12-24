@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-dc1fc110f356",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:00Z",
-      "task_id": "DIP-TSK-20261224-0056",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3174851A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "C22F1/006",
-          "C22C19/007",
-          "F03G7/0614",
-          "F03G7/0616",
-          "G01K5/483"
-        ],
-        "document_hash": "sha256:5781642d872581b0f5e4aa87e26dd9aaae0b40e82df1d290efd86d32345c7034",
-        "document_kind": "granted_patent",
-        "filing_date": "1961-12-01",
-        "inventors": [
-          "William J Buehler",
-          "Raymond C Wiley"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1961-12-01",
-        "pub_year": 1965,
-        "publication_date": "1965-03-23",
-        "source_id": "DIP-SRC-dc1fc110f356",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Nickel-base alloys",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:00Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-75803991eb81",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:03Z",
