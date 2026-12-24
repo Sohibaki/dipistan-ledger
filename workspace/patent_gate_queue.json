@@ -2,54 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-5a467c760581",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:17Z",
-      "task_id": "DIP-TSK-20261224-0057",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US4668595A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H01M10/05",
-          "H01M4/36",
-          "H01M4/485",
-          "H01M4/583",
-          "H01M4/587",
-          "Y02E60/10"
-        ],
-        "document_hash": "sha256:dc25ebfbefe7d82a14428ffa23a2fc96815c9d442243ae8f66a7281d64881ae9",
-        "document_kind": "granted_patent",
-        "filing_date": "1986-05-09",
-        "inventors": [
-          "Akira Yoshino",
-          "Kenichi Sanechika",
-          "Takayuki Nakajima"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Asahi Kasei Kogyo KK"
-        ],
-        "priority_date": "1985-05-10",
-        "pub_year": 1987,
-        "publication_date": "1987-05-26",
-        "source_id": "DIP-SRC-5a467c760581",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Secondary battery",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:17Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-796b42bb6e15",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:20Z",
