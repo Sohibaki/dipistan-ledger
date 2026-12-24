@@ -2,49 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-b5e61b160b2c",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:11Z",
-      "task_id": "DIP-TSK-20261224-0060",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3387286A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H10D84/813",
-          "G11C11/404",
-          "H10B12/30"
-        ],
-        "document_hash": "sha256:6ddaa71a24aabd343a57eac14765b275eb44d9f16f478006c07b14db711dfafe",
-        "document_kind": "granted_patent",
-        "filing_date": "1967-07-14",
-        "inventors": [
-          "Robert H Dennard"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "International Business Machines Corp"
-        ],
-        "priority_date": "1967-07-14",
-        "pub_year": 1968,
-        "publication_date": "1968-06-04",
-        "source_id": "DIP-SRC-b5e61b160b2c",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Field-effect transistor memory",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:11Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-ab806d963907",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:15Z",
