@@ -4325,6 +4325,1259 @@
           "verified_at": "2026-12-24T07:38:03Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-d3043de0579f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:13Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was the highest prime product",
+          "predicate_span": {
+            "start_char": 1100,
+            "end_char": 1129,
+            "surface": "was the highest prime product"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1075,
+            "end_char": 1129
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-eccfc0f57666",
+              "start_char": 1075,
+              "end_char": 1099,
+              "surface": "8,219,999 = 32,749 × 251"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8219999,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1075,
+              "end_char": 1084,
+              "surface": "8,219,999"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d3043de0579f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:acaddd3f0b86f9d9230de1377f4ad43b6d4548f998bc2a49ba71783e46a22e2c",
+            "end_char": 1195,
+            "exact_quote": "Second, we investigated the problem of actually solving encoded PF problems by running an extensive experimental evaluation on a D-Wave Advantage 4.1 quantum annealer. In the experiments we introduced different approaches to initialize the multiplier qubits and adopted several performance enhancement techniques. Overall, 8,219,999 = 32,749 × 251 was the highest prime product we were able to factorize within the limits of our QPU resources.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f200266f95af",
+            "start_char": 752
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, 8,219,999 = 32,749 × 251 was the highest prime product the researchers were able to factorize by quantum annealing within the limits of their QPU resources.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-eccfc0f57666",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0016768197272295136,
+          "nli_entailment_score": 0.9831840090731212,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-baf3de875cc6",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:14Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is gapped at any temperature",
+          "predicate_span": {
+            "start_char": 913,
+            "end_char": 941,
+            "surface": "is gapped at any temperature"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 868,
+            "end_char": 941
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-38b2217950c1",
+              "start_char": 868,
+              "end_char": 912,
+              "surface": "generator of the quantum Markovian evolution"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-baf3de875cc6",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:37a698c9b3fc8f75a98b684635634ee089c036a9b3ff1a54b19b5c61048405ae",
+            "end_char": 979,
+            "exact_quote": "We derive a bound on the mixing time for quantum Gibbs state preparation by showing that the generator of the quantum Markovian evolution is gapped at any temperature up to a maximal interaction strength.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-00bc742b3745",
+            "start_char": 775
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "For quantum Gibbs state preparation of interacting fermions on a lattice, the generator of the quantum Markovian evolution is gapped at any temperature up to a maximal interaction strength.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-38b2217950c1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004748095465810542,
+          "nli_entailment_score": 0.05169618099884964,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-49e6dc79dde7",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:18Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "may give dramatic speed-ups",
+          "predicate_span": {
+            "start_char": 1018,
+            "end_char": 1045,
+            "surface": "may give dramatic speed-ups"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1011,
+            "end_char": 1045
+          },
+          "modality_marker": {
+            "start_char": 1018,
+            "end_char": 1021,
+            "surface": "may"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bc352067aa47",
+              "start_char": 1011,
+              "end_char": 1017,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-49e6dc79dde7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:85c9d5d4ab72b462fceec0f47006af86a45cdb29d4736b2562ea4d53b4c8e59f",
+            "end_char": 1219,
+            "exact_quote": "we demonstrate that our method may give dramatic speed-ups in terms of the Time-To-Solution (TTS) metric for solving instances of the Maximum Clique problem when compared to solving each problem sequentially on the quantum annealer.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-18b73289eaae",
+            "start_char": 987
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The parallel quantum annealing method may give dramatic speed-ups in terms of the Time-To-Solution (TTS) metric for solving instances of the Maximum Clique problem when compared to solving each problem sequentially on the quantum annealer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bc352067aa47",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 20
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0062938803595652335,
+          "nli_entailment_score": 0.8031916743965676,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1e9ab0c6ab5d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:18Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "may be slightly decreased",
+          "predicate_span": {
+            "start_char": 870,
+            "end_char": 895,
+            "surface": "may be slightly decreased"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 842,
+            "end_char": 895
+          },
+          "modality_marker": {
+            "start_char": 870,
+            "end_char": 873,
+            "surface": "may"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bc352067aa47",
+              "start_char": 842,
+              "end_char": 869,
+              "surface": "individual solution quality"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1e9ab0c6ab5d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:85c9d5d4ab72b462fceec0f47006af86a45cdb29d4736b2562ea4d53b4c8e59f",
+            "end_char": 985,
+            "exact_quote": "the individual solution quality may be slightly decreased when solving several problems in parallel (as opposed to solving each problem separately)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-18b73289eaae",
+            "start_char": 838
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "On a quantum annealer, the individual solution quality may be slightly decreased when solving several problems in parallel (as opposed to solving each problem separately).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bc352067aa47",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033247488766980408,
+          "nli_entailment_score": 0.033323038855739645,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9117e5193457",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:20Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "uses fewer physical qubits",
+          "predicate_span": {
+            "start_char": 696,
+            "end_char": 722,
+            "surface": "uses fewer physical qubits"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 669,
+            "end_char": 722
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3ea270aca68b",
+              "start_char": 669,
+              "end_char": 695,
+              "surface": "Global Embedding on Zephyr"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-9117e5193457",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:00af9350eccf516c266ca01686053044b6d5082eec4b28d77f16aa847ddc96ba",
+            "end_char": 772,
+            "exact_quote": "We (i) define and report time-to-solution (TTS) rigorously, (ii) evaluate solution accuracy back in the original IK space via end-effector error and feasibility of one-hot constraints, and (iii) analyze embedding choices on Pegasus/Zephyr. On the tested two-link planar IK instances, Global Embedding on Zephyr uses fewer physical qubits and yields shorter access times than alternatives",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-61751adbb987",
+            "start_char": 385
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "On the tested two-link planar inverse kinematics (IK) instances, Global Embedding on Zephyr uses fewer physical qubits than alternatives.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3ea270aca68b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013744239118772542,
+          "nli_entailment_score": 0.9557979605909848,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b3e0e855bcb0",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:23Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrating a decoding response time",
+          "predicate_span": {
+            "start_char": 1041,
+            "end_char": 1079,
+            "surface": "demonstrating a decoding response time"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1016,
+            "end_char": 1089
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dbb24fcdfb2a",
+              "start_char": 1016,
+              "end_char": 1040,
+              "surface": "fast-feedback experiment"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9.6,
+              "unit": "μs",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1083,
+              "end_char": 1089,
+              "surface": "9.6 μs"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b3e0e855bcb0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e71be9e3f770bf6ccf938f78b240ad045e35a05491a65f634139dc7633d09581",
+            "end_char": 1126,
+            "exact_quote": "We also implement and time a fast-feedback experiment demonstrating a decoding response time of 9.6 μs for a total of 9 measurement rounds.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a7fefe5fafe4",
+            "start_char": 987
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, a fast-feedback experiment on a superconducting quantum processor was timed, demonstrating a decoding response time of 9.6 μs for a total of 9 measurement rounds.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dbb24fcdfb2a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018969439112131174,
+          "nli_entailment_score": 0.04230645529961076,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a5275bde101c",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-24T07:38:25Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is higher than that in the corresponding non-encoded circuit",
+          "predicate_span": {
+            "start_char": 1133,
+            "end_char": 1193,
+            "surface": "is higher than that in the corresponding non-encoded circuit"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1053,
+            "end_char": 1193
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1a337e29ee6a",
+              "start_char": 1053,
+              "end_char": 1082,
+              "surface": "probability of correct output"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a5275bde101c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aae7f607f6d055fcc88b92deda4834eddd5b9c6e5678f01f351b950a29c9b22a",
+            "end_char": 1194,
+            "exact_quote": "Four physical qubits are represented as the spatial modes of two entangled photons, which are used to encode two logical qubits. The experimental results clearly show that when the error rate is below the threshold, the probability of correct output in the circuit, formed with fault-tolerant gates, is higher than that in the corresponding non-encoded circuit.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d6f5d47ae54b",
+            "start_char": 833
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In an all-optical experiment, when the error rate is below the threshold, the probability of correct output in the circuit formed with fault-tolerant gates is higher than that in the corresponding non-encoded circuit.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-1a337e29ee6a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009735863290873831,
+          "nli_entailment_score": 0.937360993353016,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3de32ad76404",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:25Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is above the threshold",
+          "predicate_span": {
+            "start_char": 1228,
+            "end_char": 1250,
+            "surface": "is above the threshold"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1217,
+            "end_char": 1250
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1a337e29ee6a",
+              "start_char": 1217,
+              "end_char": 1227,
+              "surface": "error rate"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3de32ad76404",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aae7f607f6d055fcc88b92deda4834eddd5b9c6e5678f01f351b950a29c9b22a",
+            "end_char": 1314,
+            "exact_quote": "when the error rate is above the threshold, no advantage is observed in the fault-tolerant implementation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d6f5d47ae54b",
+            "start_char": 1208
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In an all-optical experiment, when the error rate is above the threshold, no advantage is observed in the fault-tolerant implementation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1a337e29ee6a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 63
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009890138696897213,
+          "nli_entailment_score": 0.3691037126982691,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ba360fead357",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:26Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrating dual-rail photonic qubits",
+          "predicate_span": {
+            "start_char": 518,
+            "end_char": 557,
+            "surface": "demonstrating dual-rail photonic qubits"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 416,
+            "end_char": 569
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6c54179c20d0",
+              "start_char": 416,
+              "end_char": 447,
+              "surface": "silicon-photonics-based modules"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 99.98,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 563,
+              "end_char": 569,
+              "surface": "99.98%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ba360fead357",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5a5f257143616d6a03466b3d633305c2838b41458d5c53e820a7498461babaf0",
+            "end_char": 905,
+            "exact_quote": "silicon-photonics-based modules to generate, manipulate, network and detect heralded photonic qubits, demonstrating dual-rail photonic qubits with 99.98% ± 0.01% state preparation and measurement fidelity, Hong–Ou–Mandel (HOM) quantum interference between independent photon sources with 99.50% ± 0.25% visibility, two-qubit fusion with 99.22% ± 0.12% fidelity and a chip-to-chip qubit interconnect with 99.72% ± 0.04% fidelity, conditional on photon detection and not accounting for loss.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ef147aba2792",
+            "start_char": 416
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, silicon-photonics-based modules were benchmarked, demonstrating dual-rail photonic qubits with 99.98% ± 0.01% state preparation and measurement fidelity, conditional on photon detection and not accounting for loss.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6c54179c20d0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004466825844861579,
+          "nli_entailment_score": 0.9575413027765887,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-02472b8cc6d5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:28Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "attribute to TLS",
+          "predicate_span": {
+            "start_char": 1171,
+            "end_char": 1187,
+            "surface": "attribute to TLS"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1108,
+            "end_char": 1187
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-85a4ad817864",
+              "start_char": 1108,
+              "end_char": 1160,
+              "surface": "state size-dependent reduction of the dephasing rate"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-02472b8cc6d5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0ebe2f7a86ec0a48b22d6236413c9eed02fdc85230ff69ff212a024b8ec6d9bd",
+            "end_char": 1188,
+            "exact_quote": "We observe nonexponential relaxation and state size-dependent reduction of the dephasing rate, which we attribute to TLS.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-beb5248c2a36",
+            "start_char": 1067
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a phononic crystal cavity measured with a superconducting qubit, the researchers observe nonexponential relaxation and state size-dependent reduction of the dephasing rate, which they attribute to TLS (two-level system defects).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-85a4ad817864",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 86
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009166422232049451,
+          "nli_entailment_score": 0.14345229612530686,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cc5fa49f7264",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:29Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be shuttled through multiple quantum dots",
+          "predicate_span": {
+            "start_char": 395,
+            "end_char": 440,
+            "surface": "can be shuttled through multiple quantum dots"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 384,
+            "end_char": 440
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1a68486eea50",
+              "start_char": 384,
+              "end_char": 394,
+              "surface": "spin qubit"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-cc5fa49f7264",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:af7f4db8833239f3b4e09b9bc01c151de68dd028728706d17814edec35951beb",
+            "end_char": 482,
+            "exact_quote": "we show that a spin qubit can be shuttled through multiple quantum dots while preserving its quantum information.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9c5d05dff7f4",
+            "start_char": 369
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "A hole spin qubit in germanium can be shuttled through multiple quantum dots while preserving its quantum information.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1a68486eea50",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0016879636483753836,
+          "nli_entailment_score": 0.05945819642196999,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5e392aa82392",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:30Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can extend to 49 microns",
+          "predicate_span": {
+            "start_char": 858,
+            "end_char": 882,
+            "surface": "can extend to 49 microns"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 755,
+            "end_char": 882
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1a68486eea50",
+              "start_char": 755,
+              "end_char": 797,
+              "surface": "coherent shuttling of superposition states"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9,
+              "unit": "microns",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 838,
+              "end_char": 847,
+              "surface": "9 microns"
+            },
+            {
+              "value": 49,
+              "unit": "microns",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 872,
+              "end_char": 882,
+              "surface": "49 microns"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5e392aa82392",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:af7f4db8833239f3b4e09b9bc01c151de68dd028728706d17814edec35951beb",
+            "end_char": 921,
+            "exact_quote": "In a minimal quantum dot chain, we accomplish the shuttling of spin basis states over effective lengths beyond 300 microns and demonstrate the coherent shuttling of superposition states over effective lengths corresponding to 9 microns, which we can extend to 49 microns by incorporating dynamical decoupling.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9c5d05dff7f4",
+            "start_char": 612
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in a minimal quantum dot chain, the coherent shuttling of superposition states of a spin qubit was demonstrated over effective lengths corresponding to 9 microns, which the researchers can extend to 49 microns by incorporating dynamical decoupling.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1a68486eea50",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0036663717965686056,
+          "nli_entailment_score": 0.9563534761373171,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ac9246ddad35",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:31Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving a fidelity",
+          "predicate_span": {
+            "start_char": 1342,
+            "end_char": 1362,
+            "surface": "achieving a fidelity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1292,
+            "end_char": 1375
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ec9e6df98fd4",
+              "start_char": 1292,
+              "end_char": 1340,
+              "surface": "full quantum state tomography on the second node"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 90,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1366,
+              "end_char": 1375,
+              "surface": "90.0(16)%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ac9246ddad35",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d93bb83c636827873d1fa2bc500b3889d42aa3b1fb15bf4eff8d6b843a4a55cb",
+            "end_char": 1376,
+            "exact_quote": "we demonstrate that we can distribute entanglement between network nodes by preparing a two-qubit cluster state on the first node and performing full quantum state tomography on the second node, achieving a fidelity of 90.0(16)%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e6a5429744c3",
+            "start_char": 1147
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, entanglement was distributed between silicon-on-insulator photonic chips by preparing a two-qubit cluster state on the first node and performing full quantum state tomography on the second node, achieving a fidelity of 90.0(16)%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ec9e6df98fd4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 40
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010455958853329433,
+          "nli_entailment_score": 0.6035291018307182,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a645e32eb191",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-24T07:38:33Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "self-tests that state",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 861,
+            "surface": "self-tests that state"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 808,
+            "end_char": 861
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0588cea2e003",
+              "start_char": 808,
+              "end_char": 834,
+              "surface": "Bell-scenario correlations"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a645e32eb191",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6b48cd8f12a16ad048a68f9249f2e2e1d91afaac9f665f88cc58c9101486f181",
+            "end_char": 927,
+            "exact_quote": "for every pure n-qubit entangled state, we give an explicit Bell-scenario correlations that self-tests that state, up to local isometries and, where relevant, complex conjugation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3124cd901ac0",
+            "start_char": 748
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "For every pure n-qubit entangled state, an explicit set of Bell-scenario correlations self-tests that state, up to local isometries and, where relevant, complex conjugation.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-0588cea2e003",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0029291446283599165,
+          "nli_entailment_score": 0.9822809771972809,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-679f9782ab35",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:35Z",
+      "task_id": "DIP-TSK-20261224-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "for over 22 consecutive hours with zero correlated charge jumps",
+          "predicate_span": {
+            "start_char": 1789,
+            "end_char": 1852,
+            "surface": "for over 22 consecutive hours with zero correlated charge jumps"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1777,
+            "end_char": 1852
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b3e2331ea1eb",
+              "start_char": 1777,
+              "end_char": 1788,
+              "surface": "four qubits"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 22,
+              "unit": "hours",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1798,
+              "end_char": 1818,
+              "surface": "22 consecutive hours"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-679f9782ab35",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:24f15de52b621670ef2a5ce751661f868e48c24be6b56cff368d2a835f8e75d8",
+            "end_char": 1894,
+            "exact_quote": "We operate four qubits for over 22 consecutive hours with zero correlated charge jumps at length scales above three millimeters.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0c59ae449c74",
+            "start_char": 1766
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study at an underground facility, four qubits were operated for over 22 consecutive hours with zero correlated charge jumps at length scales above three millimeters.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b3e2331ea1eb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018152765194803786,
+          "nli_entailment_score": 0.030616622839544354,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:35Z"
+        }
+      }
     }
   ]
 }
