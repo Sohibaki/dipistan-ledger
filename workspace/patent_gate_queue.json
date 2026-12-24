@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-33ab9b8d6c0c",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:14Z",
-      "task_id": "DIP-TSK-20261224-0057",
-      "reasons": [
-        "every_patent_needs_a_human",
-        "name corrected: \"Koichi Mizushima\" is listed as \"Koichi Mizuchima\" (source: US4357215A, same family)"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US4302518A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H01M6/18",
-          "H01B1/08",
-          "H01M4/525",
-          "Y02E60/10"
-        ],
-        "document_hash": "sha256:a02808381c7fc180cc8f54ad48c55ea4be08d0f1c51901c75dfd4d685a2401af",
-        "document_kind": "granted_patent",
-        "filing_date": "1980-03-31",
-        "inventors": [
-          "John B. Goodenough",
-          "Koichi Mizushima"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1979-04-05",
-        "pub_year": 1981,
-        "publication_date": "1981-11-24",
-        "source_id": "DIP-SRC-33ab9b8d6c0c",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Electrochemical cell with new fast ion conductors",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:14Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-5a467c760581",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:17Z",
