@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-a8dea0b0bb8b",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:06Z",
-      "task_id": "DIP-TSK-20261224-0056",
-      "reasons": [
-        "every_patent_needs_a_human",
-        "name corrected: \"Roger Bacon\" is listed as \"Bacon Roger\" (source: https://en.wikipedia.org/wiki/Carbon_fibers)"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US2957756A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H01B1/04",
-          "D01F9/12",
-          "Y10S264/19"
-        ],
-        "document_hash": "sha256:063fbd992edfd4ba66c56abcd165b174be4752c2b28da119f420825c25dc8f3e",
-        "document_kind": "granted_patent",
-        "filing_date": "1958-03-18",
-        "inventors": [
-          "Roger Bacon"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Union Carbide Corp"
-        ],
-        "priority_date": "1958-03-18",
-        "pub_year": 1960,
-        "publication_date": "1960-10-25",
-        "source_id": "DIP-SRC-a8dea0b0bb8b",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Filamentary graphite and method for producing the same",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:06Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-312f3d82bf13",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:11Z",
