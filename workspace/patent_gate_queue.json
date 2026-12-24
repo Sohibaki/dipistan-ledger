@@ -2,52 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-8054345075f2",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:05Z",
-      "task_id": "DIP-TSK-20261224-0060",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US2981877A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H10W20/40",
-          "H10D84/613",
-          "H10D99/00",
-          "Y10S148/035",
-          "Y10S148/085",
-          "Y10T29/49124"
-        ],
-        "document_hash": "sha256:1dce1b2708e9eb753cf18bdc3d7ff1c4a3d6869724749ced1716c47142f45b41",
-        "document_kind": "granted_patent",
-        "filing_date": "1959-07-30",
-        "inventors": [
-          "Robert N Noyce"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Fairchild Semiconductor Corp"
-        ],
-        "priority_date": "1959-07-30",
-        "pub_year": 1961,
-        "publication_date": "1961-04-25",
-        "source_id": "DIP-SRC-8054345075f2",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Semiconductor device-and-lead structure",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:05Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-2bc6e0f502a7",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:08Z",
