@@ -14,4 +14,5 @@ Score candidate sources deterministically using the 100-point rubric, verify ret
 ## Hard Execution Rules
 1. Exact addition is mandatory: `credibility_score` MUST equal the sum of the 5 integer sub-scores.
 2. If `retraction_check.is_retracted == true`, register with `status: "retracted"` ONLY if documenting View 06 (Graveyard); never register as an active empirical proof source.
-3. Set `access_type: "paywalled_abstract_only"` whenever full text is neither Open Access nor present in `.tmp/inbox/`. Never pretend full text was read when only an abstract was retrieved.
+3. Patents: `source_type: "patent"`, `canonical_scheme: "PATENT_ID"`, `access_type: "open_access"` and the year of publication (not of filing). The engine takes title, office and country from the document and returns inventors and original assignees.
+4. Set `access_type: "paywalled_abstract_only"` whenever full text is neither Open Access nor present in `.tmp/inbox/`. Never pretend full text was read when only an abstract was retrieved.
