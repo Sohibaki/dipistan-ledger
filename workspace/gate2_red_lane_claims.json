@@ -1,4 +1,97 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-c4d6b73f29be",
+      "kind": "claim",
+      "queued_at": "2026-12-24T06:59:48Z",
+      "task_id": "DIP-TSK-20261224-0011",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "destabilize",
+          "predicate_span": {
+            "start_char": 9857,
+            "end_char": 9868,
+            "surface": "destabilize"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 9843,
+            "end_char": 9868
+          },
+          "modality_marker": {
+            "start_char": 9846,
+            "end_char": 9856,
+            "surface": "appears to"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-05322d71b67c",
+              "start_char": 9843,
+              "end_char": 9845,
+              "surface": "Pd"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c4d6b73f29be",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:43658f8dc07ffc7bb5d1b3ce1be20f76b7e915239793aa36c84ed9d0264ccd7b",
+            "end_char": 9975,
+            "exact_quote": "In acid, Pt shows enhanced stability when combined with Co or Ni, likely due to the formation of a protective Pt-rich shell. In contrast, Pd appears to destabilize the HEA, remaining at the surface and promoting the dissolution of acid-sensitive elements like Ni and Co.",
+            "role": "evidence",
+            "section_locator": "sec-005: Introduction",
+            "source_id": "DIP-SRC-e0fed1410d76",
+            "start_char": 9705
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:43658f8dc07ffc7bb5d1b3ce1be20f76b7e915239793aa36c84ed9d0264ccd7b",
+            "end_char": 1289,
+            "exact_quote": "The stability of a representative noble-non-noble PdCuPtNiCo HEA is systematically compared with that of bimetallic Pt-based alloys (PtPd, PtNi, and PtCo) in both acidic and alkaline electrolytes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e0fed1410d76",
+            "start_char": 1093
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T06:59:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In acid, Pd appears to destabilize the PdCuPtNiCo HEA (high entropy alloy), remaining at the surface and promoting the dissolution of acid-sensitive elements like Ni and Co.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-05322d71b67c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.1869263625170127,
+          "nli_entailment_score": 0.2903629228517866,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T06:59:48Z"
+        }
+      }
+    }
+  ]
 }
