@@ -219,6 +219,235 @@
           "checked_at": "2026-12-24T21:32:06Z"
         }
       }
+    },
+    {
+      "id": "DIP-SRC-312f3d82bf13",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:11Z",
+      "task_id": "DIP-TSK-20261224-0057",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US4009052A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H01M10/36",
+          "H01M4/581",
+          "Y02E60/10"
+        ],
+        "document_hash": "sha256:2f29e5629cdb914f46ccc3eb24797d2b8bbe9b5d573ab3c75f4cc5a428e77a92",
+        "document_kind": "granted_patent",
+        "filing_date": "1976-04-05",
+        "inventors": [
+          "M. Stanley Whittingham"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Exxon Research and Engineering Co"
+        ],
+        "priority_date": "1975-02-24",
+        "pub_year": 1977,
+        "publication_date": "1977-02-22",
+        "source_id": "DIP-SRC-312f3d82bf13",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Chalcogenide battery",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-33ab9b8d6c0c",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:14Z",
+      "task_id": "DIP-TSK-20261224-0057",
+      "reasons": [
+        "every_patent_needs_a_human",
+        "name corrected: \"Koichi Mizushima\" is listed as \"Koichi Mizuchima\" (source: US4357215A, same family)"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US4302518A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H01M6/18",
+          "H01B1/08",
+          "H01M4/525",
+          "Y02E60/10"
+        ],
+        "document_hash": "sha256:a02808381c7fc180cc8f54ad48c55ea4be08d0f1c51901c75dfd4d685a2401af",
+        "document_kind": "granted_patent",
+        "filing_date": "1980-03-31",
+        "inventors": [
+          "John B. Goodenough",
+          "Koichi Mizushima"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [],
+        "priority_date": "1979-04-05",
+        "pub_year": 1981,
+        "publication_date": "1981-11-24",
+        "source_id": "DIP-SRC-33ab9b8d6c0c",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Electrochemical cell with new fast ion conductors",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-5a467c760581",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:17Z",
+      "task_id": "DIP-TSK-20261224-0057",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US4668595A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H01M10/05",
+          "H01M4/36",
+          "H01M4/485",
+          "H01M4/583",
+          "H01M4/587",
+          "Y02E60/10"
+        ],
+        "document_hash": "sha256:dc25ebfbefe7d82a14428ffa23a2fc96815c9d442243ae8f66a7281d64881ae9",
+        "document_kind": "granted_patent",
+        "filing_date": "1986-05-09",
+        "inventors": [
+          "Akira Yoshino",
+          "Kenichi Sanechika",
+          "Takayuki Nakajima"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Asahi Kasei Kogyo KK"
+        ],
+        "priority_date": "1985-05-10",
+        "pub_year": 1987,
+        "publication_date": "1987-05-26",
+        "source_id": "DIP-SRC-5a467c760581",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Secondary battery",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-796b42bb6e15",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:20Z",
+      "task_id": "DIP-TSK-20261224-0057",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US5910382A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H01M4/5825",
+          "C01B25/45",
+          "H01M10/052",
+          "H01M10/0525",
+          "H01M2004/028",
+          "Y02E60/10"
+        ],
+        "document_hash": "sha256:5766b9dd4aa91713b14366748abd2dec6c9b91404223a6aa01ccd7b789768978",
+        "document_kind": "granted_patent",
+        "filing_date": "1997-04-21",
+        "inventors": [
+          "John B. Goodenough",
+          "Akshaya K. Padhi",
+          "K. S. Nanjundaswamy",
+          "Christian Masquelier"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "The University of Texas System"
+        ],
+        "priority_date": "1996-04-23",
+        "pub_year": 1999,
+        "publication_date": "1999-06-08",
+        "source_id": "DIP-SRC-796b42bb6e15",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Cathode materials for secondary (rechargeable) lithium batteries",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-fd7bd8446af3",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:23Z",
+      "task_id": "DIP-TSK-20261224-0057",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US4786567A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H01M8/188",
+          "H01M4/86",
+          "Y02E60/50"
+        ],
+        "document_hash": "sha256:2b3ae10435976c3423574418f079b831a8284848934b83e6909370a7fa7ff5a7",
+        "document_kind": "granted_patent",
+        "filing_date": "1988-01-12",
+        "inventors": [
+          "Maria Skyllas-Kazacos",
+          "Miron Rychick",
+          "Robert Robins"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Unisearch Ltd"
+        ],
+        "priority_date": "1986-02-11",
+        "pub_year": 1988,
+        "publication_date": "1988-11-22",
+        "source_id": "DIP-SRC-fd7bd8446af3",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "All-vanadium redox battery",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:23Z"
+        }
+      }
     }
   ]
 }
