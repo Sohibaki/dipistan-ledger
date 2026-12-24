@@ -2,46 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-0736b63ca8f1",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:24Z",
-      "task_id": "DIP-TSK-20261224-0061",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US1103503A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "F02K9/94",
-          "Y10S60/915"
-        ],
-        "document_hash": "sha256:6f74eed2f7214fc0e2c88826b33b339528ef0143b4ad32585f55babf3950c4e5",
-        "document_kind": "granted_patent",
-        "filing_date": "1914-05-15",
-        "inventors": [
-          "Robert H Goddard"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1914-05-15",
-        "pub_year": 1914,
-        "publication_date": "1914-07-14",
-        "source_id": "DIP-SRC-0736b63ca8f1",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Rocket apparatus.",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:24Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-b65e6826891e",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:27Z",
