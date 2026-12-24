@@ -2,49 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-2bc6e0f502a7",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:08Z",
-      "task_id": "DIP-TSK-20261224-0060",
-      "reasons": [
-        "every_patent_needs_a_human",
-        "name corrected: \"Dawon Kahng\" is listed as \"Kahng Dawon\" (source: https://en.wikipedia.org/wiki/Dawon_Kahng)"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3102230A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H10W74/43",
-          "H10D99/00"
-        ],
-        "document_hash": "sha256:2af3fe0ab003484828f64f0fb8f2ab7561cbbf3178c307d30777ce60cd5b80e6",
-        "document_kind": "granted_patent",
-        "filing_date": "1960-05-31",
-        "inventors": [
-          "Dawon Kahng"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Bell Telephone Laboratories Inc"
-        ],
-        "priority_date": "1960-03-08",
-        "pub_year": 1963,
-        "publication_date": "1963-08-27",
-        "source_id": "DIP-SRC-2bc6e0f502a7",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Electric field controlled semiconductor device",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:08Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-b5e61b160b2c",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:11Z",
