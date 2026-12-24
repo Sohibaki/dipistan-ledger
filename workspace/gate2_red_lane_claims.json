@@ -5038,6 +5038,1057 @@
           "verified_at": "2026-12-24T13:00:17Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b56c66bd3cb3",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:29Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased in proportion to",
+          "predicate_span": {
+            "start_char": 1086,
+            "end_char": 1112,
+            "surface": "increased in proportion to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1042,
+            "end_char": 1175
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-840b918d58b7",
+              "start_char": 1042,
+              "end_char": 1058,
+              "surface": "generated stress"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.9,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1168,
+              "end_char": 1175,
+              "surface": "1.9 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b56c66bd3cb3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:183d9e26025d9f89316a4a3d8d2eb74e826a416daf865d7a59d2f12d4ad875cc",
+            "end_char": 1176,
+            "exact_quote": "The relative dielectric constant increased proportionally with the amount of CN-modified TiO2 particles, showing a value of 22 at 100 Hz. As the dielectric constant increased, the volumetric resistivity decreased; however, the dielectric breakdown strength was maintained at 95 V/mm. The generated stress of the composite elastomer increased in proportion to the relative dielectric constant, showing a maximum of 1.9 MPa.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-94f71d031449",
+            "start_char": 754
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the generated stress of the HXNBR/CN-modified and non-modified TiO2 particle composite elastomer increased in proportion to the relative dielectric constant, showing a maximum of 1.9 MPa.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-840b918d58b7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008296869208967224,
+          "nli_entailment_score": 0.9410467935645287,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-00fdf165ecc1",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:31Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed a statistically significant difference",
+          "predicate_span": {
+            "start_char": 1731,
+            "end_char": 1778,
+            "surface": "revealed a statistically significant difference"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1723,
+            "end_char": 1778
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ad14908c3526",
+              "start_char": 1723,
+              "end_char": 1730,
+              "surface": "results"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-00fdf165ecc1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7f646fa64af7e3062ff22903dade3c3aaa1b1a6e97c28d7780ab91450b44d2da",
+            "end_char": 1883,
+            "exact_quote": "The results revealed a statistically significant difference in terms of production quantity output and collisions with the robot, favoring the augmented conditions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0c6145f2577b",
+            "start_char": 1719
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a virtual reality experiment, the results revealed a statistically significant difference in terms of production quantity output and collisions with the robot, favoring the conditions with augmented communication over the non-augmented condition.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ad14908c3526",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 52
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0049914547035063185,
+          "nli_entailment_score": 0.47898217612774535,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-09e803a3b665",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:32Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have all been improved",
+          "predicate_span": {
+            "start_char": 1690,
+            "end_char": 1712,
+            "surface": "have all been improved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1677,
+            "end_char": 1712
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-984a8efa957e",
+              "start_char": 1677,
+              "end_char": 1689,
+              "surface": "jump heights"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-09e803a3b665",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8cbdd1c9c70262217393b79fcbc04e52f176a21bcfdf336af6d521fac9d38b66",
+            "end_char": 1739,
+            "exact_quote": "The jump heights have all been improved after adding the arm swing",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-559924a0d7c3",
+            "start_char": 1673
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In jumping simulations of a quadruped robot with a manipulator, the jump heights have all been improved after adding the arm swing.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-984a8efa957e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0022068366711678325,
+          "nli_entailment_score": 0.014964145968947153,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-94799bb8a11e",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:34Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated a success rate of 94.5%",
+          "predicate_span": {
+            "start_char": 1299,
+            "end_char": 1335,
+            "surface": "demonstrated a success rate of 94.5%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1250,
+            "end_char": 1335
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5c3b4ddf2876",
+              "start_char": 1250,
+              "end_char": 1270,
+              "surface": "physical experiments"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 94.5,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1330,
+              "end_char": 1335,
+              "surface": "94.5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-94799bb8a11e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:96dcf3a9640f35cb668294bd6f3cc9bba1fe91cb71f331ddcf6ded3af202dfe1",
+            "end_char": 1335,
+            "exact_quote": "We achieved image-wise detection accuracy of 99.4% and 96.7% on Cornell and Jacquard datasets, respectively. The object-wise detection accuracy reached 97.8% and 94.6% on the same datasets. Furthermore, physical experiments using the 6-DoF Elite robot demonstrated a success rate of 94.5%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8ee4ef6282a2",
+            "start_char": 1047
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, physical experiments using the 6-DoF Elite robot demonstrated a success rate of 94.5% for grasping guided by a tri-stream cross-modal fusion architecture.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5c3b4ddf2876",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029294406952004013,
+          "nli_entailment_score": 0.9521526481011002,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fdb937dfadfe",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:36Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are grasped",
+          "predicate_span": {
+            "start_char": 947,
+            "end_char": 958,
+            "surface": "are grasped"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 914,
+            "end_char": 998
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c3c80279a6ee",
+              "start_char": 917,
+              "end_char": 946,
+              "surface": "items with varying geometries"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 24,
+              "unit": "items",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 914,
+              "end_char": 922,
+              "surface": "24 items"
+            },
+            {
+              "value": 93,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 995,
+              "end_char": 998,
+              "surface": "93%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-fdb937dfadfe",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7fb3af14b62db7b39c86e0508936d3f685fee29188f584366f55f5c8c0a5d2e4",
+            "end_char": 1011,
+            "exact_quote": "24 items with varying geometries are grasped in a constrained environment with a 93% success rate",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-36bf2b3805fd",
+            "start_char": 914
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, 24 items with varying geometries are grasped by the ADAPT Hand in a constrained environment with a 93% success rate.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c3c80279a6ee",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 36
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01012163796902566,
+          "nli_entailment_score": 0.6442772165052907,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9f975d8194f1",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:37Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was ≤2.1%",
+          "predicate_span": {
+            "start_char": 1321,
+            "end_char": 1330,
+            "surface": "was ≤2.1%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1313,
+            "end_char": 1330
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f3d36525e4ca",
+              "start_char": 1313,
+              "end_char": 1320,
+              "surface": "gripper"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.1,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1325,
+              "end_char": 1330,
+              "surface": "≤2.1%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9f975d8194f1",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2f882bd454ffeb729094f7c15fb952134fa85b51feb403c8406c8a500b5efb22",
+            "end_char": 1330,
+            "exact_quote": "To analyze the gripping force and fingertip displacement, the relationship between the pressure and extension length of the soft actuator in loading state was compared with the relationship under a no-loading state. The experimental results showed that the relative error between the analytical gripping force and the measured gripping force of the gripper was ≤2.1%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ae497db21813",
+            "start_char": 964
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the relative error between the analytical gripping force and the measured gripping force of the gripper, a soft-rigid gripper actuated by a linear-extension soft pneumatic actuator, was ≤2.1%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f3d36525e4ca",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002630895418054771,
+          "nli_entailment_score": 0.9807862386646007,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3c39c8f77ea8",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:39Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased from 85.5%",
+          "predicate_span": {
+            "start_char": 934,
+            "end_char": 954,
+            "surface": "increased from 85.5%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 901,
+            "end_char": 976
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d747f5f337a0",
+              "start_char": 901,
+              "end_char": 933,
+              "surface": "accuracy of grasp classification"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 85.5,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 949,
+              "end_char": 954,
+              "surface": "85.5%"
+            },
+            {
+              "value": 90.06,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 970,
+              "end_char": 976,
+              "surface": "90.06%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3c39c8f77ea8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a06422581c8192782ef9f4566cec5033ec579367e2d15ed9e41cd0fbc1be3565",
+            "end_char": 990,
+            "exact_quote": "After the integration, the accuracy of grasp classification increased from 85.5% (only sEMG) to 90.06% (integrated).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-93a8f383b824",
+            "start_char": 874
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, after the integration of visual results with sEMG data, the accuracy of grasp classification increased from 85.5% (only sEMG) to 90.06% (integrated).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d747f5f337a0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 20
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007859316140554788,
+          "nli_entailment_score": 0.7952090598574871,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-facdef206504",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:40Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was",
+          "predicate_span": {
+            "start_char": 978,
+            "end_char": 981,
+            "surface": "was"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 957,
+            "end_char": 1040
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5ba9701f5365",
+              "start_char": 957,
+              "end_char": 977,
+              "surface": "mean placement error"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.56,
+              "unit": "mm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 982,
+              "end_char": 986,
+              "surface": "0.56"
+            },
+            {
+              "value": 1.77,
+              "unit": "mm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1036,
+              "end_char": 1040,
+              "surface": "1.77"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-facdef206504",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9b8fbb17f6c139913eea505f9fb9fbd2060a5179879c7c4655631c14976382fd",
+            "end_char": 1077,
+            "exact_quote": "In phantom experiments the mean placement error was 0.56± 0.21 mm (measured by the navigation system) vs. 1.77 ± 0.13 mm (measured by image fusion)",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-e285fac172d4",
+            "start_char": 930
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in phantom experiments of robotic skull base biopsy, the mean placement error was 0.56 mm (measured by the navigation system) vs. 1.77 mm (measured by image fusion).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5ba9701f5365",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 73
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00557718556101531,
+          "nli_entailment_score": 0.26959475053688803,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-886b8608cf2d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:41Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was better",
+          "predicate_span": {
+            "start_char": 1197,
+            "end_char": 1207,
+            "surface": "was better"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1188,
+            "end_char": 1207
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5ba9701f5365",
+              "start_char": 1188,
+              "end_char": 1196,
+              "surface": "Accuracy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-886b8608cf2d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9b8fbb17f6c139913eea505f9fb9fbd2060a5179879c7c4655631c14976382fd",
+            "end_char": 1233,
+            "exact_quote": "Accuracy was better in the phantom experiment",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-e285fac172d4",
+            "start_char": 1188
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Accuracy was better in the phantom experiment than in the cadaveric study for robot-assisted skull base biopsy.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5ba9701f5365",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0018989122801179364,
+          "nli_entailment_score": 0.029624386683940004,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7c30eec8da1a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:44Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was 0.25N",
+          "predicate_span": {
+            "start_char": 1211,
+            "end_char": 1220,
+            "surface": "was 0.25N"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1184,
+            "end_char": 1220
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6d997c54ed43",
+              "start_char": 1184,
+              "end_char": 1210,
+              "surface": "force with the novel robot"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.25,
+              "unit": "N",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1215,
+              "end_char": 1220,
+              "surface": "0.25N"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7c30eec8da1a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea20fa253848998b233aedfe0a6558e77c1887a2ee0b9e7df7f09ad52fbe077c",
+            "end_char": 1229,
+            "exact_quote": "Nine clinical endoscopists (4M:5F, 5 non-expert, 4 expert) were recruited. Average force with the novel robot was 0.25N (rectum)",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-643b77f0b832",
+            "start_char": 1101
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the average force with the novel robot, a soft robotic colonoscope passed through a colon phantom, was 0.25N (rectum).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6d997c54ed43",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0036948595534320094,
+          "nli_entailment_score": 0.8887417383321055,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b52a82b1ab9f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:44Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was 2.82N",
+          "predicate_span": {
+            "start_char": 1299,
+            "end_char": 1308,
+            "surface": "was 2.82N"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1259,
+            "end_char": 1308
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-38b26a475c58",
+              "start_char": 1259,
+              "end_char": 1298,
+              "surface": "force applied with standard colonoscopy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.82,
+              "unit": "N",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1303,
+              "end_char": 1308,
+              "surface": "2.82N"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b52a82b1ab9f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea20fa253848998b233aedfe0a6558e77c1887a2ee0b9e7df7f09ad52fbe077c",
+            "end_char": 1317,
+            "exact_quote": "Average force with the novel robot was 0.25N (rectum) and 0.19N (sigmoid). Average force applied with standard colonoscopy was 2.82N (rectum)",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-643b77f0b832",
+            "start_char": 1176
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, the average force applied with standard colonoscopy was 2.82N (rectum) in a colon phantom.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-38b26a475c58",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0068368899468074715,
+          "nli_entailment_score": 0.910044003089848,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fdb0fc0a8b3b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:44Z",
+      "task_id": "DIP-TSK-20261224-0045",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is longer",
+          "predicate_span": {
+            "start_char": 1562,
+            "end_char": 1571,
+            "surface": "is longer"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1551,
+            "end_char": 1571
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6d997c54ed43",
+              "start_char": 1551,
+              "end_char": 1561,
+              "surface": "time taken"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fdb0fc0a8b3b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea20fa253848998b233aedfe0a6558e77c1887a2ee0b9e7df7f09ad52fbe077c",
+            "end_char": 1637,
+            "exact_quote": "Currently time taken is longer with the novel robot, which is attributable to the learning curve",
+            "role": "evidence",
+            "section_locator": "sec-006: Conclusions",
+            "source_id": "DIP-SRC-643b77f0b832",
+            "start_char": 1541
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In passes through a colon phantom, the time taken is longer with the novel robot, a soft robotic colonoscope, than with a standard colonoscope.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6d997c54ed43",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0127292930239382,
+          "nli_entailment_score": 0.07484714572762348,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:44Z"
+        }
+      }
     }
   ]
 }
