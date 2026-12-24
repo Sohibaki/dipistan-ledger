@@ -2,48 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-7b979822779f",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:45Z",
-      "task_id": "DIP-TSK-20261224-0059",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US4341502A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B25J9/107",
-          "B23P19/04",
-          "Y10S414/13",
-          "Y10T74/20207"
-        ],
-        "document_hash": "sha256:55fdb76aa89cbe4b5ab762896591cab46ade7ea6fd6e761284ff500456ffe03b",
-        "document_kind": "granted_patent",
-        "filing_date": "1980-03-24",
-        "inventors": [
-          "Hiroshi Makino"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1979-10-12",
-        "pub_year": 1982,
-        "publication_date": "1982-07-27",
-        "source_id": "DIP-SRC-7b979822779f",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Assembly robot",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:45Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-cba771291b42",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:48Z",
