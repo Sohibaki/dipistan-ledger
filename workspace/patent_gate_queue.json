@@ -2,59 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-c11aaeecf1f7",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:54Z",
-      "task_id": "DIP-TSK-20261224-0059",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US6883201B2",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "A47L5/30",
-          "A47L11/282",
-          "A47L11/4061",
-          "A47L11/4066",
-          "A47L5/34",
-          "A47L7/02",
-          "A47L9/009",
-          "A47L9/0411",
-          "A47L9/0477",
-          "A47L9/0494"
-        ],
-        "document_hash": "sha256:3c876c2d7bef8d76202d317a7a2bcba7f8a4c07c14abfb6cedfc0eb5fc6e9eda",
-        "document_kind": "granted_patent",
-        "filing_date": "2002-12-16",
-        "inventors": [
-          "Joseph L. Jones",
-          "Newton E. Mack",
-          "David M. Nugent",
-          "Paul E. Sandin"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "iRobot Corp"
-        ],
-        "priority_date": "2002-01-03",
-        "pub_year": 2005,
-        "publication_date": "2005-04-26",
-        "source_id": "DIP-SRC-c11aaeecf1f7",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Autonomous floor-cleaning robot",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:54Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-ff3fd754edbe",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:59Z",
