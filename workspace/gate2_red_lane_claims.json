@@ -4461,6 +4461,583 @@
           "verified_at": "2026-12-24T12:59:31Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-00db66dc1f67",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:48Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "sometimes led to an energy",
+          "predicate_span": {
+            "start_char": 1635,
+            "end_char": 1661,
+            "surface": "sometimes led to an energy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1609,
+            "end_char": 1661
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7035b69ef007",
+              "start_char": 1609,
+              "end_char": 1634,
+              "surface": "four optimization methods"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-00db66dc1f67",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:dc8e6b6fd217d285aebfa0b842c07af36989509d61a26466d1d9737a85c347c5",
+            "end_char": 1729,
+            "exact_quote": "All four optimization methods sometimes led to an energy that corresponded to an excited state rather than the ground state.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-89176fa707a3",
+            "start_char": 1605
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In simulated quantum-computer calculations of the hydrogen molecule, all four optimization methods sometimes led to an energy that corresponded to an excited state rather than the ground state.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7035b69ef007",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002385739711535028,
+          "nli_entailment_score": 0.016695881468621724,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1b1586045f57",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:55Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "undergoes coherent Rabi-like oscillations",
+          "predicate_span": {
+            "start_char": 732,
+            "end_char": 773,
+            "surface": "undergoes coherent Rabi-like oscillations"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 711,
+            "end_char": 773
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-54021aa27727",
+              "start_char": 711,
+              "end_char": 731,
+              "surface": "population inversion"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-1b1586045f57",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9c8b109a796f2ad3d0149b1269cbd94128d5bee83aadd777ab833b5f8394df6a",
+            "end_char": 834,
+            "exact_quote": "In the limit of weak nonlinearity, when all qubits are initially prepared in either the clockwise or counterclockwise persistent current state, population inversion undergoes coherent Rabi-like oscillations, with a complete transfer between these two opposite states.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-acfa90a8d14c",
+            "start_char": 567
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In calculations for a flux-qubit metamaterial, in the limit of weak nonlinearity, when all qubits start in either the clockwise or counterclockwise persistent current state, population inversion undergoes coherent Rabi-like oscillations, with a complete transfer between these two opposite states.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-54021aa27727",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 28
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00932731017744403,
+          "nli_entailment_score": 0.722582286105794,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-11c1d4b0703c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:58Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperform the classical models",
+          "predicate_span": {
+            "start_char": 1345,
+            "end_char": 1376,
+            "surface": "outperform the classical models"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1331,
+            "end_char": 1393
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e72677c8365a",
+              "start_char": 1331,
+              "end_char": 1344,
+              "surface": "hybrid models"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 14.8,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1388,
+              "end_char": 1393,
+              "surface": "14.8%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-11c1d4b0703c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:697dc7fce135f7461c415e1ce9353dd7a279ef06475c49a02e180a23f7f59f7f",
+            "end_char": 1433,
+            "exact_quote": "the hybrid models outperform the classical models with up to 14.8% improvement in mean squared error (MSE)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4f73c5d2e471",
+            "start_char": 1327
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, on an unseen test set of laser speckle data, with quantum circuits run on a simulator, the hybrid models outperform the classical models with up to 14.8% improvement in mean squared error (MSE).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e72677c8365a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006075763379352395,
+          "nli_entailment_score": 0.14902613479519985,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-806d3435dec4",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:03Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduces crosstalk",
+          "predicate_span": {
+            "start_char": 954,
+            "end_char": 971,
+            "surface": "reduces crosstalk"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 864,
+            "end_char": 971
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5dc1a4026a03",
+              "start_char": 864,
+              "end_char": 903,
+              "surface": "configuration with three-hole occupancy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-806d3435dec4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d3edd284487e5b53f85cd6dee7269ef3e2066de008e89afd2a52c7021579c82a",
+            "end_char": 1076,
+            "exact_quote": "the configuration with three-hole occupancy driven by the associated quantum dot plunger gate reduces crosstalk, lowering it by an average factor of 2.5 to nearest neighbours, compared to single-hole plunger driving.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e2e328e1ccf3",
+            "start_char": 860
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a two-dimensional germanium qubit array, the configuration with three-hole occupancy driven by the associated quantum dot plunger gate reduces crosstalk to nearest neighbours, compared to single-hole plunger driving.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5dc1a4026a03",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.03631326707774037,
+          "nli_entailment_score": 0.16866907747235327,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-487899131f6d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:07Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "remain meaningful only at reasonable circuit depths",
+          "predicate_span": {
+            "start_char": 1508,
+            "end_char": 1559,
+            "surface": "remain meaningful only at reasonable circuit depths"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1444,
+            "end_char": 1583
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c8d0869d1627",
+              "start_char": 1444,
+              "end_char": 1452,
+              "surface": "energies"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15,
+              "unit": "circuit depth",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1561,
+              "end_char": 1571,
+              "surface": "depth = 15"
+            },
+            {
+              "value": 21,
+              "unit": "gates",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1573,
+              "end_char": 1583,
+              "surface": "gates = 21"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-487899131f6d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d439b21b7bf7cb94ee3ecb4083554e8c47116f8ee5313b32b92b7dcb958efc5f",
+            "end_char": 1585,
+            "exact_quote": "the energies predicted using these methods on real quantum hardware remain meaningful only at reasonable circuit depths (depth = 15, gates = 21).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-718f245f5710",
+            "start_char": 1440
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study of the hydrogen molecule, the energies predicted using the DNN-VQE methods on real quantum hardware remain meaningful only at reasonable circuit depths (depth = 15, gates = 21).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c8d0869d1627",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011423393368000176,
+          "nli_entailment_score": 0.07498721890384615,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:07Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-069653681ce1",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:14Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "does not match the Kibble-Zurek expectation",
+          "predicate_span": {
+            "start_char": 1148,
+            "end_char": 1191,
+            "surface": "does not match the Kibble-Zurek expectation"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1131,
+            "end_char": 1191
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8f3bd5a6bc33",
+              "start_char": 1131,
+              "end_char": 1147,
+              "surface": "scaling exponent"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-069653681ce1",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:155056d23b754dc85499290cf067ad18fd208b293b3565ae780212c08739cad0",
+            "end_char": 1192,
+            "exact_quote": "on the Villain model, the scaling exponent does not match the Kibble-Zurek expectation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-949e9f656a7c",
+            "start_char": 1105
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In quench simulations with a superconducting quantum annealer on the Villain model, the scaling exponent does not match the Kibble-Zurek expectation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8f3bd5a6bc33",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 88
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.029059935559212855,
+          "nli_entailment_score": 0.11697914276962669,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0d0b35963bb7",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:17Z",
+      "task_id": "DIP-TSK-20261224-0044",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are dangerously close to a phase",
+          "predicate_span": {
+            "start_char": 979,
+            "end_char": 1011,
+            "surface": "are dangerously close to a phase"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 959,
+            "end_char": 1011
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a55e030f82e2",
+              "start_char": 959,
+              "end_char": 978,
+              "surface": "computing platforms"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0d0b35963bb7",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19fe8fd97906b7bacffeeba03ae27ebf28a534f2f2494462e7c6a019f58c3d48",
+            "end_char": 1051,
+            "exact_quote": "some of these computing platforms are dangerously close to a phase of uncontrollable chaotic fluctuations.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d7273f1a809f",
+            "start_char": 945
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In calculations with system parameters relevant to current transmon quantum processors, some of these computing platforms are dangerously close to a phase of uncontrollable chaotic fluctuations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a55e030f82e2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0029524509482353784,
+          "nli_entailment_score": 0.09671779276065544,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:17Z"
+        }
+      }
     }
   ]
 }
