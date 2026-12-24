@@ -1100,6 +1100,416 @@
           "verified_at": "2026-12-24T22:43:37Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-2c680c2533ed",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:41Z",
+      "task_id": "DIP-TSK-20261224-0071",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "recorded on",
+          "predicate_span": {
+            "start_char": 8407,
+            "end_char": 8418,
+            "surface": "recorded on"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 8376,
+            "end_char": 8418
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a6a214d53132",
+              "start_char": 8376,
+              "end_char": 8389,
+              "surface": "transfer head"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-2c680c2533ed",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4d8679fede84db794da14035b953cef1822c6f6a3a3b5639e104bd04d1de3c7b",
+            "end_char": 8534,
+            "exact_quote": "The sequence of position codes that the transfer head is to assume are recorded on the program controller in accordance with the positions that the transfer head is to assume in its operating cycle.",
+            "role": "evidence",
+            "section_locator": "sec-002: Description",
+            "source_id": "DIP-SRC-1e009bfbe586",
+            "start_char": 8336
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "US patent 2,988,237 (George C. Devol Jr., 1961) describes an article transfer machine in which the sequence of position codes that the transfer head is to assume is recorded on a program controller.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a6a214d53132",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013105859466807451,
+          "nli_entailment_score": 0.0535730710215333,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0ebaaf813cfd",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:43Z",
+      "task_id": "DIP-TSK-20261224-0071",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "includes",
+          "predicate_span": {
+            "start_char": 44,
+            "end_char": 52,
+            "surface": "includes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 29,
+            "end_char": 52
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-39f092af1654",
+              "start_char": 29,
+              "end_char": 43,
+              "surface": "assembly robot"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-0ebaaf813cfd",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:55fdb76aa89cbe4b5ab762896591cab46ade7ea6fd6e761284ff500456ffe03b",
+            "end_char": 113,
+            "exact_quote": "An assembly robot includes a quadrilateral link mechanism formed by plurality of links.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7b979822779f",
+            "start_char": 26
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "US patent 4,341,502 (Hiroshi Makino, 1982) describes an assembly robot that includes a quadrilateral link mechanism formed by a plurality of links.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-39f092af1654",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002621724502418468,
+          "nli_entailment_score": 0.013103131273185957,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bdbfa0bc08f9",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:47Z",
+      "task_id": "DIP-TSK-20261224-0071",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "remains in parallel",
+          "predicate_span": {
+            "start_char": 23047,
+            "end_char": 23066,
+            "surface": "remains in parallel"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 23030,
+            "end_char": 23066
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4642048b694b",
+              "start_char": 23030,
+              "end_char": 23044,
+              "surface": "movable member"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-bdbfa0bc08f9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:163ad7301f26fd770833bfef6ea8b44c89a76ac9aa3c5bf7a24b2f8a67d0f144",
+            "end_char": 23120,
+            "exact_quote": "The result is that the movable member 8 remains in parallel with itself, whatever the motions of the control arms",
+            "role": "evidence",
+            "section_locator": "sec-008: DESCRIPTION OF THE PREFERRED EMBODIMENTS",
+            "source_id": "DIP-SRC-cba771291b42",
+            "start_char": 23007
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "US patent 4,976,582 (Reymond Clavel, 1990) describes a device in which a movable member remains in parallel with itself whatever the motions of the control arms that move it.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4642048b694b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005547449545932566,
+          "nli_entailment_score": 0.032854344594082145,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-61f9cfe512c6",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:50Z",
+      "task_id": "DIP-TSK-20261224-0071",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "transforms",
+          "predicate_span": {
+            "start_char": 731,
+            "end_char": 741,
+            "surface": "transforms"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 721,
+            "end_char": 741
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e988f044e7e4",
+              "start_char": 721,
+              "end_char": 730,
+              "surface": "processor"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-61f9cfe512c6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f25430c63e422388044304917a02686529184025abea29b4073b8e34d38a5e61",
+            "end_char": 795,
+            "exact_quote": "a processor transforms the viewable real-time image into a perspective image",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-54a4f8fe9aec",
+            "start_char": 719
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f25430c63e422388044304917a02686529184025abea29b4073b8e34d38a5e61",
+            "end_char": 233,
+            "exact_quote": "by an operator from an operator's station, such as in a remote surgical system",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-54a4f8fe9aec",
+            "start_char": 155
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "US patent 5,631,973 (Philip S. Green, 1997) describes a telemanipulation system, such as a remote surgical system, in which a processor transforms the viewable real-time image into a perspective image.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e988f044e7e4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006410243034132511,
+          "nli_entailment_score": 0.01260911215014081,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0476af0b9dee",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:53Z",
+      "task_id": "DIP-TSK-20261224-0071",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "includes",
+          "predicate_span": {
+            "start_char": 481,
+            "end_char": 489,
+            "surface": "includes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 441,
+            "end_char": 489
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d6dde25d5cd1",
+              "start_char": 441,
+              "end_char": 472,
+              "surface": "autonomous floor-cleaning robot"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-0476af0b9dee",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c876c2d7bef8d76202d317a7a2bcba7f8a4c07c14abfb6cedfc0eb5fc6e9eda",
+            "end_char": 621,
+            "exact_quote": "The autonomous floor-cleaning robot further includes a side brush assembly for directing particulates outside the envelope of the robot into the self-adjusting cleaning head subsystem.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c11aaeecf1f7",
+            "start_char": 437
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:53Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "US patent 6,883,201 (Joseph L. Jones and others, 2005) describes an autonomous floor-cleaning robot that includes a side brush assembly for directing particulates outside the envelope of the robot into the cleaning head subsystem.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d6dde25d5cd1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004078261914727618,
+          "nli_entailment_score": 0.008552703245315364,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:53Z"
+        }
+      }
     }
   ]
 }
