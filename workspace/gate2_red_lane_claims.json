@@ -9128,6 +9128,1713 @@
           "verified_at": "2026-12-24T11:23:07Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b146ec1ae87b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:13Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly influence",
+          "predicate_span": {
+            "start_char": 916,
+            "end_char": 939,
+            "surface": "significantly influence"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 837,
+            "end_char": 939
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bea4b7766b85",
+              "start_char": 837,
+              "end_char": 915,
+              "surface": "sliding friction coefficient, rolling friction coefficient, and surface energy"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b146ec1ae87b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b65c7f11752ab4acf42bd66b9b3ce1c9f594ac46a36813d017313b484fdd9ca0",
+            "end_char": 958,
+            "exact_quote": "the sliding friction coefficient, rolling friction coefficient, and surface energy significantly influence the simulation AoR",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d24a1c2bb3e8",
+            "start_char": 833
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In discrete element simulations of a high-fidelity lunar regolith simulant, the sliding friction coefficient, rolling friction coefficient, and surface energy significantly influence the simulation AoR (angle of repose).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bea4b7766b85",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 72
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013657313753885934,
+          "nli_entailment_score": 0.27621262922210704,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d053eacb0752",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:14Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showing an error of",
+          "predicate_span": {
+            "start_char": 1316,
+            "end_char": 1335,
+            "surface": "showing an error of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1293,
+            "end_char": 1340
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-82504beb2be8",
+              "start_char": 1293,
+              "end_char": 1314,
+              "surface": "lifting cylinder test"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6.3,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1336,
+              "end_char": 1340,
+              "surface": "6.3%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d053eacb0752",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b65c7f11752ab4acf42bd66b9b3ce1c9f594ac46a36813d017313b484fdd9ca0",
+            "end_char": 1388,
+            "exact_quote": "the calibrated mesoscopic parameters were validated through a lifting cylinder test, showing an error of 6.3% between the simulation and experimental results",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d24a1c2bb3e8",
+            "start_char": 1231
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the calibrated mesoscopic parameters for the IRSM-1 lunar regolith simulant were validated through a lifting cylinder test, showing an error of 6.3% between the simulation and experimental results.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-82504beb2be8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00465983080402123,
+          "nli_entailment_score": 0.09891267287625544,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-862d533ba31b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:15Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed distinct changes in microbial metabolism in space",
+          "predicate_span": {
+            "start_char": 826,
+            "end_char": 884,
+            "surface": "revealed distinct changes in microbial metabolism in space"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 806,
+            "end_char": 884
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f285e331b2b1",
+              "start_char": 806,
+              "end_char": 825,
+              "surface": "etabolomic analysis"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-862d533ba31b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:51a2e0f684b940ad8ea5d1f52535189b28d24364ce7f90c6efbde8f8a70eab1a",
+            "end_char": 967,
+            "exact_quote": "Metabolomic analysis revealed distinct changes in microbial metabolism in space, particularly for P. simplicissimum, with increased production of carboxylic acids",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bb6de18b0e3d",
+            "start_char": 805
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the BioAsteroid experiment, metabolomic analysis revealed distinct changes in microbial metabolism in space, particularly for P. simplicissimum, with increased production of carboxylic acids.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f285e331b2b1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0063227716514969,
+          "nli_entailment_score": 0.19619835559052318,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fae80289c17a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:17Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was mitigated by",
+          "predicate_span": {
+            "start_char": 1036,
+            "end_char": 1052,
+            "surface": "was mitigated by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1026,
+            "end_char": 1074
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-69e8bde0c4b4",
+              "start_char": 1026,
+              "end_char": 1035,
+              "surface": "multipath"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 17,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1067,
+              "end_char": 1074,
+              "surface": "17%–36%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-fae80289c17a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b6127069397fe2f964e5af1135327e6355fa0c1aa3bcdf6f7242313612e7536a",
+            "end_char": 1241,
+            "exact_quote": "the multipath was mitigated by approximately 17%–36% on all available frequencies of BeiDou Navigation Satellite System (BDS), Global Positioning System (GPS), and Global Navigation Satellite System (GLONASS) satellites",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e519eac39d10",
+            "start_char": 1022
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of a wave-absorbing shield at two GNSS stations, the multipath was mitigated by approximately 17%–36% on all available frequencies of BeiDou (BDS), GPS, and GLONASS satellites.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-69e8bde0c4b4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008269672306972172,
+          "nli_entailment_score": 0.932372891582701,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a01102fa548b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:19Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "fell by",
+          "predicate_span": {
+            "start_char": 1036,
+            "end_char": 1043,
+            "surface": "fell by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1000,
+            "end_char": 1049
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-acf20fc79014",
+              "start_char": 1000,
+              "end_char": 1035,
+              "surface": "visible satellite count for B1I/B3I"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 32.2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1044,
+              "end_char": 1049,
+              "surface": "32.2%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a01102fa548b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:796e399448b6a721ffd1ad70bd74ce6691ef51e2a78db6d4b52fa511e8b1b964",
+            "end_char": 1049,
+            "exact_quote": "in the Asia-Pacific region, the visible satellite count for B1I/B3I fell by 32.2%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3e0b8d852e90",
+            "start_char": 968
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of the April 2026 on-orbit upgrade of the BeiDou Navigation Satellite System, in the Asia-Pacific region, the visible satellite count for B1I/B3I fell by 32.2%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-acf20fc79014",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.02806646395400985,
+          "nli_entailment_score": 0.09761499987194373,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e100ea459450",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:19Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "improved by",
+          "predicate_span": {
+            "start_char": 1185,
+            "end_char": 1196,
+            "surface": "improved by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1170,
+            "end_char": 1201
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d5ff73cd1da0",
+              "start_char": 1170,
+              "end_char": 1184,
+              "surface": "MEO satellites"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8.4,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1197,
+              "end_char": 1201,
+              "surface": "8.4%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e100ea459450",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:796e399448b6a721ffd1ad70bd74ce6691ef51e2a78db6d4b52fa511e8b1b964",
+            "end_char": 1201,
+            "exact_quote": "The SISRE of the 26 MEO satellites improved by 8.4%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3e0b8d852e90",
+            "start_char": 1150
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of the April 2026 on-orbit upgrade of the BeiDou Navigation Satellite System, the SISRE (signal-in-space range error) of the 26 MEO satellites improved by 8.4%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d5ff73cd1da0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 78
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011375314365610099,
+          "nli_entailment_score": 0.21869826410322174,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a00d63db228f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:21Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "may consist of",
+          "predicate_span": {
+            "start_char": 967,
+            "end_char": 981,
+            "surface": "may consist of"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 962,
+            "end_char": 993
+          },
+          "modality_marker": {
+            "start_char": 967,
+            "end_char": 970,
+            "surface": "may"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-69ad8d119fe1",
+              "start_char": 962,
+              "end_char": 966,
+              "surface": "rock"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 38.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 982,
+              "end_char": 993,
+              "surface": "38.1 ± 5.4%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a00d63db228f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:01dcfc7fcd17f550443eeefdcfa8384d1eecb4a1f068c0d8c1fc3882593c333e",
+            "end_char": 1009,
+            "exact_quote": "The rock may consist of 38.1 ± 5.4% low-Ca pyroxene",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de58d52342e5",
+            "start_char": 958
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the rock measured by the lunar rover Yutu-2 may consist of 38.1 ± 5.4% low-Ca pyroxene.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-69ad8d119fe1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0008549994294405649,
+          "nli_entailment_score": 0.02534409875021518,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e68e25168e14",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:21Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is mostly similar to",
+          "predicate_span": {
+            "start_char": 797,
+            "end_char": 817,
+            "surface": "is mostly similar to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 754,
+            "end_char": 817
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-64b2723c6c31",
+              "start_char": 754,
+              "end_char": 796,
+              "surface": "regolith's composition of the landing area"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e68e25168e14",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:01dcfc7fcd17f550443eeefdcfa8384d1eecb4a1f068c0d8c1fc3882593c333e",
+            "end_char": 839,
+            "exact_quote": "the regolith's composition of the landing area is mostly similar to that of Finsen ejecta",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-de58d52342e5",
+            "start_char": 750
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "At the landing site of a lunar rover in Von Kármán crater, the regolith's composition of the landing area is mostly similar to that of Finsen ejecta.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-64b2723c6c31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0038830950857280133,
+          "nli_entailment_score": 0.03868117612884354,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d4a272740094",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:22Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is reduced by",
+          "predicate_span": {
+            "start_char": 928,
+            "end_char": 941,
+            "surface": "is reduced by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 922,
+            "end_char": 947
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-119cb2765fcf",
+              "start_char": 922,
+              "end_char": 927,
+              "surface": "BAEKF"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 34.7,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 942,
+              "end_char": 947,
+              "surface": "34.7%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d4a272740094",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:527ed92df1ba8f0934c30233fbfddde0c284a68c478426e05335033fada10702",
+            "end_char": 979,
+            "exact_quote": "the average root mean square error (RMSE) of BAEKF is reduced by 34.7% compared to the traditional EKF",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b5e8ae0d07f1",
+            "start_char": 877
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of satellite orbit determination from optical observations, the average root mean square error (RMSE) of BAEKF (Bayesian Adaptive Extended Kalman Filter) is reduced by 34.7% compared to the traditional EKF (Extended Kalman Filter).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-119cb2765fcf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01832343543619699,
+          "nli_entailment_score": 0.18916777676469568,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-41d6ee0ce623",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:24Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have been produced",
+          "predicate_span": {
+            "start_char": 693,
+            "end_char": 711,
+            "surface": "have been produced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 666,
+            "end_char": 711
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d79ebce369bf",
+              "start_char": 666,
+              "end_char": 692,
+              "surface": "~400 papers and 41 patents"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 400,
+              "unit": "papers",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 666,
+              "end_char": 670,
+              "surface": "~400"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-41d6ee0ce623",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f7d0c90f0eb664c53e90b3b017f0207a233baf2e1bc8a97a844ce73216f5d940",
+            "end_char": 771,
+            "exact_quote": "From the ISS, ~400 papers and 41 patents have been produced, predominantly post-2012 and by public sector investigators",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-623cfb11158b",
+            "start_char": 652
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of experiments on the International Space Station, ~400 papers and 41 patents have been produced, predominantly post-2012 and by public sector investigators.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d79ebce369bf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017487842953949045,
+          "nli_entailment_score": 0.9479847403116964,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ecfe20352ba9",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:26Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "helps to reduce",
+          "predicate_span": {
+            "start_char": 1731,
+            "end_char": 1746,
+            "surface": "helps to reduce"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1703,
+            "end_char": 1746
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e37e2f29edd5",
+              "start_char": 1703,
+              "end_char": 1730,
+              "surface": "inclusion of LEO satellites"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-ecfe20352ba9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b8eaede39ce9256398fa35eddbf36f56a5205b414bdfec735bd0a7fc91e08b56",
+            "end_char": 1787,
+            "exact_quote": "even in scenarios with limited satellite visibility, the inclusion of LEO satellites helps to reduce PDOP values and overall convergence time",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-652e63edcc74",
+            "start_char": 1646
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a geometric simulation of GNSS precise point positioning, even in scenarios with limited satellite visibility, the inclusion of LEO satellites helps to reduce PDOP (position dilution of precision) values and overall convergence time.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e37e2f29edd5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 86
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009863355985195598,
+          "nli_entailment_score": 0.14489879009190937,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8bef817341bf",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:29Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was not affected by",
+          "predicate_span": {
+            "start_char": 1129,
+            "end_char": 1148,
+            "surface": "was not affected by"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1118,
+            "end_char": 1148
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4f813496f8bb",
+              "start_char": 1118,
+              "end_char": 1128,
+              "surface": "the shield"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8bef817341bf",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1792f641cf38562e529e880d55acef1d570238f24c6a3a0522b9489cce23c830",
+            "end_char": 1179,
+            "exact_quote": "the structural integrity of the shield was not affected by its prolonged residence in LEO",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-879bf980f6c5",
+            "start_char": 1090
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a test aboard the International Space Station, the structural integrity of the shield, a multilayer LDPE-based sample, was not affected by its prolonged residence in LEO (low Earth orbit).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4f813496f8bb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00495438416084002,
+          "nli_entailment_score": 0.15340450601949326,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8e76f7ab234b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:31Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has been identified",
+          "predicate_span": {
+            "start_char": 87,
+            "end_char": 106,
+            "surface": "has been identified"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 66,
+            "end_char": 137
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-71e67337344d",
+              "start_char": 66,
+              "end_char": 86,
+              "surface": "Beagle 2 Mars lander"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 90.43,
+              "unit": "degrees east",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 129,
+              "end_char": 137,
+              "surface": "90.43° E"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8e76f7ab234b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9193c1f6b29b8eebcc68bbebd30fbc187be5258174b8f951957a5bdc81e7ef0c",
+            "end_char": 201,
+            "exact_quote": "The 2003 Beagle 2 Mars lander has been identified in Isidis Planitia at 90.43° E, 11.53° N, close to the predicted target of 90.50° E, 11.53° N.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8296a3b5f405",
+            "start_char": 57
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the 2003 Beagle 2 Mars lander has been identified in Isidis Planitia at 90.43° E, 11.53° N, close to the predicted target of 90.50° E, 11.53° N.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-71e67337344d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020016152935916206,
+          "nli_entailment_score": 0.9662825374800705,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0d07901fe48d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:31Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "would have prohibited communication",
+          "predicate_span": {
+            "start_char": 1435,
+            "end_char": 1470,
+            "surface": "would have prohibited communication"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1348,
+            "end_char": 1470
+          },
+          "modality_marker": {
+            "start_char": 1389,
+            "end_char": 1392,
+            "surface": "may"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-269943c442bd",
+              "start_char": 1348,
+              "end_char": 1382,
+              "surface": "Failure to fully deploy the panels"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-0d07901fe48d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9193c1f6b29b8eebcc68bbebd30fbc187be5258174b8f951957a5bdc81e7ef0c",
+            "end_char": 1497,
+            "exact_quote": "Failure to fully deploy the panels—which may have been caused by damage during landing—would have prohibited communication between the lander and MEX",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8296a3b5f405",
+            "start_char": 1348
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Failure to fully deploy the panels of the Mars Express (MEX) mission's lander, which may have been caused by damage during landing, would have prohibited communication between the lander and MEX.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-269943c442bd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 49
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.039638903654200586,
+          "nli_entailment_score": 0.5111988128768301,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-164374791b15",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-24T11:23:33Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is sensitive to",
+          "predicate_span": {
+            "start_char": 1740,
+            "end_char": 1755,
+            "surface": "is sensitive to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1728,
+            "end_char": 1755
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e7927026994a",
+              "start_char": 1728,
+              "end_char": 1739,
+              "surface": "dried yeast"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-164374791b15",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0d67496162e73f89888a1604170b20ec59932becfa2601fea82dd9295c567d56",
+            "end_char": 1830,
+            "exact_quote": "In this study, we discuss our optimization of conditions for long-term reagent storage and yeast survival under desiccation in preparation for the BioSentinel mission. We show that long-term yeast cell viability is maximized when cells are air-dried in trehalose solution and stored in a low-relative humidity and low-temperature environment and that dried yeast is sensitive to low doses of deep space-relevant ionizing radiation under these conditions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b8a880312d0a",
+            "start_char": 1377
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In ground tests for the BioSentinel mission, dried yeast is sensitive to low doses of deep space-relevant ionizing radiation under the storage conditions studied.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-e7927026994a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 16,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002199407716925172,
+          "nli_entailment_score": 0.9820311713787436,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-969f41363073",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:34Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "did not affect",
+          "predicate_span": {
+            "start_char": 800,
+            "end_char": 814,
+            "surface": "did not affect"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 784,
+            "end_char": 814
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-33fd936e2964",
+              "start_char": 784,
+              "end_char": 799,
+              "surface": "space radiation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-969f41363073",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:87015effe938ede325baba58ca99f781a539ed37683b93db85e2b7bd9bc2dcf8",
+            "end_char": 863,
+            "exact_quote": "The space radiation did not affect sperm DNA or fertility after preservation on ISS",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-6596e7981557",
+            "start_char": 780
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For mouse freeze-dried spermatozoa, the space radiation did not affect sperm DNA or fertility after preservation on ISS (International Space Station).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-33fd936e2964",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.019788248439503137,
+          "nli_entailment_score": 0.17297210683163725,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d7b55873d73a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:36Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "changed",
+          "predicate_span": {
+            "start_char": 2209,
+            "end_char": 2216,
+            "surface": "changed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2205,
+            "end_char": 2222
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cc422b3dc661",
+              "start_char": 2205,
+              "end_char": 2208,
+              "surface": "BMD"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.6,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2217,
+              "end_char": 2222,
+              "surface": "+4.6%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d7b55873d73a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b5f2cb7219b5acf04e195693ddcc435c05579efc61ff5019fa552c8e702b6040",
+            "end_char": 2256,
+            "exact_quote": "Triceps muscle volume according to MRI changed +11.7% and that of biceps was +2.1% using HTS, however -0.1% and -0.4% respectively for CTR. BMD changed +4.6% in the HTS arm and -1.2% for CTR.",
+            "role": "evidence",
+            "section_locator": "sec-006: Results",
+            "source_id": "DIP-SRC-a9eb17f789ea",
+            "start_char": 2065
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of one astronaut on the International Space Station, BMD (bone mineral density) changed +4.6% in the HTS (Hybrid Training System) arm and -1.2% for CTR (the control arm).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cc422b3dc661",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004889075995145895,
+          "nli_entailment_score": 0.8891431673708836,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6f2fe6c6b93b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:37Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is capable of retrieving ice particle size",
+          "predicate_span": {
+            "start_char": 693,
+            "end_char": 735,
+            "surface": "is capable of retrieving ice particle size"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 676,
+            "end_char": 818
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-1afa62389aff",
+              "start_char": 676,
+              "end_char": 692,
+              "surface": "TWICE instrument"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "μm",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 752,
+              "end_char": 763,
+              "surface": "~50–1000 μm"
+            },
+            {
+              "value": 50,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 815,
+              "end_char": 818,
+              "surface": "50%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6f2fe6c6b93b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea9a0ee3adf37e1ebab8f3217f6b4bf62f492565d70935d2abfb2017aae8463d",
+            "end_char": 830,
+            "exact_quote": "We also perform simultaneous retrievals of cloud ice particle size, ice water content (IWC), water vapor content (H2O), and temperature from the simulated TWICE radiances using the FMRS. We show that the TWICE instrument is capable of retrieving ice particle size in the range of ~50–1000 μm in mass mean effective diameter with approximately 50% uncertainty",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5501bbd322b9",
+            "start_char": 472
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study using simulated radiances, the TWICE instrument is capable of retrieving ice particle size in the range of ~50–1000 μm in mass mean effective diameter with approximately 50% uncertainty.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-1afa62389aff",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002709656766140755,
+          "nli_entailment_score": 0.9848703707926593,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f4021fb49550",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:39Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "highlight some limitations of",
+          "predicate_span": {
+            "start_char": 1334,
+            "end_char": 1363,
+            "surface": "highlight some limitations of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1325,
+            "end_char": 1363
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-24e9dd553e72",
+              "start_char": 1325,
+              "end_char": 1333,
+              "surface": "outliers"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-f4021fb49550",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:edb9d27feac1bb4c7e2cc7f933917facdfb00a1716bcb9b4f55adc27db65a2fb",
+            "end_char": 1504,
+            "exact_quote": "Example outliers highlight some limitations of present-day coastal altimetry owing to inadequate spatial resolution: upwelling and currents off Oregon and wave setup at Minamitori Island.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2c4ea19bebbe",
+            "start_char": 1317
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a comparison of satellite altimetry with tide gauges, example outliers highlight some limitations of present-day coastal altimetry owing to inadequate spatial resolution: upwelling and currents off Oregon and wave setup at Minamitori Island.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-24e9dd553e72",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 70
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004201456565288958,
+          "nli_entailment_score": 0.30165825203107965,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-409b8b781f1a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:43Z",
+      "task_id": "DIP-TSK-20261224-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "attains",
+          "predicate_span": {
+            "start_char": 1151,
+            "end_char": 1158,
+            "surface": "attains"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1144,
+            "end_char": 1210
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d6ce6868225a",
+              "start_char": 1144,
+              "end_char": 1150,
+              "surface": "system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.9,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1182,
+              "end_char": 1188,
+              "surface": "1.9 cm"
+            },
+            {
+              "value": 51.3,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1205,
+              "end_char": 1210,
+              "surface": "51.3%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-409b8b781f1a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4e05d5c65c414279b13d6551f3f4029cf20f71e9596fddb0719b670adad79e96",
+            "end_char": 1267,
+            "exact_quote": "At a carrier-to-noise ratio of 61.6 dBHz, the system attains 1σ ranging accuracy of 1.9 cm, representing a 51.3% enhancement over the 3.9 cm accuracy of the TDHD system.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-02f174bf580c",
+            "start_char": 1098
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study using simulations of the BeiDou-3 inter-satellite link, at a carrier-to-noise ratio of 61.6 dBHz, the Co-frequency Co-time Full Duplex system attains 1σ ranging accuracy of 1.9 cm, representing a 51.3% enhancement over the 3.9 cm accuracy of the TDHD (Time-Division Half-Duplex) system.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d6ce6868225a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 13
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008368262768716671,
+          "nli_entailment_score": 0.8692145278712613,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:43Z"
+        }
+      }
     }
   ]
 }
