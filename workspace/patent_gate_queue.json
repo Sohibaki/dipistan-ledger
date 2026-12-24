@@ -2,51 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-bdaba37808b9",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:34Z",
-      "task_id": "DIP-TSK-20261224-0058",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US6459097B1",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B82Y10/00",
-          "G06N10/40",
-          "H10N60/124",
-          "Y10S505/829",
-          "Y10S977/933"
-        ],
-        "document_hash": "sha256:db1bbb12438f92c6aeb4013566b41ee81b8c44d252e8f38dc55a1d3a2e297e25",
-        "document_kind": "granted_patent",
-        "filing_date": "2000-01-07",
-        "inventors": [
-          "Alexandre M. Zagoskin"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "D Wave Systems Inc"
-        ],
-        "priority_date": "2000-01-07",
-        "pub_year": 2002,
-        "publication_date": "2002-10-01",
-        "source_id": "DIP-SRC-bdaba37808b9",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Qubit using a Josephson junction between s-wave and d-wave superconductors",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:34Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-af1b5b107a99",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:37Z",
