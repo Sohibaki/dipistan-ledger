@@ -2,51 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-fd7bd8446af3",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:23Z",
-      "task_id": "DIP-TSK-20261224-0057",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US4786567A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H01M8/188",
-          "H01M4/86",
-          "Y02E60/50"
-        ],
-        "document_hash": "sha256:2b3ae10435976c3423574418f079b831a8284848934b83e6909370a7fa7ff5a7",
-        "document_kind": "granted_patent",
-        "filing_date": "1988-01-12",
-        "inventors": [
-          "Maria Skyllas-Kazacos",
-          "Miron Rychick",
-          "Robert Robins"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Unisearch Ltd"
-        ],
-        "priority_date": "1986-02-11",
-        "pub_year": 1988,
-        "publication_date": "1988-11-22",
-        "source_id": "DIP-SRC-fd7bd8446af3",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "All-vanadium redox battery",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:23Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-c8c9582efdbb",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:28Z",
