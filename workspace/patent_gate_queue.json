@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-cba771291b42",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:48Z",
-      "task_id": "DIP-TSK-20261224-0059",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US4976582A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B25J17/0266",
-          "B25J9/0051",
-          "B25J9/1065",
-          "Y10T74/20207"
-        ],
-        "document_hash": "sha256:163ad7301f26fd770833bfef6ea8b44c89a76ac9aa3c5bf7a24b2f8a67d0f144",
-        "document_kind": "granted_patent",
-        "filing_date": "1989-09-06",
-        "inventors": [
-          "Reymond Clavel"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Sogeva SA"
-        ],
-        "priority_date": "1985-12-16",
-        "pub_year": 1990,
-        "publication_date": "1990-12-11",
-        "source_id": "DIP-SRC-cba771291b42",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Device for the movement and positioning of an element in space",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:48Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-54a4f8fe9aec",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:51Z",
