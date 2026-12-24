@@ -7914,6 +7914,1495 @@
           "verified_at": "2026-12-24T13:01:22Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-26808f13249c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:29Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were uncorrelated",
+          "predicate_span": {
+            "start_char": 1226,
+            "end_char": 1243,
+            "surface": "were uncorrelated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1176,
+            "end_char": 1243
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4f2f7e34fef0",
+              "start_char": 1176,
+              "end_char": 1195,
+              "surface": "microscale features"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-26808f13249c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a0c9ed678a35ed0759fafb8b4c526b4a742509990cab1a8b91e8d6b0e624f08e",
+            "end_char": 1243,
+            "exact_quote": "microscale features with timescales of one minute were uncorrelated",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b9bda55198b2",
+            "start_char": 1176
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In the magnetic field profiles of two interplanetary coronal mass ejections (ICMEs) observed by MESSENGER and STEREO-B, microscale features with timescales of one minute were uncorrelated.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4f2f7e34fef0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 92
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.031234730356147242,
+          "nli_entailment_score": 0.07943589881458664,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7efc3f883614",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-24T13:01:30Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "took approximately two days to travel between",
+          "predicate_span": {
+            "start_char": 517,
+            "end_char": 562,
+            "surface": "took approximately two days to travel between"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 511,
+            "end_char": 562
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9959c3df0738",
+              "start_char": 511,
+              "end_char": 516,
+              "surface": "ICMEs"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7efc3f883614",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a0c9ed678a35ed0759fafb8b4c526b4a742509990cab1a8b91e8d6b0e624f08e",
+            "end_char": 578,
+            "exact_quote": "The ICMEs were observed in situ by MESSENGER and STEREO-B in November 2010 and November 2011, while the spacecraft were separated by more than 0.6 AU in heliocentric distance, less than 4° in heliographic longitude, and less than 7° in heliographic latitude. Both ICMEs took approximately two days to travel between the spacecraft.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b9bda55198b2",
+            "start_char": 247
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "Both analysed ICMEs (interplanetary coronal mass ejections) took approximately two days to travel between the MESSENGER and STEREO-B spacecraft.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-9959c3df0738",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008524371157120682,
+          "nli_entailment_score": 0.9606939931588737,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3e4153eaa666",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:32Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "weakens hydrostatic support",
+          "predicate_span": {
+            "start_char": 1842,
+            "end_char": 1869,
+            "surface": "weakens hydrostatic support"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1830,
+            "end_char": 1869
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-40fbcb1a736e",
+              "start_char": 1830,
+              "end_char": 1841,
+              "surface": "recess area"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3e4153eaa666",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5690a7800cb6300cae51d17159f5c98712f5d4cddf7804d12fee0f4328af7996",
+            "end_char": 1903,
+            "exact_quote": "larger recess area weakens hydrostatic support and reduces dynamic coefficients.",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-941320f32ffc",
+            "start_char": 1823
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a numerical model of a hybrid tilting pad journal bearing for reusable liquid methane turbopumps, larger recess area weakens hydrostatic support and reduces dynamic coefficients.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-40fbcb1a736e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.012300194917883731,
+          "nli_entailment_score": 0.047198027551163944,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8bd5162c9033",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:33Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "most strongly influenced",
+          "predicate_span": {
+            "start_char": 313,
+            "end_char": 337,
+            "surface": "most strongly influenced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 298,
+            "end_char": 337
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-40fbcb1a736e",
+              "start_char": 298,
+              "end_char": 312,
+              "surface": "pressure ratio"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8bd5162c9033",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5690a7800cb6300cae51d17159f5c98712f5d4cddf7804d12fee0f4328af7996",
+            "end_char": 363,
+            "exact_quote": "Supply pressure ratio most strongly influenced LCH4 bearing performance.",
+            "role": "evidence",
+            "section_locator": "sec-003: Highlights",
+            "source_id": "DIP-SRC-941320f32ffc",
+            "start_char": 291
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a numerical model of a hybrid tilting pad journal bearing for reusable rocket turbopumps, the supply pressure ratio most strongly influenced liquid methane bearing performance.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-40fbcb1a736e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 90
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009913297057612673,
+          "nli_entailment_score": 0.09639922042022717,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9b333dd4a872",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:35Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has achieved measured impedance bandwidth",
+          "predicate_span": {
+            "start_char": 844,
+            "end_char": 885,
+            "surface": "has achieved measured impedance bandwidth"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 836,
+            "end_char": 913
+          },
+          "modality_marker": {
+            "start_char": 813,
+            "end_char": 821,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a9e887ce538e",
+              "start_char": 836,
+              "end_char": 843,
+              "surface": "antenna"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 14.92,
+              "unit": "MHz",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 904,
+              "end_char": 913,
+              "surface": "14.92 MHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9b333dd4a872",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ba56c6146ed916d3b2fe3a457b5a057ba7a777bdb7e8557a9429c268f6bafe5c",
+            "end_char": 913,
+            "exact_quote": "The proposed EMNZ inspired antenna has achieved measured impedance bandwidth (S11 \u003c −10 dB) of 14.92 MHz",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0e4207550536",
+            "start_char": 809
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the proposed EMNZ (epsilon-and-mu-near-zero) metamaterial inspired UHF antenna for nanosatellites has achieved measured impedance bandwidth (S11 \u003c −10 dB) of 14.92 MHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a9e887ce538e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019130491061347154,
+          "nli_entailment_score": 0.020995817177290675,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-45220ee0fb8a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:37Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are comparable",
+          "predicate_span": {
+            "start_char": 443,
+            "end_char": 457,
+            "surface": "are comparable"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 432,
+            "end_char": 457
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-aa096b59e7db",
+              "start_char": 432,
+              "end_char": 435,
+              "surface": "TEC"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-45220ee0fb8a",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2e096fe2a41be44a4783b9289c16b626e5c89abad58ba9c6f0e14726b1549070",
+            "end_char": 579,
+            "exact_quote": "We found that TEC noises are comparable for the single-frequency AltBOC phase-code combination and those of the dual-frequency legacy BPSK/QPSK phase combination",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-780eda8ab5c0",
+            "start_char": 418
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For Galileo and BeiDou signals, TEC (total electron content) noises are comparable for the single-frequency AltBOC phase-code combination and those of the dual-frequency legacy BPSK/QPSK phase combination.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-aa096b59e7db",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.012137223657526924,
+          "nli_entailment_score": 0.2862291721894166,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a1d0648fceb7",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:41Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is located at",
+          "predicate_span": {
+            "start_char": 793,
+            "end_char": 806,
+            "surface": "is located at"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 786,
+            "end_char": 863
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ce2977a6e13f",
+              "start_char": 786,
+              "end_char": 792,
+              "surface": "lander"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.502384,
+              "unit": "°N",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 807,
+              "end_char": 817,
+              "surface": "4.502384°N"
+            },
+            {
+              "value": 135.623447,
+              "unit": "°E",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 819,
+              "end_char": 831,
+              "surface": "135.623447°E"
+            },
+            {
+              "value": -2613.426,
+              "unit": "m",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 851,
+              "end_char": 863,
+              "surface": "−2,613.426 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a1d0648fceb7",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:68ca2f1656a92326b483b9a25361b84e3edf5fa7de90c03ca867f3f8b9dceddb",
+            "end_char": 910,
+            "exact_quote": "A ~30 cm/pixel image acquired from orbit after landing clearly resolves the lander and the large circular solar panels. This image was carefully georeferenced to a hierarchically generated and coregistered set of decreasing resolution orthoimages and digital elevation models to the established positive east, planetocentric coordinate system. The lander is located at 4.502384°N, 135.623447°E at an elevation of −2,613.426 m with respect to the geoid in Elysium Planitia.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5a9948d7a780",
+            "start_char": 438
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the Mars InSight lander is located at 4.502384°N, 135.623447°E at an elevation of −2,613.426 m with respect to the geoid in Elysium Planitia.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ce2977a6e13f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003932148117045205,
+          "nli_entailment_score": 0.9307807538502136,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-feb8f516d869",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:42Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "limits the horizon to",
+          "predicate_span": {
+            "start_char": 1356,
+            "end_char": 1377,
+            "surface": "limits the horizon to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1334,
+            "end_char": 1388
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a255e1ed0ae5",
+              "start_char": 1334,
+              "end_char": 1339,
+              "surface": "slope"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "m",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1378,
+              "end_char": 1388,
+              "surface": "about 50 m"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-feb8f516d869",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:68ca2f1656a92326b483b9a25361b84e3edf5fa7de90c03ca867f3f8b9dceddb",
+            "end_char": 1482,
+            "exact_quote": "A slope up to the north limits the horizon to about 50 m away where three rocks and an eolian bedform are visible on the rim of a degraded crater rim.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5a9948d7a780",
+            "start_char": 1332
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, at the InSight landing site on Mars, a slope up to the north limits the horizon to about 50 m away.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a255e1ed0ae5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0033682798694265105,
+          "nli_entailment_score": 0.024089663123338118,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-795885b89d55",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:46Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduces the horizontal convergence time by",
+          "predicate_span": {
+            "start_char": 2249,
+            "end_char": 2291,
+            "surface": "reduces the horizontal convergence time by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2222,
+            "end_char": 2318
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7d1b2707f4c3",
+              "start_char": 2222,
+              "end_char": 2248,
+              "surface": "triple-system PPP solution"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 13.7,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 2306,
+              "end_char": 2318,
+              "surface": "13.70–16.67%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-795885b89d55",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:da6040740e0859389ce119d42c53335189be4d767176a28242d6579e30a93067",
+            "end_char": 2449,
+            "exact_quote": "the BDS-3/GPS/Galileo triple-system PPP solution reduces the horizontal convergence time by approximately 13.70–16.67% and the vertical convergence time by about 18.75–20.00% under cutoff angles from 7° to 30° based on the 68th percentile statistics",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-7ad021df2e2d",
+            "start_char": 2200
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, compared with the BDS-3/GPS dual-system PPP (precise point positioning) solution, the BDS-3/GPS/Galileo triple-system PPP solution reduces the horizontal convergence time by approximately 13.70–16.67% under cutoff angles from 7° to 30° based on the 68th percentile statistics.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7d1b2707f4c3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006152562305288116,
+          "nli_entailment_score": 0.9585969780353653,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0b0a60f1534f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:50Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can process contrived urine samples",
+          "predicate_span": {
+            "start_char": 1592,
+            "end_char": 1627,
+            "surface": "can process contrived urine samples"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1587,
+            "end_char": 1686
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a12090ee1248",
+              "start_char": 1587,
+              "end_char": 1591,
+              "surface": "VSPP"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "PFU/extraction",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 1669,
+              "end_char": 1686,
+              "surface": "50 PFU/extraction"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0b0a60f1534f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:591df50a371fa77c24b7572dddeb8ecccb499374289357ecb775dcc4bd4ed26b",
+            "end_char": 1687,
+            "exact_quote": "This manuscript demonstrates that the VSPP can extract high-quality nucleic acids from urine (Zika viral RNA) and whole blood (human RNase P gene) in a ground-level laboratory setting using nucleic acid-binding magnetic particles. The viral RNA detection data showed that the VSPP can process contrived urine samples at clinically relevant levels (as low as 50 PFU/extraction)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bcc71629c31b",
+            "start_char": 1311
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of Zika viral RNA detection, the VSPP (automated versatile sample preparation platform) can process contrived urine samples at clinically relevant levels (as low as 50 PFU/extraction).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a12090ee1248",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025300096523153486,
+          "nli_entailment_score": 0.9831859962293216,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d38ae10653fa",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:52Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "successfully detects echo signals",
+          "predicate_span": {
+            "start_char": 398,
+            "end_char": 431,
+            "surface": "successfully detects echo signals"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 391,
+            "end_char": 481
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7a67b629854e",
+              "start_char": 391,
+              "end_char": 397,
+              "surface": "method"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.09,
+              "unit": "photons per pulse",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 459,
+              "end_char": 481,
+              "surface": "0.09 photons per pulse"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d38ae10653fa",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:847f7d7ef90ec50e230c8678f725ec8546fb19851ff902152deab119c2924e8d",
+            "end_char": 509,
+            "exact_quote": "The method successfully detects echo signals with intensities as low as 0.09 photons per pulse under high-noise conditions",
+            "role": "evidence",
+            "section_locator": "sec-003: Highlights",
+            "source_id": "DIP-SRC-85adacb07688",
+            "start_char": 387
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:52Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of daylight laser ranging of space debris, in simulations, the statistical distribution-based method successfully detects echo signals with intensities as low as 0.09 photons per pulse under high-noise conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7a67b629854e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 74
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007543105280095028,
+          "nli_entailment_score": 0.2565336409357222,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:52Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e7d143254e8a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:55Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were recovered from AGXX®",
+          "predicate_span": {
+            "start_char": 1578,
+            "end_char": 1603,
+            "surface": "were recovered from AGXX®"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1537,
+            "end_char": 1603
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4950e28fe6ba",
+              "start_char": 1569,
+              "end_char": 1577,
+              "surface": "bacteria"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6,
+              "unit": "months",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1537,
+              "end_char": 1545,
+              "surface": "6 months"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e7d143254e8a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:59209884fda54850ceea3aa0b041815e94ed97d47beb849d5c3c05a0d0da5b07",
+            "end_char": 1603,
+            "exact_quote": "After 6 months exposure on the ISS no bacteria were recovered from AGXX®",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-10ae96733d3a",
+            "start_char": 1531
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, after 6 months exposure on the ISS (International Space Station) no bacteria were recovered from AGXX® (a surface coating of silver and ruthenium).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4950e28fe6ba",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006469571247370255,
+          "nli_entailment_score": 0.06794646674965954,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d65c9390ae82",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:56Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited the highest number of resistances",
+          "predicate_span": {
+            "start_char": 1944,
+            "end_char": 1987,
+            "surface": "exhibited the highest number of resistances"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1865,
+            "end_char": 1994
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0f0cacefbcea",
+              "start_char": 1865,
+              "end_char": 1893,
+              "surface": "Enterococcus faecalis strain"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 12,
+              "unit": "months",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1925,
+              "end_char": 1934,
+              "surface": "12 months"
+            },
+            {
+              "value": 9,
+              "unit": "antibiotic resistances",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1989,
+              "end_char": 1994,
+              "surface": "n = 9"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d65c9390ae82",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:59209884fda54850ceea3aa0b041815e94ed97d47beb849d5c3c05a0d0da5b07",
+            "end_char": 1996,
+            "exact_quote": "After 6 months exposure on the ISS no bacteria were recovered from AGXX®, after 12 months nine and after 19 months three isolates were obtained. Most Gram-positive pathogenic isolates were multidrug resistant (resistant to more than three antibiotics). Sulfamethoxazole, erythromycin and ampicillin resistance were most prevalent. An Enterococcus faecalis strain recovered from V2A steel after 12 months exposure exhibited the highest number of resistances (n = 9).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-10ae96733d3a",
+            "start_char": 1531
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of bacteria from surfaces on the International Space Station, an Enterococcus faecalis strain recovered from V2A steel after 12 months exposure exhibited the highest number of resistances (n = 9) to antibiotics.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0f0cacefbcea",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0017943733529133096,
+          "nli_entailment_score": 0.9881295333605306,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3db52493d7e5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:58Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "do not affect",
+          "predicate_span": {
+            "start_char": 902,
+            "end_char": 915,
+            "surface": "do not affect"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 892,
+            "end_char": 935
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fc17c710f354",
+              "start_char": 892,
+              "end_char": 901,
+              "surface": "LD cycles"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 24,
+              "unit": "h",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 931,
+              "end_char": 935,
+              "surface": "24 h"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3db52493d7e5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:36df4dd9b9773f563f5d0cd30f4966a44b4ae840381036a9226e0c46fee6025f",
+            "end_char": 980,
+            "exact_quote": "We showed that 45′:45′ LD cycles do not affect the endogenous 24 h circadian rhythms of Synechococcus elongatus",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-61e46fdf2bf0",
+            "start_char": 869
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, 45′:45′ LD cycles (light-dark cycles) do not affect the endogenous 24 h circadian rhythms of Synechococcus elongatus.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fc17c710f354",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00829274830237377,
+          "nli_entailment_score": 0.8882378890036178,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0e9e7abde018",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:02:00Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were classified as having SWSD",
+          "predicate_span": {
+            "start_char": 1161,
+            "end_char": 1191,
+            "surface": "were classified as having SWSD"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1138,
+            "end_char": 1191
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-09903a81311f",
+              "start_char": 1141,
+              "end_char": 1160,
+              "surface": "night shift workers"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 30,
+              "unit": "night shift workers",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1138,
+              "end_char": 1140,
+              "surface": "30"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0e9e7abde018",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c22ff021c6928146a03328921c83a9b7914d37557661291bef54a2d6c9f567ae",
+            "end_char": 1192,
+            "exact_quote": "Fourteen of 30 night shift workers were classified as having SWSD.",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-2309e4361d75",
+            "start_char": 1126
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:02:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of Japanese ISS (International Space Station) flight controllers, fourteen of 30 night shift workers were classified as having SWSD (shift work sleep disorder).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-09903a81311f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 70
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0023594422136783383,
+          "nli_entailment_score": 0.2995617808649931,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:02:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5e252ff70479",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:02:02Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is better than",
+          "predicate_span": {
+            "start_char": 1387,
+            "end_char": 1401,
+            "surface": "is better than"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1361,
+            "end_char": 1406
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d35bdd1c0c56",
+              "start_char": 1361,
+              "end_char": 1386,
+              "surface": "kinematic orbits solution"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "cm",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1402,
+              "end_char": 1406,
+              "surface": "4 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5e252ff70479",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6b9c0a321046d640e085a1154b643eb66a32dbe8f84d3dc4c6b22e8c7d402356",
+            "end_char": 1439,
+            "exact_quote": "the kinematic orbits solution is better than 4 cm, according to the SLR validation",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-867e50037631",
+            "start_char": 1357
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:02:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study of Swarm and GRACE-FO satellites, the kinematic orbits solution is better than 4 cm, according to the SLR (Satellite Laser Ranging) validation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d35bdd1c0c56",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007040004510526568,
+          "nli_entailment_score": 0.06851856888041152,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:02:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e007db63571d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:02:05Z",
+      "task_id": "DIP-TSK-20261224-0047",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "peaked during initial construction",
+          "predicate_span": {
+            "start_char": 853,
+            "end_char": 887,
+            "surface": "peaked during initial construction"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 817,
+            "end_char": 895
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-54854e6773d2",
+              "start_char": 817,
+              "end_char": 852,
+              "surface": "proportion of cabin-source microbes"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 14.02,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 889,
+              "end_char": 895,
+              "surface": "14.02%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e007db63571d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:53623370c2c8b1ca4e124d21f0220de91e721133603ee7e55d2707a434fabad5",
+            "end_char": 926,
+            "exact_quote": "the proportion of cabin-source microbes peaked during initial construction (14.02%) but declined after deployment",
+            "role": "evidence",
+            "section_locator": "sec-004: Results",
+            "source_id": "DIP-SRC-bf10eabccfb5",
+            "start_char": 813
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:02:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study based on a microbial source tracking model of the China Space Station, the proportion of cabin-source microbes peaked during initial construction (14.02%) but declined after deployment.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-54854e6773d2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0030973704601461385,
+          "nli_entailment_score": 0.025602576124738406,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:02:05Z"
+        }
+      }
     }
   ]
 }
