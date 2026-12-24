@@ -2,45 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-b65e6826891e",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:27Z",
-      "task_id": "DIP-TSK-20261224-0061",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3789409A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "G01S11/08"
-        ],
-        "document_hash": "sha256:5115564fc9336d36a3fa592bb7590829f7b043cfa37135a7d63278fb3714e4cb",
-        "document_kind": "granted_patent",
-        "filing_date": "1970-10-08",
-        "inventors": [
-          "R Easton"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1970-10-08",
-        "pub_year": 1974,
-        "publication_date": "1974-01-29",
-        "source_id": "DIP-SRC-b65e6826891e",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Navigation system using satellites and passive ranging techniques",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:27Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-d7162b76cfdc",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:30Z",
