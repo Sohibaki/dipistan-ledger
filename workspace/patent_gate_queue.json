@@ -1510,6 +1510,496 @@
           "verified_at": "2026-12-24T22:43:53Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b80dbeb26fa3",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:43:57Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "placed",
+          "predicate_span": {
+            "start_char": 4434,
+            "end_char": 4440,
+            "surface": "placed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 4372,
+            "end_char": 4440
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a11efe1aa016",
+              "start_char": 4372,
+              "end_char": 4403,
+              "surface": "block of semiconductor material"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-b80dbeb26fa3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6b8429aca079cceb6dcf1b97def15ab134080925e79d3c3a974d0983f3989edc",
+            "end_char": 4441,
+            "exact_quote": "The present invention in one form utilizes a block of semiconductor material on which three electrodes are placed.",
+            "role": "evidence",
+            "section_locator": "sec-002: Description",
+            "source_id": "DIP-SRC-ff3fd754edbe",
+            "start_char": 4327
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6b8429aca079cceb6dcf1b97def15ab134080925e79d3c3a974d0983f3989edc",
+            "end_char": 1229,
+            "exact_quote": "The principal object of the invention is to amplify or otherwise translate electric signals",
+            "role": "evidence",
+            "section_locator": "sec-002: Description",
+            "source_id": "DIP-SRC-ff3fd754edbe",
+            "start_char": 1138
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:43:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 2,524,035 (John Bardeen and Walter H Brattain, 1950) describes a device for amplifying electric signals that in one form utilizes a block of semiconductor material on which three electrodes are placed.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a11efe1aa016",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0075175046528997164,
+          "nli_entailment_score": 0.006973273140905006,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:43:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-165312334445",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:44:00Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "formed in",
+          "predicate_span": {
+            "start_char": 7031,
+            "end_char": 7040,
+            "surface": "formed in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 6991,
+            "end_char": 7040
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-293a6b6172aa",
+              "start_char": 6991,
+              "end_char": 7001,
+              "surface": "components"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-165312334445",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5c6eb9d26e3e322e39b0163297edffa67e0b567057b1f85734e8ea56c4860793",
+            "end_char": 7156,
+            "exact_quote": "all components of an electronic circuit are formed in or near one surface of a relatively thin semiconductor wafer characterized by a diffused p-n junction or junctions.",
+            "role": "evidence",
+            "section_locator": "sec-004: Description",
+            "source_id": "DIP-SRC-cf5d2ecd6994",
+            "start_char": 6987
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:44:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 3,138,743 (Jack S Kilby, 1964) describes circuits in which all components of an electronic circuit are formed in or near one surface of a relatively thin semiconductor wafer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-293a6b6172aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.003816709301135926,
+          "nli_entailment_score": 0.018958923022730216,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:44:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2def336ffb4b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:44:03Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "made through",
+          "predicate_span": {
+            "start_char": 7331,
+            "end_char": 7343,
+            "surface": "made through"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 7331,
+            "end_char": 7357
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0ce6c08a6ed0",
+              "start_char": 7346,
+              "end_char": 7357,
+              "surface": "metal strip"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-2def336ffb4b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1dce1b2708e9eb753cf18bdc3d7ff1c4a3d6869724749ced1716c47142f45b41",
+            "end_char": 7405,
+            "exact_quote": "Electrical connections to this emitter contact are made through a metal strip 7 extending over and adherent to oxide layer 5.",
+            "role": "evidence",
+            "section_locator": "sec-002: Description",
+            "source_id": "DIP-SRC-8054345075f2",
+            "start_char": 7280
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:44:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 2,981,877 (Robert N Noyce, 1961) describes a semiconductor structure in which electrical connections to the emitter contact are made through a metal strip extending over and adherent to an oxide layer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0ce6c08a6ed0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.018915383084876173,
+          "nli_entailment_score": 0.05591735684113945,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:44:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2a39079eb025",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:44:06Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "provides",
+          "predicate_span": {
+            "start_char": 2084,
+            "end_char": 2092,
+            "surface": "provides"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2058,
+            "end_char": 2092
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e595dbbb955e",
+              "start_char": 2058,
+              "end_char": 2077,
+              "surface": "circuit arrangement"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-2a39079eb025",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2af3fe0ab003484828f64f0fb8f2ab7561cbbf3178c307d30777ce60cd5b80e6",
+            "end_char": 2234,
+            "exact_quote": "a novel circuit arrangement which provides across the dielectric layer of the above device an electric field which varies in response to variations in voltage across the p-n junctions.",
+            "role": "evidence",
+            "section_locator": "sec-003: Description",
+            "source_id": "DIP-SRC-2bc6e0f502a7",
+            "start_char": 2050
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:44:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 3,102,230 (Dawon Kahng, 1963) describes a circuit arrangement which provides across the dielectric layer of a semiconductor device an electric field that varies in response to variations in voltage across the p-n junctions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e595dbbb955e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006435361670463168,
+          "nli_entailment_score": 0.019151439775459193,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:44:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-53fb528422bd",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:44:09Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "stored by",
+          "predicate_span": {
+            "start_char": 1371,
+            "end_char": 1380,
+            "surface": "stored by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1356,
+            "end_char": 1380
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-03d2e24e00f2",
+              "start_char": 1356,
+              "end_char": 1367,
+              "surface": "Information"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-53fb528422bd",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6ddaa71a24aabd343a57eac14765b275eb44d9f16f478006c07b14db711dfafe",
+            "end_char": 1507,
+            "exact_quote": "Information is stored by charging the capacitor through the transistor and information is read out by discharging the capacitor through the transistor.",
+            "role": "evidence",
+            "section_locator": "sec-002: Description",
+            "source_id": "DIP-SRC-b5e61b160b2c",
+            "start_char": 1356
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:44:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 3,387,286 (Robert H Dennard, 1968) describes a memory in which information is stored by charging a capacitor through a transistor and read out by discharging the capacitor through the transistor.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-03d2e24e00f2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 93
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004859311742686808,
+          "nli_entailment_score": 0.06689495718183867,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:44:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b7745ca62bfb",
+      "kind": "claim",
+      "queued_at": "2026-12-24T22:44:12Z",
+      "task_id": "DIP-TSK-20261224-0072",
+      "reasons": [
+        "rests_on_patents_alone",
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "fabricated in",
+          "predicate_span": {
+            "start_char": 223,
+            "end_char": 236,
+            "surface": "fabricated in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 213,
+            "end_char": 236
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b3b1960e9613",
+              "start_char": 213,
+              "end_char": 219,
+              "surface": "device"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "historical_milestone",
+        "claim_id": "DIP-CLM-b7745ca62bfb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aee1cbfc18f674e788f9ebdf9b06e57c94a162d2c64fb030d634b2dce701c836",
+            "end_char": 358,
+            "exact_quote": "The device is fabricated in a silicon layer overlying an insulating layer (e.g., SIMOX) with the device extending from the insulating layer as a fin.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ab806d963907",
+            "start_char": 209
+          }
+        ],
+        "evidence_scope": "patent_disclosure",
+        "importance_score": 85,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T22:44:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "US patent 6,413,802 (Chenming Hu and others, 2002) describes a FinFET device fabricated in a silicon layer overlying an insulating layer, with the device extending from the insulating layer as a fin.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b3b1960e9613",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_PATENT_GATE",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0061774325671902965,
+          "nli_entailment_score": 0.02065826885157606,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T22:44:12Z"
+        }
+      }
     }
   ]
 }
