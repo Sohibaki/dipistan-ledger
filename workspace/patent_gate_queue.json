@@ -2,50 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-c8c9582efdbb",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:28Z",
-      "task_id": "DIP-TSK-20261224-0058",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US5307410A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H04L9/0852",
-          "H04B10/70",
-          "H04L2209/08",
-          "H04L2209/80"
-        ],
-        "document_hash": "sha256:24fd7c53ec7dd3cf3166e7217df9a2d6baed5af45f8d47b4263416fd47985f16",
-        "document_kind": "granted_patent",
-        "filing_date": "1993-05-25",
-        "inventors": [
-          "Charles H. Bennett"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "International Business Machines Corp"
-        ],
-        "priority_date": "1993-05-25",
-        "pub_year": 1994,
-        "publication_date": "1994-04-26",
-        "source_id": "DIP-SRC-c8c9582efdbb",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Interferometric quantum cryptographic key distribution system",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:28Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-784469bb7b32",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:31Z",
