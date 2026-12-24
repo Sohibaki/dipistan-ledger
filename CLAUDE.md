@@ -1,7 +1,7 @@
 # AGENTS.md — `dipistan-ledger` (PUBLIC-DESIGNED SCIENTIFIC KNOWLEDGE LEDGER)
 **Repository:** `https://github.com/Sohibaki/dipistan-ledger.git`  
 **Intended Visibility:** **PUBLIC** (auditable scientific ledger — treat as public at all times!)  
-**Workspace Context:** Sibling repository inside `d:\DEV Projects\Dipistan-Fullstack\dipistan-ledger`  
+**Workspace Context:** Sibling repository inside `E:\DEV Projects\Dipistan-Fullstack\dipistan-ledger`  
 **Compatibility:** `CLAUDE.md` (exact copy), Gemini CLI, Antigravity, Cursor, MCP Agents  
 **Memory Policy:** ZERO SESSION MEMORY TRUST — GIT-ONLY SOURCE OF TRUTH
 
