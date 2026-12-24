@@ -1148,6 +1148,213 @@
           "checked_at": "2026-12-24T21:33:15Z"
         }
       }
+    },
+    {
+      "id": "DIP-SRC-4175f6da861f",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:21Z",
+      "task_id": "DIP-TSK-20261224-0061",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US1102653A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "F02K9/763",
+          "Y10S60/915",
+          "Y10T74/1218"
+        ],
+        "document_hash": "sha256:0d4da74fb07763d9e8de9cad11210044dbc2b03470c8672e8f09e39abeffa80c",
+        "document_kind": "granted_patent",
+        "filing_date": "1913-10-01",
+        "inventors": [
+          "Robert H Goddard"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [],
+        "priority_date": "1913-10-01",
+        "pub_year": 1914,
+        "publication_date": "1914-07-07",
+        "source_id": "DIP-SRC-4175f6da861f",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Rocket apparatus.",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-0736b63ca8f1",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:24Z",
+      "task_id": "DIP-TSK-20261224-0061",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US1103503A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "F02K9/94",
+          "Y10S60/915"
+        ],
+        "document_hash": "sha256:6f74eed2f7214fc0e2c88826b33b339528ef0143b4ad32585f55babf3950c4e5",
+        "document_kind": "granted_patent",
+        "filing_date": "1914-05-15",
+        "inventors": [
+          "Robert H Goddard"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [],
+        "priority_date": "1914-05-15",
+        "pub_year": 1914,
+        "publication_date": "1914-07-14",
+        "source_id": "DIP-SRC-0736b63ca8f1",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Rocket apparatus.",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-b65e6826891e",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:27Z",
+      "task_id": "DIP-TSK-20261224-0061",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US3789409A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "G01S11/08"
+        ],
+        "document_hash": "sha256:5115564fc9336d36a3fa592bb7590829f7b043cfa37135a7d63278fb3714e4cb",
+        "document_kind": "granted_patent",
+        "filing_date": "1970-10-08",
+        "inventors": [
+          "R Easton"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [],
+        "priority_date": "1970-10-08",
+        "pub_year": 1974,
+        "publication_date": "1974-01-29",
+        "source_id": "DIP-SRC-b65e6826891e",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Navigation system using satellites and passive ranging techniques",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:27Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-d7162b76cfdc",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:30Z",
+      "task_id": "DIP-TSK-20261224-0061",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US3758051A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "B64G1/281",
+          "B64G1/244",
+          "B64G1/38"
+        ],
+        "document_hash": "sha256:92c762cfa87ec440bc73985b89de2f12ef6f6143aa8013a38b7386a7445636d8",
+        "document_kind": "granted_patent",
+        "filing_date": "1964-08-21",
+        "inventors": [
+          "D Williams"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Hughes Aircraft Co"
+        ],
+        "priority_date": "1964-08-21",
+        "pub_year": 1973,
+        "publication_date": "1973-09-11",
+        "source_id": "DIP-SRC-d7162b76cfdc",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Velocity control and orientation of a spin-stabilized body",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-431d18915fc5",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:33Z",
+      "task_id": "DIP-TSK-20261224-0061",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US5067388A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "F41H5/0485",
+          "B64G99/00",
+          "F41H5/045"
+        ],
+        "document_hash": "sha256:62a7fd6c9da32c92bf8461156e92e8fa49c2417e635c5cc08646b8e2bc38feb8",
+        "document_kind": "granted_patent",
+        "filing_date": "1990-04-30",
+        "inventors": [
+          "Jeanne L. Crews",
+          "Burton G. Cour-Palais"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "National Aeronautics and Space Administration"
+        ],
+        "priority_date": "1990-04-30",
+        "pub_year": 1991,
+        "publication_date": "1991-11-26",
+        "source_id": "DIP-SRC-431d18915fc5",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Hypervelocity impact shield",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:33Z"
+        }
+      }
     }
   ]
 }
