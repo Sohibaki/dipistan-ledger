@@ -5578,6 +5578,1002 @@
           "verified_at": "2026-12-24T07:38:35Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b37ac744443b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:40Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can achieve a speed of",
+          "predicate_span": {
+            "start_char": 1170,
+            "end_char": 1192,
+            "surface": "can achieve a speed of"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1164,
+            "end_char": 1202
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-edcfecc4ba43",
+              "start_char": 1164,
+              "end_char": 1169,
+              "surface": "robot"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6.65,
+              "unit": "mm/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1193,
+              "end_char": 1202,
+              "surface": "6.65 mm/s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b37ac744443b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:fe2b1529febdf3a58455e7cabf4147cd30c6901ec4fcc81a865e8d1ed960ca10",
+            "end_char": 1255,
+            "exact_quote": "Based on these methods, an earthworm-inspired soft robot that can perform multimodal movements with autonomous obstacle-avoidance ability and enhanced motion efficiency is developed. A series of experiments including in- and cross-plane crawling, obstacle avoidance steering, and pipeline crawling are conducted to validate the robot’s multimodal motion capabilities. The robot can achieve a speed of 6.65 mm/s (36.0 × 10−3 bl/s) during in-plane crawling movement",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ca71ec58ae1f",
+            "start_char": 792
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, an earthworm-inspired pneumatic soft robot can achieve a speed of 6.65 mm/s during in-plane crawling movement.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-edcfecc4ba43",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006704295465163963,
+          "nli_entailment_score": 0.9084607582716302,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c22b762fef45",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:42Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were integrated in",
+          "predicate_span": {
+            "start_char": 1098,
+            "end_char": 1116,
+            "surface": "were integrated in"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1091,
+            "end_char": 1135
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-98f4a3ea2cc0",
+              "start_char": 1091,
+              "end_char": 1097,
+              "surface": "robots"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.092,
+              "unit": "s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1122,
+              "end_char": 1135,
+              "surface": "0.092 seconds"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c22b762fef45",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c63626011264e061d240725f513e706c09a8a0f88fc8e78ad2bca497f4aa12d2",
+            "end_char": 1146,
+            "exact_quote": "Experiments confirmed that robots relying only on local perception can form and maintain a functional network. Results showed connections established in less than two seconds on average and reconfigured almost instantly after fault, demonstrating resilience. New robots were integrated in only 0.092 seconds on average",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-39bc1948d4f7",
+            "start_char": 828
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, new robots were integrated in 0.092 seconds on average into a simulated multi-robot mesh network inspired by Physarum polycephalum.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-98f4a3ea2cc0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0028653460865729966,
+          "nli_entailment_score": 0.9537075867608267,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4d32209e360f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:43Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrates an average improvement of",
+          "predicate_span": {
+            "start_char": 1002,
+            "end_char": 1040,
+            "surface": "demonstrates an average improvement of"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 980,
+            "end_char": 1046
+          },
+          "modality_marker": {
+            "start_char": 971,
+            "end_char": 979,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-306d51765ea3",
+              "start_char": 980,
+              "end_char": 1001,
+              "surface": "visual SLAM algorithm"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 85.7,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1041,
+              "end_char": 1046,
+              "surface": "85.70"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4d32209e360f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:70e59f03978c1bf02de2a6f8894883ec4a181f08ac9da40e8dec1694e0290ba3",
+            "end_char": 1110,
+            "exact_quote": "Experiments on the TUM public dataset and comparison with the traditional ORB-SLAM3 algorithm and DS-SLAM algorithm validate that the proposed visual SLAM algorithm demonstrates an average improvement of 85.70 and 30.92% in positioning accuracy in highly dynamic scenarios.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-97494591205d",
+            "start_char": 837
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, on the TUM public dataset, the proposed visual SLAM algorithm demonstrates an average improvement of 85.70% in positioning accuracy in highly dynamic scenarios in comparison with the traditional ORB-SLAM3 algorithm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-306d51765ea3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034689345218048965,
+          "nli_entailment_score": 0.9824086672563671,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c3b7dd0bd94b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:46Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "effectively conveyed the feeling",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 872,
+            "surface": "effectively conveyed the feeling"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 833,
+            "end_char": 872
+          },
+          "modality_marker": {
+            "start_char": 824,
+            "end_char": 832,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-99e1b1c99d63",
+              "start_char": 833,
+              "end_char": 839,
+              "surface": "method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c3b7dd0bd94b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:31b58956e8abbf831667c09c9cefecc9878502afa2d1328ce52ed2615333cb65",
+            "end_char": 913,
+            "exact_quote": "Experiments conducted in two scenarios demonstrated that the proposed method effectively conveyed the feeling of being directly addressed by the robot",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d1d7749c436e",
+            "start_char": 763
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "Experiments conducted in two scenarios demonstrated that the proposed projection-based method for non-humanoid robots effectively conveyed the feeling of being directly addressed by the robot.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-99e1b1c99d63",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.012533009526367536,
+          "nli_entailment_score": 0.20228955615154204,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-44a9ec378177",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:48Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 1315,
+            "end_char": 1317,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1268,
+            "end_char": 1424
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d14669234032",
+              "start_char": 1268,
+              "end_char": 1314,
+              "surface": "average planning time of the VM-RRT* algorithm"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.27,
+              "unit": "s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1318,
+              "end_char": 1330,
+              "surface": "3.27 seconds"
+            },
+            {
+              "value": 20,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1355,
+              "end_char": 1358,
+              "surface": "20%"
+            },
+            {
+              "value": 4.07,
+              "unit": "s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1412,
+              "end_char": 1424,
+              "surface": "4.07 seconds"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-44a9ec378177",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:738c2b8d5fa845e8c449469d3e365239f8327f40a5072fc02f81132fd8e31c13",
+            "end_char": 1425,
+            "exact_quote": "Experimental simulation results show that the average planning time of the VM-RRT* algorithm is 3.27 seconds, which is approximately 20% shorter than that of the traditional RRT* algorithm (4.07 seconds)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2b499af27cdf",
+            "start_char": 1222
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, experimental simulation results show that the average planning time of the VM-RRT* algorithm for volumetric flask grasping is 3.27 seconds, which is approximately 20% shorter than that of the traditional RRT* algorithm (4.07 seconds).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d14669234032",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 46
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003816530083673396,
+          "nli_entailment_score": 0.5356256367704381,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5caae1f8e3e3",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:50Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is consistently beneficial only",
+          "predicate_span": {
+            "start_char": 927,
+            "end_char": 958,
+            "surface": "is consistently beneficial only"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 903,
+            "end_char": 958
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4a9a5294c689",
+              "start_char": 903,
+              "end_char": 926,
+              "surface": "higher innate sociality"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5caae1f8e3e3",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1edd00d426055f4296c98dba687b4e1ac99d64d11d88fef6383ef89aeecf09d0",
+            "end_char": 999,
+            "exact_quote": "in abundant environments with plenty of resources, higher innate sociality is consistently beneficial only in the absence of aggressive competition",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-66989cf0e4e0",
+            "start_char": 852
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In swarm robotics foraging models, in abundant environments with plenty of resources, higher innate sociality is consistently beneficial only in the absence of aggressive competition.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4a9a5294c689",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0027230094336690926,
+          "nli_entailment_score": 0.037501358364670424,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d6a6ee3db319",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:50Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "typically outperform",
+          "predicate_span": {
+            "start_char": 1029,
+            "end_char": 1049,
+            "surface": "typically outperform"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1015,
+            "end_char": 1049
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4a9a5294c689",
+              "start_char": 1015,
+              "end_char": 1028,
+              "surface": "social agents"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d6a6ee3db319",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1edd00d426055f4296c98dba687b4e1ac99d64d11d88fef6383ef89aeecf09d0",
+            "end_char": 1126,
+            "exact_quote": "social agents typically outperform aggressive agents in the short-term in both abundant and scarce environments",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-66989cf0e4e0",
+            "start_char": 1015
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In swarm robotics foraging models, social agents typically outperform aggressive agents in the short-term in both abundant and scarce environments.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4a9a5294c689",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0025178636889449353,
+          "nli_entailment_score": 0.046972451909256766,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-48e41bde9516",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:51Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is capable of locating",
+          "predicate_span": {
+            "start_char": 1206,
+            "end_char": 1228,
+            "surface": "is capable of locating"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1199,
+            "end_char": 1324
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-17655ff75603",
+              "start_char": 1199,
+              "end_char": 1205,
+              "surface": "system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9,
+              "unit": "cm",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1272,
+              "end_char": 1276,
+              "surface": "9 cm"
+            },
+            {
+              "value": 45,
+              "unit": "m",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1282,
+              "end_char": 1286,
+              "surface": "45 m"
+            },
+            {
+              "value": 14,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1319,
+              "end_char": 1324,
+              "surface": "14 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-48e41bde9516",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c835b4ed6bf1c4a2c5230b3274135bd31dd56c9dbc75c4e181940b75a8edf1cf",
+            "end_char": 1324,
+            "exact_quote": "Both methods were validated in a laboratory environment and outdoors. It is shown that the developed system is capable of locating a thermal object with an accuracy of up to 9 cm in a 45 m map size with a voxelization of 14 cm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ad77a309e1f5",
+            "start_char": 1098
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:51Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a 3D thermal mapping system based on LiDAR SLAM and thermal camera data fusion is capable of locating a thermal object with an accuracy of up to 9 cm in a 45 m map size with a voxelization of 14 cm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-17655ff75603",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003857418740635382,
+          "nli_entailment_score": 0.8868318188152283,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:51Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b624965f1441",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:53Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "compares favorably to recent baselines",
+          "predicate_span": {
+            "start_char": 1177,
+            "end_char": 1215,
+            "surface": "compares favorably to recent baselines"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1167,
+            "end_char": 1215
+          },
+          "modality_marker": {
+            "start_char": 1158,
+            "end_char": 1166,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-267aa6685931",
+              "start_char": 1167,
+              "end_char": 1176,
+              "surface": "technique"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b624965f1441",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7e13371abe2d8c4409bd6e41f10762221c46cd0b1a25eed6fdb64358172c8f27",
+            "end_char": 1306,
+            "exact_quote": "for a fixed amount of demonstration data, we find that the proposed technique compares favorably to recent baselines with respect to both navigation success rate and trajectory similarity to the demonstrator",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a16f2b28e2f9",
+            "start_char": 1099
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:53Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "For a fixed amount of demonstration data in simulated environments, the proposed imitation learning technique for robot navigation compares favorably to recent baselines with respect to both navigation success rate and trajectory similarity to the demonstrator.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-267aa6685931",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00178849910668472,
+          "nli_entailment_score": 0.03247277969833839,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:53Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ee68bae256c8",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:56Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "would enhance the lateral stiffness by",
+          "predicate_span": {
+            "start_char": 760,
+            "end_char": 798,
+            "surface": "would enhance the lateral stiffness by"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 729,
+            "end_char": 802
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0eb6328ed387",
+              "start_char": 745,
+              "end_char": 759,
+              "surface": "arrayed radius"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 55,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 729,
+              "end_char": 732,
+              "surface": "55%"
+            },
+            {
+              "value": 25,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 799,
+              "end_char": 802,
+              "surface": "25%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ee68bae256c8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:432075831d21c9e2523144129205fe654031f81ef2f6dc45779ea454c05b0a6f",
+            "end_char": 802,
+            "exact_quote": "a 55% increase in arrayed radius would enhance the lateral stiffness by 25%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3de50de69dba",
+            "start_char": 727
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a 55% increase in arrayed radius of the actuators of a trunk-like soft robotic arm would enhance the lateral stiffness by 25%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0eb6328ed387",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 75
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0040282803077891,
+          "nli_entailment_score": 0.2500916491424454,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b68ce0edcd1f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T07:38:58Z",
+      "task_id": "DIP-TSK-20261224-0015",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could improve their task completion time by over",
+          "predicate_span": {
+            "start_char": 1754,
+            "end_char": 1802,
+            "surface": "could improve their task completion time by over"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1741,
+            "end_char": 1806
+          },
+          "modality_marker": {
+            "start_char": 1754,
+            "end_char": 1759,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-24f5b18d83d9",
+              "start_char": 1741,
+              "end_char": 1753,
+              "surface": "participants"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 45,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1803,
+              "end_char": 1806,
+              "surface": "45%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b68ce0edcd1f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:14856eb0e988ca908500e5c744832b97a8928e2f010d1f5e0439a741ea7a192d",
+            "end_char": 1916,
+            "exact_quote": "all the participants could improve their task completion time by over 45% and generally were more subjectively satisfied when completing the task with equipped haptic feedback devices",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-072082fd32c5",
+            "start_char": 1733
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T07:38:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, participants could improve their task completion time by over 45% when completing a human–robot collaboration task with equipped haptic feedback devices.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-24f5b18d83d9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0027794527947206118,
+          "nli_entailment_score": 0.9080086162423633,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T07:38:58Z"
+        }
+      }
     }
   ]
 }
