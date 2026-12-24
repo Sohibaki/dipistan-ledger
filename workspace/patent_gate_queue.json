@@ -2,57 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-ff3fd754edbe",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:59Z",
-      "task_id": "DIP-TSK-20261224-0060",
-      "reasons": [
-        "every_patent_needs_a_human",
-        "name corrected: \"John Bardeen\" is listed as \"Bardeen John\" (source: https://en.wikipedia.org/wiki/John_Bardeen)"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US2524035A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H03F3/183",
-          "H03B5/1203",
-          "H03B5/1231",
-          "H03B5/1296",
-          "H03F3/04",
-          "H03F3/16",
-          "H03F3/165",
-          "H10D99/00",
-          "H10W20/40"
-        ],
-        "document_hash": "sha256:6b8429aca079cceb6dcf1b97def15ab134080925e79d3c3a974d0983f3989edc",
-        "document_kind": "granted_patent",
-        "filing_date": "1948-06-17",
-        "inventors": [
-          "John Bardeen",
-          "Walter H Brattain"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Bell Telephone Laboratories Inc"
-        ],
-        "priority_date": "1948-02-26",
-        "pub_year": 1950,
-        "publication_date": "1950-10-03",
-        "source_id": "DIP-SRC-ff3fd754edbe",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Three-electrode circuit element utilizing semiconductive materials",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:59Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-cf5d2ecd6994",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:02Z",
