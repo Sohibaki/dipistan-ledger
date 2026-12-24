@@ -6089,6 +6089,1831 @@
           "verified_at": "2026-12-24T13:00:44Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b57faa0125b5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:49Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "accompanies pore-entry expansion",
+          "predicate_span": {
+            "start_char": 1232,
+            "end_char": 1264,
+            "surface": "accompanies pore-entry expansion"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1214,
+            "end_char": 1275
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4d7490bbc45a",
+              "start_char": 1214,
+              "end_char": 1231,
+              "surface": "surface smoothing"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1268,
+              "end_char": 1275,
+              "surface": "15±0.3%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b57faa0125b5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0a7672acb46449a3ee9bc4fcf3c634b54473648251b51390638131ee3ec7c7c0",
+            "end_char": 1282,
+            "exact_quote": "Multilayer SRIM/TRIM calculations give electronic stopping powers in the TiO2 film of 6.768 keV/nm for Ar and 23.340 keV/nm for Xe. The Xe value exceeds the literature threshold for anatase, whereas the Ar value lies near that threshold. This comparison concerns the oxide film and does not establish latent-track formation in the silicon framework. In Ag-decorated samples, surface smoothing accompanies pore-entry expansion of 15±0.3% (Ar8+)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3939240c1ca1",
+            "start_char": 839
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in Ag-decorated samples of irradiated macroporous silicon, surface smoothing accompanies pore-entry expansion of 15±0.3% (Ar8+).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4d7490bbc45a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002934514644131126,
+          "nli_entailment_score": 0.9029342064319922,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2915618cee2a",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:50Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "changes the bulk thermal conductivity by less than 5%",
+          "predicate_span": {
+            "start_char": 400,
+            "end_char": 453,
+            "surface": "changes the bulk thermal conductivity by less than 5%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 365,
+            "end_char": 453
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-63bb3af1af8e",
+              "start_char": 365,
+              "end_char": 399,
+              "surface": "unidirectional forging of 70W–30Cu"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "%",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 451,
+              "end_char": 453,
+              "surface": "5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2915618cee2a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b2ee1bea22d626213fe5049786906d476566f34a5a43c0ef679f2840c90bd1a0",
+            "end_char": 453,
+            "exact_quote": "Tungsten-Copper (W–Cu) alloys are widely used as heat spreaders in high-power semiconductor laser bar packages because of their high thermal conductivity and tailorable thermal expansion. Here, we show that unidirectional forging of 70W–30Cu changes the bulk thermal conductivity by less than 5%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-79eca48cfe24",
+            "start_char": 158
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, unidirectional forging of 70W–30Cu tungsten-copper changes the bulk thermal conductivity by less than 5%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-63bb3af1af8e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029373433473976547,
+          "nli_entailment_score": 0.9623493881166817,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-85ae82c7ebea",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:54Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were observed when increasing the oxygen ratio",
+          "predicate_span": {
+            "start_char": 426,
+            "end_char": 472,
+            "surface": "were observed when increasing the oxygen ratio"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 414,
+            "end_char": 472
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-64351f8f3ca5",
+              "start_char": 414,
+              "end_char": 425,
+              "surface": "reduced ION"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-85ae82c7ebea",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:312ba8a5aaabb27fe1ac17006ab4bc33c2e27a48b182cadc5460aeb296d71041",
+            "end_char": 496,
+            "exact_quote": "the more positive threshold voltage shift (∆VTH) and reduced ION were observed when increasing the oxygen ratio during a-IWO deposition",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2e3a50805b7d",
+            "start_char": 361
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In amorphous indium tungsten oxide (a-IWO) thin-film transistors, a more positive threshold voltage shift (∆VTH) and reduced ION were observed when increasing the oxygen ratio during a-IWO deposition.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-64351f8f3ca5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 61
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.030858233552023287,
+          "nli_entailment_score": 0.3919750784178298,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-501254dbe078",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:55Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is enhanced to be over 40 GHz",
+          "predicate_span": {
+            "start_char": 733,
+            "end_char": 762,
+            "surface": "is enhanced to be over 40 GHz"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 712,
+            "end_char": 762
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5e92bce4e548",
+              "start_char": 712,
+              "end_char": 732,
+              "surface": "modulation bandwidth"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 40,
+              "unit": "GHz",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 756,
+              "end_char": 762,
+              "surface": "40 GHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-501254dbe078",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ea53c7739b6953fdb2412a8c468ab08b1aa21024a3c0d0a35114d428c120d976",
+            "end_char": 908,
+            "exact_quote": "the modulation bandwidth is enhanced to be over 40 GHz by utilizing the optical peaking enhancement effect, which happens when operating at the wavelength slightly detuning to its resonance wavelength",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1a5b2c1e0d09",
+            "start_char": 708
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the modulation bandwidth of a silicon photonic modulator with a Fabry–Perot cavity is enhanced to be over 40 GHz by utilizing the optical peaking enhancement effect, which happens when operating at the wavelength slightly detuning to its resonance wavelength.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5e92bce4e548",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032834948668985773,
+          "nli_entailment_score": 0.23345810903742845,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f4d838ddca66",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:57Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is 149 µV·K−1",
+          "predicate_span": {
+            "start_char": 712,
+            "end_char": 725,
+            "surface": "is 149 µV·K−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 661,
+            "end_char": 725
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dabe610f6828",
+              "start_char": 661,
+              "end_char": 691,
+              "surface": "calculated Seebeck coefficient"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 149,
+              "unit": "µV·K−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 715,
+              "end_char": 725,
+              "surface": "149 µV·K−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f4d838ddca66",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:124cb58a4d70f072024ab78c08e0d70a39e23b3fb60f76c06523009a59b0478c",
+            "end_char": 726,
+            "exact_quote": "The calculated Seebeck coefficient at room temperature is 149 µV·K−1.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-22ed551260c5",
+            "start_char": 657
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the calculated Seebeck coefficient of kesterite Cu2ZnGeS4 at room temperature is 149 µV·K−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dabe610f6828",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003291745536559343,
+          "nli_entailment_score": 0.13323059973832926,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-32651796c70f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:00:59Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are better crystallized with crystal sizes of 38–40 nm",
+          "predicate_span": {
+            "start_char": 527,
+            "end_char": 581,
+            "surface": "are better crystallized with crystal sizes of 38–40 nm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 521,
+            "end_char": 581
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3c5ef5a18530",
+              "start_char": 521,
+              "end_char": 526,
+              "surface": "films"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 38,
+              "unit": "nm",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 573,
+              "end_char": 581,
+              "surface": "38–40 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-32651796c70f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:980b23c552395d950ee5cee2364bcc68f8502da3597673c9b03b7c3a28e19c8d",
+            "end_char": 581,
+            "exact_quote": "Growth per cycle (GPC) has been recorded in the range of 1.2–1.6 Å. At low temperatures (≤100 °C), the films grew faster and are structurally more disordered, amorphous and/or polycrystalline with crystal sizes up to 29 nm, compared to the films grown at higher temperatures. At high temperatures of 240 °C, the films are better crystallized with crystal sizes of 38–40 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4052efa8f751",
+            "start_char": 209
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:00:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, at high temperatures of 240 °C, the HfO2 films grown by atomic layer deposition are better crystallized with crystal sizes of 38–40 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3c5ef5a18530",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01597109701195991,
+          "nli_entailment_score": 0.8831594542894712,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:00:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eac6f1cc186f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:00Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can retrieve an unknown spectrum",
+          "predicate_span": {
+            "start_char": 1222,
+            "end_char": 1254,
+            "surface": "can retrieve an unknown spectrum"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1209,
+            "end_char": 1296
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9f112345c4ab",
+              "start_char": 1209,
+              "end_char": 1221,
+              "surface": "spectrometer"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.5,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1276,
+              "end_char": 1282,
+              "surface": "0.5 nm"
+            },
+            {
+              "value": 100,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1290,
+              "end_char": 1296,
+              "surface": "100 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-eac6f1cc186f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:83cf8b5ac039c77e717129e7cc08423e66122bb53847d8028a93420771100cc0",
+            "end_char": 1329,
+            "exact_quote": "our MPCW spectrometer can retrieve an unknown spectrum with a resolution of 0.5 nm over a 100 nm bandwidth within several seconds",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-11edb3115c7c",
+            "start_char": 1200
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, a microcavity-coupled photonic crystal waveguide (MPCW) spectrometer can retrieve an unknown spectrum with a resolution of 0.5 nm over a 100 nm bandwidth within several seconds.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9f112345c4ab",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002707156017179735,
+          "nli_entailment_score": 0.911350438712899,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-762b3204a0c0",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:02Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were detected at a depth of approximately 32.5 μm",
+          "predicate_span": {
+            "start_char": 1140,
+            "end_char": 1189,
+            "surface": "were detected at a depth of approximately 32.5 μm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1106,
+            "end_char": 1189
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-45274a3cc966",
+              "start_char": 1106,
+              "end_char": 1139,
+              "surface": "void defects with a size of 20 μm"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 20,
+              "unit": "μm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1134,
+              "end_char": 1139,
+              "surface": "20 μm"
+            },
+            {
+              "value": 32.5,
+              "unit": "μm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1182,
+              "end_char": 1189,
+              "surface": "32.5 μm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-762b3204a0c0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4b73374f41dd5d856529834e9430796993298bfe0a1632329ab922a102e7260f",
+            "end_char": 1189,
+            "exact_quote": "The TSV device was analyzed using an ultra-high-resolution acoustic microscope. When the C-Scan images were analyzed, void defects with a size of 20 μm were detected at a depth of approximately 32.5 μm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c62fa476d941",
+            "start_char": 988
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in acoustic microscopy C-Scan images of a through-silicon via (TSV) device, void defects with a size of 20 μm were detected at a depth of approximately 32.5 μm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-45274a3cc966",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002765417068346349,
+          "nli_entailment_score": 0.9809319867602112,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-621e91b468e9",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:03Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "provide up to 9.8 dB tunability",
+          "predicate_span": {
+            "start_char": 788,
+            "end_char": 819,
+            "surface": "provide up to 9.8 dB tunability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 760,
+            "end_char": 819
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bc93bb6b019d",
+              "start_char": 760,
+              "end_char": 787,
+              "surface": "thermo-optic phase shifters"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9.8,
+              "unit": "dB",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 802,
+              "end_char": 808,
+              "surface": "9.8 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-621e91b468e9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e07477df1324872ad01616cc86fcd8876c55e88bdf98fe142f1bc2bc1f9af452",
+            "end_char": 819,
+            "exact_quote": "By coupling a planar nanophotonic circuit to an 87Rb atomic ensemble, the platform generates dual, spatially confined, elliptically polarized optical fields resonant with the D1 transition at 795 nm, enabling independent atomic spin preparation. Titanium nitride-silicon nitride thermo-optic phase shifters provide up to 9.8 dB tunability",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2eef3b41a4e4",
+            "start_char": 481
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, titanium nitride-silicon nitride thermo-optic phase shifters on a nanophotonic chip provide up to 9.8 dB tunability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bc93bb6b019d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0014088010179840015,
+          "nli_entailment_score": 0.9665056677847741,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3ad1c7efd92d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:05Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit",
+          "predicate_span": {
+            "start_char": 697,
+            "end_char": 704,
+            "surface": "exhibit"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 689,
+            "end_char": 781
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b622f2ccc941",
+              "start_char": 689,
+              "end_char": 696,
+              "surface": "devices"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 30,
+              "unit": "µs",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 749,
+              "end_char": 754,
+              "surface": "30 µs"
+            },
+            {
+              "value": 450,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 775,
+              "end_char": 781,
+              "surface": "450 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3ad1c7efd92d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8e4f5484c94ffb33e6e30295f0fff20d077f47647e7817e3830d727a311b6be9",
+            "end_char": 787,
+            "exact_quote": "Here we show that an inorganic-organic heterogeneous dielectric (Al2O3/PAA), fabricated by low-temperature plasma-enhanced atomic layer deposition and spin-coating, enables flexible thin-film transistors with integrated sensing-memory-processing functions. The devices exhibit an average mobility of 22.65 cm2 V−1 s−1, a 30 µs optical response to 450 nm light",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-36ee8b49d7be",
+            "start_char": 428
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, flexible organic thin-film transistor devices with an Al2O3/PAA dielectric exhibit a 30 µs optical response to 450 nm light.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b622f2ccc941",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0027721416735400624,
+          "nli_entailment_score": 0.9817929723650268,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-80fae955c9b5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:08Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased from 99.936% to 99.965%",
+          "predicate_span": {
+            "start_char": 1192,
+            "end_char": 1225,
+            "surface": "increased from 99.936% to 99.965%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1170,
+            "end_char": 1225
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cc6cac65554c",
+              "start_char": 1170,
+              "end_char": 1191,
+              "surface": "overall powder purity"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 99.936,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1207,
+              "end_char": 1214,
+              "surface": "99.936%"
+            },
+            {
+              "value": 99.965,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1218,
+              "end_char": 1225,
+              "surface": "99.965%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-80fae955c9b5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ad674023006d3a558e3f685e13f5b388499b76cd1712f0e180ecfbaf184dc634",
+            "end_char": 1225,
+            "exact_quote": "After refining at 2200 °C, the overall powder purity increased from 99.936% to 99.965%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-45de2a0f54d0",
+            "start_char": 1139
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, after gas-phase refining of silicon carbide at 2200 °C, the overall powder purity increased from 99.936% to 99.965%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cc6cac65554c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004700188712520613,
+          "nli_entailment_score": 0.030743374391339458,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e426b431553e",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:09Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increases the on-state breakdown voltage",
+          "predicate_span": {
+            "start_char": 632,
+            "end_char": 672,
+            "surface": "increases the on-state breakdown voltage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 584,
+            "end_char": 726
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-08711ec56206",
+              "start_char": 584,
+              "end_char": 617,
+              "surface": "evenly distributed electric field"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 7.33,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 674,
+              "end_char": 680,
+              "surface": "7.33 V"
+            },
+            {
+              "value": 5.89,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 720,
+              "end_char": 726,
+              "surface": "5.89 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e426b431553e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a41c4a789b5db43333b4b76ce407027f47b7e2fc0f72c2e76ce86398c32725eb",
+            "end_char": 728,
+            "exact_quote": "The evenly distributed electric field significantly increases the on-state breakdown voltage (7.33 V) compared to a conventional structure (5.89 V).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c7e26c4b5e9f",
+            "start_char": 580
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:09Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in simulations of a drain-extended FinFET with a floating poly and high-k material, the evenly distributed electric field increases the on-state breakdown voltage (7.33 V) compared to a conventional structure (5.89 V).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-08711ec56206",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0049172141234888455,
+          "nli_entailment_score": 0.15109571502572927,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:09Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ab3e8f437364",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:11Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is 95 dB",
+          "predicate_span": {
+            "start_char": 417,
+            "end_char": 425,
+            "surface": "is 95 dB"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 394,
+            "end_char": 425
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e1d53976f30d",
+              "start_char": 394,
+              "end_char": 416,
+              "surface": "combined dynamic range"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 95,
+              "unit": "dB",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 420,
+              "end_char": 425,
+              "surface": "95 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ab3e8f437364",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:67027040c8294865f5fb468d8aaeb2c9addc98b72b7a3071ca8e625b9f85e413",
+            "end_char": 425,
+            "exact_quote": "The pixel is based on a voltage domain global shutter architecture, featuring a pitch of 24 μm × 24 μm. Both high-gain and low-gain signals can be captured within a single frame. The combined dynamic range is 95 dB",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4de13095b911",
+            "start_char": 211
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the combined dynamic range of a high-dynamic-range global shutter CMOS image sensor is 95 dB.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e1d53976f30d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004324033065258691,
+          "nli_entailment_score": 0.9564865024493628,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ebda2b3c8b2d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:12Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "have increased",
+          "predicate_span": {
+            "start_char": 680,
+            "end_char": 694,
+            "surface": "have increased"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 659,
+            "end_char": 722
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9067e3a193ce",
+              "start_char": 659,
+              "end_char": 679,
+              "surface": "maximum surge cycles"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -10,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 717,
+              "end_char": 722,
+              "surface": "−10 V"
+            },
+            {
+              "value": 0,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 719,
+              "end_char": 722,
+              "surface": "0 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ebda2b3c8b2d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6da9ea9858e709302576025f7a3a53f53256d95c51dcb45ea93818dc072d47d4",
+            "end_char": 729,
+            "exact_quote": "during repetitive surge stress (90% and 60% SSCmax), the maximum surge cycles have increased as VGS increases from −10 V to 0 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-dc9ff739da1e",
+            "start_char": 602
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, during repetitive surge stress (90% and 60% SSCmax) of asymmetric trench SiC MOSFETs, the maximum surge cycles have increased as the gate bias VGS increases from −10 V to 0 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9067e3a193ce",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 40
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0114353358098744,
+          "nli_entailment_score": 0.596746611651372,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b5cc36b76ba2",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:14Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves a 3.67-fold steering intensity contrast",
+          "predicate_span": {
+            "start_char": 1070,
+            "end_char": 1118,
+            "surface": "achieves a 3.67-fold steering intensity contrast"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1047,
+            "end_char": 1118
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e3f697776d7c",
+              "start_char": 1047,
+              "end_char": 1069,
+              "surface": "a-SiOx:H beam-splitter"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.67,
+              "unit": "fold",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1081,
+              "end_char": 1090,
+              "surface": "3.67-fold"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b5cc36b76ba2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c43cb5ab903a014997ed27f30434d048ac444044337db4320b2be592620eb542",
+            "end_char": 1149,
+            "exact_quote": "We demonstrate the effectiveness of a-Si:H in metalenses with conversion efficiencies of 66.3, 92.0, and 97.0% at 450, 532, and 635 nanometers, respectively. In addition, a wavelength-decoupled a-SiOx:H beam-splitter achieves a 3.67-fold steering intensity contrast between 450 and 635 nanometers",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d4b9eebc3808",
+            "start_char": 853
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in simulations, a wavelength-decoupled beam-splitter of oxygen-doped hydrogenated amorphous silicon (a-SiOx:H beam-splitter) achieves a 3.67-fold steering intensity contrast between 450 and 635 nanometers.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e3f697776d7c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034652823098250195,
+          "nli_entailment_score": 0.9287177886598352,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-33b9797c22c4",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:15Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "does not significantly impact the crystalline structure",
+          "predicate_span": {
+            "start_char": 603,
+            "end_char": 658,
+            "surface": "does not significantly impact the crystalline structure"
+          },
+          "polarity": "negative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 588,
+            "end_char": 658
+          },
+          "modality_marker": {
+            "start_char": 570,
+            "end_char": 578,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e983340e37f6",
+              "start_char": 588,
+              "end_char": 602,
+              "surface": "polymer matrix"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-33b9797c22c4",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5462db49a62d0e97a4add890bb16e23d7f138f049d92274a1c998b11bbf840f5",
+            "end_char": 677,
+            "exact_quote": "Results indicate that the polymer matrix does not significantly impact the crystalline structure of the perovskites",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8e2992f21c46",
+            "start_char": 562
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Results indicate that the polymer matrix of thick composite films of two halide perovskites does not significantly impact the crystalline structure of the perovskites.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e983340e37f6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 79
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.07481071090682644,
+          "nli_entailment_score": 0.20558309364139615,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-22bd80962162",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:17Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is markedly increased to ∼25 µm",
+          "predicate_span": {
+            "start_char": 701,
+            "end_char": 732,
+            "surface": "is markedly increased to ∼25 µm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 690,
+            "end_char": 732
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e4c5cc37273c",
+              "start_char": 690,
+              "end_char": 700,
+              "surface": "grain size"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 25,
+              "unit": "µm",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 726,
+              "end_char": 732,
+              "surface": "∼25 µm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-22bd80962162",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c3d939e56b0161c6d15db3b5205400fb17ce258a00e68a5439f2c41afc182c2e",
+            "end_char": 732,
+            "exact_quote": "By employing a tantalum‐tube encapsulated melting technique together with Cu doping, the grain size is markedly increased to ∼25 µm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b928960a3c74",
+            "start_char": 601
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, by employing a tantalum‐tube encapsulated melting technique together with Cu doping, the grain size of the thermoelectric material Mg3(Sb, Bi)2 is markedly increased to ∼25 µm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e4c5cc37273c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0033665294469696298,
+          "nli_entailment_score": 0.02944314161837454,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8cc33f9cf18b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:19Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was elevated to 2.4 eV",
+          "predicate_span": {
+            "start_char": 413,
+            "end_char": 435,
+            "surface": "was elevated to 2.4 eV"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 361,
+            "end_char": 435
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5f42dedfbf52",
+              "start_char": 361,
+              "end_char": 412,
+              "surface": "conduction band offset at the Al2O3/AlGaN interface"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.4,
+              "unit": "eV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 429,
+              "end_char": 435,
+              "surface": "2.4 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8cc33f9cf18b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d2b944eea02cf6f4fb8a84ac0c02b36234d5cdf0018d22db515aa77c2a862fb2",
+            "end_char": 435,
+            "exact_quote": "The Vth stability and gate reliability of AlGaN/GaN metal–insulator–semiconductor high-electron-mobility transistors (MIS-HEMTs) with alternating O2 plasma treatment were systematically investigated in this article. It was found that the conduction band offset at the Al2O3/AlGaN interface was elevated to 2.4 eV",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0ef1e7e7cd76",
+            "start_char": 123
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in AlGaN/GaN transistors (MIS-HEMTs) with alternating O2 plasma treatment, the conduction band offset at the Al2O3/AlGaN interface was elevated to 2.4 eV.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5f42dedfbf52",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0035171687771907508,
+          "nli_entailment_score": 0.9810287690780821,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-22665bbe310e",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:20Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibiting",
+          "predicate_span": {
+            "start_char": 977,
+            "end_char": 987,
+            "surface": "exhibiting"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 935,
+            "end_char": 1048
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ffe15dfc715f",
+              "start_char": 935,
+              "end_char": 957,
+              "surface": "transparent photoanode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 96.2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1033,
+              "end_char": 1038,
+              "surface": "96.2%"
+            },
+            {
+              "value": 1.23,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1042,
+              "end_char": 1048,
+              "surface": "1.23 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-22665bbe310e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:799d88ba2538381291480342fdc93c95d0b63bbb986a98330e1c391652cff469",
+            "end_char": 1082,
+            "exact_quote": "an optimized transparent photoanode (denoted 3Mo-BVO), exhibiting a remarkable charge separation efficiency of 96.2% at 1.23 V vs. reversible hydrogen electrode",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8ae0bb55b4d7",
+            "start_char": 922
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, an optimized transparent photoanode of Mo-doped bismuth vanadate (3Mo-BVO) was found exhibiting a charge separation efficiency of 96.2% at 1.23 V vs. reversible hydrogen electrode.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ffe15dfc715f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0037189733209515544,
+          "nli_entailment_score": 0.883367160658568,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a81010a6cdbb",
+      "kind": "claim",
+      "queued_at": "2026-12-24T13:01:22Z",
+      "task_id": "DIP-TSK-20261224-0046",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "strengthens its response in the visible spectral range",
+          "predicate_span": {
+            "start_char": 785,
+            "end_char": 839,
+            "surface": "strengthens its response in the visible spectral range"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 755,
+            "end_char": 899
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d9d08ffa717c",
+              "start_char": 755,
+              "end_char": 770,
+              "surface": "heterostructure"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.27,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 894,
+              "end_char": 899,
+              "surface": "4.27%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a81010a6cdbb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:447eaf28dfd305478c5a691bc3eea52bbe10ac27bc1e2f3447454e6f435019f2",
+            "end_char": 899,
+            "exact_quote": "formation of the heterostructure substantially strengthens its response in the visible spectral range, yielding an estimated power conversion efficiency of 4.27%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d71fd142c404",
+            "start_char": 738
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T13:01:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in first-principles calculations, formation of the BSe/HfSO heterostructure strengthens its response in the visible spectral range, yielding an estimated power conversion efficiency of 4.27%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d9d08ffa717c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 51
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.012957019964102824,
+          "nli_entailment_score": 0.49216152494544296,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T13:01:22Z"
+        }
+      }
     }
   ]
 }
