@@ -370,15 +370,17 @@
         "lane": {
           "enum": [
             "GREEN_AUTO",
-            "RED_HUMAN_GATE2"
+            "RED_HUMAN_GATE2",
+            "RED_PATENT_GATE"
           ]
         }
       }
     },
     "evidence_scope": {
-      "description": "single_study: a numeric or historical result reported by one Tier 1 peer-reviewed study and not yet confirmed by a second source (ADR-0062).",
+      "description": "single_study: a numeric or historical result reported by one Tier 1 peer-reviewed study and not yet confirmed by a second source (ADR-0062). patent_disclosure: the claim rests on patents alone and says what they describe, not what works (ADR-0069).",
       "enum": [
-        "single_study"
+        "single_study",
+        "patent_disclosure"
       ]
     },
     "importance_score": {
@@ -477,7 +479,10 @@
           "triage": {
             "properties": {
               "lane": {
-                "const": "RED_HUMAN_GATE2"
+                "enum": [
+                  "RED_HUMAN_GATE2",
+                  "RED_PATENT_GATE"
+                ]
               }
             },
             "required": [
@@ -526,7 +531,10 @@
           "triage": {
             "properties": {
               "lane": {
-                "const": "RED_HUMAN_GATE2"
+                "enum": [
+                  "RED_HUMAN_GATE2",
+                  "RED_PATENT_GATE"
+                ]
               }
             }
           }
@@ -545,6 +553,64 @@
             "const": "retired"
           }
         }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_scope": {
+            "const": "patent_disclosure"
+          }
+        },
+        "required": [
+          "evidence_scope"
+        ]
+      },
+      "then": {
+        "properties": {
+          "triage": {
+            "properties": {
+              "lane": {
+                "const": "RED_PATENT_GATE"
+              }
+            },
+            "required": [
+              "lane"
+            ]
+          }
+        },
+        "required": [
+          "triage"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "triage": {
+            "properties": {
+              "lane": {
+                "const": "RED_PATENT_GATE"
+              }
+            },
+            "required": [
+              "lane"
+            ]
+          }
+        },
+        "required": [
+          "triage"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence_scope": {
+            "const": "patent_disclosure"
+          }
+        },
+        "required": [
+          "evidence_scope"
+        ]
       }
     }
   ]

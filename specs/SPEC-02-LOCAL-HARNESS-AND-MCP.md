@@ -70,7 +70,8 @@ Every MCP tool call requires `task_id` (or starts one via `dip_task_begin`). The
 | 1 | `dip_get_system_status` | All | Reads `.agent-state/PROGRESS_LOCK.json`, active domain ontology summary, pending queue counts, and remaining FinOps budget. |
 | 2 | `dip_task_begin` | All | Allocates monotonic `DIP-TSK-YYYYMMDD-XXXX`, locks scope, returns role playbook instructions from `agent-playbooks/`. |
 | 3 | `dip_discover_candidates` | Discovery (1) | Queries OpenAlex, Crossref, PubMed, or Patent APIs deterministically; filters out already-registered `canonical_id`s; auto-checks Retraction Watch local index; returns compact metadata list (max 25 items/call). |
-| 4 | `dip_register_source` | Evaluator (2) | Validates 100-point rubric math, verifies DOI/PMID/Patent existence via Crossref/PMC, triggers Wayback snapshot if `URL_ARCHIVED`, routes Tier 3 or borderline scores to `gate1_sources_queue.json`, or appends to `ledger/sources.jsonl`. |
+| 4 | `dip_register_source` | Evaluator (2) | Validates 100-point rubric math, verifies DOI/PMID existence via Crossref/PMC, triggers Wayback snapshot if `URL_ARCHIVED`, routes Tier 3 or borderline scores to `gate1_sources_queue.json`, or appends to `ledger/sources.jsonl`. |
+| 4b | `dip_register_patent` | Evaluator (2) | Takes a complete publication number only, reads every fact from the document, and puts the patent record in `patent_gate_queue.json` (ADR-0069). |
 | 5 | `dip_ingest_ephemeral` | Extractor (3) | Downloads OA full-text or reads `.tmp/inbox/<file>`, computes `sha256`, stores normalized plain text in **RAM buffer** (`TTL: 30 mins`), and returns a **Table of Contents with section IDs and character ranges** (NEVER dumps full 50KB text at once). |
 | 6 | `dip_read_source_chunk` | Extractor (3) | Returns exact normalized text slice (`max 4,000 chars` per call) with exact global `[start_char, end_char]` offsets so the agent can quote without counting characters manually. |
 | 7 | `dip_search_slice_quote` | Extractor (3) | **Zero-Math Helper:** Agent passes an exact verbatim substring from the chunk; Go locates its exact deterministic `start_char` and `end_char` in the RAM buffer and verifies uniqueness. Eliminates LLM character-counting hallucinations! |
@@ -99,6 +100,7 @@ $$RiskScore = \min\left(100,\; \text{round}\left(0.45 \cdot Impact + 0.35 \cdot 
 - **Routing Threshold (Pilot Default, configurable in Gate 4):**
   - `RiskScore < 35` AND zero `OverrideFlags` $\rightarrow$ **`GREEN_AUTO`** (`status: "verified_auto"`), with a deterministic `12%` cryptographic hash modulo sample routed to Gate 2 for continuous quality audit.
   - `RiskScore >= 35` OR any `OverrideFlag` $\rightarrow$ **`RED_HUMAN_GATE2`** (held in `workspace/gate2_red_lane_claims.json` — Fail-Safe: never auto-publishes).
+  - A claim resting on patents alone $\rightarrow$ **`RED_PATENT_GATE`** at any score (held in `workspace/patent_gate_queue.json`, ADR-0069).
 
 ---
 

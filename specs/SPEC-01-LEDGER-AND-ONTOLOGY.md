@@ -36,6 +36,7 @@ dipistan-ledger/
 │   ├── event-envelope.schema.json
 │   ├── task-event.schema.json
 │   ├── source.schema.json
+│   ├── patent.schema.json
 │   ├── entity.schema.json
 │   ├── claim.schema.json
 │   ├── edge.schema.json
@@ -50,6 +51,7 @@ dipistan-ledger/
 ├── ledger/                           # IMMUTABLE APPEND-ONLY EVENT LOGS (Single Source of Truth)
 │   ├── tasks.jsonl                   # Every atomic task, token count, cost & git commit ref
 │   ├── sources.jsonl                 # Source evaluations, hashes, Wayback URLs, retractions
+│   ├── patents.jsonl                 # Patent documents: parties, dates, document kind (own shape, ADR-0069)
 │   ├── entities.jsonl                # Canonical entities (MeSH, GO, ORCID, ROR, IPC)
 │   ├── claims.jsonl                  # Verified claims, char spans, NLI scores, risk triage
 │   ├── edges.jsonl                   # Bi-temporal graph edges (valid_from, valid_to, recorded_at)
@@ -58,6 +60,7 @@ dipistan-ledger/
 ├── workspace/                        # Git-persisted staging queues for Human Gates 1-3
 │   ├── gate1_sources_queue.json
 │   ├── gate2_red_lane_claims.json
+│   ├── patent_gate_queue.json
 │   └── gate3_narrative_drafts/
 │       └── en/
 │           └── genomics/
@@ -129,8 +132,14 @@ Every line appended to `/ledger/*.jsonl` MUST be wrapped in `event-envelope.sche
 ```
 
 ### 4.1 Source Record Invariants (`source.schema.json`)
-- Required fields: `source_id`, `tier` (1..4), `source_type`, `canonical_scheme` (`DOI`, `PATENT_ID`, `ISBN`, `ARXIV`, `PMID`, `URL_ARCHIVED`), `canonical_id`, `title`, `publisher`, `pub_year`, `language`, `country`, `credibility_rubric` (`doc_index_score` 0..30, `publisher_neutrality` 0..20, `methodology_quality` 0..20, `reproducibility` 0..15, `recency` 0..15), `credibility_score` (exact sum), `access_type` (`open_access`, `tdm_licensed`, `local_legal_ephemeral`, `paywalled_abstract_only`), `document_hash` (`sha256:...`), `archive_url` (mandatory if `URL_ARCHIVED`), `retraction_check` (`checked_at`, `authority`, `is_retracted`, `retraction_doi`), `status`.
+- Required fields: `source_id`, `tier` (1..4), `source_type`, `canonical_scheme` (`DOI`, `ISBN`, `ARXIV`, `PMID`, `URL_ARCHIVED`), `canonical_id`, `title`, `publisher`, `pub_year`, `language`, `country`, `credibility_rubric` (`doc_index_score` 0..30, `publisher_neutrality` 0..20, `methodology_quality` 0..20, `reproducibility` 0..15, `recency` 0..15), `credibility_score` (exact sum), `access_type` (`open_access`, `tdm_licensed`, `local_legal_ephemeral`, `paywalled_abstract_only`), `document_hash` (`sha256:...`), `archive_url` (mandatory if `URL_ARCHIVED`), `retraction_check` (`checked_at`, `authority`, `is_retracted`, `retraction_doi`), `status`.
 - **Copyright Invariant:** Full text is NEVER stored in `dipistan-ledger`. Only metadata, `document_hash`, and short quotes (`<= 500` chars) are persisted.
+
+### 4.1b Patent Record Invariants (`patent.schema.json`, ADR-0069)
+- A patent is not a paper and does not share its record. It lives in `ledger/patents.jsonl` with `document_kind` (`granted_patent`, `patent_application`, `other_publication`), `office`, `inventors`, `original_assignees`, `priority_date`, `filing_date`, `publication_date` and `cpc`. It has no `credibility_rubric`, `credibility_score`, `publisher` or `retraction_check`; `source.schema.json` refuses patents.
+- It keeps the `DIP-SRC-*` id, so claims and edges cite it like any other source.
+- **Patent Gate:** every patent document, and every claim that rests on patents alone, waits in `workspace/patent_gate_queue.json` for a human, whatever its risk score. Decisions are recorded by `human:patent-gate`. Such a claim carries `evidence_scope: "patent_disclosure"` and lane `RED_PATENT_GATE`; the schema refuses it as `verified_auto`. A claim that also cites a paper goes through the ordinary rules and Gate 2.
+- A claim resting on an application MUST call it an application.
 
 ### 4.2 Claim & Provenance Invariants (`claim.schema.json`)
 - Required fields: `claim_id`, `domains` (array of `DIP-DOM-*`), `claim_category`, `statement_en` (`15..600` chars), `contains_numeric_or_historical_fact` (boolean), `is_future_claim` (boolean), `evidence_anchors` (non-empty array), `subject_entity_id`, `object_entity_ids`, `verification` (`nli_model_id`, `nli_entailment_score`, `nli_contradiction_score`, `verified_at`), `triage` (`impact_weight`, `uncertainty_weight`, `contradiction_flag`, `risk_score`, `lane`), `importance_score` (`1..100`), `ttl_days` (`null`, `30`, or `90`), `last_reviewed_at`, `status`.

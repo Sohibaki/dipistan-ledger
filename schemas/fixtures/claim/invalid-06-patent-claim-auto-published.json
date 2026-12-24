@@ -1,0 +1,77 @@
+{
+  "claim_id": "DIP-CLM-b22d3fd6685a",
+  "domains": [
+    "DIP-DOM-GENOMICS"
+  ],
+  "claim_category": "scientific_mechanism",
+  "statement_en": "In the fixture study, the programmable nuclease induced a targeted double-strand break at the selected locus.",
+  "contains_numeric_or_historical_fact": false,
+  "is_future_claim": false,
+  "evidence_anchors": [
+    {
+      "source_id": "DIP-SRC-3531c4971fd4",
+      "document_hash": "sha256:b50db986ad9d6e1ee85f21f621b46012915c489b46221ee070b446370b4aa6f9",
+      "section_locator": "Results, paragraph 2",
+      "start_char": 120,
+      "end_char": 233,
+      "exact_quote": "Fixture witness sentence: the programmable nuclease induced a targeted double-strand break at the selected locus.",
+      "char_match_verified": true,
+      "role": "evidence"
+    }
+  ],
+  "assertion": {
+    "predicate": "induce",
+    "predicate_span": {
+      "start_char": 172,
+      "end_char": 179,
+      "surface": "induced"
+    },
+    "polarity": "affirmative",
+    "modality": "asserted",
+    "binding": {
+      "anchor_index": 0,
+      "start_char": 146,
+      "end_char": 210
+    },
+    "modality_marker": null,
+    "arguments": [
+      {
+        "role": "agent",
+        "entity_id": "DIP-ENT-0dd3589a7116",
+        "start_char": 146,
+        "end_char": 171,
+        "surface": "the programmable nuclease"
+      },
+      {
+        "role": "patient",
+        "entity_id": "DIP-ENT-c7f48985c2bc",
+        "start_char": 180,
+        "end_char": 210,
+        "surface": "a targeted double-strand break"
+      }
+    ],
+    "numerics": []
+  },
+  "subject_entity_id": "DIP-ENT-0dd3589a7116",
+  "object_entity_ids": [
+    "DIP-ENT-c7f48985c2bc"
+  ],
+  "verification": {
+    "nli_model_id": "deberta-v3-large-mnli-onnx-int8",
+    "nli_entailment_score": 0.97,
+    "nli_contradiction_score": 0.01,
+    "verified_at": "2026-12-05T03:42:10Z"
+  },
+  "triage": {
+    "impact_weight": 35,
+    "uncertainty_weight": 3,
+    "contradiction_flag": false,
+    "risk_score": 17,
+    "lane": "RED_PATENT_GATE"
+  },
+  "importance_score": 60,
+  "ttl_days": null,
+  "last_reviewed_at": "2026-12-05T03:42:10Z",
+  "status": "verified_auto",
+  "evidence_scope": "patent_disclosure"
+}

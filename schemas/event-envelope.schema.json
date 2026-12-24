@@ -30,7 +30,7 @@
     },
     "actor": {
       "type": "string",
-      "pattern": "^(mcp:[a-z0-9][a-z0-9-]{0,31}|human:gate[1-4]|system:[a-z][a-z0-9-]{0,31})$"
+      "pattern": "^(mcp:[a-z0-9][a-z0-9-]{0,31}|human:gate[1-4]|human:patent-gate|system:[a-z][a-z0-9-]{0,31})$"
     },
     "operation": {
       "enum": [

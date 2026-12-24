@@ -1,0 +1,32 @@
+{
+  "source_id": "DIP-SRC-2b73d57765cb",
+  "tier": 1,
+  "source_type": "patent",
+  "canonical_scheme": "PATENT_ID",
+  "canonical_id": "4683202",
+  "document_kind": "granted_patent",
+  "title": "Fixture patent: process for amplifying a selected sequence",
+  "office": "United States Patent and Trademark Office",
+  "country": "US",
+  "language": "en",
+  "inventors": [
+    "Fixture Inventor"
+  ],
+  "original_assignees": [
+    "Fixture Corp"
+  ],
+  "priority_date": "1985-03-28",
+  "filing_date": "1985-10-25",
+  "publication_date": "1987-07-28",
+  "pub_year": 1987,
+  "cpc": [
+    "C12Q1/686"
+  ],
+  "access_type": "open_access",
+  "document_hash": "sha256:72cdae44e65e32f3539a7fc0a41753b26f700fcb703cdab73caf6bbdc32778a8",
+  "verification": {
+    "checked_at": "2026-12-24T03:30:00Z",
+    "authority": "google-patents"
+  },
+  "status": "active"
+}
