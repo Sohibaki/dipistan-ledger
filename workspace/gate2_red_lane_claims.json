@@ -7201,6 +7201,1933 @@
           "verified_at": "2026-12-24T11:22:22Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-23bfb3b5c462",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:31Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was",
+          "predicate_span": {
+            "start_char": 1698,
+            "end_char": 1701,
+            "surface": "was"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1657,
+            "end_char": 1711
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-199b413ffea4",
+              "start_char": 1657,
+              "end_char": 1697,
+              "surface": "residual stress of the nano-silver layer"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 24.83,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1702,
+              "end_char": 1711,
+              "surface": "24.83 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-23bfb3b5c462",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7c321a7e1e842b724e30945353489febfabb6b4c182f572c9afb515851db3d2f",
+            "end_char": 1841,
+            "exact_quote": "Each parameter influenced the stress of the solder layer in this descending order: sintering temperature, cooling rate, solder paste area, and solder paste thickness. The residual stress of the nano-silver layer was 24.83 MPa under the optimal combination of the process parameters and was reduced by 29.38% compared with the original value of 35.162 MPa.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ccf9f6d23387",
+            "start_char": 1486
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in finite element simulations of pressureless sintering, the residual stress of the nano-silver layer was 24.83 MPa under the optimal combination of the process parameters, compared with the original value of 35.162 MPa.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-199b413ffea4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003886334442848187,
+          "nli_entailment_score": 0.9605712423901143,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3b690f633238",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:32Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is as low as",
+          "predicate_span": {
+            "start_char": 1079,
+            "end_char": 1091,
+            "surface": "is as low as"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1036,
+            "end_char": 1101
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a45a79d3145e",
+              "start_char": 1036,
+              "end_char": 1078,
+              "surface": "limit of detection (LOD) for PSA detection"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1,
+              "unit": "fg mL−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1092,
+              "end_char": 1101,
+              "surface": "1 fg mL−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3b690f633238",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:308abbd4e1cf83f086fbe4c2c44bc3b7e66b10feb2db9fca686d0d0888fff1a2",
+            "end_char": 1115,
+            "exact_quote": "Our molecular gated-AlGaN/GaN HEMT biosensor has achieved good static electrical performance for pH sensing, such as high sensitivity, good linearity and chemical stability. Moreover, after further immobilization of PSA antibody onto the EA aminated GaN surface, the limit of detection (LOD) for PSA detection is as low as 1 fg mL−1 in PBS buffer",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a7372027fb5f",
+            "start_char": 769
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, with a biosensor based on an ethanolamine-modified AlGaN/GaN high electron mobility transistor (HEMT), the limit of detection (LOD) for PSA detection is as low as 1 fg mL−1 in PBS buffer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a45a79d3145e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003209515245896396,
+          "nli_entailment_score": 0.9676250325521074,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7b4a7e5c1d13",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:34Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is more favorable than",
+          "predicate_span": {
+            "start_char": 733,
+            "end_char": 755,
+            "surface": "is more favorable than"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 673,
+            "end_char": 755
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-31d6430a695d",
+              "start_char": 673,
+              "end_char": 732,
+              "surface": "formation of SiGaI with a tetrahedral coordination geometry"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7b4a7e5c1d13",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:24dd1072c7c036efd2c8682f840bfc27aa38992133d287de53a4fa93e2cd020c",
+            "end_char": 802,
+            "exact_quote": "it is confirmed that the formation of SiGaI with a tetrahedral coordination geometry is more favorable than the formation of SiGaII with an octahedral one",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bd5db61ae61a",
+            "start_char": 648
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In hybrid density functional theory calculations of silicon-doped gallium oxide, the formation of SiGaI with a tetrahedral coordination geometry is more favorable than the formation of SiGaII with an octahedral one.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-31d6430a695d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 52
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.009885631623945816,
+          "nli_entailment_score": 0.4829855253134549,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8a3ad3b1a512",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:36Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves rectification levels",
+          "predicate_span": {
+            "start_char": 703,
+            "end_char": 732,
+            "surface": "achieves rectification levels"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 685,
+            "end_char": 750
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e005fc5bb8e0",
+              "start_char": 685,
+              "end_char": 702,
+              "surface": "bilayer structure"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "times",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 736,
+              "end_char": 750,
+              "surface": "10 to 30 times"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8a3ad3b1a512",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3a9727b255abc602563488b217abef555c8e68d2d90ea3289d839943c2f7d9a4",
+            "end_char": 793,
+            "exact_quote": "This study presents a bilayer RRAM structure with a selector layer designed to suppress sneak current in neuromorphic synapse arrays. By utilizing a TiO2/HfO2 bilayer structure, it is demonstrated that increasing the thickness of TiO2 and the work function of the top electrode effectively suppresses current under reverse bias compared to single-layer devices. The bilayer structure achieves rectification levels of 10 to 30 times higher than the single-layer configuration",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e703479290d3",
+            "start_char": 319
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in resistive random-access memory (RRAM), the TiO2/HfO2 bilayer structure achieves rectification levels of 10 to 30 times higher than the single-layer configuration.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e005fc5bb8e0",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0035219273761658886,
+          "nli_entailment_score": 0.9822082880200809,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f04cf0036e6c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:37Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is determined to be",
+          "predicate_span": {
+            "start_char": 871,
+            "end_char": 890,
+            "surface": "is determined to be"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 838,
+            "end_char": 920
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7d92f84adfbf",
+              "start_char": 838,
+              "end_char": 870,
+              "surface": "bandgap of the β-Ga2O3 nanowires"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.94,
+              "unit": "eV",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 913,
+              "end_char": 920,
+              "surface": "4.94 eV"
+            },
+            {
+              "value": 251,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 891,
+              "end_char": 897,
+              "surface": "251 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f04cf0036e6c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:90ea0ca5c295051f1887687c03b9c35edfd7b3665a07da44168abc7e641eb445",
+            "end_char": 921,
+            "exact_quote": "The bandgap of the β-Ga2O3 nanowires is determined to be 251 nm (approximately 4.94 eV)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-eb3ec3c08865",
+            "start_char": 834
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the bandgap of the β-Ga2O3 nanowires is determined to be 251 nm (approximately 4.94 eV).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7d92f84adfbf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0022144603315083925,
+          "nli_entailment_score": 0.9600085964630961,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4da5b8b14497",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:41Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is likely governed by",
+          "predicate_span": {
+            "start_char": 670,
+            "end_char": 691,
+            "surface": "is likely governed by"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 646,
+            "end_char": 691
+          },
+          "modality_marker": {
+            "start_char": 673,
+            "end_char": 679,
+            "surface": "likely"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b47d7e4acd62",
+              "start_char": 646,
+              "end_char": 669,
+              "surface": "PBS-induced instability"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-4da5b8b14497",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:452d2441253694559f884ff886997207de2a3ac82b5a938d9d83d1f37fc7d44d",
+            "end_char": 741,
+            "exact_quote": "Results indicate that PBS-induced instability is likely governed by a reversible electrostatic neutralization process",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-be8e1a866583",
+            "start_char": 624
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In solution-processed indium zinc oxide thin-film transistors, results indicate that PBS-induced instability (under positive-bias-stress) is likely governed by a reversible electrostatic neutralization process.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b47d7e4acd62",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00843628457569425,
+          "nli_entailment_score": 0.10791814051748622,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2da2fed24de5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:42Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves classification accuracy",
+          "predicate_span": {
+            "start_char": 1004,
+            "end_char": 1036,
+            "surface": "achieves classification accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 925,
+            "end_char": 1036
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-27b499844f56",
+              "start_char": 925,
+              "end_char": 946,
+              "surface": "quantization function"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-2da2fed24de5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c11efc3dac98986e3fee3dbf17ae2a7b0d8577430dd3f0cd4037bddbbfcf73b",
+            "end_char": 1108,
+            "exact_quote": "the quantization function, derived from the cell's physical electrical properties, achieves classification accuracy in binary neural networks comparable to the ideal quantization function",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-964e9957499a",
+            "start_char": 921
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In simulations based on a memory-transistor synaptic unit, the quantization function, derived from the cell's physical electrical properties, achieves classification accuracy in binary neural networks comparable to the ideal quantization function.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-27b499844f56",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 36
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007272164523434825,
+          "nli_entailment_score": 0.6411573149899271,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4d30f1ea24df",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:44Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows",
+          "predicate_span": {
+            "start_char": 904,
+            "end_char": 909,
+            "surface": "shows"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 897,
+            "end_char": 990
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-848be913e223",
+              "start_char": 897,
+              "end_char": 903,
+              "surface": "device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.055,
+              "unit": "GHz",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 981,
+              "end_char": 990,
+              "surface": "0.055 GHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4d30f1ea24df",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:808c081fa68a953358c7a55fc1459b8ccda4656eae8987842c5914878cd7508d",
+            "end_char": 1001,
+            "exact_quote": "TOS serves multifunctional roles to overcome the trade-offs: suppressing dark current as a hole barrier, enhancing responsivity via photogating, and preserving speed through trap-assisted tunneling and direct tunneling. Under spatially resolved illumination, the device shows a detectivity (D*) of 3.78 × 1015 Jones at 520 nm, with a bandwidth of 0.055 GHz at 785 nm.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c33c337d53b7",
+            "start_char": 634
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, under spatially resolved illumination, a two-dimensional photodetector device with a monolayer tungsten oxyselenide interlayer shows a bandwidth of 0.055 GHz at 785 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-848be913e223",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005115961077639357,
+          "nli_entailment_score": 0.9257964848211748,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-351cf07fa3a6",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:46Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showing",
+          "predicate_span": {
+            "start_char": 949,
+            "end_char": 956,
+            "surface": "showing"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 903,
+            "end_char": 1021
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4d00f972709e",
+              "start_char": 903,
+              "end_char": 947,
+              "surface": "fully gated two-dimensional (2D) transistors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "mV",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1016,
+              "end_char": 1021,
+              "surface": "~5 mV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-351cf07fa3a6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:73d52f21db11d85a7957ef5c9a13acc980fbf0a5b9764c2316bae43fc340644e",
+            "end_char": 1022,
+            "exact_quote": "entire top-gated device stacks can be simultaneously transferred onto few-layer MoS2 to form fully gated two-dimensional (2D) transistors, showing an atomically sharp interface, negligible gate hysteresis (~5 mV)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8b7fa31cd4d5",
+            "start_char": 810
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, entire top-gated device stacks were transferred onto few-layer MoS2 to form fully gated two-dimensional (2D) transistors, showing negligible gate hysteresis (~5 mV).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4d00f972709e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004805966123960243,
+          "nli_entailment_score": 0.9314645674491957,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-336dd549a7c2",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:48Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are narrow",
+          "predicate_span": {
+            "start_char": 723,
+            "end_char": 733,
+            "surface": "are narrow"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 703,
+            "end_char": 742
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e93da66901bb",
+              "start_char": 703,
+              "end_char": 722,
+              "surface": "optical transitions"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 35,
+              "unit": "MHz",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 735,
+              "end_char": 742,
+              "surface": "~35 MHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-336dd549a7c2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6710e36d02dbb9d8159ac7f1bceeca667b893bbe2847793e9645fd79070fd7f4",
+            "end_char": 743,
+            "exact_quote": "We demonstrate these methods on single V2 centres in commercially available bulk-grown 4H-silicon carbide. Despite observing significant spectral diffusion under laser illumination (≳GHz s−1), the optical transitions are narrow (~35 MHz)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f68fe9c5a59b",
+            "start_char": 506
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, despite significant spectral diffusion under laser illumination, the optical transitions are narrow (~35 MHz) for single V2 centres in bulk-grown 4H-silicon carbide.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e93da66901bb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001319735385652701,
+          "nli_entailment_score": 0.9869366732010044,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6e177f1fa79f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:48Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "to be near-lifetime limited",
+          "predicate_span": {
+            "start_char": 867,
+            "end_char": 894,
+            "surface": "to be near-lifetime limited"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 849,
+            "end_char": 911
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e93da66901bb",
+              "start_char": 849,
+              "end_char": 866,
+              "surface": "optical coherence"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 16.4,
+              "unit": "ns",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 901,
+              "end_char": 911,
+              "surface": "16.4(4) ns"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6e177f1fa79f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6710e36d02dbb9d8159ac7f1bceeca667b893bbe2847793e9645fd79070fd7f4",
+            "end_char": 912,
+            "exact_quote": "Despite observing significant spectral diffusion under laser illumination (≳GHz s−1), the optical transitions are narrow (~35 MHz), and remain stable in the dark (≳1 s). Through Landau-Zener-Stückelberg interferometry, we determine the optical coherence to be near-lifetime limited (T2 = 16.4(4) ns)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f68fe9c5a59b",
+            "start_char": 613
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, through Landau-Zener-Stückelberg interferometry, the optical coherence of single V2 centres in bulk-grown 4H-silicon carbide was determined to be near-lifetime limited (T2 = 16.4(4) ns).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e93da66901bb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034804005745746377,
+          "nli_entailment_score": 0.9445670530182242,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7e4101dbc6aa",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:50Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is demonstrated to operate",
+          "predicate_span": {
+            "start_char": 1105,
+            "end_char": 1131,
+            "surface": "is demonstrated to operate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1079,
+            "end_char": 1163
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-29228d812178",
+              "start_char": 1079,
+              "end_char": 1104,
+              "surface": "entire smart sensor patch"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "V",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1159,
+              "end_char": 1163,
+              "surface": "≤2 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7e4101dbc6aa",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:00db83cbd0f102349a78129a9179eed42acbf3c919ad229db0f72d0ef2b8e35b",
+            "end_char": 1163,
+            "exact_quote": "In addition, exploiting the high current oxide TFTs, a current drive circuit placed after the ADC unit has been found useful in producing easy‐to‐detect visual recognition of the sensor signal at a predefined threshold crossover. Notably, the entire smart sensor patch is demonstrated to operate at a low supply voltage of ≤2 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f4dc0ed3e94e",
+            "start_char": 836
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, an entire smart sensor patch with printed oxide thin film transistors is demonstrated to operate at a low supply voltage of ≤2 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-29228d812178",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004510006181684329,
+          "nli_entailment_score": 0.9550764163995691,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9e682b6ee31f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:51Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increases more than twice",
+          "predicate_span": {
+            "start_char": 885,
+            "end_char": 910,
+            "surface": "increases more than twice"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 876,
+            "end_char": 972
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ea0411fc6530",
+              "start_char": 876,
+              "end_char": 884,
+              "surface": "mobility"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 960,
+              "end_char": 972,
+              "surface": "a value of 2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9e682b6ee31f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0307b37a43719dee0ec0f9190434e3a932049093d7c2d9bdfb7e46170cbbd505",
+            "end_char": 973,
+            "exact_quote": "We have identified the Se : Pt ratio as a parameter controlling the charge carrier mobility in the thin films. The mobility increases more than twice as the ratio changes in a narrow interval around a value of 2.",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-e9325a8fbfd3",
+            "start_char": 761
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:51Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in few-layer PtSe2 films, the charge carrier mobility increases more than twice as the Se : Pt ratio changes in a narrow interval around a value of 2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ea0411fc6530",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006760902056285885,
+          "nli_entailment_score": 0.919968595111208,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:51Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ccd98cea350b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:53Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieve",
+          "predicate_span": {
+            "start_char": 1164,
+            "end_char": 1171,
+            "surface": "achieve"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1134,
+            "end_char": 1268
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e3d5103f2ac6",
+              "start_char": 1134,
+              "end_char": 1163,
+              "surface": "MoS2 field-effect transistors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 60,
+              "unit": "mV dec−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1257,
+              "end_char": 1268,
+              "surface": "60 mV dec−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ccd98cea350b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:06038ac0206e5745327593e0258aeb03f027db0668967c62bb24c4a77c4d74f1",
+            "end_char": 1268,
+            "exact_quote": "Leveraging the excellent dielectric properties of the GaN/GaOx heterostructure, MoS2 field-effect transistors achieve an interface trap density of 1.18 × 1011 cm−2 eV−1, an SS at the thermionic limit of 60 mV dec−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-18683957b058",
+            "start_char": 1054
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:53Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, on a GaN/GaOx heterostructure, MoS2 field-effect transistors achieve a subthreshold swing (SS) at the thermionic limit of 60 mV dec−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e3d5103f2ac6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0048609496824468116,
+          "nli_entailment_score": 0.9519949168560586,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:53Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-10b3ba9caa20",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:55Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate a responsivity",
+          "predicate_span": {
+            "start_char": 566,
+            "end_char": 592,
+            "surface": "demonstrate a responsivity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 551,
+            "end_char": 606
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-122b5c62a1f1",
+              "start_char": 551,
+              "end_char": 565,
+              "surface": "photodetectors"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.37,
+              "unit": "A W−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 596,
+              "end_char": 606,
+              "surface": "0.37 A W−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-10b3ba9caa20",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b9dac92ca053bf862ff16bbe6b8df3ed9bdccaccb4db9d79a0f081607526afc7",
+            "end_char": 606,
+            "exact_quote": "The development of high‐performance Sn‐based perovskite photodetectors is presented with double‐sided passivation using large alkylammonium interlayers of PEAI and BDAI₂. This dual passivation strategy, applied to the top and bottom of FASnI₃ films, effectively improves film quality by reducing defect density, enhancing carrier mobility, and minimizing non‐radiative energy losses at the interfaces. At 720 nm, the photodetectors demonstrate a responsivity of 0.37 A W−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0137b17ab6b4",
+            "start_char": 134
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, at 720 nm, Sn-based perovskite photodetectors with double-sided passivation demonstrate a responsivity of 0.37 A W−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-122b5c62a1f1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002058110479615941,
+          "nli_entailment_score": 0.9820377538102021,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0fd687da3346",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:56Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate a line rate",
+          "predicate_span": {
+            "start_char": 1027,
+            "end_char": 1050,
+            "surface": "demonstrate a line rate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 997,
+            "end_char": 1064
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-88af924043f6",
+              "start_char": 997,
+              "end_char": 1026,
+              "surface": "data transmission experiments"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 320,
+              "unit": "Gbit/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1054,
+              "end_char": 1064,
+              "surface": "320 Gbit/s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0fd687da3346",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f9eb792306ab8a62314a3beac9d082bb87627f706dfa69fde5106d942906b28c",
+            "end_char": 1064,
+            "exact_quote": "High-speed data transmission experiments demonstrate a line rate of 320 Gbit/s",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-376b9bbdd1bc",
+            "start_char": 986
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, high-speed data transmission experiments demonstrate a line rate of 320 Gbit/s for a resonant modulator on a graphene-organic hybrid platform.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-88af924043f6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 71
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002748454998014787,
+          "nli_entailment_score": 0.2864471882912945,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a80996265c87",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:58Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits a direct band gap",
+          "predicate_span": {
+            "start_char": 509,
+            "end_char": 535,
+            "surface": "exhibits a direct band gap"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 498,
+            "end_char": 546
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f2d5aa552cd3",
+              "start_char": 498,
+              "end_char": 508,
+              "surface": "Cs2AgInCl6"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.29,
+              "unit": "eV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 539,
+              "end_char": 546,
+              "surface": "4.29 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a80996265c87",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f21dc1d633a82e9f2d6201785e72df0ab92fc052d46464bdfc515197719e56e7",
+            "end_char": 587,
+            "exact_quote": "Cs2AgInCl6 exhibits a direct band gap of 4.29 eV, which is reduced by chlorine vacancies.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c7502de75a74",
+            "start_char": 498
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, Cs2AgInCl6 exhibits a direct band gap of 4.29 eV.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f2d5aa552cd3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020530297108565967,
+          "nli_entailment_score": 0.9498402433838458,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1e15712d6e14",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:22:59Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are semiconductors with a direct band gap",
+          "predicate_span": {
+            "start_char": 405,
+            "end_char": 446,
+            "surface": "are semiconductors with a direct band gap"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 390,
+            "end_char": 462
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3b4060262769",
+              "start_char": 390,
+              "end_char": 404,
+              "surface": "two monolayers"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.52,
+              "unit": "eV",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 450,
+              "end_char": 462,
+              "surface": "1.52–1.66 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1e15712d6e14",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:393ac8e3be9278d587b956525f0cdd5fed7bf8ee8114555d798a8e629f40f871",
+            "end_char": 463,
+            "exact_quote": "First principles calculation was performed to study the Sn2Te2X4 (X = P, As) monolayers. Structural investigation confirms the stability of the two monolayers with Young's modulus in the range of 30.34–33.65 N m−1 and a Poisson's ratio of 0.18–0.21. The two monolayers are semiconductors with a direct band gap of 1.52–1.66 eV.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-853e4c9420e4",
+            "start_char": 136
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:22:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in first principles calculations of Sn2Te2X4 (X = P, As), the two monolayers are semiconductors with a direct band gap of 1.52–1.66 eV.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3b4060262769",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005155556717665377,
+          "nli_entailment_score": 0.9776327816816822,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:22:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6c3c8d34cb36",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:01Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is narrowed considerably",
+          "predicate_span": {
+            "start_char": 719,
+            "end_char": 743,
+            "surface": "is narrowed considerably"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 688,
+            "end_char": 743
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-844c23f9a8d4",
+              "start_char": 688,
+              "end_char": 718,
+              "surface": "bandgap of both doped crystals"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6c3c8d34cb36",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d1e7c08c14b9b578e0826c3dec0cca6a61924fa99d1e12181f6edacda4146238",
+            "end_char": 811,
+            "exact_quote": "The bandgap of both doped crystals is narrowed considerably due to the formation of hybridized states at the valence band edge.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-85059a945071",
+            "start_char": 684
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In many-body perturbation theory calculations of crystalline diindenoperylene with two electron-accepting molecular dopants, the bandgap of both doped crystals is narrowed considerably due to the formation of hybridized states at the valence band edge.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-844c23f9a8d4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 86
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007800863330424961,
+          "nli_entailment_score": 0.1360548438424021,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-463ef1e14414",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:05Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated",
+          "predicate_span": {
+            "start_char": 834,
+            "end_char": 846,
+            "surface": "demonstrated"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 787,
+            "end_char": 925
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4be9b097e08",
+              "start_char": 787,
+              "end_char": 801,
+              "surface": "prototype chip"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 70,
+              "unit": "dB",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 920,
+              "end_char": 925,
+              "surface": "70 dB"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-463ef1e14414",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8c503d1613022771412d10523126b0583f0194838cf994086165c7bd5c20d258",
+            "end_char": 926,
+            "exact_quote": "A prototype chip fabricated in a 0.35-μm process demonstrated SNR characteristics near the shot-noise limit, with a peak SNR exceeding 70 dB.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7dfdbda5ea6f",
+            "start_char": 785
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, a prototype chip of a dual-readout self-resetting CMOS image sensor demonstrated signal-to-noise ratio (SNR) characteristics near the shot-noise limit, with a peak SNR exceeding 70 dB.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4be9b097e08",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0028559773404924224,
+          "nli_entailment_score": 0.9186607814035492,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-93d8b96ba8e3",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:06Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "visualized",
+          "predicate_span": {
+            "start_char": 1001,
+            "end_char": 1011,
+            "surface": "visualized"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 936,
+            "end_char": 1018
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c4be9b097e08",
+              "start_char": 936,
+              "end_char": 987,
+              "surface": "phantom experiments using a carbon black suspension"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.25,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1012,
+              "end_char": 1018,
+              "surface": "±0.25%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-93d8b96ba8e3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8c503d1613022771412d10523126b0583f0194838cf994086165c7bd5c20d258",
+            "end_char": 1040,
+            "exact_quote": "To minimize pixel area while achieving high reconstruction accuracy, a minimum frame-to-frame difference algorithm is utilized for signal restoration without requiring in-pixel counters. A prototype chip fabricated in a 0.35-μm process demonstrated SNR characteristics near the shot-noise limit, with a peak SNR exceeding 70 dB. Vascular phantom experiments using a carbon black suspension successfully visualized ±0.25% contrast fluctuations",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7dfdbda5ea6f",
+            "start_char": 598
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, vascular phantom experiments using a carbon black suspension visualized ±0.25% contrast fluctuations with a dual-readout self-resetting CMOS image sensor.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c4be9b097e08",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034855478842787157,
+          "nli_entailment_score": 0.9316777416207361,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e79f1b224dee",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:23:07Z",
+      "task_id": "DIP-TSK-20261224-0032",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retain over",
+          "predicate_span": {
+            "start_char": 872,
+            "end_char": 883,
+            "surface": "retain over"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 864,
+            "end_char": 887
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c0e1a302f7d6",
+              "start_char": 864,
+              "end_char": 871,
+              "surface": "devices"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 92,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 884,
+              "end_char": 887,
+              "surface": "92%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e79f1b224dee",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:22378724286734adc6f46cd0847e471fe78e85c76c2faaeff22c001394f61f83",
+            "end_char": 940,
+            "exact_quote": "The fabricated Ta/Ir/Fe0.65Tb0.35/Ru/Co/Pt/Ta‐based SAF devices enable field‐free magnetization switching via spin–orbit torque, exhibiting multilevel conductance states that naturally emulate synaptic and neuronal functions. Notably, these devices retain over 92% of their performance after 1 Mrad (Si) γ‐irradiation",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c5a585bcb609",
+            "start_char": 623
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:23:07Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, synthetic antiferromagnetic (SAF) devices retain over 92% of their performance after 1 Mrad (Si) γ-irradiation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c0e1a302f7d6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0031337722703984293,
+          "nli_entailment_score": 0.9675239469744109,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:23:07Z"
+        }
+      }
     }
   ]
 }
