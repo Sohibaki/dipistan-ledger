@@ -862,6 +862,292 @@
           "checked_at": "2026-12-24T21:32:54Z"
         }
       }
+    },
+    {
+      "id": "DIP-SRC-ff3fd754edbe",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:32:59Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human",
+        "name corrected: \"John Bardeen\" is listed as \"Bardeen John\" (source: https://en.wikipedia.org/wiki/John_Bardeen)"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US2524035A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H03F3/183",
+          "H03B5/1203",
+          "H03B5/1231",
+          "H03B5/1296",
+          "H03F3/04",
+          "H03F3/16",
+          "H03F3/165",
+          "H10D99/00",
+          "H10W20/40"
+        ],
+        "document_hash": "sha256:6b8429aca079cceb6dcf1b97def15ab134080925e79d3c3a974d0983f3989edc",
+        "document_kind": "granted_patent",
+        "filing_date": "1948-06-17",
+        "inventors": [
+          "John Bardeen",
+          "Walter H Brattain"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Bell Telephone Laboratories Inc"
+        ],
+        "priority_date": "1948-02-26",
+        "pub_year": 1950,
+        "publication_date": "1950-10-03",
+        "source_id": "DIP-SRC-ff3fd754edbe",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Three-electrode circuit element utilizing semiconductive materials",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:32:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-cf5d2ecd6994",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:02Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US3138743A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H03K3/286",
+          "H03K3/281",
+          "H10D1/43",
+          "H10D1/62",
+          "H10D1/64",
+          "H10D1/66",
+          "H10D84/00",
+          "H10D84/01",
+          "H10D84/0112",
+          "H10D84/0158"
+        ],
+        "document_hash": "sha256:5c6eb9d26e3e322e39b0163297edffa67e0b567057b1f85734e8ea56c4860793",
+        "document_kind": "granted_patent",
+        "filing_date": "1959-02-06",
+        "inventors": [
+          "Jack S Kilby"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Texas Instruments Inc"
+        ],
+        "priority_date": "1959-02-06",
+        "pub_year": 1964,
+        "publication_date": "1964-06-23",
+        "source_id": "DIP-SRC-cf5d2ecd6994",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Miniaturized electronic circuits",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-8054345075f2",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:05Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US2981877A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H10W20/40",
+          "H10D84/613",
+          "H10D99/00",
+          "Y10S148/035",
+          "Y10S148/085",
+          "Y10T29/49124"
+        ],
+        "document_hash": "sha256:1dce1b2708e9eb753cf18bdc3d7ff1c4a3d6869724749ced1716c47142f45b41",
+        "document_kind": "granted_patent",
+        "filing_date": "1959-07-30",
+        "inventors": [
+          "Robert N Noyce"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Fairchild Semiconductor Corp"
+        ],
+        "priority_date": "1959-07-30",
+        "pub_year": 1961,
+        "publication_date": "1961-04-25",
+        "source_id": "DIP-SRC-8054345075f2",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Semiconductor device-and-lead structure",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-2bc6e0f502a7",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:08Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human",
+        "name corrected: \"Dawon Kahng\" is listed as \"Kahng Dawon\" (source: https://en.wikipedia.org/wiki/Dawon_Kahng)"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US3102230A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H10W74/43",
+          "H10D99/00"
+        ],
+        "document_hash": "sha256:2af3fe0ab003484828f64f0fb8f2ab7561cbbf3178c307d30777ce60cd5b80e6",
+        "document_kind": "granted_patent",
+        "filing_date": "1960-05-31",
+        "inventors": [
+          "Dawon Kahng"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "Bell Telephone Laboratories Inc"
+        ],
+        "priority_date": "1960-03-08",
+        "pub_year": 1963,
+        "publication_date": "1963-08-27",
+        "source_id": "DIP-SRC-2bc6e0f502a7",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Electric field controlled semiconductor device",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-b5e61b160b2c",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:11Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US3387286A",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H10D84/813",
+          "G11C11/404",
+          "H10B12/30"
+        ],
+        "document_hash": "sha256:6ddaa71a24aabd343a57eac14765b275eb44d9f16f478006c07b14db711dfafe",
+        "document_kind": "granted_patent",
+        "filing_date": "1967-07-14",
+        "inventors": [
+          "Robert H Dennard"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "International Business Machines Corp"
+        ],
+        "priority_date": "1967-07-14",
+        "pub_year": 1968,
+        "publication_date": "1968-06-04",
+        "source_id": "DIP-SRC-b5e61b160b2c",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Field-effect transistor memory",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-SRC-ab806d963907",
+      "kind": "patent",
+      "queued_at": "2026-12-24T21:33:15Z",
+      "task_id": "DIP-TSK-20261224-0060",
+      "reasons": [
+        "every_patent_needs_a_human"
+      ],
+      "record": {
+        "access_type": "open_access",
+        "canonical_id": "US6413802B1",
+        "canonical_scheme": "PATENT_ID",
+        "country": "US",
+        "cpc": [
+          "H10D30/024",
+          "H10D30/6219",
+          "H10D86/011",
+          "H10D86/215"
+        ],
+        "document_hash": "sha256:aee1cbfc18f674e788f9ebdf9b06e57c94a162d2c64fb030d634b2dce701c836",
+        "document_kind": "granted_patent",
+        "filing_date": "2000-10-23",
+        "inventors": [
+          "Chenming Hu",
+          "Tsu-Jae King",
+          "Vivek Subramanian",
+          "Leland Chang",
+          "Xuejue Huang",
+          "Yang-Kyu Choi",
+          "Jakub Tadeusz Kedzierski",
+          "Nick Lindert",
+          "Jeffrey Bokor",
+          "Wen-Chin Lee"
+        ],
+        "language": "en",
+        "office": "United States Patent and Trademark Office",
+        "original_assignees": [
+          "University of California"
+        ],
+        "priority_date": "2000-10-23",
+        "pub_year": 2002,
+        "publication_date": "2002-07-02",
+        "source_id": "DIP-SRC-ab806d963907",
+        "source_type": "patent",
+        "status": "active",
+        "tier": 1,
+        "title": "Finfet transistor structures having a double gate channel extending vertically from a substrate and methods of manufacture",
+        "verification": {
+          "authority": "google-patents",
+          "checked_at": "2026-12-24T21:33:15Z"
+        }
+      }
     }
   ]
 }
