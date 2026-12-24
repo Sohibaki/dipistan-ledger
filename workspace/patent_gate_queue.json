@@ -2,46 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-75803991eb81",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:03Z",
-      "task_id": "DIP-TSK-20261224-0056",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US2093454A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B01J13/0091",
-          "Y10S220/09"
-        ],
-        "document_hash": "sha256:3e7eb5f2e2d1f745d1c865a81fb25e12ef0a9ca8e52e1915b718c65352e946a2",
-        "document_kind": "granted_patent",
-        "filing_date": "1934-10-01",
-        "inventors": [
-          "Samuel S Kistler"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [],
-        "priority_date": "1934-10-01",
-        "pub_year": 1937,
-        "publication_date": "1937-09-21",
-        "source_id": "DIP-SRC-75803991eb81",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Method of producing aerogels",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:03Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-a8dea0b0bb8b",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:06Z",
