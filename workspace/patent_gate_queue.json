@@ -2,53 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-784469bb7b32",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:32:31Z",
-      "task_id": "DIP-TSK-20261224-0058",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US6472681B1",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "H10D30/00",
-          "H10D30/402",
-          "B82Y10/00",
-          "G06N10/00",
-          "H10D30/43",
-          "H10D48/3835",
-          "Y10S977/933"
-        ],
-        "document_hash": "sha256:78ae04ed47203680d3d02eca8e6b260d451dd0c53992fc14ae5a786fea65f958",
-        "document_kind": "granted_patent",
-        "filing_date": "1998-09-17",
-        "inventors": [
-          "Bruce Kane"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Unisearch Ltd"
-        ],
-        "priority_date": "1997-09-17",
-        "pub_year": 2002,
-        "publication_date": "2002-10-29",
-        "source_id": "DIP-SRC-784469bb7b32",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Quantum computer",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:32:31Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-bdaba37808b9",
       "kind": "patent",
       "queued_at": "2026-12-24T21:32:34Z",
