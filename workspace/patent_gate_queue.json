@@ -2,49 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "DIP-SRC-d7162b76cfdc",
-      "kind": "patent",
-      "queued_at": "2026-12-24T21:33:30Z",
-      "task_id": "DIP-TSK-20261224-0061",
-      "reasons": [
-        "every_patent_needs_a_human"
-      ],
-      "record": {
-        "access_type": "open_access",
-        "canonical_id": "US3758051A",
-        "canonical_scheme": "PATENT_ID",
-        "country": "US",
-        "cpc": [
-          "B64G1/281",
-          "B64G1/244",
-          "B64G1/38"
-        ],
-        "document_hash": "sha256:92c762cfa87ec440bc73985b89de2f12ef6f6143aa8013a38b7386a7445636d8",
-        "document_kind": "granted_patent",
-        "filing_date": "1964-08-21",
-        "inventors": [
-          "D Williams"
-        ],
-        "language": "en",
-        "office": "United States Patent and Trademark Office",
-        "original_assignees": [
-          "Hughes Aircraft Co"
-        ],
-        "priority_date": "1964-08-21",
-        "pub_year": 1973,
-        "publication_date": "1973-09-11",
-        "source_id": "DIP-SRC-d7162b76cfdc",
-        "source_type": "patent",
-        "status": "active",
-        "tier": 1,
-        "title": "Velocity control and orientation of a spin-stabilized body",
-        "verification": {
-          "authority": "google-patents",
-          "checked_at": "2026-12-24T21:33:30Z"
-        }
-      }
-    },
-    {
       "id": "DIP-SRC-431d18915fc5",
       "kind": "patent",
       "queued_at": "2026-12-24T21:33:33Z",
