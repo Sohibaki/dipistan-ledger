@@ -1,4 +1,3199 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-b56f924607c5",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:34Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "acts as a thick protective barrier",
+          "predicate_span": {
+            "start_char": 812,
+            "end_char": 846,
+            "surface": "acts as a thick protective barrier"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 790,
+            "end_char": 846
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c1b17edf5bda",
+              "start_char": 790,
+              "end_char": 811,
+              "surface": "sulfate complex layer"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b56f924607c5",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bd79fa3bca0738fe823bc340f23549687ca1719f098013dcbe73e988958d9b9f",
+            "end_char": 918,
+            "exact_quote": "The in situ formed sulfate complex layer acts as a thick protective barrier, which significantly retards the shuttling of polysulfides upon cycling",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f2f3ed45860a",
+            "start_char": 771
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In lithium-sulfur batteries with sulfur-decorated titanium carbide MXene nanosheets, the in situ formed sulfate complex layer acts as a thick protective barrier, which significantly retards the shuttling of polysulfides upon cycling.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c1b17edf5bda",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007344972996908192,
+          "nli_entailment_score": 0.03072932322973534,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eb0f66f93189",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:36Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves a specific capacitive value of 195 F·g⁻¹",
+          "predicate_span": {
+            "start_char": 1779,
+            "end_char": 1828,
+            "surface": "achieves a specific capacitive value of 195 F·g⁻¹"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1772,
+            "end_char": 1857
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-286a6d4b7742",
+              "start_char": 1772,
+              "end_char": 1778,
+              "surface": "device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 195,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1819,
+              "end_char": 1828,
+              "surface": "195 F·g⁻¹"
+            },
+            {
+              "value": 1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1850,
+              "end_char": 1857,
+              "surface": "1 A·g⁻¹"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-eb0f66f93189",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3272c285350894695261a1d276052e4918cbe01ba6867a3bba36f56ebe7e7d34",
+            "end_char": 1857,
+            "exact_quote": "The results show that La-Ce co-doping effectively improves the electron conduction efficiency and ion diffusion rate of nickel molybdate. The three-dimensional conductive network of the CNTs/SnO₂ negative electrode can promote rapid charge transfer and mitigate the volume expansion effect of SnO₂. The assembled device achieves a specific capacitive value of 195 F·g⁻¹ at a current load of 1 A·g⁻¹",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5671717e3674",
+            "start_char": 1459
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, an asymmetric supercapacitor device with a La-Ce co-doped nickel molybdate positive electrode and a carbon nanotube/tin dioxide negative electrode achieves a specific capacitive value of 195 F·g⁻¹ at a current load of 1 A·g⁻¹.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-286a6d4b7742",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004354358770738876,
+          "nli_entailment_score": 0.955636322893747,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ea652f62c66c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:38Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "delivers a high reversible capacity of 213.8 mAh g−1",
+          "predicate_span": {
+            "start_char": 1279,
+            "end_char": 1331,
+            "surface": "delivers a high reversible capacity of 213.8 mAh g−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1267,
+            "end_char": 1360
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f53a34368f72",
+              "start_char": 1267,
+              "end_char": 1278,
+              "surface": "CMK‐5/PS@Zn"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 213.8,
+              "unit": "mAh/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1318,
+              "end_char": 1331,
+              "surface": "213.8 mAh g−1"
+            },
+            {
+              "value": 1000,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1338,
+              "end_char": 1349,
+              "surface": "1000 cycles"
+            },
+            {
+              "value": 1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1353,
+              "end_char": 1360,
+              "surface": "1 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ea652f62c66c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8657e6b4bc6503a846cccb03c5f40da2288f660de0658d1ed75a466d358d0748",
+            "end_char": 1360,
+            "exact_quote": "As a result, CMK‐5/PS@Zn anode achieves a high Coulombic efficiency of 99.2% and stability over 8000 h. When paired with an NH4V4O10 cathode, the CMK‐5/PS@Zn delivers a high reversible capacity of 213.8 mAh g−1 after 1000 cycles at 1 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3fc16b8960f2",
+            "start_char": 1121
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, when paired with an NH4V4O10 cathode, the CMK‐5/PS@Zn anode with a hierarchical Janus carbon matrix delivers a high reversible capacity of 213.8 mAh g−1 after 1000 cycles at 1 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f53a34368f72",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004791995554610634,
+          "nli_entailment_score": 0.9459312957391889,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b63caba87752",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:40Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "promoted the formation of fluorophosphate-rich interphase species",
+          "predicate_span": {
+            "start_char": 1379,
+            "end_char": 1444,
+            "surface": "promoted the formation of fluorophosphate-rich interphase species"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1357,
+            "end_char": 1444
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5567489c076d",
+              "start_char": 1357,
+              "end_char": 1378,
+              "surface": "modified carbon layer"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-b63caba87752",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:628851c887572f2b3c1ab8d4e9571104e8d9201b117ff6bc6790a5be2ca287d6",
+            "end_char": 1455,
+            "exact_quote": "the modified carbon layer promoted the formation of fluorophosphate-rich interphase species (LixPOyFz)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b46d45fa56d0",
+            "start_char": 1353
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "On particles of the lithium-ion battery cathode material LFP, the heteroatom-modified carbon layer promoted the formation of fluorophosphate-rich interphase species.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5567489c076d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.007321680017949039,
+          "nli_entailment_score": 0.04399438714270704,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-db9b64f540d7",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:44Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "displayed a high specific capacitance of 375.7 F g−1",
+          "predicate_span": {
+            "start_char": 1273,
+            "end_char": 1325,
+            "surface": "displayed a high specific capacitance of 375.7 F g−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1266,
+            "end_char": 1382
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d0d7a2c794bb",
+              "start_char": 1266,
+              "end_char": 1272,
+              "surface": "sample"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 375.7,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1314,
+              "end_char": 1325,
+              "surface": "375.7 F g−1"
+            },
+            {
+              "value": 1,
+              "unit": "M",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1329,
+              "end_char": 1332,
+              "surface": "1 M"
+            },
+            {
+              "value": 1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1375,
+              "end_char": 1382,
+              "surface": "1 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-db9b64f540d7",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f6368fbb1df15c6bb174de6df784f7112a18c5e0efd47d915bd4d83a517d8ad8",
+            "end_char": 1382,
+            "exact_quote": "The optimal sample displayed a high specific capacitance of 375.7 F g−1 in 1 M H2SO4 electrolyte at a current density of 1 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7f9963bf786b",
+            "start_char": 1254
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the optimal sample of an oxygen-doped activated carbon/graphene composite hydrogel displayed a high specific capacitance of 375.7 F g−1 in 1 M H2SO4 electrolyte at a current density of 1 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d0d7a2c794bb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 75
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004742451669373526,
+          "nli_entailment_score": 0.25020190442864054,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-877cf4ba48b4",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:45Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed",
+          "predicate_span": {
+            "start_char": 1435,
+            "end_char": 1441,
+            "surface": "showed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1411,
+            "end_char": 1522
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-acc8edfb1cbc",
+              "start_char": 1411,
+              "end_char": 1434,
+              "surface": "flexible supercapacitor"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 83,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1472,
+              "end_char": 1475,
+              "surface": "83%"
+            },
+            {
+              "value": 5000,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1482,
+              "end_char": 1510,
+              "surface": "5000 charge/discharge cycles"
+            },
+            {
+              "value": 10,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1514,
+              "end_char": 1522,
+              "surface": "10 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-877cf4ba48b4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f6368fbb1df15c6bb174de6df784f7112a18c5e0efd47d915bd4d83a517d8ad8",
+            "end_char": 1522,
+            "exact_quote": "the assembled flexible supercapacitor showed an ideal cycling stability of 83% after 5000 charge/discharge cycles at 10 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7f9963bf786b",
+            "start_char": 1397
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a flexible supercapacitor assembled with an oxygen-doped activated carbon/graphene composite hydrogel showed a cycling stability of 83% after 5000 charge/discharge cycles at 10 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-acc8edfb1cbc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 34
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006212152196764903,
+          "nli_entailment_score": 0.6623114802172456,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-32b68ec251b6",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:46Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can exhibit a voltage hysteresis of 0.326 V",
+          "predicate_span": {
+            "start_char": 1297,
+            "end_char": 1340,
+            "surface": "can exhibit a voltage hysteresis of 0.326 V"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1281,
+            "end_char": 1340
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f934f5450921",
+              "start_char": 1281,
+              "end_char": 1296,
+              "surface": "Zn||S batteries"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.326,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1333,
+              "end_char": 1340,
+              "surface": "0.326 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-32b68ec251b6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0b971387f441bc0bf69cb53fb1bbe8613e8a93dd07c04c188d27aff35a287490",
+            "end_char": 1340,
+            "exact_quote": "the assembled Zn||S batteries can exhibit a voltage hysteresis of 0.326 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-685cef0af934",
+            "start_char": 1267
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, Zn||S batteries with a hybrid electrolyte of ZnI2 and N,N−dimethylformamide cosolvent can exhibit a voltage hysteresis of 0.326 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f934f5450921",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006396040784410034,
+          "nli_entailment_score": 0.164910200446563,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5f4fdf599518",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:47Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "preferentially adsorb on sulfur electrode surface",
+          "predicate_span": {
+            "start_char": 832,
+            "end_char": 881,
+            "surface": "preferentially adsorb on sulfur electrode surface"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 800,
+            "end_char": 881
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-051950352a11",
+              "start_char": 800,
+              "end_char": 831,
+              "surface": "N,N−dimethylformamide molecules"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5f4fdf599518",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0b971387f441bc0bf69cb53fb1bbe8613e8a93dd07c04c188d27aff35a287490",
+            "end_char": 913,
+            "exact_quote": "By combining operando Raman spectroscopy with non−destructive electrochemical impedance spectroscopy and theoretical calculations/simulations, it demonstrates that N,N−dimethylformamide molecules preferentially adsorb on sulfur electrode surface and strongly interact with Zn2+",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-685cef0af934",
+            "start_char": 636
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Operando Raman spectroscopy, electrochemical impedance spectroscopy and theoretical calculations/simulations demonstrate that N,N−dimethylformamide molecules preferentially adsorb on sulfur electrode surface.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-051950352a11",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004610090570605278,
+          "nli_entailment_score": 0.9666928099571497,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:47Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-15ce0957738b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:49Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited markedly enhanced capacitance compared to pristine GPL",
+          "predicate_span": {
+            "start_char": 796,
+            "end_char": 860,
+            "surface": "exhibited markedly enhanced capacitance compared to pristine GPL"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 760,
+            "end_char": 905
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-be8303c33851",
+              "start_char": 776,
+              "end_char": 795,
+              "surface": "BaCO3/GPL composite"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 164.524,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 872,
+              "end_char": 885,
+              "surface": "164.524 F g–1"
+            },
+            {
+              "value": 59.724,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 893,
+              "end_char": 905,
+              "surface": "59.724 F g–1"
+            },
+            {
+              "value": 0.03,
+              "unit": "V/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 760,
+              "end_char": 770,
+              "surface": "0.03 V s–1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-15ce0957738b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f1a1d33363c909d69024dc026b258c75478da6c8d2222a6ab052442dfd96e256",
+            "end_char": 925,
+            "exact_quote": "at a scan rate of 0.03 V s–1, the BaCO3/GPL composite exhibited markedly enhanced capacitance compared to pristine GPL, attaining 164.524 F g–1 versus 59.724 F g–1 in the anodic sweep",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7250f0f55353",
+            "start_char": 742
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:49Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, at a scan rate of 0.03 V s–1, a BaCO3/GPL composite of barium carbonate and graphene nanoplates (GPL) exhibited markedly enhanced capacitance compared to pristine GPL, attaining 164.524 F g–1 versus 59.724 F g–1 in the anodic sweep.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-be8303c33851",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032932979277633164,
+          "nli_entailment_score": 0.9427508498400887,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:49Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ac6baac3bc9d",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:18:59Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits a BET specific surface area of 2505 m2 g−1",
+          "predicate_span": {
+            "start_char": 432,
+            "end_char": 483,
+            "surface": "exhibits a BET specific surface area of 2505 m2 g−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 425,
+            "end_char": 483
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9b426d4c9700",
+              "start_char": 425,
+              "end_char": 431,
+              "surface": "BBAC-R"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2505,
+              "unit": "m2/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 472,
+              "end_char": 483,
+              "surface": "2505 m2 g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ac6baac3bc9d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:57ec32401cfc924be3ecedc08bf55d8f5cbdbf32d725e4cfee02b559f68455d3",
+            "end_char": 483,
+            "exact_quote": "Here, we report BBAC-R, prepared by solid–solid KOH reactivation of commercial Babassu-derived activated carbon without flowing inert gas. BBAC-R exhibits a BET specific surface area of 2505 m2 g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9e06ddee7eec",
+            "start_char": 286
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:18:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, BBAC-R, a KOH-reactivated Babassu-derived activated carbon, exhibits a BET specific surface area of 2505 m2 g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9b426d4c9700",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0013535112352848627,
+          "nli_entailment_score": 0.9899427219795556,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:18:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-07a084c31a0e",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:01Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can reduce the slope factor and hysteresis factor",
+          "predicate_span": {
+            "start_char": 1139,
+            "end_char": 1188,
+            "surface": "can reduce the slope factor and hysteresis factor"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1125,
+            "end_char": 1188
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b85b66cb1cc1",
+              "start_char": 1125,
+              "end_char": 1138,
+              "surface": "melt-spinning"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-07a084c31a0e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bf6d739a7815da120a93a4b957b043d468c8ea2e1a4b5e409b457496a492be19",
+            "end_char": 1229,
+            "exact_quote": "Compared to other preparation methods, melt-spinning can reduce the slope factor and hysteresis factor, and enhance its resistance to powdering",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8b88f76770b9",
+            "start_char": 1086
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "For a Ti–Zr–Mn–Cr–Fe hydrogen storage alloy, compared to other preparation methods, melt-spinning can reduce the slope factor and hysteresis factor, and enhance its resistance to powdering.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b85b66cb1cc1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.013432510124230378,
+          "nli_entailment_score": 0.12665273152603634,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b276ffde65cf",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:01Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reach saturation within 300 seconds",
+          "predicate_span": {
+            "start_char": 1049,
+            "end_char": 1084,
+            "surface": "reach saturation within 300 seconds"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1033,
+            "end_char": 1084
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b85b66cb1cc1",
+              "start_char": 1033,
+              "end_char": 1048,
+              "surface": "all four alloys"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 300,
+              "unit": "s",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1073,
+              "end_char": 1084,
+              "surface": "300 seconds"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b276ffde65cf",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bf6d739a7815da120a93a4b957b043d468c8ea2e1a4b5e409b457496a492be19",
+            "end_char": 1084,
+            "exact_quote": "The plateau pressure of the alloys is: AM \u003c MS \u003c AN \u003c ML. Compared with the AM, the maximum hydrogen storage capacity of the alloy formed by MS and AN is slightly reduced. Regarding hydrogen absorption kinetics, all four alloys reach saturation within 300 seconds",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8b88f76770b9",
+            "start_char": 821
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, regarding hydrogen absorption, all four alloys of Ti0.75Zr0.25Mn0.9CrFe0.1 obtained by different preparation methods reach saturation within 300 seconds.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b85b66cb1cc1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004475266162892861,
+          "nli_entailment_score": 0.9509972752696272,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a3e8593ec590",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:03Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "to deliver",
+          "predicate_span": {
+            "start_char": 1377,
+            "end_char": 1387,
+            "surface": "to deliver"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1361,
+            "end_char": 1438
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2ec7336ed035",
+              "start_char": 1361,
+              "end_char": 1376,
+              "surface": "solid-state RSB"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 529,
+              "unit": "mAh/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1413,
+              "end_char": 1425,
+              "surface": "529 mA h g−1"
+            },
+            {
+              "value": 0.1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1429,
+              "end_char": 1438,
+              "surface": "0.1 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a3e8593ec590",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e35e5332a434b1c678cf2db225138b260546a1d9e7cdde853b798c95bd2c2aa9",
+            "end_char": 1463,
+            "exact_quote": "A combination of these properties enables the assembled solid-state RSB to deliver a remarkable capacity of 529 mA h g−1 at 0.1 A g−1 under ambient conditions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-17695e85b24c",
+            "start_char": 1305
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the properties of an anionic metal–organic framework electrolyte enabled an assembled solid-state RSB (rechargeable sodium battery) to deliver a capacity of 529 mA h g−1 at 0.1 A g−1 under ambient conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2ec7336ed035",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 12
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005191402487096969,
+          "nli_entailment_score": 0.8842187149249646,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4f1a1116421c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:05Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrates the optimal properties",
+          "predicate_span": {
+            "start_char": 811,
+            "end_char": 846,
+            "surface": "demonstrates the optimal properties"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 782,
+            "end_char": 934
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-39648fef16b3",
+              "start_char": 782,
+              "end_char": 810,
+              "surface": "12-layer PZT-25BFO thin film"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 15.73,
+              "unit": "J/cm3",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 895,
+              "end_char": 906,
+              "surface": "15.73 J/cm3"
+            },
+            {
+              "value": 77.65,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 928,
+              "end_char": 934,
+              "surface": "77.65%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4f1a1116421c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:090e3221fad3807f8473db7fe869593ca1cab01660b072d2054bbca9fd2516d0",
+            "end_char": 1022,
+            "exact_quote": "the 12-layer PZT-25BFO thin film demonstrates the optimal properties, boasting a significant energy storage density (15.73 J/cm3), a high efficiency (77.65%), and remarkable thermal stability (±0.55% variation) from 303 K to 383 K at 1000 kV/cm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-143d286f0add",
+            "start_char": 778
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the 12-layer PZT-25BFO thin film demonstrates the optimal properties, with a significant energy storage density (15.73 J/cm3) and a high efficiency (77.65%) at 1000 kV/cm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-39648fef16b3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025351072033705942,
+          "nli_entailment_score": 0.9728663382281845,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c25e27b7c35b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:08Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits exceptional cycling stability",
+          "predicate_span": {
+            "start_char": 1352,
+            "end_char": 1390,
+            "surface": "exhibits exceptional cycling stability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1333,
+            "end_char": 1456
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fba79a96a4ac",
+              "start_char": 1333,
+              "end_char": 1351,
+              "surface": "Zn–I2 full battery"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 26500,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1403,
+              "end_char": 1416,
+              "surface": "26 500 cycles"
+            },
+            {
+              "value": 86.4,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1451,
+              "end_char": 1456,
+              "surface": "86.4%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c25e27b7c35b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7f5d61f20c34c4afda9698b20986a0f7d3e6edf9d06f67b4e1b22d066a42cd9c",
+            "end_char": 1456,
+            "exact_quote": "Zn–I2 full battery exhibits exceptional cycling stability, sustaining 26 500 cycles with a high‐capacity retention of 86.4%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-26742dd5d75e",
+            "start_char": 1333
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a Zn–I2 full battery with valerolactam in the electrolyte exhibits exceptional cycling stability, sustaining 26 500 cycles with a capacity retention of 86.4%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fba79a96a4ac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 55
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007855525720153,
+          "nli_entailment_score": 0.4496953466375266,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-66eaac41d80b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:10Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves high Zn2+ transport",
+          "predicate_span": {
+            "start_char": 1251,
+            "end_char": 1279,
+            "surface": "achieves high Zn2+ transport"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1239,
+            "end_char": 1314
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-faee9c2d638a",
+              "start_char": 1239,
+              "end_char": 1250,
+              "surface": "electrolyte"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.72,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1310,
+              "end_char": 1314,
+              "surface": "0.72"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-66eaac41d80b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b2fc2dcf1f0599e3cad2c87dd6279d413ebf33f8272ac74f78fbbb5e90c3c31e",
+            "end_char": 1314,
+            "exact_quote": "the cellulose/polyacrylamide/ZnSO4 hydrogel (CPZ‐gel) electrolyte achieves high Zn2+ transport with a transference number of 0.72",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1249d72d0bfc",
+            "start_char": 1185
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a zwitterionic cellulose/polyacrylamide/ZnSO4 hydrogel (CPZ-gel) electrolyte achieves high Zn2+ transport with a transference number of 0.72.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-faee9c2d638a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018837538462335975,
+          "nli_entailment_score": 0.9385034251131411,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f7584cb32813",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:11Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retain 74.54% capacity",
+          "predicate_span": {
+            "start_char": 1425,
+            "end_char": 1447,
+            "surface": "retain 74.54% capacity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1397,
+            "end_char": 1478
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-faee9c2d638a",
+              "start_char": 1397,
+              "end_char": 1416,
+              "surface": "Zn//MnO2 full cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 74.54,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1432,
+              "end_char": 1438,
+              "surface": "74.54%"
+            },
+            {
+              "value": 1600,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1454,
+              "end_char": 1465,
+              "surface": "1600 cycles"
+            },
+            {
+              "value": 0.5,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1469,
+              "end_char": 1478,
+              "surface": "0.5 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f7584cb32813",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b2fc2dcf1f0599e3cad2c87dd6279d413ebf33f8272ac74f78fbbb5e90c3c31e",
+            "end_char": 1478,
+            "exact_quote": "With this synergistic regulation, the cellulose/polyacrylamide/ZnSO4 hydrogel (CPZ‐gel) electrolyte achieves high Zn2+ transport with a transference number of 0.72, enabling symmetric Zn//Zn cells to operate stably for over 4350 h. The assembled Zn//MnO2 full cells further retain 74.54% capacity after 1600 cycles at 0.5 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1249d72d0bfc",
+            "start_char": 1151
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, Zn//MnO2 full cells with a zwitterionic cellulose hydrogel electrolyte retain 74.54% capacity after 1600 cycles at 0.5 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-faee9c2d638a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0023289883040301202,
+          "nli_entailment_score": 0.9828480685961458,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2e9fa2dd8630",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:13Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "delivered a specific capacitance of 433 F g−1",
+          "predicate_span": {
+            "start_char": 1516,
+            "end_char": 1561,
+            "surface": "delivered a specific capacitance of 433 F g−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1506,
+            "end_char": 1561
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8b5727b9b8c7",
+              "start_char": 1506,
+              "end_char": 1515,
+              "surface": "electrode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 433,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1552,
+              "end_char": 1561,
+              "surface": "433 F g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2e9fa2dd8630",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:48ebcb6154161dffccc80a16cd4cfa393d44c1762482ffeb8ee88faca54f16f3",
+            "end_char": 1582,
+            "exact_quote": "Electrochemical investigations using cyclic voltammetry (CV), galvanostatic charge-discharge (GCD), and electrochemical impedance spectroscopy (EIS) demonstrated the superior capacitive behavior of the optimized CoP/TiO2 composite compared with individual polymer and TiO2 components. The optimized electrode delivered a specific capacitance of 433 F g−1 from CV measurements",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a502db6ca5be",
+            "start_char": 1207
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, an optimized electrode of polyaniline/polythiophene copolymer with TiO2 delivered a specific capacitance of 433 F g−1 from cyclic voltammetry (CV) measurements.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8b5727b9b8c7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004561730084741828,
+          "nli_entailment_score": 0.9176626943161246,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a23076fb3da2",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:14Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retained approximately 61% of its initial capacitance",
+          "predicate_span": {
+            "start_char": 1792,
+            "end_char": 1845,
+            "surface": "retained approximately 61% of its initial capacitance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1771,
+            "end_char": 1875
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8b5727b9b8c7",
+              "start_char": 1771,
+              "end_char": 1791,
+              "surface": "CoP/TiO2-5 electrode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 61,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1815,
+              "end_char": 1818,
+              "surface": "61%"
+            },
+            {
+              "value": 1000,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1852,
+              "end_char": 1875,
+              "surface": "1000 consecutive cycles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a23076fb3da2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:48ebcb6154161dffccc80a16cd4cfa393d44c1762482ffeb8ee88faca54f16f3",
+            "end_char": 1963,
+            "exact_quote": "the optimized CoP/TiO2-5 electrode retained approximately 61% of its initial capacitance after 1000 consecutive cycles, indicating appreciable capacitance degradation during repeated electrochemical cycling",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a502db6ca5be",
+            "start_char": 1757
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the optimized CoP/TiO2-5 electrode of conducting copolymer (CoP) and TiO2 retained approximately 61% of its initial capacitance after 1000 consecutive cycles, indicating appreciable capacitance degradation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8b5727b9b8c7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 41
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004589552533459699,
+          "nli_entailment_score": 0.5948067501030115,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-06043909f3be",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:16Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "occurs without a solvent",
+          "predicate_span": {
+            "start_char": 433,
+            "end_char": 457,
+            "surface": "occurs without a solvent"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 419,
+            "end_char": 513
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4508cb56f45c",
+              "start_char": 419,
+              "end_char": 432,
+              "surface": "hydrogenation"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.9,
+              "unit": "wt%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 505,
+              "end_char": 513,
+              "surface": "2.9 wt·%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-06043909f3be",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:74f7a4ed1dc308c81f8ec6f8b0bc396ab2d1eb1be3d1aee4710dc094e595727e",
+            "end_char": 513,
+            "exact_quote": "They can be quantitatively hydrogenated to tetrahydro (TH) forms under mild reaction conditions (100 °C and 10 bar of H2) using Pt/C and Pd/C catalysts. It is noteworthy that the hydrogenation occurs without a solvent, yielding hydrogen storage capacities of up to 2.9 wt·%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0a65cb9ff9a2",
+            "start_char": 240
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the hydrogenation of quinoline and quinaldine to tetrahydro forms occurs without a solvent, yielding hydrogen storage capacities of up to 2.9 wt·%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4508cb56f45c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00747510179491785,
+          "nli_entailment_score": 0.9104528258778672,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2fab7329fd02",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:18Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "extends the lifetime of symmetric zinc cells from 200 to 1000 hours",
+          "predicate_span": {
+            "start_char": 1091,
+            "end_char": 1158,
+            "surface": "extends the lifetime of symmetric zinc cells from 200 to 1000 hours"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1013,
+            "end_char": 1196
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8d9eb67595fb",
+              "start_char": 1013,
+              "end_char": 1033,
+              "surface": "the longest compound"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1000,
+              "unit": "h",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1141,
+              "end_char": 1158,
+              "surface": "200 to 1000 hours"
+            },
+            {
+              "value": 0.624,
+              "unit": "mA/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1183,
+              "end_char": 1196,
+              "surface": "0.624 mA.cm-2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2fab7329fd02",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:69cb58b308075beeaf362646d1411ae4d602fb497921f7e4957c650cfc86d1fb",
+            "end_char": 1227,
+            "exact_quote": "the longest compound, zinc (2-[2-[2-(2-methoxyethoxy)ethoxy]ethoxy]acetate)2, extends the lifetime of symmetric zinc cells from 200 to 1000 hours at a current density of 0.624 mA.cm-2 and a capacity of 2.5 mAh.cm-2",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-26522b1752c8",
+            "start_char": 1013
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study of zinc oligoether carboxylate electrolyte additives, the longest compound extends the lifetime of symmetric zinc cells from 200 to 1000 hours at a current density of 0.624 mA.cm-2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8d9eb67595fb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01410617168401738,
+          "nli_entailment_score": 0.9185688423425167,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a19a1c420ce7",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:19Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieve 99.6% efficiency",
+          "predicate_span": {
+            "start_char": 1260,
+            "end_char": 1284,
+            "surface": "achieve 99.6% efficiency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1242,
+            "end_char": 1297
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8d9eb67595fb",
+              "start_char": 1242,
+              "end_char": 1259,
+              "surface": "zinc–copper cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 99.6,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1268,
+              "end_char": 1273,
+              "surface": "99.6%"
+            },
+            {
+              "value": 5,
+              "unit": "mA/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1288,
+              "end_char": 1297,
+              "surface": "5 mA.cm-2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a19a1c420ce7",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:69cb58b308075beeaf362646d1411ae4d602fb497921f7e4957c650cfc86d1fb",
+            "end_char": 1313,
+            "exact_quote": "By varying the chain length, we find that the longest compound, zinc (2-[2-[2-(2-methoxyethoxy)ethoxy]ethoxy]acetate)2, extends the lifetime of symmetric zinc cells from 200 to 1000 hours at a current density of 0.624 mA.cm-2 and a capacity of 2.5 mAh.cm-2. Furthermore, zinc–copper cells achieve 99.6% efficiency at 5 mA.cm-2 and 10 mAh.cm-2",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-26522b1752c8",
+            "start_char": 971
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, zinc–copper cells with a zinc oligoether carboxylate electrolyte additive achieve 99.6% efficiency at 5 mA.cm-2 and 10 mAh.cm-2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8d9eb67595fb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009893649669030658,
+          "nli_entailment_score": 0.9553402496612804,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-76ca847b9a35",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:22Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited the highest capacitance",
+          "predicate_span": {
+            "start_char": 911,
+            "end_char": 944,
+            "surface": "exhibited the highest capacitance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 885,
+            "end_char": 970
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f80e3cb8b7b5",
+              "start_char": 885,
+              "end_char": 910,
+              "surface": "Ni10Fe1-BDC MOF electrode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 918.75,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 946,
+              "end_char": 958,
+              "surface": "918.75 F g−1"
+            },
+            {
+              "value": 4,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 963,
+              "end_char": 970,
+              "surface": "4 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-76ca847b9a35",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a8ddd9e6006675e949e57970aa3675c507eed211e8fbb98e259031b9a3e53173",
+            "end_char": 970,
+            "exact_quote": "SEM-coupled EDX, BET, and XRD analyses were performed to determine their morphologies and microstructures. The electrodes were evaluated through cyclic voltammetry (CV), galvanostatic charge/discharge (GCD), and electrochemical impedance spectroscopy (EIS) measurements in a 1 M KOH aqueous electrolyte. The Ni10Fe1-BDC MOF electrode exhibited the highest capacitance (918.75 F g−1) at 4 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-aed575e9f6db",
+            "start_char": 577
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study of iron and nickel-iron MOFs, the Ni10Fe1-BDC MOF electrode exhibited the highest capacitance (918.75 F g−1) at 4 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f80e3cb8b7b5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004721739387386002,
+          "nli_entailment_score": 0.9353200721279721,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4c154200e211",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:24Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved a specific capacitance of 144 F g–1",
+          "predicate_span": {
+            "start_char": 1329,
+            "end_char": 1373,
+            "surface": "achieved a specific capacitance of 144 F g–1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1314,
+            "end_char": 1384
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d760457e4696",
+              "start_char": 1314,
+              "end_char": 1328,
+              "surface": "supercapacitor"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 144,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1364,
+              "end_char": 1373,
+              "surface": "144 F g–1"
+            },
+            {
+              "value": 1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1377,
+              "end_char": 1384,
+              "surface": "1 A g–1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4c154200e211",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0badac7aa45ad65c01e864cf66b6977e3998545e0642679779e72098ea082c3c",
+            "end_char": 1384,
+            "exact_quote": "Flexible electrodes were prepared via a water-based slurry method using active carbon, acetylene black and polyvinylidene fluoride (PVDF). Material characterization revealed a homogeneous ionogel structure with strong intermolecular interactions and an amorphous nature, facilitating efficient ion transport. The supercapacitor achieved a specific capacitance of 144 F g–1 at 1 A g–1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ad69a90e612c",
+            "start_char": 1001
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a supercapacitor with a nanocellulose-based [EMIM]OAc ionogel electrolyte achieved a specific capacitance of 144 F g–1 at 1 A g–1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d760457e4696",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00342025026290802,
+          "nli_entailment_score": 0.9749389072607559,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-324fee61a8ea",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:26Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved",
+          "predicate_span": {
+            "start_char": 797,
+            "end_char": 805,
+            "surface": "achieved"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 782,
+            "end_char": 870
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ea68426a792b",
+              "start_char": 782,
+              "end_char": 796,
+              "surface": "composite film"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 549.4,
+              "unit": "MV/m",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 849,
+              "end_char": 861,
+              "surface": "549.4 MV m−1"
+            },
+            {
+              "value": 200,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 865,
+              "end_char": 870,
+              "surface": "200°C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-324fee61a8ea",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a1bea76153bfc6bd900dccf6cfd219e1ed06a08ca055c5ee4389329fcad00250",
+            "end_char": 870,
+            "exact_quote": "The strong π–π interaction between BNNDs and PEI enables BNNDs to effectively intercalate between adjacent PEI molecular chains, thereby effectively weakening the interchain conjugation effects within the PEI matrix, successfully suppressing energy losses at high temperatures. Consequently, the composite film achieved an exceptional breakdown strength (Eb ) of 549.4 MV m−1 at 200°C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0b178cd11543",
+            "start_char": 486
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a polyetherimide (PEI) composite film with boron nitride nanodots achieved a breakdown strength of 549.4 MV m−1 at 200°C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ea68426a792b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038350470863583205,
+          "nli_entailment_score": 0.9559976680686662,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:26Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-712be0f5e060",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:28Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "delivers specific energy of 400 Wh kg−1",
+          "predicate_span": {
+            "start_char": 1468,
+            "end_char": 1507,
+            "surface": "delivers specific energy of 400 Wh kg−1"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1439,
+            "end_char": 1520
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-afa03364519c",
+              "start_char": 1439,
+              "end_char": 1467,
+              "surface": "composite positive electrode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 400,
+              "unit": "Wh/kg",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1496,
+              "end_char": 1507,
+              "surface": "400 Wh kg−1"
+            },
+            {
+              "value": 0.1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1511,
+              "end_char": 1520,
+              "surface": "0.1 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-712be0f5e060",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5a5d27e294f780d31faa2650590e6231c6bb6df020a67b45c703a1d00ee7cd3c",
+            "end_char": 1520,
+            "exact_quote": "The rapid proton transport through short hydrogen bonds consequently reduces the polarization of aqueous zinc-organic batteries (1.47 × 10−3 S cm−1). As a result, the composite positive electrode delivers specific energy of 400 Wh kg−1 at 0.1 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d7bfdf9c9f07",
+            "start_char": 1272
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, an organic composite positive electrode for aqueous zinc batteries delivers specific energy of 400 Wh kg−1 at 0.1 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-afa03364519c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032093805769304986,
+          "nli_entailment_score": 0.9712114325064287,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8bd91347f955",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:31Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased oxide-scale hardness",
+          "predicate_span": {
+            "start_char": 257,
+            "end_char": 287,
+            "surface": "increased oxide-scale hardness"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 250,
+            "end_char": 287
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-60cf2555fa8c",
+              "start_char": 250,
+              "end_char": 256,
+              "surface": "doping"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8bd91347f955",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b203983ca4e33380430a93ea600175fe5b6f0848fa1a9234859613a366478145",
+            "end_char": 287,
+            "exact_quote": "SiO2 doping increased oxide-scale hardness",
+            "role": "evidence",
+            "section_locator": "sec-003: Highlights",
+            "source_id": "DIP-SRC-8744012865ee",
+            "start_char": 245
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "Silica nanoparticle doping of molten carbonate salt increased oxide-scale hardness on a stainless steel.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-60cf2555fa8c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0027202518369204157,
+          "nli_entailment_score": 0.008689241755383766,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-575c144849f1",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:34Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "falling from 0.01 to 0.0018 mA cm−2",
+          "predicate_span": {
+            "start_char": 1007,
+            "end_char": 1042,
+            "surface": "falling from 0.01 to 0.0018 mA cm−2"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 989,
+            "end_char": 1042
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-029969859667",
+              "start_char": 989,
+              "end_char": 1006,
+              "surface": "corrosion current"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.0018,
+              "unit": "mA/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1020,
+              "end_char": 1042,
+              "surface": "0.01 to 0.0018 mA cm−2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-575c144849f1",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:95de7e2df0f9f03c9638558deab9f6bed89ec20aaaf067baadfb1cacb8804417",
+            "end_char": 1042,
+            "exact_quote": "Zn corrosion is suppressed, with the corrosion current falling from 0.01 to 0.0018 mA cm−2",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c1a0cbe0a436",
+            "start_char": 952
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, with a trace amount of the ionic liquid [BMPyr][OTf] in ZnSO4 electrolyte, Zn corrosion is suppressed, with the corrosion current falling from 0.01 to 0.0018 mA cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-029969859667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 43
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003998421291079381,
+          "nli_entailment_score": 0.5704299128266094,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1f5badc7caa9",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:34Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "cycle stably for over 2000 h",
+          "predicate_span": {
+            "start_char": 1409,
+            "end_char": 1437,
+            "surface": "cycle stably for over 2000 h"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1376,
+            "end_char": 1450
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-029969859667",
+              "start_char": 1376,
+              "end_char": 1398,
+              "surface": "Zn||Zn symmetric cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2000,
+              "unit": "h",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1431,
+              "end_char": 1437,
+              "surface": "2000 h"
+            },
+            {
+              "value": 1,
+              "unit": "mA/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1441,
+              "end_char": 1450,
+              "surface": "1 mA cm−2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1f5badc7caa9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:95de7e2df0f9f03c9638558deab9f6bed89ec20aaaf067baadfb1cacb8804417",
+            "end_char": 1465,
+            "exact_quote": "Zn||Zn symmetric cells therefore cycle stably for over 2000 h at 1 mA cm−2 and 1 mAh cm−2",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c1a0cbe0a436",
+            "start_char": 1376
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, Zn||Zn symmetric cells with a trace amount of the ionic liquid [BMPyr][OTf] in the electrolyte cycle stably for over 2000 h at 1 mA cm−2 and 1 mAh cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-029969859667",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 86
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004384711826161009,
+          "nli_entailment_score": 0.1414536876394641,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-82be24cce39b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:37Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "delivers a high areal capacity of 35.4 mAh cm−2",
+          "predicate_span": {
+            "start_char": 1926,
+            "end_char": 1973,
+            "surface": "delivers a high areal capacity of 35.4 mAh cm−2"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1877,
+            "end_char": 2001
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-94775f4719c2",
+              "start_char": 1877,
+              "end_char": 1891,
+              "surface": "LHGF/SiO anode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 35.4,
+              "unit": "mAh/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1960,
+              "end_char": 1973,
+              "surface": "35.4 mAh cm−2"
+            },
+            {
+              "value": 44,
+              "unit": "mg/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1915,
+              "end_char": 1925,
+              "surface": "44 mg cm−2"
+            },
+            {
+              "value": 8.8,
+              "unit": "mA/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1990,
+              "end_char": 2001,
+              "surface": "8.8 mA cm−2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-82be24cce39b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f85bbb99d8a42f6f8876f62e79db118355a8bdfbed1ed1b752d80d0051635d67",
+            "end_char": 2001,
+            "exact_quote": "the LHGF/SiO anode with a mass loading of 44 mg cm−2 delivers a high areal capacity of 35.4 mAh cm−2 at a current of 8.8 mA cm−2",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-db5c5c774e50",
+            "start_char": 1873
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:37Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a large-sheet holey graphene framework/silicon monoxide (LHGF/SiO anode) with a mass loading of 44 mg cm−2 delivers a high areal capacity of 35.4 mAh cm−2 at a current of 8.8 mA cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-94775f4719c2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00422282605703115,
+          "nli_entailment_score": 0.9294578294110232,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:37Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b07989add14b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:38Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "delivers",
+          "predicate_span": {
+            "start_char": 2224,
+            "end_char": 2232,
+            "surface": "delivers"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2163,
+            "end_char": 2285
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-94775f4719c2",
+              "start_char": 2163,
+              "end_char": 2177,
+              "surface": "LHGF/SiO anode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 140.8,
+              "unit": "mAh/cm2",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 2271,
+              "end_char": 2285,
+              "surface": "140.8 mAh cm−2"
+            },
+            {
+              "value": 94,
+              "unit": "mg/cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2213,
+              "end_char": 2223,
+              "surface": "94 mg cm−2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b07989add14b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f85bbb99d8a42f6f8876f62e79db118355a8bdfbed1ed1b752d80d0051635d67",
+            "end_char": 2285,
+            "exact_quote": "an LHGF/SiO anode with an ultra-high mass loading of 94 mg cm−2 delivers an unprecedented areal capacity up to 140.8 mAh cm−2",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-db5c5c774e50",
+            "start_char": 2160
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a holey graphene framework/silicon monoxide (LHGF/SiO anode) with an ultra-high mass loading of 94 mg cm−2 delivers an areal capacity up to 140.8 mAh cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-94775f4719c2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002169837022466113,
+          "nli_entailment_score": 0.9605328681570012,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ae4eb7412ba9",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:40Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retains 116 milliampere-hours per gram",
+          "predicate_span": {
+            "start_char": 992,
+            "end_char": 1030,
+            "surface": "retains 116 milliampere-hours per gram"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 973,
+            "end_char": 1047
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a2c4675893bc",
+              "start_char": 973,
+              "end_char": 991,
+              "surface": "LNO@NMC811 cathode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 116,
+              "unit": "mAh/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1000,
+              "end_char": 1030,
+              "surface": "116 milliampere-hours per gram"
+            },
+            {
+              "value": 200,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1037,
+              "end_char": 1047,
+              "surface": "200 cycles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ae4eb7412ba9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0fdcaa79d8591215d8737013e0c256a0ff58d2f41903ad47243278e6725557a4",
+            "end_char": 1047,
+            "exact_quote": "Our results show that revealing electro-chemo-mechanical interactions is essential to develop strategies to suppress the degradation of SSBs. Particularly, we revisit a LiNbO3 (LNO) coating layer to mitigate electrochemical degradation. The LNO@NMC811 cathode retains 116 milliampere-hours per gram after 200 cycles",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f9b20d9392b5",
+            "start_char": 732
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the LiNbO3-coated LNO@NMC811 cathode in a solid-state battery retains 116 milliampere-hours per gram after 200 cycles.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a2c4675893bc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020065862098148034,
+          "nli_entailment_score": 0.9793878596555327,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dac00ef14005",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:42Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "emerges as a significant kinetic barrier",
+          "predicate_span": {
+            "start_char": 856,
+            "end_char": 896,
+            "surface": "emerges as a significant kinetic barrier"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 821,
+            "end_char": 896
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6b18544dc535",
+              "start_char": 821,
+              "end_char": 855,
+              "surface": "insulating byproduct precipitation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dac00ef14005",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6ffb2411a04e17e2701994fc9d12bdb560fcbf9bdc014f70e0f3d0d58c1369dd",
+            "end_char": 950,
+            "exact_quote": "pH-driven insulating byproduct precipitation emerges as a significant kinetic barrier that limits deep dissolution and capacity utilization",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-1e5e34f737ae",
+            "start_char": 811
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In manganese dioxide positive electrodes of aqueous zinc-ion batteries, pH-driven insulating byproduct precipitation emerges as a significant kinetic barrier that limits deep dissolution and capacity utilization.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6b18544dc535",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02362199070569071,
+          "nli_entailment_score": 0.05446950239418987,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1e28717dd998",
+      "kind": "claim",
+      "queued_at": "2026-12-24T11:19:44Z",
+      "task_id": "DIP-TSK-20261224-0028",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "allowed the preparation of a negolyte",
+          "predicate_span": {
+            "start_char": 556,
+            "end_char": 593,
+            "surface": "allowed the preparation of a negolyte"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 544,
+            "end_char": 648
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-650133a50176",
+              "start_char": 544,
+              "end_char": 555,
+              "surface": "formulation"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 32,
+              "unit": "Ah/L",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 636,
+              "end_char": 648,
+              "surface": "32.00 Ah L–1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1e28717dd998",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d9cb899a5cfeccd4392f6679972cff699d2be0ba84b8d7bde1569861de1e0bab",
+            "end_char": 648,
+            "exact_quote": "In this work, the compound 7-amino-4-hydroxy-2-naphthalenesulfonic acid was introduced as a molecular spectator to modulate the solubility of GAL in KOH; this formulation allowed the preparation of a negolyte with a theoretical volumetric capacity of 32.00 Ah L–1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-d44223ee198d",
+            "start_char": 385
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T11:19:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, a formulation of gallocyanine (GAL) with the molecular spectator 7-amino-4-hydroxy-2-naphthalenesulfonic acid in KOH allowed the preparation of a negolyte with a theoretical volumetric capacity of 32.00 Ah L–1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-650133a50176",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.014179083678784144,
+          "nli_entailment_score": 0.9315407751586654,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T11:19:44Z"
+        }
+      }
+    }
+  ]
 }
