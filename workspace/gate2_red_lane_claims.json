@@ -2373,6 +2373,2094 @@
           "verified_at": "2026-12-24T12:57:54Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-94162842153b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:12Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was a decrease in elongation",
+          "predicate_span": {
+            "start_char": 1239,
+            "end_char": 1267,
+            "surface": "was a decrease in elongation"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1156,
+            "end_char": 1267
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2f90493e86aa",
+              "start_char": 1156,
+              "end_char": 1196,
+              "surface": "main difference in mechanical properties"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-94162842153b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:65599a397e6dbff1c861f71c7e0f990760ba3d185e04e1e59ab80d6ab7748107",
+            "end_char": 1404,
+            "exact_quote": "The main difference in mechanical properties after doubling the SLM process parameters was a decrease in elongation for samples printed in the longitudinal configuration and an increase in this value for samples printed in the transverse configuration.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e1c3920e3669",
+            "start_char": 1152
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The main difference in mechanical properties after doubling the selective laser melting (SLM) process parameters for stainless steel was a decrease in elongation for samples printed in the longitudinal configuration and an increase in this value for samples printed in the transverse configuration.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2f90493e86aa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 62
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0055097435674680666,
+          "nli_entailment_score": 0.3761546842148489,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-920cdca22da8",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:15Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increases to",
+          "predicate_span": {
+            "start_char": 1222,
+            "end_char": 1234,
+            "surface": "increases to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1220,
+            "end_char": 1242
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3b3ef2074b35",
+              "start_char": 1220,
+              "end_char": 1221,
+              "surface": "m"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.0985,
+              "unit": "",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1235,
+              "end_char": 1242,
+              "surface": "~0.0985"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-920cdca22da8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a56e7f9d4c0c4dcf8f0cc3fa7e86492e7a7d195351f569fc630957f4f6451c29",
+            "end_char": 1243,
+            "exact_quote": "Deformation activates abundant {011} and {112} slip bands in the BCC matrix, whose interactions generate jogs, dislocation dipoles, and loops, evolving into high-density forest dislocations and promoting screw-dominated mixed dislocations. The B2 phase strengthens the alloy via dislocation shearing, forming dislocation arrays, while the HCP phase enhances strength through a dislocation bypass mechanism. At higher strain rates (960–5020/s), m increases to ~0.0985.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-df5e9970b08f",
+            "start_char": 776
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, at higher strain rates (960–5020/s), the strain rate sensitivity coefficient m of the Ti61V5 multi-principal element alloy increases to ~0.0985.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3b3ef2074b35",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007333884728137088,
+          "nli_entailment_score": 0.9436889159834333,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-43158c6983b8",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:18Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "acquires",
+          "predicate_span": {
+            "start_char": 973,
+            "end_char": 981,
+            "surface": "acquires"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 952,
+            "end_char": 1013
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5a70a9ece375",
+              "start_char": 952,
+              "end_char": 972,
+              "surface": "triboelectric effect"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 26.95,
+              "unit": "kPa−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1002,
+              "end_char": 1013,
+              "surface": "26.95 kPa−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-43158c6983b8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:60e9884e0744e6371439912bfc89a770af497e7d91d6c510e91c2d0dea21f302",
+            "end_char": 1051,
+            "exact_quote": "By utilizing both triboelectric and piezoresistive properties of MXene/CNF aerogel@PDMS, a dual‐modal pressure sensor is achieved. The triboelectric effect acquires high sensitivity of 26.95 kPa−1 under low pressure (3.46 Pa–3.32 kPa)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5db7eea20c8b",
+            "start_char": 817
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the triboelectric effect in an MXene/cellulose nanofiber (CNF) aerogel@PDMS‐based dual‐modal pressure sensor acquires high sensitivity of 26.95 kPa−1 under low pressure (3.46 Pa–3.32 kPa).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5a70a9ece375",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004019861352534481,
+          "nli_entailment_score": 0.95627209878014,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b8f5acfe8068",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:21Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "peaked at 21% Co:Mo",
+          "predicate_span": {
+            "start_char": 1165,
+            "end_char": 1184,
+            "surface": "peaked at 21% Co:Mo"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1156,
+            "end_char": 1184
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-47a03ed16822",
+              "start_char": 1156,
+              "end_char": 1164,
+              "surface": "activity"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 21,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1175,
+              "end_char": 1178,
+              "surface": "21%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b8f5acfe8068",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:05fb0c39050bb9bad8347ab8657a178bc2e77a856dce2b0b6426ce4d31212083",
+            "end_char": 1184,
+            "exact_quote": "To investigate this knowledge gap, we studied the influence of Co dopants in MoS2 nanosheets on catalytic hydrodesulfurization (HDS) through a well-controlled, ligand-directed, tunable colloidal doping approach. X-ray absorption spectroscopy and density functional theory calculations revealed the nonmonotonous relationship between dopant concentration, location, and activity in HDS. Catalyst activity peaked at 21% Co:Mo",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-48b0ba4ff7ae",
+            "start_char": 761
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, catalyst activity of Co-doped MoS2 nanosheets in hydrodesulfurization peaked at 21% Co:Mo.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-47a03ed16822",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002337020823491309,
+          "nli_entailment_score": 0.9891838038991739,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4b35febf6504",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:23Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "displays a maximum energy density",
+          "predicate_span": {
+            "start_char": 1126,
+            "end_char": 1159,
+            "surface": "displays a maximum energy density"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1119,
+            "end_char": 1212
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0ec1b87c4ceb",
+              "start_char": 1119,
+              "end_char": 1125,
+              "surface": "device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 110.4,
+              "unit": "Wh·kg−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1163,
+              "end_char": 1176,
+              "surface": "110.4 Wh·kg−1"
+            },
+            {
+              "value": 1699.9,
+              "unit": "W·kg−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1199,
+              "end_char": 1212,
+              "surface": "1699.9 W·kg−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4b35febf6504",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aba25c6689008e533f9eb815a8fb4b6798f03c108a11aa72b4843db865aa607c",
+            "end_char": 1212,
+            "exact_quote": "The coin‐type asymmetric supercapacitor (ASC) device displays a maximum energy density of 110.4 Wh·kg−1 at a power density of 1699.9 W·kg−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-08a2b8780457",
+            "start_char": 1073
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the coin‐type asymmetric supercapacitor (ASC) device with Co3S4@Co‐BPDC nanosheets displays a maximum energy density of 110.4 Wh·kg−1 at a power density of 1699.9 W·kg−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0ec1b87c4ceb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 33
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001663165068035779,
+          "nli_entailment_score": 0.6749586621255407,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8aeaeb1d6462",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:25Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved a densification",
+          "predicate_span": {
+            "start_char": 919,
+            "end_char": 943,
+            "surface": "achieved a densification"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 900,
+            "end_char": 952
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-273ec1eaca61",
+              "start_char": 913,
+              "end_char": 918,
+              "surface": "alloy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1000,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 900,
+              "end_char": 907,
+              "surface": "1000 °C"
+            },
+            {
+              "value": 96.7,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 947,
+              "end_char": 952,
+              "surface": "96.7%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8aeaeb1d6462",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:584628d34bc9e6f33d53449de53487642dedb90b8da3a582210bb7904ab82b36",
+            "end_char": 952,
+            "exact_quote": "When the sintering temperature reached 1000 °C, the alloy achieved a densification of 96.7%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-893d5aaa0085",
+            "start_char": 861
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, when the sintering temperature reached 1000 °C, the MgAlTiVFeCo lightweight high-entropy alloy achieved a densification of 96.7%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-273ec1eaca61",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 62
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004772617709588125,
+          "nli_entailment_score": 0.3848440481645696,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1d8a6d397045",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:27Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits a lower strength",
+          "predicate_span": {
+            "start_char": 775,
+            "end_char": 800,
+            "surface": "exhibits a lower strength"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 766,
+            "end_char": 810
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9f75caec966c",
+              "start_char": 766,
+              "end_char": 774,
+              "surface": "material"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 55.2,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 802,
+              "end_char": 810,
+              "surface": "55.2 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1d8a6d397045",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:de7bd165fef84947b3b15729f766b359d2bb8f3b382ee896afd419a24c379c2a",
+            "end_char": 909,
+            "exact_quote": "Under tensile loading, the material exhibits a lower strength (55.2 MPa), whereas under compression loading, the composite achieves a higher apparent strength (99.1 MPa).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e1f749ba4894",
+            "start_char": 739
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:27Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, under tensile loading, the tailored flax-reinforced composite material exhibits a lower strength (55.2 MPa) than under compression loading.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9f75caec966c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024551178272705578,
+          "nli_entailment_score": 0.9323552848979437,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:27Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dc99f4eda71c",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:29Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "has a stronger influence on the transport properties",
+          "predicate_span": {
+            "start_char": 1614,
+            "end_char": 1666,
+            "surface": "has a stronger influence on the transport properties"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1597,
+            "end_char": 1666
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-67a2655e5efd",
+              "start_char": 1597,
+              "end_char": 1613,
+              "surface": "Ce concentration"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-dc99f4eda71c",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:30a33ffca6e15eebf4fa4677e490ecaf707e33db3840b83eddc408e19c517499",
+            "end_char": 1698,
+            "exact_quote": "Permutation feature importance analysis further revealed that the Ce concentration has a stronger influence on the transport properties than the operating temperature.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6cea5d928382",
+            "start_char": 1531
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "Permutation feature importance analysis of a machine learning model revealed that the Ce concentration has a stronger influence on the transport properties of Ce-doped oxide thermoelectric ceramics than the operating temperature.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-67a2655e5efd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00407559958658241,
+          "nli_entailment_score": 0.15073268310119997,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b565a431e80b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:32Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "maintains maximal chirality",
+          "predicate_span": {
+            "start_char": 585,
+            "end_char": 612,
+            "surface": "maintains maximal chirality"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 573,
+            "end_char": 644
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fa3797222c98",
+              "start_char": 573,
+              "end_char": 584,
+              "surface": "metasurface"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 20,
+              "unit": "°",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 641,
+              "end_char": 644,
+              "surface": "20°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b565a431e80b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d4302e60f282d213259091e5003b1b59c50a66767677110bac756105fcbf3dff",
+            "end_char": 644,
+            "exact_quote": "Here, we demonstrate this unique functionality by developing a monolithic transition metal dichalcogenide (TMDC) metasurface with broken out-of-plane symmetry, allowing for the selective formation of self-hybridized chiral exciton-polaritons. Our metasurface maintains maximal chirality for oblique incidence up to 20°",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a0329b31c9f2",
+            "start_char": 326
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in simulations, a monolithic transition metal dichalcogenide (TMDC) metasurface maintains maximal chirality for oblique incidence up to 20°.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fa3797222c98",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038034635405314174,
+          "nli_entailment_score": 0.9072337453931262,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e113ab881070",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-24T12:58:35Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "evolving more strongly",
+          "predicate_span": {
+            "start_char": 1097,
+            "end_char": 1119,
+            "surface": "evolving more strongly"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1065,
+            "end_char": 1119
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-596e99eb6f95",
+              "start_char": 1065,
+              "end_char": 1096,
+              "surface": "in-plane Pb–Br–Pb bending modes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-e113ab881070",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ff7b20b2905d58cbc2b39ae2fb3069e34fcc4813c1585d1ef02463dd646e2aba",
+            "end_char": 1165,
+            "exact_quote": "First-principles calculations reveal that these trends arise from thickness-dependent changes in the spatial distribution of atomic displacements, with in-plane Pb–Br–Pb bending modes evolving more strongly than modes involving out-of-plane distortions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-642732ebd3c2",
+            "start_char": 913
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "First-principles calculations reveal in-plane Pb–Br–Pb bending modes evolving more strongly with nanoplatelet thickness than modes involving out-of-plane distortions in lead bromide perovskite nanoplatelets.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-596e99eb6f95",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.010551364815690146,
+          "nli_entailment_score": 0.9415908338334387,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-35cd0b79fa09",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:38Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "follow a stretched exponential decay",
+          "predicate_span": {
+            "start_char": 469,
+            "end_char": 505,
+            "surface": "follow a stretched exponential decay"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 438,
+            "end_char": 555
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ec3994161bdf",
+              "start_char": 438,
+              "end_char": 446,
+              "surface": "dynamics"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.4286,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 552,
+              "end_char": 555,
+              "surface": "3/7"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-35cd0b79fa09",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cdcd0e2bb628fb30df3dc2cdacb2d674f01c88a5cf612b98e0549bd802b7755e",
+            "end_char": 555,
+            "exact_quote": "Here, by employing a modified molecular dynamics simulation technique, we extend the quantitative measurement of relaxation process of metallic glasses to room temperature. Both energy relaxation and dynamics, at low temperatures, follow a stretched exponential decay with a characteristic stretching exponent β = 3/7",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-69d6eacb4b22",
+            "start_char": 238
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in molecular dynamics simulations of metallic glasses, both energy relaxation and dynamics, at low temperatures, follow a stretched exponential decay with a characteristic stretching exponent β = 3/7.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ec3994161bdf",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0029322403744959035,
+          "nli_entailment_score": 0.9756961875892659,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3b68dfbb2f2f",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:46Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is populated by clusters of disordered skyrmions",
+          "predicate_span": {
+            "start_char": 1203,
+            "end_char": 1251,
+            "surface": "is populated by clusters of disordered skyrmions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1195,
+            "end_char": 1251
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4b87389bd752",
+              "start_char": 1195,
+              "end_char": 1202,
+              "surface": "surface"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-3b68dfbb2f2f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:19c616d67486c05d5f6d2de11f92131a797e362feb493b55dcaa90a751c401b6",
+            "end_char": 1251,
+            "exact_quote": "In the low-temperature skyrmion phase, the surface is populated by clusters of disordered skyrmions",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7f85a4e2e24b",
+            "start_char": 1152
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In the low-temperature skyrmion phase, the surface of a bulk magnetoelectric insulator is populated by clusters of disordered skyrmions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4b87389bd752",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.00809846861818156,
+          "nli_entailment_score": 0.15622957480333596,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-80ecf6b00f76",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:54Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "preserving the bioactivity of immobilized antibodies",
+          "predicate_span": {
+            "start_char": 751,
+            "end_char": 803,
+            "surface": "preserving the bioactivity of immobilized antibodies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 687,
+            "end_char": 847
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-df8cef75caa5",
+              "start_char": 687,
+              "end_char": 692,
+              "surface": "shell"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "weeks",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 810,
+              "end_char": 817,
+              "surface": "4 weeks"
+            },
+            {
+              "value": 50,
+              "unit": "°C",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 843,
+              "end_char": 847,
+              "surface": "50°C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-80ecf6b00f76",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9bfae266103cce5bd23027a654b389f641f7684a000ef9dde159246738b45e37",
+            "end_char": 847,
+            "exact_quote": "A thin zeolitic imidazolate framework‐8 (ZIF‐8) shell is grown in situ on antibody‐functionalized microneedles, preserving the bioactivity of immobilized antibodies after 4 weeks of thermal cycling up to 50°C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6efe0bf59eb2",
+            "start_char": 639
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a thin zeolitic imidazolate framework‐8 (ZIF‐8) shell is grown in situ on antibody‐functionalized microneedles, preserving the bioactivity of immobilized antibodies after 4 weeks of thermal cycling up to 50°C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-df8cef75caa5",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002622088035923647,
+          "nli_entailment_score": 0.9468854125171726,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-929158d860a3",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:58:58Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased the ultimate tensile strength",
+          "predicate_span": {
+            "start_char": 1035,
+            "end_char": 1074,
+            "surface": "increased the ultimate tensile strength"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1020,
+            "end_char": 1106
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8fbf30c79ba6",
+              "start_char": 1020,
+              "end_char": 1034,
+              "surface": "heat treatment"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 585,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1080,
+              "end_char": 1091,
+              "surface": "585 ± 5 MPa"
+            },
+            {
+              "value": 695,
+              "unit": "MPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1095,
+              "end_char": 1106,
+              "surface": "695 ± 6 MPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-929158d860a3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:78f241ae05a15115991c955d43fff130981887921b4438960ef71b0cee52a24b",
+            "end_char": 1107,
+            "exact_quote": "Alone heat treatment increased the ultimate tensile strength from 585 ± 5 MPa to 695 ± 6 MPa.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5d628cb841ed",
+            "start_char": 1014
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:58:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, heat treatment increased the ultimate tensile strength of 316 L stainless steel samples manufactured by laser powder bed fusion (L-PBF) from 585 ± 5 MPa to 695 ± 6 MPa.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8fbf30c79ba6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 88
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009722722290201194,
+          "nli_entailment_score": 0.12321043905022544,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:58:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e2a7e1aacc92",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:00Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 2229,
+            "end_char": 2237,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2196,
+            "end_char": 2277
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70cee9edb241",
+              "start_char": 2196,
+              "end_char": 2228,
+              "surface": "Pb0.91−xNa0.04Mn0.04SnxTe system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.2,
+              "unit": "",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 2264,
+              "end_char": 2268,
+              "surface": "~2.2"
+            },
+            {
+              "value": 823,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2272,
+              "end_char": 2277,
+              "surface": "823 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e2a7e1aacc92",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:085238f1d00e5be5a1bd773021999a7f37863db7b2d3ba5bf42f965b4b4e6bf5",
+            "end_char": 2277,
+            "exact_quote": "As a result, the Pb0.91−xNa0.04Mn0.04SnxTe system achieves an exceptional peak zT of ~2.2 at 823 K",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-c134b89b2b8f",
+            "start_char": 2179
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the Mn and Sn co-doped p-type PbTe-based Pb0.91−xNa0.04Mn0.04SnxTe system achieves a peak zT of ~2.2 at 823 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70cee9edb241",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0038645326502938907,
+          "nli_entailment_score": 0.927957025491771,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bd9b70a7eafe",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:03Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits improved performance",
+          "predicate_span": {
+            "start_char": 630,
+            "end_char": 659,
+            "surface": "exhibits improved performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 617,
+            "end_char": 668
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-49c6c78d7309",
+              "start_char": 617,
+              "end_char": 629,
+              "surface": "NiTiNb alloy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 26,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 665,
+              "end_char": 668,
+              "surface": "26%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bd9b70a7eafe",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1e110ad33d8428d6242a5968378ad9bae25b7d4b2828801f572d108f79fd7acd",
+            "end_char": 788,
+            "exact_quote": "This study demonstrates that Nb alloying effectively enhances NiTi while preserving its balanced properties. The developed NiTiNb alloy exhibits improved performance with 26% lower corrosion current density (ic) and 29% reduced interfacial contact resistance (ICR) compared to conventional NiTi",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2d400dc377d6",
+            "start_char": 494
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the NiTiNb alloy exhibits improved performance with 26% lower corrosion current density (ic) compared to conventional NiTi.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-49c6c78d7309",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0028561808267222213,
+          "nli_entailment_score": 0.9809098658029234,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c1e29802352b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:08Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "maintains an absorptance above 50%",
+          "predicate_span": {
+            "start_char": 674,
+            "end_char": 708,
+            "surface": "maintains an absorptance above 50%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 665,
+            "end_char": 752
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bf982b227f4b",
+              "start_char": 665,
+              "end_char": 673,
+              "surface": "absorber"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 705,
+              "end_char": 708,
+              "surface": "50%"
+            },
+            {
+              "value": 70,
+              "unit": "°",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 743,
+              "end_char": 752,
+              "surface": "0° to 70°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c1e29802352b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2044f26d7b5de7c4e727c714f6b1c16c0b79456c7e6301430016527eba8f5dfc",
+            "end_char": 752,
+            "exact_quote": "the absorber maintains an absorptance above 50% for incidence angles ranging from 0° to 70°",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6d9788ad8161",
+            "start_char": 661
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in simulations at the design frequency, the X-band metasurface absorber maintains an absorptance above 50% for incidence angles ranging from 0° to 70°.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bf982b227f4b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 83
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006677895291128077,
+          "nli_entailment_score": 0.16633386898515046,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-627f24aa4c8b",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:16Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "to achieve a steady-state efficiency",
+          "predicate_span": {
+            "start_char": 1008,
+            "end_char": 1044,
+            "surface": "to achieve a steady-state efficiency"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 985,
+            "end_char": 1054
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-37c84895811d",
+              "start_char": 985,
+              "end_char": 1007,
+              "surface": "perovskite solar cells"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 23.12,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1048,
+              "end_char": 1054,
+              "surface": "23.12%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-627f24aa4c8b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c774d70148386cc919905a5ba98f1b05da635c6a5aa5123fc55d2bc9c9f427fa",
+            "end_char": 1054,
+            "exact_quote": "Incorporating potassium stannate into both the perovskite precursors and the buried hole transport layers enables single-junction 1.25 eV-bandgap Sn-Pb perovskite solar cells to achieve a steady-state efficiency of 23.12%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-34efce38d61f",
+            "start_char": 833
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, incorporating potassium stannate into both the perovskite precursors and the buried hole transport layers enables single-junction 1.25 eV-bandgap Sn-Pb perovskite solar cells to achieve a steady-state efficiency of 23.12%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-37c84895811d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002399286516858042,
+          "nli_entailment_score": 0.9408683014873178,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dd803327ba37",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:17Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "yield efficiencies",
+          "predicate_span": {
+            "start_char": 1122,
+            "end_char": 1140,
+            "surface": "yield efficiencies"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1092,
+            "end_char": 1150
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bdef8023fdbb",
+              "start_char": 1092,
+              "end_char": 1121,
+              "surface": "all-perovskite tandem devices"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 28.12,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1144,
+              "end_char": 1150,
+              "surface": "28.12%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-dd803327ba37",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c774d70148386cc919905a5ba98f1b05da635c6a5aa5123fc55d2bc9c9f427fa",
+            "end_char": 1165,
+            "exact_quote": "Incorporating potassium stannate into both the perovskite precursors and the buried hole transport layers enables single-junction 1.25 eV-bandgap Sn-Pb perovskite solar cells to achieve a steady-state efficiency of 23.12% and enhanced stability. Furthermore, all-perovskite tandem devices yield efficiencies of 28.12% (two-terminal)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-34efce38d61f",
+            "start_char": 833
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, all-perovskite tandem devices with potassium stannate yield efficiencies of 28.12% (two-terminal).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bdef8023fdbb",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00263676681457486,
+          "nli_entailment_score": 0.9599355207355462,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-105674da0529",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:19Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "does not react with hydrogen",
+          "predicate_span": {
+            "start_char": 823,
+            "end_char": 851,
+            "surface": "does not react with hydrogen"
+          },
+          "polarity": "negative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 814,
+            "end_char": 862
+          },
+          "modality_marker": {
+            "start_char": 800,
+            "end_char": 808,
+            "surface": "indicate"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ccc28040c6d6",
+              "start_char": 814,
+              "end_char": 822,
+              "surface": "selenium"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 182,
+              "unit": "GPa",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 855,
+              "end_char": 862,
+              "surface": "182 GPa"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-105674da0529",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b739a1663b7bfcaed9f29c1cd1dc711f359bc79538dbba8c3d64ab8d49d177c6",
+            "end_char": 923,
+            "exact_quote": "Our studies indicate that selenium does not react with hydrogen at 182 GPa at room temperature nor 102 GPa with laser heating to 3000 K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f1f0a518a242",
+            "start_char": 788
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the results indicate that selenium does not react with hydrogen at 182 GPa at room temperature.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ccc28040c6d6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004743294148106099,
+          "nli_entailment_score": 0.9706975767483194,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c3fbd5c105ca",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:22Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is 43.9 wt%",
+          "predicate_span": {
+            "start_char": 880,
+            "end_char": 891,
+            "surface": "is 43.9 wt%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 834,
+            "end_char": 891
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7a1057863d98",
+              "start_char": 834,
+              "end_char": 847,
+              "surface": "ceramic yield"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 43.9,
+              "unit": "wt%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 883,
+              "end_char": 891,
+              "surface": "43.9 wt%"
+            },
+            {
+              "value": 900,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 873,
+              "end_char": 879,
+              "surface": "900 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c3fbd5c105ca",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c6fb1ff79c2dad9914c48f9ceef1473fe8ede02b8c78565cf77bd43800cb922e",
+            "end_char": 891,
+            "exact_quote": "The ceramic yield of the PZCS precursor at 900 °C is 43.9 wt%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bc8f690fea2b",
+            "start_char": 830
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the ceramic yield of the PZCS precursor with a Zr–C–Si main chain at 900 °C is 43.9 wt%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7a1057863d98",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 46
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0018053224345544374,
+          "nli_entailment_score": 0.5442870764381021,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-41023b55e022",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:24Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 604,
+            "end_char": 612,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 599,
+            "end_char": 705
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-eef13994a4d9",
+              "start_char": 599,
+              "end_char": 603,
+              "surface": "cell"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 46,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 626,
+              "end_char": 629,
+              "surface": "46%"
+            },
+            {
+              "value": 2.15,
+              "unit": "A cm−2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 685,
+              "end_char": 696,
+              "surface": "2.15 A cm−2"
+            },
+            {
+              "value": 1.5,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 700,
+              "end_char": 705,
+              "surface": "1.5 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-41023b55e022",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:8f6e8c9b4232865480d4376a1ab82be4417fc71879ff2925da9d2f9061f71458",
+            "end_char": 717,
+            "exact_quote": "This study introduces a novel medium‐entropy alloy/Mn‐based oxide composite catalyst deposited via simple infiltration onto the fuel electrode, creating hierarchical heterogeneous metal/oxide nano‐interfaces. The catalyst‐decorated cell achieves a remarkable 46% increase in CO2 electrolysis current density, reaching 2.15 A cm−2 at 1.5 V and 750 °C.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b93e12f9305a",
+            "start_char": 367
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the solid oxide electrolysis cell decorated with a medium‐entropy alloy/Mn‐based oxide catalyst achieves a 46% increase in CO2 electrolysis current density, reaching 2.15 A cm−2 at 1.5 V and 750 °C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-eef13994a4d9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0009485191641491223,
+          "nli_entailment_score": 0.9936865810344201,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-433cb962e23e",
+      "kind": "claim",
+      "queued_at": "2026-12-24T12:59:31Z",
+      "task_id": "DIP-TSK-20261224-0043",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved the highest relative density",
+          "predicate_span": {
+            "start_char": 597,
+            "end_char": 634,
+            "surface": "achieved the highest relative density"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 566,
+            "end_char": 642
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2563d86fedb2",
+              "start_char": 566,
+              "end_char": 596,
+              "surface": "composite derived from α-Si3N4"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 96.53,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 636,
+              "end_char": 642,
+              "surface": "96.53%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-433cb962e23e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:791e576c00b31e7c36c7fc07922b7bd3dee2331aa834393845ced9f9526c6cc5",
+            "end_char": 643,
+            "exact_quote": "Carbon fiber–reinforced silicon nitride (Cf/Si3N4) composites were fabricated by spark plasma sintering (SPS) using α-, β-, and γ-Si3N4 powders to clarify the influence of the initial Si3N4 phase on microstructural evolution and functional properties. The results show that the starting phase significantly affects densification behavior, phase transformation, and mechanical and tribological performance. The composite derived from α-Si3N4 achieved the highest relative density (96.53%)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-cdc6f7cbfdb3",
+            "start_char": 156
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-24T12:59:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, among the carbon fiber–reinforced silicon nitride composites tested, the composite derived from α-Si3N4 achieved the highest relative density (96.53%).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2563d86fedb2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020514850955329345,
+          "nli_entailment_score": 0.9797284011713102,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-24T12:59:31Z"
+        }
+      }
     }
   ]
 }
