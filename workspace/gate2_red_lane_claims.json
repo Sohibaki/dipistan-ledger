@@ -1739,6 +1739,656 @@
           "verified_at": "2026-12-25T14:17:12Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-c17e5d7978ab",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:16Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 13843,
+            "end_char": 13851,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 13825,
+            "end_char": 13887
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-de86e7696822",
+              "start_char": 13825,
+              "end_char": 13833,
+              "surface": "HJ-DTMOS"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 20.5,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 13854,
+              "end_char": 13859,
+              "surface": "20.5%"
+            },
+            {
+              "value": 1.78,
+              "unit": "mΩ·cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 13876,
+              "end_char": 13887,
+              "surface": "1.78 mΩ·cm2"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c17e5d7978ab",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a6c88884610e81305fe78f5fc7215909b8c0c01d61ae6ce3d92deeb3532149b8",
+            "end_char": 13929,
+            "exact_quote": "at Vgs = 15 V, HJ-DTMOS (k = 10) achieves a 20.5% lower Ron,sp of 1.78 mΩ·cm2 compared to the 2.24 mΩ·cm2 of Con-DTMOS.",
+            "role": "evidence",
+            "section_locator": "sec-005: 3. Simulation Results and Discussion",
+            "source_id": "DIP-SRC-3add626778d3",
+            "start_char": 13810
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in TCAD simulation at Vgs = 15 V, HJ-DTMOS (k = 10), a Si/SiC heterojunction double-trench MOSFET, achieves a 20.5% lower Ron,sp (specific on-resistance) of 1.78 mΩ·cm2 compared to the 2.24 mΩ·cm2 of the conventional Con-DTMOS.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-de86e7696822",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010212896659503224,
+          "nli_entailment_score": 0.8927431142602563,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4c1efe19e0ed",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:16Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reducing Von",
+          "predicate_span": {
+            "start_char": 12813,
+            "end_char": 12825,
+            "surface": "reducing Von"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 12746,
+            "end_char": 12847
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-de86e7696822",
+              "start_char": 12746,
+              "end_char": 12754,
+              "surface": "HJ-DTMOS"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.53,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 12829,
+              "end_char": 12835,
+              "surface": "1.53 V"
+            },
+            {
+              "value": 2.74,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 12841,
+              "end_char": 12847,
+              "surface": "2.74 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4c1efe19e0ed",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a6c88884610e81305fe78f5fc7215909b8c0c01d61ae6ce3d92deeb3532149b8",
+            "end_char": 12866,
+            "exact_quote": "HJ-DTMOS uses unipolar electron transport through its low ΦBN HJD, reducing Von to 1.53 V from 2.74 V at Isd = 20 A/cm2.",
+            "role": "evidence",
+            "section_locator": "sec-005: 3. Simulation Results and Discussion",
+            "source_id": "DIP-SRC-3add626778d3",
+            "start_char": 12746
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in TCAD simulation, HJ-DTMOS, a Si/SiC heterojunction double-trench MOSFET, has a third-quadrant turn-on voltage (Von) of 1.53 V, compared with 2.74 V for the conventional SiC double-trench MOSFET, at Isd = 20 A/cm2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-de86e7696822",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 16
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010554271918235384,
+          "nli_entailment_score": 0.8395238188278918,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5bc21d6a6334",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:16Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "featuring a high optical contrast",
+          "predicate_span": {
+            "start_char": 615,
+            "end_char": 648,
+            "surface": "featuring a high optical contrast"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 574,
+            "end_char": 655
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-53f3825c228b",
+              "start_char": 574,
+              "end_char": 580,
+              "surface": "device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 51,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 652,
+              "end_char": 655,
+              "surface": "51%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5bc21d6a6334",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a7328766c7a228c30177ff3a56a8f6ab86e9e3310a1656854125770f264360ad",
+            "end_char": 665,
+            "exact_quote": "Here, we present a complementary organic electrochromic device that addresses these challenges by employing dual conductive polymers: poly(3,4-ethylenedioxythiophene)-poly(styrenesulfonate) and poly(benzodifurandione). The resulting device delivers exceptional performance, featuring a high optical contrast of 51% at 570 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e677974eb6be",
+            "start_char": 341
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, an optimized complementary organic electrochromic device with dual conductive polymers, poly(3,4-ethylenedioxythiophene)-poly(styrenesulfonate) and poly(benzodifurandione), delivers a high optical contrast of 51% at 570 nm at a ±2 V bias.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-53f3825c228b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0037375100924894366,
+          "nli_entailment_score": 0.9448011706504896,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:16Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e8eec5345c05",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:17Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced from 3.6 μm",
+          "predicate_span": {
+            "start_char": 1383,
+            "end_char": 1402,
+            "surface": "reduced from 3.6 μm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1311,
+            "end_char": 1452
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a13da86ae577",
+              "start_char": 1311,
+              "end_char": 1382,
+              "surface": "average Euclidean distance between the experimental and target surfaces"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.6,
+              "unit": "μm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1396,
+              "end_char": 1402,
+              "surface": "3.6 μm"
+            },
+            {
+              "value": 1,
+              "unit": "μm",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1442,
+              "end_char": 1452,
+              "surface": "1.0–1.2 μm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e8eec5345c05",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:651fe04c69a03ea19b87f60dfd8de27125c092a6a025a9c408d543ef98f3cdc0",
+            "end_char": 1503,
+            "exact_quote": "Optimized virtual photomasks are calculated for the training model and an ultrathin free-form micro-optical element (FFMO), with the average Euclidean distance between the experimental and target surfaces reduced from 3.6 μm with an experimental contrast curve to 1.0–1.2 μm with the optimization algorithm in a single build.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c58233188bf7",
+            "start_char": 1178
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study of maskless grayscale laser lithography on two test pieces, a training model and an ultrathin free-form micro-optical element, the average Euclidean distance between the experimental and target surfaces was reduced from 3.6 μm with an experimental contrast curve to 1.0–1.2 μm with the optimization algorithm in a single build.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a13da86ae577",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008778154011246634,
+          "nli_entailment_score": 0.9706587819302142,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-59174d528da3",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:17Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are",
+          "predicate_span": {
+            "start_char": 3687,
+            "end_char": 3690,
+            "surface": "are"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 3678,
+            "end_char": 3695
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8b8e0584360c",
+              "start_char": 3678,
+              "end_char": 3686,
+              "surface": "DS diode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.78,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 3691,
+              "end_char": 3695,
+              "surface": "0.78"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-59174d528da3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:410bcbfadcc1d4a33a25cbefc392fd7dee8271fadd15eaf8d641bbe7dc240ca3",
+            "end_char": 3800,
+            "exact_quote": "The minimum and average values of η for the DS diode are 0.78 and less than 1 over more than four decades of current at room temperature (ηave_4dec \u003c 1), respectively",
+            "role": "evidence",
+            "section_locator": "sec-004: Introduction",
+            "source_id": "DIP-SRC-b8bebb0de840",
+            "start_char": 3634
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, for a DS diode (Dirac-source diode) made of a graphene/MoS2/graphite heterostructure, operated at a negative back-gate voltage at room temperature, the minimum η (ideality factor) is 0.78 over one decade of current and the average η is less than 1 over more than four decades of current.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8b8e0584360c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 13
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010675278111107305,
+          "nli_entailment_score": 0.8716087497160889,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-61c89be60317",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:18Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved pattern resolutions",
+          "predicate_span": {
+            "start_char": 786,
+            "end_char": 814,
+            "surface": "achieved pattern resolutions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 767,
+            "end_char": 822
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c28639956190",
+              "start_char": 767,
+              "end_char": 776,
+              "surface": "technique"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 818,
+              "end_char": 822,
+              "surface": "9 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-61c89be60317",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:814b74a5d854b4f1dffddd8af973a907ad80bb73caa031b277e67b51db0e58ee",
+            "end_char": 837,
+            "exact_quote": "The desired pattern is drawn in the metal layer by etching the metal with a conducting scanning probe assisted by liquid electromigration. The pattern drawn on the metal layer is transferred to the polymer layer by etching the polymer with an appropriate solvent. Subsequently, the pattern is transferred to the desired material layer using a film deposition technique followed by conventional lift-off process. Using this simple technique, we have achieved pattern resolutions of 9 nm on the polymer",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f9e636d1dd1e",
+            "start_char": 337
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, using the electromigration-based lithography technique called electrolithography, researchers achieved pattern resolutions of 9 nm on the polymer PMMA (polymethyl methacrylate), and 40 nm in the transferred metallic pattern.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c28639956190",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 58
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01743043177379111,
+          "nli_entailment_score": 0.4242439902675946,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:18Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0fe8fcbc0d80",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:18Z",
+      "task_id": "DIP-TSK-20261225-0033",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 14232,
+            "end_char": 14234,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 14223,
+            "end_char": 14241
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0597914ef062",
+              "start_char": 14223,
+              "end_char": 14231,
+              "surface": "channels"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.75,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 14235,
+              "end_char": 14241,
+              "surface": "0.75 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0fe8fcbc0d80",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:779e1016a8e89f955c1e1f3feece60229eb7fbe24da332b3562b486dec07f115",
+            "end_char": 14279,
+            "exact_quote": "The VT difference between long (10 μm) and short (0.5 μm) channels is 0.75 V for device O and 0.36 V for device G.",
+            "role": "evidence",
+            "section_locator": "sec-007: Results and discussion",
+            "source_id": "DIP-SRC-ed0a68e10ef3",
+            "start_char": 14165
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:18Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study of amorphous indium-gallium-zinc-oxide (a-IGZO) field-effect transistors, the VT (threshold voltage) difference between long (10 μm) and short (0.5 μm) channels is 0.75 V for device O (In:Ga:Zn of 1:1:1) and 0.36 V for device G (0.307:0.39:0.303).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0597914ef062",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006263967036651369,
+          "nli_entailment_score": 0.8995591228960191,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:18Z"
+        }
+      }
     }
   ]
 }
