@@ -97,6 +97,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "To verify the efficacy of the bulk-to-interphase synergistic regulation strategy in Zn-Br2 batteries, comprehensive electrochemical performance tests were conducted at room temperature."
+        ]
       }
     },
     {
@@ -176,6 +185,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:54Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "To investigate the threshold of heat radiation tolerance of LFP, the batteries were continuously exposed to heat for 24 h at distances of 15 cm and 20 cm from the heat source, corresponding to heat radiation intensities of 1.88 kW m−2 and 1.57 kW m−2, respectively.",
+          "To investigate the threshold of heat radiation tolerance by NCM, the battery was continuously exposed to heat for 24 h at a distance of 30 cm from the heat radiation source."
+        ]
       }
     },
     {
@@ -283,6 +302,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "a series of mixed electrolytes was prepared by adding 1 m AlCl3 salt to LaCl3 solutions of varying concentrations (0, 5, 10, 20, and 50 mm), which were labeled as 0, 5, 10, 20, and 50 L‐A, respectively."
+        ]
       }
     },
     {
@@ -381,6 +409,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:55Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "For low-temperature discharge experiments at different temperatures, the pouch cell was charged at a current density of 0.2 C under 25 °C and discharged at a current density of 0.1 C under different temperatures."
+        ]
       }
     },
     {
@@ -469,6 +506,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The latent heat values and peak phase change temperatures of PEG, PCA0, PCA20, PCA50, and PCA70 during melting and solidification processes are presented in Table 5."
+        ]
       }
     },
     {
@@ -567,6 +613,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "under conditions of 1.2 mg cm−2 sulfur loading and a liquid sulfur ratio of 40 μL mg−1, the rate performance of the Ni-MnO2/CNTs separator battery was improved."
+        ]
       }
     },
     {
@@ -646,6 +701,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The hydrogen absorption kinetics of TiFe0.8Cr0.2 and TiNx_600 under 10 mol% CO2/H2 was further investigated to determine their activation energies.",
+          "During the fifth CO2/H2 cycle, TiNx_600 and TiNx_700 achieve approximately 80% of their full hydrogen storage capacities within 2 h, corresponding to hydrogen uptakes of 1.08 wt% and 0.75 wt%, respectively."
+        ]
       }
     },
     {
@@ -735,6 +800,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:56Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Thus it has the lowest energy consumption and GHG emissions, which are 21.10% and 23.18% lower than those of the pyrometallurgical route, and 11.36% and 5.08% lower than those of the hydrometallurgical route."
+        ]
       }
     },
     {
@@ -833,6 +907,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The S90-2.5% rGO(S) composite exhibited a reversible capacity of 1156 mA h g−1 at 2nd cycle at 200 mA g−1 rate"
+        ]
       }
     },
     {
@@ -922,6 +1005,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "All aging tests were conducted at 25 °C until 500 EFCs or until measured capacity fell below 80% of initial capacity, whichever occurred first.",
+          "The 79.8% SOH value at 500 EFC should therefore be interpreted as a group mean for the tested cells, temperature, SOC window, and duty protocol, not as a universal cycle-life limit for sodium-ion batteries."
+        ]
       }
     },
     {
@@ -1011,6 +1104,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:16:57Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "A model house was then constructed using PVC panels, and its surfaces were plastered with either ordinary cement mortar or CEV@5% SiC composite mortar, resulting in a reference house and a phase change house."
+        ]
       }
     },
     {
@@ -1109,6 +1211,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:02Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "improves under the same temperature conditions at carrier concentration of 2.15 (2.20) × 1013 cm−2 to 2.83 (2.78) for electron (hole) doping at a strain of 14%."
+        ]
       }
     },
     {
@@ -1198,6 +1309,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:04Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "On this basis, 80 °C was selected as the fixed temperature for the etching duration series."
+        ]
       }
     },
     {
@@ -1296,6 +1416,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "This work has demonstrated that dilute Mn(II) centers (∼0.02 mol%) doped into the Zn(II)‐MOF [CH6N3][Zn(HCOO)3] function as high‐spin (S = 5/2) spin qubits"
+        ]
       }
     },
     {
@@ -1394,6 +1523,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Using k-fold cross-validation, the CQ models were trained using a state vector simulator.",
+          "The blind examination for classification into trustworthy and non-trustworthy concerns 2190 (3 × 730) heatmaps obtained with the three models: F-Dnet-C, F-Dnet-Q-4q-2D and F-Dnet-P-4q."
+        ]
       }
     },
     {
@@ -1482,6 +1621,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:08Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The simulated relaxation times are consistent with experimental data over the temperature range where Raman relaxation prevails, while additional mechanisms become relevant below a few degrees Kelvin"
+        ]
       }
     },
     {
@@ -1561,6 +1709,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:11Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The thickness of the surrounding wall TSB was limited to 1.0–1.75 mm to avoid leakage/buckling at the low end and excessive stiffness at the high end; the foot thickness TOF was set at 1.25-2.0 mm"
+        ]
       }
     },
     {
@@ -1650,6 +1807,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The subject walked on the treadmill at their self-selected walking speed (1 m/s) for about two minutes.",
+          "To assist the subject’s paretic ankle joint, we used the Utah Ankle Exoskeleton, an autonomous and self-contained powered ankle exoskeleton (Figure 1)."
+        ]
       }
     },
     {
@@ -1738,6 +1905,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:12Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In the visually-guided navigation task, we compared the desirability function and control policy of LMDP with those of LQR if the environmental dynamics and the cost function were approximated by the linear model and the quadratic function, respectively."
+        ]
       }
     },
     {
@@ -1836,6 +2012,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "At Vgs = 15 V and k = 10, the barrier thickness decreases to 57 nm, enabling efficient electron tunneling from silicon to SiC and forming a forward tunneling current."
+        ]
       }
     },
     {
@@ -1934,6 +2119,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "As shown in Figure 7a, the Con-DTMOS exhibits high Von due to dominant conduction through its SiC PiN body diode."
+        ]
       }
     },
     {
@@ -2023,6 +2217,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:16Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Electrochromic performance at a ± 2 V bias (Supplementary Fig. 7) showed that this thickness range delivered the highest optical modulation, with ΔTmax values reaching 51% at 570 nm."
+        ]
       }
     },
     {
@@ -2121,6 +2324,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Optimization of virtual photomasks for the training model and an ultrathin FFMO led to a reduction in the Euclidean distance between the experimental and target surfaces from 3.6 μm to 1.0–1.2 μm compared to outcomes achieved with an experimental contrast curve."
+        ]
       }
     },
     {
@@ -2210,6 +2422,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:17Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "c Characteristic drain current(ID)-bias voltage(Vbias) curve in our device, which exhibits ideality factor(η) = 0.78 in 1 decade of current and an average η \u003c 1 in more than four decades of current, i.e., ηave_4dec \u003c 1.",
+          "As the back-gate voltage exceeds VBG \u003e 0, non-diode ID-Vbias characteristic curves appear."
+        ]
       }
     },
     {
@@ -2299,6 +2521,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "we were able to achieve absolute widths of 9 nm in the PMMA and 40 nm at the base of the transferred metallic pattern"
+        ]
       }
     },
     {
@@ -2388,6 +2619,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:18Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Two cases were considered: device O, with a composition ratio of In: Ga: Zn is 1:1:1, and device G, with a composition ratio of 0.307:0.39:0.303."
+        ]
       }
     },
     {
@@ -2481,6 +2721,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Results are completely distorted without DSP, and if DSP is incorporated, then the constellation gets improved as depicted in Figure 12a at the same OSC distance."
+        ]
       }
     },
     {
@@ -2570,6 +2819,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:21Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "both polymers retained good melt/flow capability, with MFI values above 15 g/10 min under the selected test conditions (5 kg load and 340 and 370 °C for PPSU and PEI, respectively)"
+        ]
       }
     },
     {
@@ -2659,6 +2917,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "In summary, the optimal FLR can be obtained using the type 1 sensor network and the filter frequency band of 300–400 kHz."
+        ]
       }
     },
     {
@@ -2748,6 +3015,15 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "Encasing organic molecules in ice grains, as would likely be the case for those samples in the Enceladus plume and Europa's atmosphere, preserves molecules at even higher velocities, by as much as 2 km/s more for grains of 25.6 nm in diameter."
+        ]
       }
     },
     {
@@ -2859,6 +3135,16 @@
           "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
           "verified_at": "2026-12-25T14:17:22Z"
         }
+      },
+      "check": {
+        "by": "",
+        "code": "context",
+        "confidence": 0,
+        "reason": "",
+        "evidence": [
+          "The Twinkle Radiometric Model has been created using the methods described for calculating the signal and noise contributions for other exoplanet infrared spectroscopic missions",
+          "The radiometric model used here calculates the SNR achieved based upon observing a full transit or occultation."
+        ]
       }
     }
   ]
