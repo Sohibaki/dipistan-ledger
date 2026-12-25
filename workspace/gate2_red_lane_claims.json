@@ -2389,6 +2389,477 @@
           "verified_at": "2026-12-25T14:17:18Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-a6f2d7609b40",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:21Z",
+      "task_id": "DIP-TSK-20261225-0034",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "successfully covered the 22,000 km OSC link distance",
+          "predicate_span": {
+            "start_char": 1258,
+            "end_char": 1310,
+            "surface": "successfully covered the 22,000 km OSC link distance"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1243,
+            "end_char": 1310
+          },
+          "modality_marker": {
+            "start_char": 1234,
+            "end_char": 1242,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3ae27ba9cc98",
+              "start_char": 1243,
+              "end_char": 1257,
+              "surface": "OAM-OSC system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 22000,
+              "unit": "km",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1283,
+              "end_char": 1292,
+              "surface": "22,000 km"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a6f2d7609b40",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c91e4020a7f5be00ace485457b53453e271d2cac2d0a33efd9769916e57adb9a",
+            "end_char": 1310,
+            "exact_quote": "The results revealed that the proposed OAM-OSC system successfully covered the 22,000 km OSC link distance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-54c8d631ced4",
+            "start_char": 1204
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in simulations with digital signal processing (DSP) at the receiver, the proposed OAM-OSC system successfully covered the 22,000 km OSC link distance (OSC: optical satellite communication).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3ae27ba9cc98",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 33
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00450149413316203,
+          "nli_entailment_score": 0.6700539633491563,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7f94cc58d898",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:21Z",
+      "task_id": "DIP-TSK-20261225-0034",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retained melt/flow capability",
+          "predicate_span": {
+            "start_char": 40956,
+            "end_char": 40985,
+            "surface": "retained melt/flow capability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 40906,
+            "end_char": 40985
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-be46a0f21015",
+              "start_char": 40906,
+              "end_char": 40955,
+              "surface": "composites containing up to 60 wt.% of the filler"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 60,
+              "unit": "wt.%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 40934,
+              "end_char": 40941,
+              "surface": "60 wt.%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7f94cc58d898",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:97322c25f22eb0f1d31ce4b013e4bfa243032a06492fa2ca6edc4fd9b8fa8df9",
+            "end_char": 41057,
+            "exact_quote": "the composites containing up to 60 wt.% of the filler retained melt/flow capability under the selected test conditions (340 °C for PPSU and 370 °C for PEI)",
+            "role": "evidence",
+            "section_locator": "sec-039: 3.8. Melt Flow Index",
+            "source_id": "DIP-SRC-f774a4438f82",
+            "start_char": 40902
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the composites containing up to 60 wt.% of the filler, a lunar regolith simulant, in PPSU or PEI polymer retained melt/flow capability in tests under a 5 kg load at 340 °C for PPSU and 370 °C for PEI.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-be46a0f21015",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 75
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006718843230842687,
+          "nli_entailment_score": 0.2476672340162427,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-05f07de5cd25",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:22Z",
+      "task_id": "DIP-TSK-20261225-0034",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was",
+          "predicate_span": {
+            "start_char": 29192,
+            "end_char": 29195,
+            "surface": "was"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 29170,
+            "end_char": 29203
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b8ad63e0414c",
+              "start_char": 29170,
+              "end_char": 29191,
+              "surface": "minimum average error"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.57,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 29196,
+              "end_char": 29203,
+              "surface": "2.57 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-05f07de5cd25",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d36c93b5c78a28cfd8b58c124e1ace57cfe7c9460fa2dc36b8ed898b55e03d30",
+            "end_char": 29204,
+            "exact_quote": "The minimum average error was obtained with the type 1 sensor network in the filter frequency band of 300–400 kHz. The minimum average error was 2.57 cm.",
+            "role": "evidence",
+            "section_locator": "sec-011: 4.3. The Influence of the Filter Frequency Band and the Sensor Network Scheme on Final Location Results",
+            "source_id": "DIP-SRC-2313e77e1e45",
+            "start_char": 29051
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in impact tests on one stiffened plate, the minimum average error in locating the impact with the posterior probability correlation algorithm was 2.57 cm, obtained with the type 1 sensor network in the filter frequency band of 300–400 kHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b8ad63e0414c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024658133624808924,
+          "nli_entailment_score": 0.9447914134953049,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-350fb25f3594",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:22Z",
+      "task_id": "DIP-TSK-20261225-0034",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows an increase in vf",
+          "predicate_span": {
+            "start_char": 69645,
+            "end_char": 69668,
+            "surface": "shows an increase in vf"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 69565,
+            "end_char": 69712
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5a54a701aee3",
+              "start_char": 69565,
+              "end_char": 69603,
+              "surface": "ice Ih clusters of different diameters"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3,
+              "unit": "km/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 69706,
+              "end_char": 69712,
+              "surface": "3 km/s"
+            }
+          ]
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-350fb25f3594",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3db1d41aa8ed3c849d5fa84f1e33c5bb1d4bc5055ddee67da20f36e5c3fcfbfa",
+            "end_char": 69713,
+            "exact_quote": "HVI of ice Ih clusters of different diameters with an embedded Arg zwitterion molecule shows an increase in vf compared with bare Arg impacts (vf = 3 km/s)",
+            "role": "evidence",
+            "section_locator": "sec-016: 3.3.3.1. HVI of amino acids incorporated in ice Ih nanoclusters",
+            "source_id": "DIP-SRC-90c30e74f079",
+            "start_char": 69558
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in reactive molecular dynamics simulations of hypervelocity impacts on a surface, ice Ih clusters of different diameters with an embedded arginine (Arg) molecule showed an increase in vf, the velocity at which fragmentation begins, compared with bare Arg impacts (vf = 3 km/s).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5a54a701aee3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 25
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.015668917209595172,
+          "nli_entailment_score": 0.7528857857181595,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:22Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b858bf8dd10d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:22Z",
+      "task_id": "DIP-TSK-20261225-0034",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could be characterised with R \u003c20",
+          "predicate_span": {
+            "start_char": 1267,
+            "end_char": 1300,
+            "surface": "could be characterised with R \u003c20"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1219,
+            "end_char": 1300
+          },
+          "modality_marker": {
+            "start_char": 1267,
+            "end_char": 1272,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-aa5f6395ca80",
+              "start_char": 1240,
+              "end_char": 1266,
+              "surface": "atmospheres of 144 planets"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "observations",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1219,
+              "end_char": 1234,
+              "surface": "10 observations"
+            },
+            {
+              "value": 144,
+              "unit": "planets",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1255,
+              "end_char": 1266,
+              "surface": "144 planets"
+            },
+            {
+              "value": 20,
+              "unit": "spectral resolution",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1295,
+              "end_char": 1300,
+              "surface": "R \u003c20"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b858bf8dd10d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a76f201903991383b74e3c02a57a95dc1419a6ba080298c2723dc19701afd12f",
+            "end_char": 1300,
+            "exact_quote": "With 10 observations, the atmospheres of 144 planets could be characterised with R \u003c20",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4a8f9438a40c",
+            "start_char": 1214
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:22Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study that modelled complete, unobstructed transits or eclipses and assumed values for unknown planet parameters, with 10 observations of each planet, the atmospheres of 144 planets known at the time could be characterised with R \u003c20 (low spectral resolution) by the Twinkle space telescope.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-aa5f6395ca80",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004289907785818926,
+          "nli_entailment_score": 0.031635068774283785,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:22Z"
+        }
+      }
     }
   ]
 }
