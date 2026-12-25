@@ -5263,6 +5263,1631 @@
           "verified_at": "2026-12-25T08:19:04Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-714f1de51cc0",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:11Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is reduced by up to",
+          "predicate_span": {
+            "start_char": 1622,
+            "end_char": 1641,
+            "surface": "is reduced by up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1596,
+            "end_char": 1648
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-43fcf97fbd7a",
+              "start_char": 1596,
+              "end_char": 1621,
+              "surface": "absolute trajectory error"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 16.48,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1642,
+              "end_char": 1648,
+              "surface": "16.48%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-714f1de51cc0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9306ad0b83fb6242fd5212042f6a4a51e0424d9ffbfa9eaf4228a675f6a3e75e",
+            "end_char": 1688,
+            "exact_quote": "The experiments on the EuRoC dataset show that the method reduces the number of Hessian matrix conditionals by a factor of 7.9, effectively suppresses outliers, and significantly improves the overall convergence time. From the analysis of trajectory error, the absolute trajectory error is reduced by up to 16.48% relative to RVIO2 on the MH_01 sequence",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-0f76285c5cbe",
+            "start_char": 1335
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, with the Pre-Dog-Leg feature optimization method for visual-inertial SLAM, the absolute trajectory error is reduced by up to 16.48% relative to RVIO2 on the MH_01 sequence.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-43fcf97fbd7a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009617662072509702,
+          "nli_entailment_score": 0.9359909484331995,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c47fb69f588e",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:13Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are improved by incorporating altitude measurements",
+          "predicate_span": {
+            "start_char": 1426,
+            "end_char": 1477,
+            "surface": "are improved by incorporating altitude measurements"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1387,
+            "end_char": 1477
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-46e6afc92a1b",
+              "start_char": 1387,
+              "end_char": 1411,
+              "surface": "observability properties"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c47fb69f588e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3732e71d6ec61252d7d3489502c832ce3ac09f232374096da90396c4c2545846",
+            "end_char": 1477,
+            "exact_quote": "an observability analysis is carried out to show that the observability properties of the system are improved by incorporating altitude measurements",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e8ccda36194a",
+            "start_char": 1329
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "An observability analysis shows that the observability properties of a monocular SLAM system for cooperative UAV–Target systems are improved by incorporating altitude measurements.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-46e6afc92a1b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033565195211089642,
+          "nli_entailment_score": 0.1059545263734717,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2cba16bc765b",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:20Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "navigated using the Dynamic Window Approach",
+          "predicate_span": {
+            "start_char": 1170,
+            "end_char": 1213,
+            "surface": "navigated using the Dynamic Window Approach"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1152,
+            "end_char": 1293
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-4f0f93daa567",
+              "start_char": 1152,
+              "end_char": 1164,
+              "surface": "mobile rover"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.8,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1287,
+              "end_char": 1293,
+              "surface": "4.8 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2cba16bc765b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:abcadb36b29be82ee6d5cd083e6a743893ee03b2e06e151de61c94c2664f52a6",
+            "end_char": 1316,
+            "exact_quote": "The second solution employed a deep learning model, specifically a fully convolutional neural network for semantic segmentation, to detect paths between cotton rows. The mobile rover then navigated using the Dynamic Window Approach (DWA) path planning algorithm, achieving an average lateral deviation of 4.8 cm from the desired path.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-385709a8b422",
+            "start_char": 982
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, a mobile rover following straight cotton rows navigated using the Dynamic Window Approach (DWA) path planning algorithm, achieving an average lateral deviation of 4.8 cm from the desired path.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-4f0f93daa567",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0028495619494006827,
+          "nli_entailment_score": 0.9834566803459405,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c9a54e274fb3",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:20Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "enabled the robot to navigate between cotton rows",
+          "predicate_span": {
+            "start_char": 1574,
+            "end_char": 1623,
+            "surface": "enabled the robot to navigate between cotton rows"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1554,
+            "end_char": 1672
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7087a59741f2",
+              "start_char": 1554,
+              "end_char": 1573,
+              "surface": "integrated solution"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9.5,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1666,
+              "end_char": 1672,
+              "surface": "9.5 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c9a54e274fb3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:abcadb36b29be82ee6d5cd083e6a743893ee03b2e06e151de61c94c2664f52a6",
+            "end_char": 1672,
+            "exact_quote": "GPS served as a global planner to map the field, while the deep learning model and DWA acted as a local planner for navigation and real-time decision-making. This integrated solution enabled the robot to navigate between cotton rows with an average lateral distance error of 9.5 cm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-385709a8b422",
+            "start_char": 1391
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:20Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, an integrated solution of GPS and visual navigation enabled the robot to navigate between cotton rows with an average lateral distance error of 9.5 cm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7087a59741f2",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025333488000086404,
+          "nli_entailment_score": 0.9707573621360304,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:20Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-91ed2642805f",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-25T08:19:25Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "significantly enhances the achievable bending angle",
+          "predicate_span": {
+            "start_char": 1181,
+            "end_char": 1232,
+            "surface": "significantly enhances the achievable bending angle"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1163,
+            "end_char": 1232
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c9344dc91e93",
+              "start_char": 1163,
+              "end_char": 1180,
+              "surface": "number of bellows"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-91ed2642805f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2125914bf051dc63db07be2b9b6b2868ad2943af7260c0d14a540c184a3d8d2d",
+            "end_char": 1232,
+            "exact_quote": "Specifically, the research examines the impact of critical design factors, such as the number of bellows, actuator height, surrounding thickness, and foot thickness, on the bending behavior of soft actuators. The objective is to optimize these actuators for use in rehabilitation training gloves, where precise motion control is para-mount. Our findings reveal that increasing both the height and the number of bellows significantly enhances the achievable bending angle",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-a7fcd91589fc",
+            "start_char": 762
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In finite element simulations of soft finger actuators, increasing both the height and the number of bellows significantly enhances the achievable bending angle.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-c9344dc91e93",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 20,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.008976406945472436,
+          "nli_entailment_score": 0.8887853674983908,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-df38b63d24fb",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:25Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibit a restrictive effect on bending",
+          "predicate_span": {
+            "start_char": 1342,
+            "end_char": 1381,
+            "surface": "exhibit a restrictive effect on bending"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1318,
+            "end_char": 1381
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c9344dc91e93",
+              "start_char": 1318,
+              "end_char": 1341,
+              "surface": "surrounding thicknesses"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-df38b63d24fb",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2125914bf051dc63db07be2b9b6b2868ad2943af7260c0d14a540c184a3d8d2d",
+            "end_char": 1381,
+            "exact_quote": "greater foot and surrounding thicknesses exhibit a restrictive effect on bending",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-a7fcd91589fc",
+            "start_char": 1301
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In finite element simulations of soft finger actuators, greater foot and surrounding thicknesses exhibit a restrictive effect on bending.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c9344dc91e93",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0025666116315070263,
+          "nli_entailment_score": 0.03136977986509122,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5180676bfef7",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:28Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "revealed a maximum output",
+          "predicate_span": {
+            "start_char": 915,
+            "end_char": 940,
+            "surface": "revealed a maximum output"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 909,
+            "end_char": 961
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c531c2894018",
+              "start_char": 909,
+              "end_char": 914,
+              "surface": "tests"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.39,
+              "unit": "Nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 944,
+              "end_char": 951,
+              "surface": "4.39 Nm"
+            },
+            {
+              "value": 21,
+              "unit": "PSI",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 955,
+              "end_char": 961,
+              "surface": "21 PSI"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5180676bfef7",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6626482c9b3772a5aee562236941dd96ccbd8317079a93a07c5a14da72a06f97",
+            "end_char": 961,
+            "exact_quote": "The Soft Wearable Robotic Elbow Exoskeleton reduced muscle activity in the biceps by 22.36% and in the triceps by 18.19% at 18 PSI (Pounds per Square Inch). Torque tests revealed a maximum output of 4.39 Nm at 21 PSI",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-653f31fb00ef",
+            "start_char": 745
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, torque tests of a pneumatically actuated soft wearable robotic elbow exoskeleton revealed a maximum output of 4.39 Nm at 21 PSI.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c531c2894018",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0014476122934093385,
+          "nli_entailment_score": 0.9585025285376836,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:28Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4eecf66ceae6",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:29Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased from",
+          "predicate_span": {
+            "start_char": 1226,
+            "end_char": 1240,
+            "surface": "increased from"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1206,
+            "end_char": 1274
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e0d0881fcc89",
+              "start_char": 1206,
+              "end_char": 1225,
+              "surface": "stance knee flexion"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 7,
+              "unit": "degrees",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1241,
+              "end_char": 1243,
+              "surface": "7°"
+            },
+            {
+              "value": 20,
+              "unit": "degrees",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1271,
+              "end_char": 1274,
+              "surface": "20°"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4eecf66ceae6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1f9fa9a1036873f518d2b7f892a8ebee0a4e530e2f13544b9199cdd134fda67b",
+            "end_char": 1295,
+            "exact_quote": "Exoskeleton assistance resulted in more normative kinematics at the subject’s self-selected walking speed. The paretic ankle angle at heel strike increased from 10° plantarflexed without the exoskeleton to 0.5° dorsiflexed with the exoskeleton, and the peak plantarflexion angle during swing decreased from 28° without the exoskeleton to 12° with the exoskeleton. Furthermore, stance knee flexion increased from 7° without the exoskeleton to 20° with the exoskeleton",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7d390185c1ef",
+            "start_char": 829
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:29Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in a case study of one subject after stroke, stance knee flexion increased from 7° to 20° with the exoskeleton.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e0d0881fcc89",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010266768624605392,
+          "nli_entailment_score": 0.937289222281705,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:29Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bcbe85cefd3a",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:30Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased with the exoskeleton",
+          "predicate_span": {
+            "start_char": 1321,
+            "end_char": 1351,
+            "surface": "increased with the exoskeleton"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1306,
+            "end_char": 1385
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e0d0881fcc89",
+              "start_char": 1306,
+              "end_char": 1320,
+              "surface": "foot clearance"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.1,
+              "unit": "cm",
+              "comparator": "gte",
+              "applies_to_role": "agent",
+              "start_char": 1379,
+              "end_char": 1385,
+              "surface": "3.1 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bcbe85cefd3a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1f9fa9a1036873f518d2b7f892a8ebee0a4e530e2f13544b9199cdd134fda67b",
+            "end_char": 1396,
+            "exact_quote": "foot clearance increased with the exoskeleton for all conditions between 3.1 cm and 5.4 cm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7d390185c1ef",
+            "start_char": 1306
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in a case study of one subject after stroke, foot clearance increased with the exoskeleton for all conditions between 3.1 cm and 5.4 cm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e0d0881fcc89",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 85
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00443968387629113,
+          "nli_entailment_score": 0.15471244236772572,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d8981d799583",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:31Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed deviations in the surface quality",
+          "predicate_span": {
+            "start_char": 1035,
+            "end_char": 1075,
+            "surface": "showed deviations in the surface quality"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1009,
+            "end_char": 1075
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-237975353f7e",
+              "start_char": 1009,
+              "end_char": 1034,
+              "surface": "round specimen geometries"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d8981d799583",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aa5d430d3d7e9e53ea58b29c31cde2a5150b7714f114b39ba8f208671303de95",
+            "end_char": 1133,
+            "exact_quote": "The round specimen geometries showed deviations in the surface quality caused by an over-extrusion in the robotic manufacturing.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e5737c363dfa",
+            "start_char": 1005
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:31Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In fused filament fabrication on silicone build plates, the round specimen geometries showed deviations in the surface quality caused by an over-extrusion in the robotic manufacturing.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-237975353f7e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0033402186689486064,
+          "nli_entailment_score": 0.039343775343021185,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:31Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eb4b5a540eea",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:33Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "aligned with the robot",
+          "predicate_span": {
+            "start_char": 808,
+            "end_char": 830,
+            "surface": "aligned with the robot"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 793,
+            "end_char": 830
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8f15dc598fd8",
+              "start_char": 799,
+              "end_char": 807,
+              "surface": "students"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 14,
+              "unit": "of 22 students",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 793,
+              "end_char": 798,
+              "surface": "14/22"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-eb4b5a540eea",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:aa62b2f9b55f54a69919a228b32a734a78a5d02bd9cb222a31f910fd7972ff78",
+            "end_char": 922,
+            "exact_quote": "14/22 students aligned with the robot: three immediately after dissent and eleven after a persuasion debate, while eight resisted",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-8d17ab59959f",
+            "start_char": 793
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:33Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, 14/22 students aligned with the robot that defended an incorrect solution to a geometry problem: three immediately after dissent and eleven after a persuasion debate.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8f15dc598fd8",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009153818533542383,
+          "nli_entailment_score": 0.16111831602149326,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:33Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1d5bdf5de233",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:35Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated a path tracking accuracy",
+          "predicate_span": {
+            "start_char": 791,
+            "end_char": 828,
+            "surface": "demonstrated a path tracking accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 742,
+            "end_char": 835
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-14f4ca35aa35",
+              "start_char": 742,
+              "end_char": 752,
+              "surface": "evaluation"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 92,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 832,
+              "end_char": 835,
+              "surface": "92%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1d5bdf5de233",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:017297ab68559aeac84726b810ba721f0c95ac8c38ed20afe67254f456166b92",
+            "end_char": 835,
+            "exact_quote": "A lightweight rack-and-pinion mechanism enables payload lifting of up to 2 kg without external assistance. Experimental evaluation in semi-structured warehouse settings demonstrated a path tracking accuracy of 92%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f3a4dc521910",
+            "start_char": 622
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, experimental evaluation of an edge-deployed autonomous logistics robot in semi-structured warehouse settings demonstrated a path tracking accuracy of 92%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-14f4ca35aa35",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0033563843490783023,
+          "nli_entailment_score": 0.9473945715996344,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-1d8f2e7a13e5",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:38Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved an overall accuracy",
+          "predicate_span": {
+            "start_char": 1571,
+            "end_char": 1599,
+            "surface": "achieved an overall accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1564,
+            "end_char": 1609
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0f65f64ce0c1",
+              "start_char": 1564,
+              "end_char": 1570,
+              "surface": "system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 89.06,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1603,
+              "end_char": 1609,
+              "surface": "89.06%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-1d8f2e7a13e5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:edc7e4bf70e06fa0329f74748cb23159311124ff006b5108fec3888e890f0268",
+            "end_char": 1609,
+            "exact_quote": "Across 585 recognition attempts involving 39 classes, the system achieved an overall accuracy of 89.06%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3ca05374a4ff",
+            "start_char": 1506
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:38Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, across 585 recognition attempts involving 39 classes, the vision-based system for Mexican Sign Language recognition achieved an overall accuracy of 89.06%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0f65f64ce0c1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0050002530797146685,
+          "nli_entailment_score": 0.06440662789120377,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:38Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7f80767ba8b9",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:39Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were revealed in perceived workload",
+          "predicate_span": {
+            "start_char": 1606,
+            "end_char": 1641,
+            "surface": "were revealed in perceived workload"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1582,
+            "end_char": 1641
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6200e66fbd20",
+              "start_char": 1582,
+              "end_char": 1605,
+              "surface": "significant differences"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-7f80767ba8b9",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f1f930e054fc42509c02daf3475ea4608b3cb761f42b1a349d4d85a5b7adc3fe",
+            "end_char": 1667,
+            "exact_quote": "no significant differences were revealed in perceived workload across control modalities",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-5b87ca30bd18",
+            "start_char": 1579
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In tests with non-disabled subjects controlling a robotic arm, no significant differences were revealed in perceived workload across control modalities.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6200e66fbd20",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 95
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.01721703819342948,
+          "nli_entailment_score": 0.049287043272121495,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-93a1a4eda8b5",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:41Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "decreased the entire production cycle time",
+          "predicate_span": {
+            "start_char": 1092,
+            "end_char": 1134,
+            "surface": "decreased the entire production cycle time"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1068,
+            "end_char": 1144
+          },
+          "modality_marker": {
+            "start_char": 1059,
+            "end_char": 1067,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d2573fc22e45",
+              "start_char": 1068,
+              "end_char": 1091,
+              "surface": "path planning algorithm"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 11.28,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1138,
+              "end_char": 1144,
+              "surface": "11.28%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-93a1a4eda8b5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5040db39e6994696f1f93b2710161bde690becf1bc52b7e6c4391ea9556ac55c",
+            "end_char": 1169,
+            "exact_quote": "The methodology has been applied to the production cycle optimization of the pick-and-place process using a collaborative robot. In comparison with point-to-point movement and the solution provided by the RRT* algorithm with the same velocity profiling to ensure the same motion limitations, the proposed path planning algorithm decreased the entire production cycle time by 11.28% and 57.5%, respectively.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e50c65ac9260",
+            "start_char": 763
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study, in a simulation of a collaborative robot, in comparison with point-to-point movement with the same motion limitations, the proposed path planning algorithm decreased the entire production cycle time by 11.28%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d2573fc22e45",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004216751347865925,
+          "nli_entailment_score": 0.9768465591785082,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-961b95ccb4df",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:43Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrated a learning curve for operative time",
+          "predicate_span": {
+            "start_char": 1581,
+            "end_char": 1629,
+            "surface": "demonstrated a learning curve for operative time"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1562,
+            "end_char": 1660
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70e27c3d8502",
+              "start_char": 1562,
+              "end_char": 1580,
+              "surface": "Active robotic TKA"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 39,
+              "unit": "cases",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1652,
+              "end_char": 1660,
+              "surface": "39 cases"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-961b95ccb4df",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a37b2400464e3ab28a973260f0ee998e815d07078632c19ccd4bc7cceffcf06b",
+            "end_char": 1724,
+            "exact_quote": "Notably, implant positioning and lower-limb alignment showed no detectable difference across the sequential cases (p \u003e 0.05), maintaining high precision from the outset. Conclusions: Active robotic TKA demonstrated a learning curve for operative time that stabilized after 39 cases within a clinical setting of rotational resident participation.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-69911862ab31",
+            "start_char": 1379
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In a study of one surgeon, Active robotic TKA (total knee arthroplasty) demonstrated a learning curve for operative time that stabilized after 39 cases within a clinical setting of rotational resident participation.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70e27c3d8502",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034490455223633383,
+          "nli_entailment_score": 0.9463101776298991,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-eac1a4bb37d8",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:43Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed no detectable difference across the sequential cases",
+          "predicate_span": {
+            "start_char": 1433,
+            "end_char": 1492,
+            "surface": "showed no detectable difference across the sequential cases"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1412,
+            "end_char": 1492
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-70e27c3d8502",
+              "start_char": 1412,
+              "end_char": 1432,
+              "surface": "lower-limb alignment"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-eac1a4bb37d8",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a37b2400464e3ab28a973260f0ee998e815d07078632c19ccd4bc7cceffcf06b",
+            "end_char": 1492,
+            "exact_quote": "implant positioning and lower-limb alignment showed no detectable difference across the sequential cases",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-69911862ab31",
+            "start_char": 1388
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In the active robotic total knee arthroplasties of one surgeon, implant positioning and lower-limb alignment showed no detectable difference across the sequential cases.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-70e27c3d8502",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.006333754311227672,
+          "nli_entailment_score": 0.05564829373935246,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-878dd4d4507b",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:45Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are as effective as Ag/AgCl electrodes",
+          "predicate_span": {
+            "start_char": 1204,
+            "end_char": 1242,
+            "surface": "are as effective as Ag/AgCl electrodes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1189,
+            "end_char": 1242
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3eebd836d800",
+              "start_char": 1189,
+              "end_char": 1203,
+              "surface": "PPy electrodes"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-878dd4d4507b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7c610d8902212298739dee65ac15c9f033ebe72f5472cfaa26d73766f1e9abac",
+            "end_char": 1304,
+            "exact_quote": "Another experiment of sEMG pattern recognition to control myoelectric prosthetic hands showed that the PPy electrodes are as effective as Ag/AgCl electrodes for measuring sEMG signals for practical myoelectric control.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-68e01e0a3d7e",
+            "start_char": 1086
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "An experiment of sEMG pattern recognition with six able-bodied subjects to control myoelectric prosthetic hands showed that the PPy electrodes (polypyrrole-coated nonwoven fabric sheet) are as effective as Ag/AgCl electrodes for measuring sEMG signals for practical myoelectric control.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3eebd836d800",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.001408067654245214,
+          "nli_entailment_score": 0.0180129373408806,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-10d7a6b6ec13",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:47Z",
+      "task_id": "DIP-TSK-20261225-0015",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "performed equivalently with the optimal linear quadratic regulator",
+          "predicate_span": {
+            "start_char": 1677,
+            "end_char": 1743,
+            "surface": "performed equivalently with the optimal linear quadratic regulator"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1621,
+            "end_char": 1743
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0849a9883bfc",
+              "start_char": 1621,
+              "end_char": 1676,
+              "surface": "controller derived from a learned linear dynamics model"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-10d7a6b6ec13",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ROBOTICS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0f282688c2ff20784d8a65ec495d562821fb8a20eeede51d4c7b1d6ca34d7ecf",
+            "end_char": 1750,
+            "exact_quote": "In the quadratic cost task, the LMDP controller derived from a learned linear dynamics model performed equivalently with the optimal linear quadratic regulator (LQR).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-831f0392f4bb",
+            "start_char": 1584
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:47Z",
+        "object_entity_ids": [
+          "DIP-ENT-479f9c1fc151"
+        ],
+        "statement_en": "In the quadratic cost task with a mobile robot, the LMDP (linearly solvable Markov Decision Process) controller derived from a learned linear dynamics model performed equivalently with the optimal linear quadratic regulator (LQR).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0849a9883bfc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.005786791599748347,
+          "nli_entailment_score": 0.06102353675149414,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:47Z"
+        }
+      }
     }
   ]
 }
