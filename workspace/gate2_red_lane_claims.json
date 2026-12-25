@@ -1,4 +1,1017 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-3cd938a52c1f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:54Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 17013,
+            "end_char": 17021,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 16986,
+            "end_char": 17089
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9ba990db354d",
+              "start_char": 16986,
+              "end_char": 17012,
+              "surface": "N+-AC||Zn cell with 1,3-MI"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 98.6,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 17067,
+              "end_char": 17072,
+              "surface": "98.6%"
+            },
+            {
+              "value": 1000,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 17078,
+              "end_char": 17089,
+              "surface": "1000 cycles"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3cd938a52c1f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:da2fd007ca0e3590378fb1ed19962c179b04bded631805753e16a16ec9647c4e",
+            "end_char": 17145,
+            "exact_quote": "the optimized N+-AC||Zn cell with 1,3-MI achieves a high average Coulombic efficiency (ACE) of 98.6% over 1000 cycles for a high areal capacity of 10 mAh cm−2 at 20 mA cm−2.",
+            "role": "evidence",
+            "section_locator": "sec-007: Electrochemical performance at room temperature",
+            "source_id": "DIP-SRC-434dd4fe9a30",
+            "start_char": 16972
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, at room temperature, the optimized N+-AC||Zn cell with 1,3-MI, an aqueous zinc-bromine battery, achieves a high average Coulombic efficiency (ACE) of 98.6% over 1000 cycles at an areal capacity of 10 mAh cm−2 and a current density of 20 mA cm−2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9ba990db354d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 60
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007039209699058222,
+          "nli_entailment_score": 0.40284893480640666,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d626a2da7dd8",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:54Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are",
+          "predicate_span": {
+            "start_char": 1154,
+            "end_char": 1157,
+            "surface": "are"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1140,
+            "end_char": 1157
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5ef59a4d8b35",
+              "start_char": 1140,
+              "end_char": 1153,
+              "surface": "LFP batteries"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d626a2da7dd8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:21494b24875a44b822247585f974cdd8cfa13370e640c9a5f86c2c47e6cf678b",
+            "end_char": 1200,
+            "exact_quote": "the thermal radiation tolerance thresholds of the NCM batteries and LFP batteries are 1.158 kW m−2 and 1.88 kW m−2, respectively",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4e0e0e769d95",
+            "start_char": 1072
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study that exposed fully charged rectangular cells to radiant heat for 24 h, the thermal radiation tolerance thresholds of the NCM batteries (42 Ah, LiNi0.6Mn0.2Co0.2O2) and LFP batteries (60 Ah, LiFePO4) are 1.158 kW m−2 and 1.88 kW m−2, respectively.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5ef59a4d8b35",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011269926451798994,
+          "nli_entailment_score": 0.16063313492482686,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fca3466828a8",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:55Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved a stable performance",
+          "predicate_span": {
+            "start_char": 33489,
+            "end_char": 33518,
+            "surface": "achieved a stable performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 33454,
+            "end_char": 33583
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ae6e3933ffb7",
+              "start_char": 33454,
+              "end_char": 33488,
+              "surface": "10 L‐A aluminum‐metal full battery"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 250,
+              "unit": "mA g−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 33522,
+              "end_char": 33532,
+              "surface": "250 mA g−1"
+            },
+            {
+              "value": 800,
+              "unit": "cycles",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 33537,
+              "end_char": 33547,
+              "surface": "800 cycles"
+            },
+            {
+              "value": 74.4,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 33578,
+              "end_char": 33583,
+              "surface": "74.4%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-fca3466828a8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:7db359dbea253ded90a785e65059a8f454e2b2f10ec17cbb9c7170886874e8f7",
+            "end_char": 33583,
+            "exact_quote": "the 10 L‐A aluminum‐metal full battery achieved a stable performance at 250 mA g−1 for 800 cycles, with a capacity retention of 74.4%",
+            "role": "evidence",
+            "section_locator": "sec-009: Conclusion",
+            "source_id": "DIP-SRC-8cf32b1fefcf",
+            "start_char": 33450
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the 10 L‐A aluminum‐metal full battery, with a cobalt hexacyanoferrate cathode and an aqueous electrolyte of 1 M AlCl3 and 10 mM LaCl3, achieved a stable performance at 250 mA g−1 for 800 cycles, with a capacity retention of 74.4%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ae6e3933ffb7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 73
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005569677271802177,
+          "nli_entailment_score": 0.2701545105408727,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bfcd706225bf",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:55Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can stably discharge",
+          "predicate_span": {
+            "start_char": 7321,
+            "end_char": 7341,
+            "surface": "can stably discharge"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 7310,
+            "end_char": 7370
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e705d6809266",
+              "start_char": 7310,
+              "end_char": 7320,
+              "surface": "pouch cell"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -85,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 7345,
+              "end_char": 7351,
+              "surface": "−85 °C"
+            },
+            {
+              "value": 48.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 7365,
+              "end_char": 7370,
+              "surface": "48.1%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bfcd706225bf",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ecc37dce8d933a4409c39b6cbba0ce535bf96f45e757142a4eaf696828fec7be",
+            "end_char": 7403,
+            "exact_quote": "The actual industrialized pouch cell can stably discharge at −85 °C, maintaining 48.1% of its room temperature capacity",
+            "role": "evidence",
+            "section_locator": "sec-004: Introduction",
+            "source_id": "DIP-SRC-c8dc22c2356a",
+            "start_char": 7284
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:55Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, the practical industrial Li||NMC811 pouch cell cycled in the ether-based electrolyte DDE-PN, charged at 0.2 C at 25 °C and discharged at 0.1 C, can stably discharge at −85 °C, maintaining 48.1% of its room temperature capacity.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e705d6809266",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 62
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0060538632407946555,
+          "nli_entailment_score": 0.3826014917874919,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:55Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-47b85a95e0db",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:56Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increases",
+          "predicate_span": {
+            "start_char": 29965,
+            "end_char": 29974,
+            "surface": "increases"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 29961,
+            "end_char": 29974
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-00fc678205a9",
+              "start_char": 29961,
+              "end_char": 29964,
+              "surface": "PCA"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-47b85a95e0db",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:72b4b6a10716a8dfca90e12ad52ee2ce420b86b7ecf4b5bce0dbec1375ff5bd7",
+            "end_char": 30007,
+            "exact_quote": "the melting enthalpy of PCA increases with the rise in biochar content",
+            "role": "evidence",
+            "section_locator": "sec-021: 3.5. Effect of Biochar on Phase Change Properties and Form-Stable Ability of PCA",
+            "source_id": "DIP-SRC-2ccaaa97874f",
+            "start_char": 29937
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:72b4b6a10716a8dfca90e12ad52ee2ce420b86b7ecf4b5bce0dbec1375ff5bd7",
+            "end_char": 29650,
+            "exact_quote": "The latent heat values and peak phase change temperatures of PEG, PCA0, PCA20, PCA50, and PCA70 during melting and solidification processes are presented in Table 5.",
+            "role": "evidence",
+            "section_locator": "sec-021: 3.5. Effect of Biochar on Phase Change Properties and Form-Stable Ability of PCA",
+            "source_id": "DIP-SRC-2ccaaa97874f",
+            "start_char": 29485
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study of four cement-based phase change aggregates (PCA) filled with polyethylene glycol, the melting enthalpy of PCA increases with the rise in biochar content.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-00fc678205a9",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.24471157267792454,
+          "nli_entailment_score": 0.039062607098279536,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6677c5252acd",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:56Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "deliver a",
+          "predicate_span": {
+            "start_char": 844,
+            "end_char": 853,
+            "surface": "deliver a"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 812,
+            "end_char": 894
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0ea92a63a0be",
+              "start_char": 812,
+              "end_char": 843,
+              "surface": "Ni-MnO2/CNTs-modified separator"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 813,
+              "unit": "mAh g−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 876,
+              "end_char": 887,
+              "surface": "813 mAh g−1"
+            },
+            {
+              "value": 5,
+              "unit": "C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 891,
+              "end_char": 894,
+              "surface": "5 C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6677c5252acd",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c8bdefb7f05e14977db7821e7fd102a3c2ac9253724b5f5efdaf981d1dbee06b",
+            "end_char": 894,
+            "exact_quote": "Batteries with the Ni-MnO2/CNTs-modified separator deliver a high-rate capacity of 813 mAh g−1 at 5 C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3929daf76ea6",
+            "start_char": 793
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, at a sulfur loading of 1.2 mg cm−2 and a liquid-to-sulfur ratio of 40 μL mg−1, Li–S batteries with the Ni-MnO2/CNTs-modified separator deliver a capacity of 813 mAh g−1 at 5 C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0ea92a63a0be",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 31
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.011066109750521198,
+          "nli_entailment_score": 0.6888390100949882,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-236ed3538b9d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:56Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is nearly two orders of magnitude faster",
+          "predicate_span": {
+            "start_char": 23060,
+            "end_char": 23100,
+            "surface": "is nearly two orders of magnitude faster"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 23051,
+            "end_char": 23100
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ba0e79a44f77",
+              "start_char": 23051,
+              "end_char": 23059,
+              "surface": "TiNx_600"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-236ed3538b9d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:893089c2c8325a54f932ca92ed503462c0c195b03b4799a7c634d11be7bbc392",
+            "end_char": 23139,
+            "exact_quote": "The absorption rate of TiNx_600 is nearly two orders of magnitude faster than that of the uncoated TiFe0.8Cr0.2",
+            "role": "evidence",
+            "section_locator": "sec-008: Impurity-tolerant hydrogen storage enabled by TiNx coating",
+            "source_id": "DIP-SRC-d0f155a7a537",
+            "start_char": 23028
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, after repeated absorption cycles in hydrogen containing 10 mol% CO2, compared at the fifth such cycle, the absorption rate of TiNx_600, the hydrogen storage alloy TiFe0.8Cr0.2 nitrided at 600 °C, is nearly two orders of magnitude faster than that of the uncoated TiFe0.8Cr0.2.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ba0e79a44f77",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.013768250476744895,
+          "nli_entailment_score": 0.1305590585555756,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-0ce1978989ab",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:56Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are reduced",
+          "predicate_span": {
+            "start_char": 37292,
+            "end_char": 37303,
+            "surface": "are reduced"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 37265,
+            "end_char": 37320
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-aa3a89809c1c",
+              "start_char": 37265,
+              "end_char": 37291,
+              "surface": "galvanic leaching strategy"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 11.36,
+              "unit": "%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 37307,
+              "end_char": 37320,
+              "surface": "11.36%-21.10%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-0ce1978989ab",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:bcd8ea1da48d2e07e1375f076a3c486d61ada3177acc0c57238480c7b64599ba",
+            "end_char": 37399,
+            "exact_quote": "Through the EverBatt 2023 model, this result proves that the energy consumption and carbon emissions of this galvanic leaching strategy are reduced by 11.36%-21.10% and 5.08–23.18%, respectively, compared to conventional metallurgical methods.",
+            "role": "evidence",
+            "section_locator": "sec-010: Discussion",
+            "source_id": "DIP-SRC-c77210c6e0ee",
+            "start_char": 37156
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, in an assessment with the EverBatt 2023 model, the energy consumption and carbon emissions of the galvanic leaching strategy for recycling spent lithium-ion batteries are reduced by 11.36%-21.10% and 5.08–23.18%, respectively, compared to conventional metallurgical methods.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-aa3a89809c1c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003081300730334974,
+          "nli_entailment_score": 0.12771909174324417,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6d4484a6e96d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:57Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed",
+          "predicate_span": {
+            "start_char": 1264,
+            "end_char": 1270,
+            "surface": "showed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1221,
+            "end_char": 1391
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-37bfc4f78424",
+              "start_char": 1221,
+              "end_char": 1230,
+              "surface": "batteries"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 975,
+              "unit": "mA h g−1",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1304,
+              "end_char": 1317,
+              "surface": "~975 mA h g−1"
+            },
+            {
+              "value": 0.15,
+              "unit": "% per cycle",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1386,
+              "end_char": 1391,
+              "surface": "0.15%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6d4484a6e96d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:181c399f39a3a6c751b9bbdb52a6a1c29e92e660e98609ed224d65fc12e58868",
+            "end_char": 1401,
+            "exact_quote": "Reduced graphene oxide (rGO) prepared via a sustainable route was used as a conductive filler to extract the better electrochemical performances from this sulfur copolymer. Such sustainable origin batteries prepared via economically viable showed an improved specific capacity of ~975 mA h g−1 after 100 cycles at 200 mA g−1 current rate with capacity fading of 0.15% per cycle",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-479e309537b5",
+            "start_char": 1024
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study, Li-S batteries with the S90-2.5% rGO(S) composite cathode, a sulfur-rich copolymer poly(S-r-C-a) with 90% sulfur by weight plus reduced graphene oxide (rGO), showed a specific capacity of ~975 mA h g−1 after 100 cycles at 200 mA g−1 current rate with capacity fading of 0.15% per cycle.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-37bfc4f78424",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0037795986597071504,
+          "nli_entailment_score": 0.9526938005377317,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b2f0be6a478d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:57Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was 85.2%",
+          "predicate_span": {
+            "start_char": 1644,
+            "end_char": 1653,
+            "surface": "was 85.2%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1619,
+            "end_char": 1653
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-756d000a3e6a",
+              "start_char": 1619,
+              "end_char": 1643,
+              "surface": "capacity state of health"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 85.2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1648,
+              "end_char": 1653,
+              "surface": "85.2%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b2f0be6a478d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:85c467f85a7df0d2a587bbbd407769f0bcf03851b2ee8e42a9bdd6f13f35fb45",
+            "end_char": 1734,
+            "exact_quote": "After 500 equivalent full cycles, capacity state of health was 85.2%, 81.9%, and 79.8% under reference, microgrid, and off-grid cycling, respectively",
+            "role": "evidence",
+            "section_locator": "sec-005: Results",
+            "source_id": "DIP-SRC-3c721a91c48c",
+            "start_char": 1585
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study of 5.0-Ah sodium-ion pouch cells with a layered-oxide cathode and hard-carbon anode, aged at 25 °C between 10% and 90% state of charge, after 500 equivalent full cycles the mean capacity state of health was 85.2%, 81.9%, and 79.8% under reference, microgrid, and off-grid cycling, respectively.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-756d000a3e6a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 30
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.010542771498912118,
+          "nli_entailment_score": 0.7018500103294171,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:57Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a50fc24652aa",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:16:57Z",
+      "task_id": "DIP-TSK-20261225-0029",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced the indoor peak temperature",
+          "predicate_span": {
+            "start_char": 1100,
+            "end_char": 1135,
+            "surface": "reduced the indoor peak temperature"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1075,
+            "end_char": 1146
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-29861b8e4004",
+              "start_char": 1075,
+              "end_char": 1099,
+              "surface": "CEV@SiC-modified modules"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.04,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1139,
+              "end_char": 1146,
+              "surface": "2.04 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a50fc24652aa",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-ENERGY"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e3311e53f15c7e2cd09e8bb64b64acc7460d38cd414139a66db050d48766f1ad",
+            "end_char": 1146,
+            "exact_quote": "Compared with ordinary modules, the CEV@SiC-modified modules reduced the indoor peak temperature by 2.04 °C",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-fe7360b43e94",
+            "start_char": 1039
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:16:57Z",
+        "object_entity_ids": [
+          "DIP-ENT-b7bc66961ec7"
+        ],
+        "statement_en": "In a study with small model houses, at outdoor temperatures of 18.01 °C to 35 °C, compared with ordinary modules, the CEV@SiC-modified modules, plastered with cement mortar containing the CEV@5% SiC composite, reduced the indoor peak temperature by 2.04 °C.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-29861b8e4004",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00926770617805975,
+          "nli_entailment_score": 0.10928093049168879,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:16:57Z"
+        }
+      }
+    }
+  ]
 }
