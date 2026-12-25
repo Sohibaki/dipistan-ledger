@@ -2639,6 +2639,1452 @@
           "verified_at": "2026-12-25T08:16:36Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-5b30820d249d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:17Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is not generally a reliable predictor",
+          "predicate_span": {
+            "start_char": 1314,
+            "end_char": 1351,
+            "surface": "is not generally a reliable predictor"
+          },
+          "polarity": "negative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1293,
+            "end_char": 1351
+          },
+          "modality_marker": {
+            "start_char": 1278,
+            "end_char": 1287,
+            "surface": "indicates"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ce7d1bb8e424",
+              "start_char": 1293,
+              "end_char": 1313,
+              "surface": "input energy density"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-5b30820d249d",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9e8f7784edec3c6be26f38ae11407fc148aa4bc5f53eadab668908b0940561b9",
+            "end_char": 1398,
+            "exact_quote": "an analysis of the results indicates that input energy density is not generally a reliable predictor of surface quality for the fabricated samples.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4c1b00e96672",
+            "start_char": 1251
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:17Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "An analysis of the surface roughness results indicates that input energy density is not generally a reliable predictor of surface quality for the NiTi samples fabricated using laser powder bed fusion.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ce7d1bb8e424",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 97
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011718322254171472,
+          "nli_entailment_score": 0.031135306955563203,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:17Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-67265f6d6651",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:32Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaching up to",
+          "predicate_span": {
+            "start_char": 822,
+            "end_char": 836,
+            "surface": "reaching up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 801,
+            "end_char": 844
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6965913d487f",
+              "start_char": 801,
+              "end_char": 821,
+              "surface": "Seebeck coefficients"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 51,
+              "unit": "µV/K",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 837,
+              "end_char": 844,
+              "surface": "51 µV/K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-67265f6d6651",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:50212069d1146fd59b95138c4022ba6e5a4d4cf071abc6896d9e5afa999422d1",
+            "end_char": 845,
+            "exact_quote": "Thermoelectric performance was assessed under a 70 °C temperature gradient, with Seebeck coefficients reaching up to 51 µV/K.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6f6e02dde473",
+            "start_char": 720
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the thermoelectric performance of Bi2Te3-filled acrylated epoxidized soybean oil composites was assessed under a 70 °C temperature gradient, with Seebeck coefficients reaching up to 51 µV/K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6965913d487f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 87
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007127487501314859,
+          "nli_entailment_score": 0.1348465922480829,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2f875b365d2c",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:34Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "produce local work function contrasts",
+          "predicate_span": {
+            "start_char": 828,
+            "end_char": 865,
+            "surface": "produce local work function contrasts"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 820,
+            "end_char": 882
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-61284e8a36dd",
+              "start_char": 820,
+              "end_char": 827,
+              "surface": "changes"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.12,
+              "unit": "eV",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 875,
+              "end_char": 882,
+              "surface": "0.12 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2f875b365d2c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:cf6bb01eb9857fca241681ced63406af03e8e02d13f35f64794831c9f22364df",
+            "end_char": 882,
+            "exact_quote": "Laser shock microforming converts graphene/Cu foils into flexible cathodes in one step without transfer while modulating the local work function. High‐curvature protrusions and gradients in graphene disorder, strain, Cu microstructure, surface chemistry, and graphene/Cu coupling create spatial variations in the local emission barrier. In individual monolayer graphene/Cu protrusions, these changes produce local work function contrasts reaching 0.12 eV",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-36af40ed51c6",
+            "start_char": 428
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:34Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in individual monolayer graphene/Cu protrusions formed by laser shock microforming, changes such as graphene disorder, strain and surface chemistry produce local work function contrasts reaching 0.12 eV at the highest laser power.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-61284e8a36dd",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003320813061515128,
+          "nli_entailment_score": 0.9199018172160529,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:34Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-522835d7df77",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:36Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited a near-Nernstian slope",
+          "predicate_span": {
+            "start_char": 2175,
+            "end_char": 2207,
+            "surface": "exhibited a near-Nernstian slope"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 2158,
+            "end_char": 2224
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-30933d3b1543",
+              "start_char": 2158,
+              "end_char": 2174,
+              "surface": "optimized sensor"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 30.3,
+              "unit": "mV/dec",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2211,
+              "end_char": 2224,
+              "surface": "30.3 mV dec−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-522835d7df77",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:be004a060e2c31c4e00785346a2c29cd578584b0c8caca1c642b1e14ecd2b7a7",
+            "end_char": 2224,
+            "exact_quote": "SEM imaging revealed a homogeneous membrane morphology without large graphene agglomerates, indicating effective dispersion of graphene within the polymer matrix. The optimized sensor exhibited a near-Nernstian slope of 30.3 mV dec−1",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-cf2def063c39",
+            "start_char": 1991
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:36Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the optimized sensor for Pb(II), a single-piece potentiometric sensor with a graphene-containing membrane, exhibited a near-Nernstian slope of 30.3 mV dec−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-30933d3b1543",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004550554249255669,
+          "nli_entailment_score": 0.8948235898261034,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:36Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-aafec143221f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:39Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exceeding",
+          "predicate_span": {
+            "start_char": 1063,
+            "end_char": 1072,
+            "surface": "exceeding"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1039,
+            "end_char": 1076
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a42670a8db20",
+              "start_char": 1039,
+              "end_char": 1062,
+              "surface": "absorption coefficients"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.9,
+              "unit": "",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1073,
+              "end_char": 1076,
+              "surface": "0.9"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-aafec143221f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ebdc017d4b599aa00489acb2fd773d2ad23e67fe27aedda917884c1b147f9b31",
+            "end_char": 1077,
+            "exact_quote": "To enhance its performance across a broad frequency range, the metamaterial is optimized using a genetic algorithm. Experimental validation, based on 3D-printed samples and impedance tube measurements, demonstrates high absorption efficiency at target frequencies (100 Hz, 300 Hz, and 500–1300 Hz), with absorption coefficients exceeding 0.9.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-7b4528076b01",
+            "start_char": 735
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:39Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, experimental validation of a hybrid Helmholtz–helical metamaterial, based on 3D-printed samples and impedance tube measurements, demonstrates high absorption efficiency at target frequencies (100 Hz, 300 Hz, and 500–1300 Hz), with absorption coefficients exceeding 0.9.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a42670a8db20",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00346622281367373,
+          "nli_entailment_score": 0.9655208229011327,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:39Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cadfd1a46ca6",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:41Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "contributes to an ultralow lattice thermal conductivity",
+          "predicate_span": {
+            "start_char": 537,
+            "end_char": 592,
+            "surface": "contributes to an ultralow lattice thermal conductivity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 514,
+            "end_char": 620
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-198a69b3e29f",
+              "start_char": 514,
+              "end_char": 536,
+              "surface": "hierarchical structure"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.18,
+              "unit": "W/(m·K)",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 596,
+              "end_char": 610,
+              "surface": "0.18 W m−1 K−1"
+            },
+            {
+              "value": 300,
+              "unit": "K",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 614,
+              "end_char": 620,
+              "surface": "≈300 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cadfd1a46ca6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:b61b439baca0dff5bf71e95db91f91f01ef9c3c8cab7b61e809c7a299b66d1cc",
+            "end_char": 644,
+            "exact_quote": "In this study, a Na2SO3 solution has been used as the transient liquid during the modified cold sintering process to induce a hierarchical structure, including micropores, nanopores, sub‐nanopores, and additional nanoscale Na2SO3 residuals. Such a hierarchical structure contributes to an ultralow lattice thermal conductivity of 0.18 W m−1 K−1 at ≈300 K in the Ag2Se‐30%Na2SO3.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-01404c558868",
+            "start_char": 266
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a hierarchical structure of pores and nanoscale Na2SO3 residuals contributes to an ultralow lattice thermal conductivity of 0.18 W m−1 K−1 at ≈300 K in the Ag2Se‐30%Na2SO3.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-198a69b3e29f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004678429535659047,
+          "nli_entailment_score": 0.981248350598552,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-823424505953",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:43Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased roughness",
+          "predicate_span": {
+            "start_char": 1072,
+            "end_char": 1091,
+            "surface": "increased roughness"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1033,
+            "end_char": 1100
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-081cda3a37dc",
+              "start_char": 1033,
+              "end_char": 1071,
+              "surface": "plasma at low power and short duration"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 17,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1095,
+              "end_char": 1100,
+              "surface": "∼ 17%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-823424505953",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:15f5dd1c6e73b11bc6377ec9841603b14917bf5423f3879d7407d7e0c3a3d79b",
+            "end_char": 1100,
+            "exact_quote": "This study investigates argon, nitrogen, and oxygen plasma treatments on unidirectional carbon fiber/epoxy composites (CYCOM 5320-1) at varying power (20 and 50 W) and durations (600, 1200, 1800 s) to evaluate effects on surface activation, hydrophobic recovery, temporal stability, and bulk viscoelastic properties. Results show plasma effectively cleans and decontaminates surfaces while improving roughness and wettability. Argon plasma at low power and short duration increased roughness by ∼ 17%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-113ebd1e258d",
+            "start_char": 600
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:43Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, argon plasma at low power and short duration increased roughness by ∼ 17% on unidirectional carbon fiber/epoxy composites (CYCOM 5320-1).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-081cda3a37dc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020484101517602954,
+          "nli_entailment_score": 0.9906962599648045,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:43Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-9159bdddfc03",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:45Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was achieved in a 24 h reaction",
+          "predicate_span": {
+            "start_char": 869,
+            "end_char": 900,
+            "surface": "was achieved in a 24 h reaction"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 807,
+            "end_char": 900
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-d1ed39619063",
+              "start_char": 807,
+              "end_char": 815,
+              "surface": "CO yield"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3045,
+              "unit": "μmol/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 819,
+              "end_char": 832,
+              "surface": "3045 μmol g-1"
+            },
+            {
+              "value": 24,
+              "unit": "h",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 887,
+              "end_char": 891,
+              "surface": "24 h"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-9159bdddfc03",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:e490d1176da97231f34d0c419c060b48ff6c02c7004c2126c6f2a1f6ef9cefa5",
+            "end_char": 928,
+            "exact_quote": "The polar enaminone bonds together with dual-chain-like structure endow enaminone-linked quasi-one-dimensional covalent organic framework with broad light adsorption and effective excitonic dissociation abilities. Significantly, a high CO yield of 3045 μmol g-1 with approximately 100% selectivity was achieved in a 24 h reaction under gas-solid conditions.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b022ce5e28f6",
+            "start_char": 571
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:45Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of photocatalytic CO2 reduction, a high CO yield of 3045 μmol g-1 was achieved in a 24 h reaction under gas-solid conditions over an enaminone-linked quasi-one-dimensional covalent organic framework.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-d1ed39619063",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00410291305082218,
+          "nli_entailment_score": 0.9594722430578674,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:45Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ccc1885fa0c5",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:46Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is",
+          "predicate_span": {
+            "start_char": 711,
+            "end_char": 713,
+            "surface": "is"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 656,
+            "end_char": 726
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0bda4d6e215d",
+              "start_char": 656,
+              "end_char": 710,
+              "surface": "lower bound for the magnitude of the spin Nernst ratio"
+            }
+          ],
+          "numerics": [
+            {
+              "value": -0.61,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 714,
+              "end_char": 726,
+              "surface": "−0.61 ± 0.11"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ccc1885fa0c5",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:675b05b3e42a130dd5383ab3f68fda71abd65574035bda4607aae334dbea0420",
+            "end_char": 727,
+            "exact_quote": "We find that Bi2Se3 does generate substantial thermally driven spin currents. A lower bound for the ratio of spin current density to thermal gradient is Js∇xT = (4.9 ± 0.9) × 106 (ℏ2e)A m−2K μm−1, and a lower bound for the magnitude of the spin Nernst ratio is −0.61 ± 0.11.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-250caa330c90",
+            "start_char": 453
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, a lower bound for the magnitude of the spin Nernst ratio of the topological insulator Bi2Se3, measured in Bi2Se3/CoFeB bilayers, is −0.61 ± 0.11.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0bda4d6e215d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003955346033388003,
+          "nli_entailment_score": 0.8973694986316163,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a95efd78ee6a",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:17:59Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was up to",
+          "predicate_span": {
+            "start_char": 965,
+            "end_char": 974,
+            "surface": "was up to"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 939,
+            "end_char": 984
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a33584cfe3ac",
+              "start_char": 939,
+              "end_char": 964,
+              "surface": "content of core materials"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 56,
+              "unit": "wt%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 975,
+              "end_char": 984,
+              "surface": "56.00 wt%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a95efd78ee6a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:357f645a456ec8c12c6104a86d072e6ae7f9614c56111b7e68c0b6e9f417386c",
+            "end_char": 984,
+            "exact_quote": "the content of core materials was up to 56.00 wt%",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2497c7e90eb8",
+            "start_char": 935
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:17:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of polyurea microcapsules with ethylenediamine (EDA) as the core material, the content of core materials was up to 56.00 wt%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a33584cfe3ac",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005190010439310173,
+          "nli_entailment_score": 0.23287838943091066,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:17:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fae4a322a303",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:03Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reached 4.39",
+          "predicate_span": {
+            "start_char": 1059,
+            "end_char": 1071,
+            "surface": "reached 4.39"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1044,
+            "end_char": 1071
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c9f4b5677037",
+              "start_char": 1044,
+              "end_char": 1058,
+              "surface": "HS/C-75 sample"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4.39,
+              "unit": "times",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1067,
+              "end_char": 1071,
+              "surface": "4.39"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-fae4a322a303",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0e1f32bf3efa264ec2703fd15364888ab7aa0ccb5ff573de5a0eb66b0c426000",
+            "end_char": 1128,
+            "exact_quote": "Results demonstrated tunable density (0.398–0.629 g·cm−3), low room-temperature thermal conductivity (0.0414 W·m−1·K−1), and a stabilized back temperature of 408.6 °C during butane torch flame testing. After high-temperature treatment, the composite series exhibited a minimum volume shrinkage of 13.9% and a maximum mass retention of 77.6%. Specifically, the compressive strength and specific strength of the HS/C-75 sample reached 4.39 and 1.96 times those of the HS/C-0 sample, respectively.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b4cc67a233b9",
+            "start_char": 634
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, after high-temperature treatment, the compressive strength of the HS/C-75 sample, a high-silica fiber felt-reinforced phenolic aerogel composite with added titanium silicon carbide, reached 4.39 times that of the HS/C-0 sample.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c9f4b5677037",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008006337173851588,
+          "nli_entailment_score": 0.9495673152679054,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-75c5f68f3159",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:05Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "provided",
+          "predicate_span": {
+            "start_char": 640,
+            "end_char": 648,
+            "surface": "provided"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 632,
+            "end_char": 701
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a51a4f3eaa96",
+              "start_char": 632,
+              "end_char": 639,
+              "surface": "coating"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 23,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 696,
+              "end_char": 701,
+              "surface": "~ 23%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-75c5f68f3159",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:11668b1269a011a5d23f799a657ece008913097cce1754e8abf1213d425685e2",
+            "end_char": 702,
+            "exact_quote": "Overall, SiC, sapphire and PSS were most affected by chipping, due to the fact that higher cutting forces were needed for the higher hardness of SiC, sapphire and PSS. Compared to the bare blade, the MG coating provided the following reductions in chipping area: Si (~ 23%)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-761efae8fdd8",
+            "start_char": 429
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, for one of the blade makes tested, compared to the bare diamond dicing blade, the MG (metallic glass) coating provided a reduction in chipping area of ~ 23% when cutting Si.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a51a4f3eaa96",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007161570099213089,
+          "nli_entailment_score": 0.9466711250244699,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2b3895ee582f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:05Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "proved particularly effective in reducing chips of larger size",
+          "predicate_span": {
+            "start_char": 773,
+            "end_char": 835,
+            "surface": "proved particularly effective in reducing chips of larger size"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 756,
+            "end_char": 889
+          },
+          "modality_marker": {
+            "start_char": 756,
+            "end_char": 764,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a51a4f3eaa96",
+              "start_char": 756,
+              "end_char": 772,
+              "surface": "proposed coating"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 80,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 884,
+              "end_char": 889,
+              "surface": "~ 80%"
+            },
+            {
+              "value": 41,
+              "unit": "µm",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 837,
+              "end_char": 844,
+              "surface": "\u003e 41 µm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2b3895ee582f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:11668b1269a011a5d23f799a657ece008913097cce1754e8abf1213d425685e2",
+            "end_char": 922,
+            "exact_quote": "Compared to the bare blade, the MG coating provided the following reductions in chipping area: Si (~ 23%), SiC (~ 36%), sapphire (~ 45%), and PSS (~ 33%). The proposed coating proved particularly effective in reducing chips of larger size (\u003e 41 µm in chipping width), as indicated by an ~ 80% reduction when cutting sapphire.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-761efae8fdd8",
+            "start_char": 597
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the proposed coating, a metallic glass on diamond dicing blades, proved particularly effective in reducing chips of larger size (\u003e 41 µm in chipping width), as indicated by an ~ 80% reduction when cutting sapphire.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a51a4f3eaa96",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0023649474410601286,
+          "nli_entailment_score": 0.9736678733874702,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-431820f1ea69",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:11Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "obtained with the CS : soot-ox 2 : 1 sample",
+          "predicate_span": {
+            "start_char": 1034,
+            "end_char": 1077,
+            "surface": "obtained with the CS : soot-ox 2 : 1 sample"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 997,
+            "end_char": 1086
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dd6813ea3a32",
+              "start_char": 997,
+              "end_char": 1016,
+              "surface": "adsorption capacity"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 75,
+              "unit": "mg/g",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1024,
+              "end_char": 1033,
+              "surface": "75 mg g−1"
+            },
+            {
+              "value": 40,
+              "unit": "°C",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1081,
+              "end_char": 1086,
+              "surface": "40 °C"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-431820f1ea69",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:53fe4f0ab2f28d55c9676a1d09039c6cb53933bb7ccf19dee389a0046ad8521d",
+            "end_char": 1087,
+            "exact_quote": "Cr(vi) removal was favored by chitosan-rich formulations under acidic conditions (highest experimental adsorption capacity around 75 mg g−1 obtained with the CS : soot-ox 2 : 1 sample at 40 °C)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-30b11569205f",
+            "start_char": 894
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:11Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of chitosan/soot aerogel beads, the highest experimental adsorption capacity for Cr(vi), around 75 mg g−1, was obtained with the CS : soot-ox 2 : 1 sample at 40 °C under acidic conditions.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dd6813ea3a32",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003073003525697162,
+          "nli_entailment_score": 0.9724706897119562,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:11Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b32342693d22",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:13Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows a pronounced drop",
+          "predicate_span": {
+            "start_char": 1091,
+            "end_char": 1114,
+            "surface": "shows a pronounced drop"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1071,
+            "end_char": 1142
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3396bb4bab80",
+              "start_char": 1071,
+              "end_char": 1090,
+              "surface": "signal transmission"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 267,
+              "unit": "K",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1131,
+              "end_char": 1142,
+              "surface": "≈ 267‒279 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b32342693d22",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:213989eada855791da295fc825222340a35392a2d625ae9788a06798805a51cd",
+            "end_char": 1142,
+            "exact_quote": "In zero field, the radio‐frequency signal transmission shows a pronounced drop below T c onset ≈ 267‒279 K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5b91a2753b33",
+            "start_char": 1036
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:13Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of lanthanum superhydrides, in one sample under high pressure in a diamond anvil cell, in zero field, the radio‐frequency signal transmission shows a pronounced drop below T c onset ≈ 267‒279 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3396bb4bab80",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 80
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008806773271658533,
+          "nli_entailment_score": 0.19962752939628411,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:13Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8312af6e5e60",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:15Z",
+      "task_id": "DIP-TSK-20261225-0013",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "also manifests in a suppression of Meissner screening",
+          "predicate_span": {
+            "start_char": 396,
+            "end_char": 449,
+            "surface": "also manifests in a suppression of Meissner screening"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 392,
+            "end_char": 449
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3351ed7e3bd6",
+              "start_char": 392,
+              "end_char": 395,
+              "surface": "GCS"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-8312af6e5e60",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:42177f5fc784f438c6cce0c344107d19346e6969db19f57ff8b58b29a84bdb51",
+            "end_char": 449,
+            "exact_quote": "the GCS also manifests in a suppression of Meissner screening",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-41116c160002",
+            "start_char": 388
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In micron-size niobium islands, the GCS effect (gate control of supercurrents) also manifests in a suppression of Meissner screening.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3351ed7e3bd6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 88
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.020664442923476845,
+          "nli_entailment_score": 0.12449350136625843,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:15Z"
+        }
+      }
     }
   ]
 }
