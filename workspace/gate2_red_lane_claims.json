@@ -10896,6 +10896,752 @@
           "verified_at": "2026-12-25T08:23:31Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-7b59abd8c35f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:23:40Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited",
+          "predicate_span": {
+            "start_char": 802,
+            "end_char": 811,
+            "surface": "exhibited"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 791,
+            "end_char": 860
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-e86e77f302d7",
+              "start_char": 791,
+              "end_char": 801,
+              "surface": "NiPc–NiTAA"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 95.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 855,
+              "end_char": 860,
+              "surface": "95.1%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7b59abd8c35f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2831257534320a266193627b2cf319c442983466faf7adde01fb959cbba2cc91",
+            "end_char": 986,
+            "exact_quote": "The optimal NiPc–NiTAA exhibited an excellent Faradaic efficiency (FECO) of 95.1% and a CO partial current density of 143.0 mA cm–2 at −1.5 V versus the reversible hydrogen electrode in an acidic electrolyte",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3e78dc7f00b6",
+            "start_char": 779
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:23:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of CO2 electroreduction, the optimal NiPc–NiTAA, a conductive metal–covalent organic framework, exhibited a Faradaic efficiency (FECO) of 95.1% at −1.5 V versus the reversible hydrogen electrode in an acidic electrolyte.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-e86e77f302d7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006801070968477472,
+          "nli_entailment_score": 0.9178297159638179,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:23:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-90433aa5300f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:23:44Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are replicated by the tissue monolayer",
+          "predicate_span": {
+            "start_char": 798,
+            "end_char": 836,
+            "surface": "are replicated by the tissue monolayer"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 766,
+            "end_char": 836
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-76b4a779bc71",
+              "start_char": 766,
+              "end_char": 793,
+              "surface": "patterns inscribed into the"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-90433aa5300f",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3c79456108f9173c8fb28a3bc05bccd78e19f3f60ba24b0bc0f1eca07a733ddd",
+            "end_char": 836,
+            "exact_quote": "The patterns inscribed into the LCE are replicated by the tissue monolayer",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-382c8c11c08c",
+            "start_char": 762
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:23:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "The patterns inscribed into the photoaligned liquid crystal elastomer (LCE) are replicated by the tissue monolayer of human dermal fibroblasts, except close to the defects of the pattern.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-76b4a779bc71",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002032150297296617,
+          "nli_entailment_score": 0.04178551275992102,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:23:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cb56d706685f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:04Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibited high supercapacitor performance",
+          "predicate_span": {
+            "start_char": 899,
+            "end_char": 940,
+            "surface": "exhibited high supercapacitor performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 876,
+            "end_char": 1005
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0422da72aea7",
+              "start_char": 876,
+              "end_char": 898,
+              "surface": "NiCu-MOF@CNT electrode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1244,
+              "unit": "F/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 984,
+              "end_char": 994,
+              "surface": "1244 F g−1"
+            },
+            {
+              "value": 1,
+              "unit": "A/g",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 998,
+              "end_char": 1005,
+              "surface": "1 A g−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cb56d706685f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f592f8233b24a49770622a2e833f19532bc8be2ccbd510d281d6ef8b259e3cb8",
+            "end_char": 1005,
+            "exact_quote": "The incorporation of CNTs effectively enhanced the electrical conductivity, surface area, and accessibility of electroactive sites. The NiCu-MOF@CNT electrode exhibited high supercapacitor performance, delivering a high specific capacitance of 1244 F g−1 at 1 A g−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5487baa94db9",
+            "start_char": 740
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the NiCu-MOF@CNT electrode, a nickel–copper metal–organic framework integrated with carbon nanotubes, exhibited high supercapacitor performance, delivering a high specific capacitance of 1244 F g−1 at 1 A g−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0422da72aea7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0020155595733135296,
+          "nli_entailment_score": 0.948629224717361,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:04Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dac5047c308e",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:05Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "required a cell voltage",
+          "predicate_span": {
+            "start_char": 1836,
+            "end_char": 1859,
+            "surface": "required a cell voltage"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1813,
+            "end_char": 1898
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0422da72aea7",
+              "start_char": 1813,
+              "end_char": 1835,
+              "surface": "NiCu-MOF@CNT/NF system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.1,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1863,
+              "end_char": 1868,
+              "surface": "2.1 V"
+            },
+            {
+              "value": 10,
+              "unit": "mA",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1893,
+              "end_char": 1898,
+              "surface": "10 mA"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-dac5047c308e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f592f8233b24a49770622a2e833f19532bc8be2ccbd510d281d6ef8b259e3cb8",
+            "end_char": 1898,
+            "exact_quote": "The NiCu-MOF@CNT electrode also maintained high durability during continuous HER/OER operation for 20 h. Additionally, the overall cell voltage of the two-electrode electrolyzer was determined using a DC power supply. The NiCu-MOF@CNT/NF‖NiCu-MOF@CNT/NF system required a cell voltage of 2.1 V to deliver a current of 10 mA",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5487baa94db9",
+            "start_char": 1575
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:05Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of alkaline water splitting, the NiCu-MOF@CNT/NF‖NiCu-MOF@CNT/NF system required a cell voltage of 2.1 V to deliver a current of 10 mA.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0422da72aea7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.008350150149383223,
+          "nli_entailment_score": 0.9294698705541368,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:05Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-604b17a88f95",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:08Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "increased by 27%",
+          "predicate_span": {
+            "start_char": 3061,
+            "end_char": 3077,
+            "surface": "increased by 27%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 3034,
+            "end_char": 3077
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-27823be515fa",
+              "start_char": 3034,
+              "end_char": 3054,
+              "surface": "V2KM2600_laz variant"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 27,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 3074,
+              "end_char": 3077,
+              "surface": "27%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-604b17a88f95",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a717eed0d42264a75c8b675797f1fe3855ab33099907f2dc1e71116abf14b144",
+            "end_char": 3111,
+            "exact_quote": "Applying a single layer of graphene coating to the fabric pretreated with optimal laser parameters doubled the JRF increase. When a second layer was applied, the increase tripled, indicating that cumulative effects were produced. As a result of laser treatment, the V2KM2600_laz variant’s JRF increased by 27% compared to the unmodified fabric",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-d943952ee7cb",
+            "start_char": 2768
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, as a result of laser treatment, the junction rupture force (JRF) of the V2KM2600_laz variant, a Kevlar KM2 fabric, increased by 27% compared to the unmodified fabric.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-27823be515fa",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 8
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.02261811755359512,
+          "nli_entailment_score": 0.9233690534798464,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3b3c7ef0695f",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:10Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is computed",
+          "predicate_span": {
+            "start_char": 1765,
+            "end_char": 1776,
+            "surface": "is computed"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1762,
+            "end_char": 1860
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-58a27b7669a4",
+              "start_char": 1762,
+              "end_char": 1764,
+              "surface": "ZT"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.66,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1805,
+              "end_char": 1809,
+              "surface": "1.66"
+            },
+            {
+              "value": 2.83,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1837,
+              "end_char": 1841,
+              "surface": "2.83"
+            },
+            {
+              "value": 14,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1857,
+              "end_char": 1860,
+              "surface": "14%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3b3c7ef0695f",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:40c7c3e3acfdd5eb3631229197397b1d186e92a4a1ed9edad39ffb5e0b5aeb98",
+            "end_char": 1888,
+            "exact_quote": "At a strain of 14%, the lattice thermal conductivity at 700 K (0.28) decreased by approximately 43% compared to its unstrained counterpart (0.49 K), which is highly beneficial for achieving high ZT. To assess the efficiency of thermoelectric conversion, the ZT is computed, revealing an increase from 1.66 in the unstrained state to 2.83 at a strain of 14% and a temperature of 700 K.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-57012547339a",
+            "start_char": 1504
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, the ZT is computed for hydrogenated silicene (SiH) monolayer under biaxial tensile strain, revealing an increase from 1.66 in the unstrained state to 2.83 at a strain of 14% and a temperature of 700 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-58a27b7669a4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01302605021387922,
+          "nli_entailment_score": 0.926146523373408,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5c8e46bea8d6",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:19Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "functions as an absorber",
+          "predicate_span": {
+            "start_char": 1263,
+            "end_char": 1287,
+            "surface": "functions as an absorber"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1253,
+            "end_char": 1359
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-370963bfb1d3",
+              "start_char": 1253,
+              "end_char": 1262,
+              "surface": "structure"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 80,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1303,
+              "end_char": 1306,
+              "surface": "80%"
+            },
+            {
+              "value": 0.34,
+              "unit": "THz",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1346,
+              "end_char": 1359,
+              "surface": "0.34–1.96 THz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5c8e46bea8d6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:30fee2e8a52505bd0f2701158de87fcbd16242ee6e512f180b9b116f12868e39",
+            "end_char": 1359,
+            "exact_quote": "At room temperature (298 K), when VO₂ is in the insulating state, the metasurface operates as a linear-to-linear cross-polarization converter (LTLPC) over a frequency range of 0.66–1.7 THz, achieving an 88% fractional bandwidth (FBW). When heated above 351 K, VO₂ transitions to its metallic state, and the structure functions as an absorber with more than 80% absorptivity over a frequency range of 0.34–1.96 THz",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4e3be8cdceea",
+            "start_char": 946
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study, in simulations of a metasurface that integrates metallic and vanadium dioxide elements, when heated above 351 K the structure functions as an absorber with more than 80% absorptivity over a frequency range of 0.34–1.96 THz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-370963bfb1d3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.006290648801674364,
+          "nli_entailment_score": 0.9020826890954335,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-7b3b86716f19",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:24:26Z",
+      "task_id": "DIP-TSK-20261225-0019",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "declining sharply beyond 30 min",
+          "predicate_span": {
+            "start_char": 1443,
+            "end_char": 1474,
+            "surface": "declining sharply beyond 30 min"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1360,
+            "end_char": 1474
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-fac2b0ca3d0b",
+              "start_char": 1360,
+              "end_char": 1368,
+              "surface": "fluorine"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 30,
+              "unit": "min",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1468,
+              "end_char": 1474,
+              "surface": "30 min"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-7b3b86716f19",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:04dc2692d0a5978b98e6d9c9e73e252cf12e0c7243fc8005ecc3167847823775",
+            "end_char": 1474,
+            "exact_quote": "EDS showed fluorine content and aluminium removal decoupling with etching time, with fluorine declining sharply beyond 30 min",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-7cd82cbade8f",
+            "start_char": 1349
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:24:26Z",
+        "object_entity_ids": [
+          "DIP-ENT-a8b6e0351153"
+        ],
+        "statement_en": "In a study of Ti3C2Tx MXene synthesised by NH4F/HCl etching, EDS showed fluorine content decoupling from aluminium removal with etching time, with fluorine declining sharply beyond 30 min.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-fac2b0ca3d0b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.013412539830255322,
+          "nli_entailment_score": 0.23100128347965138,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:24:26Z"
+        }
+      }
     }
   ]
 }
