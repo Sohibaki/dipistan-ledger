@@ -8347,6 +8347,1440 @@
           "verified_at": "2026-12-25T08:20:28Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-71d9d9634650",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:40Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced horizontal velocity root-mean-square error",
+          "predicate_span": {
+            "start_char": 943,
+            "end_char": 993,
+            "surface": "reduced horizontal velocity root-mean-square error"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 927,
+            "end_char": 1026
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-722ad59a83cc",
+              "start_char": 927,
+              "end_char": 942,
+              "surface": "quality control"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.42,
+              "unit": "m/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1006,
+              "end_char": 1014,
+              "surface": "1.42 m/s"
+            },
+            {
+              "value": 0.24,
+              "unit": "m/s",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1018,
+              "end_char": 1026,
+              "surface": "0.24 m/s"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-71d9d9634650",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0d8e30e7bacd33bb1d38e721cedc38a2205ac2792464f9a3f704430a2accdc7f",
+            "end_char": 1026,
+            "exact_quote": "A 53.3 min vehicle field test was used to compare Doppler estimates obtained with basic processing alone and with the additional QC stages. Under the original observation weighting, quality control reduced horizontal velocity root-mean-square error (RMSE) from 1.42 m/s to 0.24 m/s",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a48de3d0d914",
+            "start_char": 745
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in a vehicle field test under the original observation weighting, multi-stage quality control reduced horizontal velocity root-mean-square error (RMSE) from 1.42 m/s to 0.24 m/s for Doppler velocity estimates.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-722ad59a83cc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.001861511090455336,
+          "nli_entailment_score": 0.979041398603213,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-632b9df80b7e",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:41Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_39_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced horizontal velocity RMSE by 40.1%",
+          "predicate_span": {
+            "start_char": 1407,
+            "end_char": 1448,
+            "surface": "reduced horizontal velocity RMSE by 40.1%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1349,
+            "end_char": 1448
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a1e1b6985e9c",
+              "start_char": 1349,
+              "end_char": 1375,
+              "surface": "Doppler velocity estimates"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 40.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1443,
+              "end_char": 1448,
+              "surface": "40.1%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-632b9df80b7e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:0d8e30e7bacd33bb1d38e721cedc38a2205ac2792464f9a3f704430a2accdc7f",
+            "end_char": 1449,
+            "exact_quote": "Comparisons using the same loosely coupled framework separated the benefit of basic Doppler aiding and additional QC. Relative to INS aided by single point positioning (SPP) position measurements alone, introducing Doppler velocity estimates obtained with basic processing reduced horizontal velocity RMSE by 40.1%.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-a48de3d0d914",
+            "start_char": 1134
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:41Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in a vehicle field test, relative to INS aided by single point positioning (SPP) position measurements alone, introducing Doppler velocity estimates obtained with basic processing reduced horizontal velocity RMSE by 40.1%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a1e1b6985e9c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 39,
+          "uncertainty_weight": 9
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004296087121887605,
+          "nli_entailment_score": 0.9079947712055515,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:41Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8841632384a3",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:42Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can enhance the average utilization of contact time",
+          "predicate_span": {
+            "start_char": 1173,
+            "end_char": 1224,
+            "surface": "can enhance the average utilization of contact time"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1132,
+            "end_char": 1239
+          },
+          "modality_marker": {
+            "start_char": 1123,
+            "end_char": 1131,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8e0b07f6383d",
+              "start_char": 1132,
+              "end_char": 1172,
+              "surface": "DRL-based cooperative downloading scheme"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 17.8,
+              "unit": "%",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1234,
+              "end_char": 1239,
+              "surface": "17.8%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8841632384a3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5c2175216c616127d3bd7fedb32f638c23f46106dc9d31aa26066aec06e754e6",
+            "end_char": 1277,
+            "exact_quote": "Evaluation results demonstrate that the proposed DRL-based cooperative downloading scheme can enhance the average utilization of contact time by up to 17.8% compared with independent downloading",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-98e54653a523",
+            "start_char": 1083
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in simulations of LEO satellites with strongly biased data distributions, the proposed DRL-based cooperative downloading scheme can enhance the average utilization of contact time by up to 17.8% compared with independent downloading.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8e0b07f6383d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 76
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007734015977039131,
+          "nli_entailment_score": 0.24037752423696992,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-b6032081f2f1",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:44Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "successfully covered the 22,000 km OSC link distance",
+          "predicate_span": {
+            "start_char": 1258,
+            "end_char": 1310,
+            "surface": "successfully covered the 22,000 km OSC link distance"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1243,
+            "end_char": 1310
+          },
+          "modality_marker": {
+            "start_char": 1234,
+            "end_char": 1242,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3ae27ba9cc98",
+              "start_char": 1243,
+              "end_char": 1257,
+              "surface": "OAM-OSC system"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 22000,
+              "unit": "km",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1283,
+              "end_char": 1292,
+              "surface": "22,000 km"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b6032081f2f1",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:c91e4020a7f5be00ace485457b53453e271d2cac2d0a33efd9769916e57adb9a",
+            "end_char": 1310,
+            "exact_quote": "The results revealed that the proposed OAM-OSC system successfully covered the 22,000 km OSC link distance",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-54c8d631ced4",
+            "start_char": 1204
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:44Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in simulations, the proposed OAM-OSC system successfully covered the 22,000 km OSC link distance (OSC: optical satellite communication).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3ae27ba9cc98",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 56
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005201031796075254,
+          "nli_entailment_score": 0.4437274238847782,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:44Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5207f4bf9bff",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:46Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "ranged from 65 to 3,800 CFU/ml",
+          "predicate_span": {
+            "start_char": 1288,
+            "end_char": 1318,
+            "surface": "ranged from 65 to 3,800 CFU/ml"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1246,
+            "end_char": 1318
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-3b57fd82ec99",
+              "start_char": 1246,
+              "end_char": 1287,
+              "surface": "bacterial counts in the nutrient solution"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3800,
+              "unit": "CFU/ml",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1300,
+              "end_char": 1318,
+              "surface": "65 to 3,800 CFU/ml"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5207f4bf9bff",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:72064db0d6ee69f91ca3e6176b9099b3bbd679eacbc18127b6877494bf41052f",
+            "end_char": 1319,
+            "exact_quote": "The bacterial counts in the nutrient solution ranged from 65 to 3,800 CFU/ml.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-87af48333f42",
+            "start_char": 1242
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the bacterial counts in the nutrient solution of the XROOTS plant growth system on the International Space Station ranged from 65 to 3,800 CFU/ml.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-3b57fd82ec99",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 98
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0011624739599036121,
+          "nli_entailment_score": 0.018841477697661542,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6646e62a2f94",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:46Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were lower than those in the leaf proximal, wick, and roots",
+          "predicate_span": {
+            "start_char": 1369,
+            "end_char": 1428,
+            "surface": "were lower than those in the leaf proximal, wick, and roots"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1324,
+            "end_char": 1428
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0f81a00e43c6",
+              "start_char": 1324,
+              "end_char": 1368,
+              "surface": "bacterial counts in the distal leaf sections"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6646e62a2f94",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:72064db0d6ee69f91ca3e6176b9099b3bbd679eacbc18127b6877494bf41052f",
+            "end_char": 1450,
+            "exact_quote": "The bacterial counts in the distal leaf sections were lower than those in the leaf proximal, wick, and roots in all plant samples.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-87af48333f42",
+            "start_char": 1320
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "The bacterial counts in the distal leaf sections of XROOTS-grown plants were lower than those in the leaf proximal, wick, and roots in all plant samples.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0f81a00e43c6",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 68
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.03215605081288123,
+          "nli_entailment_score": 0.3217523172592812,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d98f4afd7d1a",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:48Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is expected to detect",
+          "predicate_span": {
+            "start_char": 1197,
+            "end_char": 1218,
+            "surface": "is expected to detect"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1186,
+            "end_char": 1241
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c1ba6d5f3f2f",
+              "start_char": 1186,
+              "end_char": 1196,
+              "surface": "instrument"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 11,
+              "unit": "GRBs",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1219,
+              "end_char": 1241,
+              "surface": "between 11 and 14 GRBs"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d98f4afd7d1a",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:1d6c5dd96cfb8e9ada2272b0465e55c60f47888e845a11b198c6a7e80c829422",
+            "end_char": 1334,
+            "exact_quote": "The simulations used a detailed mass model of the full spacecraft derived from a very high-fidelity 3D CAD model. The sky-average effective area of GMOD on board EIRSAT-1 was found to be 10 cm2 at 120 keV. The instrument is expected to detect between 11 and 14 GRBs, at a significance greater than 10σ (and up to 32 at 5σ), during a nominal one-year mission.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2f34301ff89e",
+            "start_char": 976
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:48Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, based on simulations, the GMOD instrument on the EIRSAT-1 CubeSat is expected to detect between 11 and 14 GRBs, at a significance greater than 10σ, during a nominal one-year mission.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c1ba6d5f3f2f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019839363175924865,
+          "nli_entailment_score": 0.9763808428846575,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:48Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-73a92a245d43",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:50Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "remained viable for more than 4 weeks",
+          "predicate_span": {
+            "start_char": 930,
+            "end_char": 967,
+            "surface": "remained viable for more than 4 weeks"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 900,
+            "end_char": 967
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-94129f3d986f",
+              "start_char": 900,
+              "end_char": 929,
+              "surface": "human skin and vein specimens"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "weeks",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 960,
+              "end_char": 967,
+              "surface": "4 weeks"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-73a92a245d43",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:598e68ca5df368f90b5a34eef7aaf33a5d0354c24377675137aebb1dd11244ca",
+            "end_char": 967,
+            "exact_quote": "We developed an automated tissue culture chamber, reproducing and monitoring the physiological tensile forces over time, and a culture medium enriched with serelaxin (60 ng/mL) and (Zn(PipNONO)Cl) (28 ng/mL), known to extend viability of explanted organs for transplantation. The results show that the human skin and vein specimens remained viable for more than 4 weeks",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ff763d0193ae",
+            "start_char": 598
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, in cold transport and then in a culture chamber, in an enriched medium prepared for a space station experiment, the human skin and vein specimens remained viable for more than 4 weeks.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-94129f3d986f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0032708846442395466,
+          "nli_entailment_score": 0.9531269500100326,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-8f469f46bf47",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:54Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "retained melt/flow capability",
+          "predicate_span": {
+            "start_char": 1786,
+            "end_char": 1815,
+            "surface": "retained melt/flow capability"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1738,
+            "end_char": 1815
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-be46a0f21015",
+              "start_char": 1738,
+              "end_char": 1748,
+              "surface": "Composites"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "wt.%",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1760,
+              "end_char": 1770,
+              "surface": "50–60 wt.%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-8f469f46bf47",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:97322c25f22eb0f1d31ce4b013e4bfa243032a06492fa2ca6edc4fd9b8fa8df9",
+            "end_char": 1815,
+            "exact_quote": "Thermal conductivity increased to 0.64 and 0.72 W/(m·K), while CLTE decreased to 14.2 × 10−6 K−1 and 10.1 × 10−6 K−1 for PPSU- and PEI-based composites, respectively. Composites containing 50–60 wt.% of LR simulant retained melt/flow capability",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f774a4438f82",
+            "start_char": 1571
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, Composites containing 50–60 wt.% of LR simulant (lunar regolith) in PPSU or PEI polymer retained melt/flow capability.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-be46a0f21015",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.003683719288716985,
+          "nli_entailment_score": 0.935015257082612,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-3fb504c7eede",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:56Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is about 50% faster than the conventional KF",
+          "predicate_span": {
+            "start_char": 1791,
+            "end_char": 1835,
+            "surface": "is about 50% faster than the conventional KF"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1788,
+            "end_char": 1835
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8debab03cc30",
+              "start_char": 1788,
+              "end_char": 1790,
+              "surface": "IF"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 1800,
+              "end_char": 1803,
+              "surface": "50%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-3fb504c7eede",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:240e3f760f24f08cfea7d928262655c8ad8dbe5949f5f91e64c3f9105eb11126",
+            "end_char": 1881,
+            "exact_quote": "The simulation shows that the IF is slightly faster for precise point positioning and much faster for the code-based single-difference GNSS (SDGNSS) with the constant velocity (CV) model than the conventional KF, but is not a good substitute for the conventional KF in the other algorithms mentioned. The real test shows that the IF is about 50% faster than the conventional KF handling code-based SDGNSS with the CV model.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-642e23a5675f",
+            "start_char": 1458
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, a real test shows that the IF is about 50% faster than the conventional KF handling code-based SDGNSS with the CV model (IF: information filter, KF: Kalman filter, SDGNSS: single-difference GNSS, CV: constant velocity).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8debab03cc30",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002381646921007554,
+          "nli_entailment_score": 0.9796853536607116,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-908fce866e89",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:58Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "can be 2.57 cm",
+          "predicate_span": {
+            "start_char": 1130,
+            "end_char": 1144,
+            "surface": "can be 2.57 cm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1107,
+            "end_char": 1144
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-b8ad63e0414c",
+              "start_char": 1107,
+              "end_char": 1129,
+              "surface": "average location error"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.57,
+              "unit": "cm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1137,
+              "end_char": 1144,
+              "surface": "2.57 cm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-908fce866e89",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d36c93b5c78a28cfd8b58c124e1ace57cfe7c9460fa2dc36b8ed898b55e03d30",
+            "end_char": 1180,
+            "exact_quote": "The experiment results showed that the average location error can be 2.57 cm with proper sensor network schemes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2313e77e1e45",
+            "start_char": 1068
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:58Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, experiment results for impacts on a stiffened plate showed that the average location error can be 2.57 cm with proper sensor network schemes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-b8ad63e0414c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 55
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002582363362422442,
+          "nli_entailment_score": 0.4528259229211932,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:58Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-88eb0effe5cb",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:21:00Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are preserved at even higher velocities than bare molecules",
+          "predicate_span": {
+            "start_char": 1384,
+            "end_char": 1443,
+            "surface": "are preserved at even higher velocities than bare molecules"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1286,
+            "end_char": 1443
+          },
+          "modality_marker": {
+            "start_char": 1336,
+            "end_char": 1342,
+            "surface": "likely"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5a54a701aee3",
+              "start_char": 1286,
+              "end_char": 1383,
+              "surface": "organic molecules encased in ice grains, as would likely be the case for those in “ocean worlds,”"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-88eb0effe5cb",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3db1d41aa8ed3c849d5fa84f1e33c5bb1d4bc5055ddee67da20f36e5c3fcfbfa",
+            "end_char": 1443,
+            "exact_quote": "reveal how organic molecules encased in ice grains, as would likely be the case for those in “ocean worlds,” are preserved at even higher velocities than bare molecules",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-90c30e74f079",
+            "start_char": 1275
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:21:00Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In simulations of hypervelocity impacts with the amino acid arginine, organic molecules encased in ice grains, as would likely be the case for those in “ocean worlds,” are preserved at even higher velocities than bare molecules.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5a54a701aee3",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 84
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011804979889256233,
+          "nli_entailment_score": 0.1556894024562328,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:21:00Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d271e8e7cd78",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:21:02Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was between 144 and 148 days",
+          "predicate_span": {
+            "start_char": 1113,
+            "end_char": 1141,
+            "surface": "was between 144 and 148 days"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1069,
+            "end_char": 1141
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7f55ea96754f",
+              "start_char": 1069,
+              "end_char": 1085,
+              "surface": "orbital lifetime"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 144,
+              "unit": "days",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1125,
+              "end_char": 1141,
+              "surface": "144 and 148 days"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-d271e8e7cd78",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:2c0f1c33fdf0679b42876f19d443a7175621ffb829be65e4047b311f47f4dd19",
+            "end_char": 1142,
+            "exact_quote": "It was found that the orbital lifetime from these four time spans was between 144 and 148 days.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-345e3ac52108",
+            "start_char": 1047
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:21:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, the calculated orbital lifetime of the GSLV-D5 upper stage in geostationary transfer orbit, estimated from four time spans, was between 144 and 148 days.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7f55ea96754f",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 81
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0021393011589250846,
+          "nli_entailment_score": 0.1937322499820535,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:21:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5cbfc64221a6",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:21:03Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves",
+          "predicate_span": {
+            "start_char": 487,
+            "end_char": 495,
+            "surface": "achieves"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 477,
+            "end_char": 543
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-97722e8de51c",
+              "start_char": 477,
+              "end_char": 486,
+              "surface": "prototype"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.4,
+              "unit": "GHz",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 533,
+              "end_char": 543,
+              "surface": "3.4–14 GHz"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5cbfc64221a6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ec96d98f56a297d1793d9d57d20fbd4f4a1a9f6b24b520036109501b69181e92",
+            "end_char": 543,
+            "exact_quote": "Realized on an FR4 substrate with overall dimensions of 10 × 12 × 1.5 mm³, the prototype achieves an impressive operating bandwidth of 3.4–14 GHz",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-953534561441",
+            "start_char": 398
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:21:03Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, realized on an FR4 substrate, the prototype of a miniaturized ultra-wideband (UWB) antenna achieves an operating bandwidth of 3.4–14 GHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-97722e8de51c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002135341385666758,
+          "nli_entailment_score": 0.9607236676813481,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:21:03Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-339926e37a67",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:21:10Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "separated known pathogenic strains from the more commensal phenotypes",
+          "predicate_span": {
+            "start_char": 1079,
+            "end_char": 1148,
+            "surface": "separated known pathogenic strains from the more commensal phenotypes"
+          },
+          "polarity": "negative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1054,
+            "end_char": 1148
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0d0eccd00ef1",
+              "start_char": 1054,
+              "end_char": 1073,
+              "surface": "defining signatures"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-339926e37a67",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3ebf52327c6d1c16e227f11577487b16711cca2af34602d972c4e32ad4eedb06",
+            "end_char": 1188,
+            "exact_quote": "there were no defining signatures that separated known pathogenic strains from the more commensal phenotypes using the currently available resources",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-13c80cc88faa",
+            "start_char": 1040
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:21:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "For Enterococcus faecalis isolates from the International Space Station and reference strains, there were no defining signatures that separated known pathogenic strains from the more commensal phenotypes using the currently available resources.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0d0eccd00ef1",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 89
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02250774866117205,
+          "nli_entailment_score": 0.10961455927283503,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:21:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-00c5e9164eee",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:21:16Z",
+      "task_id": "DIP-TSK-20261225-0017",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "could be characterised with R \u003c20",
+          "predicate_span": {
+            "start_char": 1267,
+            "end_char": 1300,
+            "surface": "could be characterised with R \u003c20"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1219,
+            "end_char": 1300
+          },
+          "modality_marker": {
+            "start_char": 1267,
+            "end_char": 1272,
+            "surface": "could"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-aa5f6395ca80",
+              "start_char": 1240,
+              "end_char": 1266,
+              "surface": "atmospheres of 144 planets"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 10,
+              "unit": "observations",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1219,
+              "end_char": 1234,
+              "surface": "10 observations"
+            },
+            {
+              "value": 144,
+              "unit": "planets",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1255,
+              "end_char": 1266,
+              "surface": "144 planets"
+            },
+            {
+              "value": 20,
+              "unit": "spectral resolution",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1295,
+              "end_char": 1300,
+              "surface": "R \u003c20"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-00c5e9164eee",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SPACE"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a76f201903991383b74e3c02a57a95dc1419a6ba080298c2723dc19701afd12f",
+            "end_char": 1300,
+            "exact_quote": "With 10 observations, the atmospheres of 144 planets could be characterised with R \u003c20",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4a8f9438a40c",
+            "start_char": 1214
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:21:16Z",
+        "object_entity_ids": [
+          "DIP-ENT-1d8bb5c29e45"
+        ],
+        "statement_en": "In a study, with 10 observations, the atmospheres of 144 planets known at the time could be characterised with R \u003c20 (low spectral resolution) by the Twinkle space telescope, according to simulations.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-aa5f6395ca80",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 99
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0014473533746263362,
+          "nli_entailment_score": 0.011374799935257805,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:21:16Z"
+        }
+      }
     }
   ]
 }
