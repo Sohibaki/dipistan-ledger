@@ -1,4 +1,81 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "DIP-CLM-34471c897b17",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-25T05:07:04Z",
+      "task_id": "DIP-TSK-20261225-0006",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are materials",
+          "predicate_span": {
+            "start_char": 3549,
+            "end_char": 3562,
+            "surface": "are materials"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 3530,
+            "end_char": 3562
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a8b6e0351153",
+              "start_char": 3530,
+              "end_char": 3548,
+              "surface": "Advanced materials"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-34471c897b17",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-MATERIALS"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:ead48c723d013666d46bd2c2fc4195ee321da321d79a03da3c2a16667e778227",
+            "end_char": 3727,
+            "exact_quote": "Advanced materials are materials that are designed to have new or enhanced properties, and/or enhanced structural features, with the objective to achieve specific or improved functional performance",
+            "role": "evidence",
+            "section_locator": "sec-003: Supplementary Information",
+            "source_id": "DIP-SRC-1acdf8d7e8e2",
+            "start_char": 3530
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T05:07:04Z",
+        "object_entity_ids": [],
+        "statement_en": "Advanced materials are materials that are designed to have new or enhanced properties, and/or enhanced structural features, with the objective to achieve specific or improved functional performance.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-a8b6e0351153",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004538043009422908,
+          "nli_entailment_score": 0.9584525674662365,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T05:07:04Z"
+        }
+      }
+    }
+  ]
 }
