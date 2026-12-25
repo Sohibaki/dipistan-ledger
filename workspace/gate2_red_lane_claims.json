@@ -1199,6 +1199,290 @@
           "verified_at": "2026-12-25T14:17:04Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-b84da413c141",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:08Z",
+      "task_id": "DIP-TSK-20261225-0031",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving phase memory times",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 868,
+            "surface": "achieving phase memory times"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 792,
+            "end_char": 895
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5b28bb5366fe",
+              "start_char": 792,
+              "end_char": 809,
+              "surface": "quantum coherence"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5.4,
+              "unit": "µs",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 881,
+              "end_char": 887,
+              "surface": "5.4 µs"
+            },
+            {
+              "value": 10,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 891,
+              "end_char": 895,
+              "surface": "10 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-b84da413c141",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9f0d5191dafcd4fbc9ced62240f3a5c7ffdb675c841d93790a42a2a3a46ada18",
+            "end_char": 895,
+            "exact_quote": "In this study, we prepared a Zn(II)‐based MOF, [CH6N3][Zn(HCOO)3], doped with trace amounts of Mn(II) ions (S = 5/2, 0.2, and 0.02 mol%). Magnetic measurements under static fields revealed slow relaxation phenomena dominated by direct and Raman‐like processes. Importantly, Q‐band pulsed ESR confirmed quantum coherence between M S = ±1/2 sublevels, achieving phase memory times (T 2) up to 5.4 µs at 10 K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3e2ee798dc45",
+            "start_char": 490
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, Q‐band pulsed ESR confirmed quantum coherence in the Zn(II)‐based MOF [CH6N3][Zn(HCOO)3] doped with about 0.02 mol% of Mn(II) ions, achieving phase memory times up to 5.4 µs at 10 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5b28bb5366fe",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0034202849554793,
+          "nli_entailment_score": 0.9882010019697425,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5e307b31c8d2",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:08Z",
+      "task_id": "DIP-TSK-20261225-0031",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "were found",
+          "predicate_span": {
+            "start_char": 21384,
+            "end_char": 21394,
+            "surface": "were found"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 21363,
+            "end_char": 21436
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ed281f9e8697",
+              "start_char": 21363,
+              "end_char": 21383,
+              "surface": "trustworthy heatmaps"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 61,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 21398,
+              "end_char": 21401,
+              "surface": "61%"
+            },
+            {
+              "value": 94,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 21433,
+              "end_char": 21436,
+              "surface": "94%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5e307b31c8d2",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:90e3bf456293e13cde969ee2c7fbe7667e804acd0227972bd22e496fe9943911",
+            "end_char": 21581,
+            "exact_quote": "trustworthy heatmaps were found in 61% of cases with the CC model, in 94% of cases with the Qiskit-based CQ model (chi-square: p \u003c 0.001 vs. CC) and in 92% of cases with the PennyLane-based CQ model (p \u003c 0.001 vs. CC).",
+            "role": "evidence",
+            "section_locator": "sec-019: 3.4. Grad-CAM++ Analysis",
+            "source_id": "DIP-SRC-e74064b9e5c0",
+            "start_char": 21363
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study of cardiomegaly detection in chest X-rays, as judged by one cardiologist blinded to the model, trustworthy heatmaps were found in 61% of cases with the purely classical CC model, in 94% of cases with the Qiskit-based CQ model and in 92% of cases with the PennyLane-based CQ model, both hybrid classical–quantum models trained on a quantum circuit simulator.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ed281f9e8697",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 13
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00946629510603261,
+          "nli_entailment_score": 0.8745404326976081,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c5a5816d8e0e",
+      "kind": "claim",
+      "queued_at": "2026-12-25T14:17:08Z",
+      "task_id": "DIP-TSK-20261225-0031",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is governed by Raman processes",
+          "predicate_span": {
+            "start_char": 847,
+            "end_char": 877,
+            "surface": "is governed by Raman processes"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 820,
+            "end_char": 877
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-75012827e950",
+              "start_char": 820,
+              "end_char": 846,
+              "surface": "low-temperature relaxation"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-c5a5816d8e0e",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d399a1d30d26c854775ff38cabef0896a4dc2e5264e6a0a979540ef691228588",
+            "end_char": 877,
+            "exact_quote": "With the aim of providing insights into how to chemically control spin–phonon relaxation, we here present a full ab initio study of spin–phonon dynamics for three Yb(iii) molecules exhibiting minimal chemical differences, yet quantitatively different spin relaxation times. The results show that low-temperature relaxation is governed by Raman processes",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-73bdb53afc61",
+            "start_char": 524
+          },
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d399a1d30d26c854775ff38cabef0896a4dc2e5264e6a0a979540ef691228588",
+            "end_char": 28986,
+            "exact_quote": "The simulated relaxation times are consistent with experimental data over the temperature range where Raman relaxation prevails, while additional mechanisms become relevant below a few degrees Kelvin",
+            "role": "evidence",
+            "section_locator": "sec-007: Discussion",
+            "source_id": "DIP-SRC-73bdb53afc61",
+            "start_char": 28787
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T14:17:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In an ab initio study of spin–phonon dynamics for three Yb(iii) molecules, low-temperature relaxation is governed by Raman processes, with additional mechanisms becoming relevant below a few kelvin.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-75012827e950",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 20
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.02109292691346039,
+          "nli_entailment_score": 0.7960703716844285,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T14:17:08Z"
+        }
+      }
     }
   ]
 }
