@@ -6888,6 +6888,1465 @@
           "verified_at": "2026-12-25T08:19:47Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-e4e73bd6dc4c",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:54Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was determined",
+          "predicate_span": {
+            "start_char": 828,
+            "end_char": 842,
+            "surface": "was determined"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 795,
+            "end_char": 842
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6552af897e31",
+              "start_char": 795,
+              "end_char": 805,
+              "surface": "energy gap"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 6.6,
+              "unit": "eV",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 815,
+              "end_char": 827,
+              "surface": "6.6 ± 0.5 eV"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e4e73bd6dc4c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d0ab4eae5d6cc6f156dc3a02cb082609d0083bced69b1d440bc8202684f853a4",
+            "end_char": 886,
+            "exact_quote": "The normalized differential inverse inelastic mean free path (nDIIMFP) was extracted and fitted to a model dielectric function, described as a sum of Drude-type oscillators. The oscillator parameters were used to calculate the energy loss function (ELF) and the electron inelastic mean free path (IMFP). An energy gap of E g = 6.6 ± 0.5 eV was determined from the onset of the energy loss function.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-47e5cdc67579",
+            "start_char": 488
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, an energy gap of E g = 6.6 ± 0.5 eV was determined for a Tin-Oxo cage photoresist from the onset of the energy loss function.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6552af897e31",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004840779192101019,
+          "nli_entailment_score": 0.9454366442808882,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-5b82841a1e74",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:56Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves a specific on-resistance",
+          "predicate_span": {
+            "start_char": 753,
+            "end_char": 786,
+            "surface": "achieves a specific on-resistance"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 737,
+            "end_char": 832
+          },
+          "modality_marker": {
+            "start_char": 737,
+            "end_char": 745,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-de86e7696822",
+              "start_char": 737,
+              "end_char": 752,
+              "surface": "proposed device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.78,
+              "unit": "mΩ·cm2",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 799,
+              "end_char": 810,
+              "surface": "1.78 mΩ·cm2"
+            },
+            {
+              "value": 20.5,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 827,
+              "end_char": 832,
+              "surface": "20.5%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-5b82841a1e74",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a6c88884610e81305fe78f5fc7215909b8c0c01d61ae6ce3d92deeb3532149b8",
+            "end_char": 881,
+            "exact_quote": "TCAD simulation results demonstrate that the proposed device achieves a specific on-resistance (Ron,sp) of 1.78 mΩ·cm2, representing a 20.5% reduction compared to the conventional SiC DTMOS",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3add626778d3",
+            "start_char": 692
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, TCAD simulation results demonstrate that the proposed device, a Si/SiC heterojunction double-trench MOSFET with a high-k gate dielectric, achieves a specific on-resistance (Ron,sp) of 1.78 mΩ·cm2, representing a 20.5% reduction compared to the conventional SiC DTMOS.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-de86e7696822",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 10
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0026303199580794356,
+          "nli_entailment_score": 0.9044854694273072,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-63f91c95f445",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:56Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is achieved with the proposed structure",
+          "predicate_span": {
+            "start_char": 1030,
+            "end_char": 1069,
+            "surface": "is achieved with the proposed structure"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 993,
+            "end_char": 1092
+          },
+          "modality_marker": {
+            "start_char": 1051,
+            "end_char": 1059,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-de86e7696822",
+              "start_char": 993,
+              "end_char": 1029,
+              "surface": "third-quadrant turn-on voltage (Von)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2.74,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1076,
+              "end_char": 1082,
+              "surface": "2.74 V"
+            },
+            {
+              "value": 1.53,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1086,
+              "end_char": 1092,
+              "surface": "1.53 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-63f91c95f445",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a6c88884610e81305fe78f5fc7215909b8c0c01d61ae6ce3d92deeb3532149b8",
+            "end_char": 1093,
+            "exact_quote": "A significant reduction in the third-quadrant turn-on voltage (Von) is achieved with the proposed structure, from 2.74 V to 1.53 V.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3add626778d3",
+            "start_char": 962
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:56Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in TCAD simulation, a reduction in the third-quadrant turn-on voltage (Von) is achieved with the proposed structure, a Si/SiC heterojunction double-trench MOSFET, from 2.74 V to 1.53 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-de86e7696822",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 39
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004946997283271902,
+          "nli_entailment_score": 0.6057716580548856,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:56Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-6d24533780b0",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:59Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "featuring a high optical contrast",
+          "predicate_span": {
+            "start_char": 615,
+            "end_char": 648,
+            "surface": "featuring a high optical contrast"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 574,
+            "end_char": 655
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-53f3825c228b",
+              "start_char": 574,
+              "end_char": 580,
+              "surface": "device"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 51,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 652,
+              "end_char": 655,
+              "surface": "51%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-6d24533780b0",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a7328766c7a228c30177ff3a56a8f6ab86e9e3310a1656854125770f264360ad",
+            "end_char": 665,
+            "exact_quote": "Here, we present a complementary organic electrochromic device that addresses these challenges by employing dual conductive polymers: poly(3,4-ethylenedioxythiophene)-poly(styrenesulfonate) and poly(benzodifurandione). The resulting device delivers exceptional performance, featuring a high optical contrast of 51% at 570 nm",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e677974eb6be",
+            "start_char": 341
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:59Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, a complementary organic electrochromic device with dual conductive polymers, poly(3,4-ethylenedioxythiophene)-poly(styrenesulfonate) and poly(benzodifurandione), delivers performance featuring a high optical contrast of 51% at 570 nm.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-53f3825c228b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.00316816998431966,
+          "nli_entailment_score": 0.9782656731436025,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:59Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-27a63f043562",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:01Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exceeding 4,000 pixels per inch resolution",
+          "predicate_span": {
+            "start_char": 1536,
+            "end_char": 1578,
+            "surface": "exceeding 4,000 pixels per inch resolution"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1523,
+            "end_char": 1578
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-9f80ad9c740a",
+              "start_char": 1523,
+              "end_char": 1535,
+              "surface": "RGB patterns"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4000,
+              "unit": "pixels per inch",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 1546,
+              "end_char": 1567,
+              "surface": "4,000 pixels per inch"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-27a63f043562",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:739764010a942b93c4a54f3bd61d8d2f5a4fe1ece584c7a7a9e4acdd8d8fde95",
+            "end_char": 1578,
+            "exact_quote": "Moreover, Diazo-4-LiXer enables thermocrosslinking without affecting the underlying photoresist pre-patterns, which serve as structural templates determining the thickness and fidelity of the QD patterns. Using PIN photopatterning, we realize high-fidelity RGB patterns exceeding 4,000 pixels per inch resolution",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-041f7b606aa4",
+            "start_char": 1266
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:01Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, using photoresist-guided indirect (PIN) photopatterning of quantum dots, high-fidelity RGB patterns exceeding 4,000 pixels per inch resolution were realized.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-9f80ad9c740a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0016446457662261612,
+          "nli_entailment_score": 0.9759117019657161,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:01Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-fd81d5dd7980",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:06Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits an improved maximum drain current density",
+          "predicate_span": {
+            "start_char": 451,
+            "end_char": 501,
+            "surface": "exhibits an improved maximum drain current density"
+          },
+          "polarity": "affirmative",
+          "modality": "suggested",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 416,
+            "end_char": 501
+          },
+          "modality_marker": {
+            "start_char": 407,
+            "end_char": 415,
+            "surface": "proposed"
+          },
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dbbcec7f26d4",
+              "start_char": 416,
+              "end_char": 450,
+              "surface": "inverted-type InAlAs/InAs MOS-HEMT"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-fd81d5dd7980",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6a8f99f0ea61b39a96e1eadb464ddbdc8f50f24fc33fbe6150b8fbc64ff545d0",
+            "end_char": 662,
+            "exact_quote": "The proposed inverted-type InAlAs/InAs MOS-HEMT exhibits an improved maximum drain current density, higher transconductance, lower leakage current density, suppressed noise figures, and enhanced associated gain compared to the conventional Schottky-gate HEMT.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e7ee6ecda0a7",
+            "start_char": 403
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:06Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "The proposed inverted-type InAlAs/InAs MOS-HEMT with liquid phase oxidized InAlAs as the gate insulator exhibits an improved maximum drain current density compared to the conventional Schottky-gate HEMT.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dbbcec7f26d4",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 55
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.015360432932756565,
+          "nli_entailment_score": 0.4473704584498531,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:06Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-bb65b4ea1a64",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:08Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reduced from 3.6 μm",
+          "predicate_span": {
+            "start_char": 1383,
+            "end_char": 1402,
+            "surface": "reduced from 3.6 μm"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1311,
+            "end_char": 1452
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a13da86ae577",
+              "start_char": 1311,
+              "end_char": 1382,
+              "surface": "average Euclidean distance between the experimental and target surfaces"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.6,
+              "unit": "μm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1396,
+              "end_char": 1402,
+              "surface": "3.6 μm"
+            },
+            {
+              "value": 1,
+              "unit": "μm",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 1442,
+              "end_char": 1452,
+              "surface": "1.0–1.2 μm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-bb65b4ea1a64",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:651fe04c69a03ea19b87f60dfd8de27125c092a6a025a9c408d543ef98f3cdc0",
+            "end_char": 1503,
+            "exact_quote": "Optimized virtual photomasks are calculated for the training model and an ultrathin free-form micro-optical element (FFMO), with the average Euclidean distance between the experimental and target surfaces reduced from 3.6 μm with an experimental contrast curve to 1.0–1.2 μm with the optimization algorithm in a single build.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c58233188bf7",
+            "start_char": 1178
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:08Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, in maskless grayscale laser lithography, the average Euclidean distance between the experimental and target surfaces was reduced from 3.6 μm with an experimental contrast curve to 1.0–1.2 μm with the optimization algorithm in a single build.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-a13da86ae577",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 16
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.024302965905847122,
+          "nli_entailment_score": 0.8387124660543148,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:08Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-c0298a6c87cb",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:10Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "obtained",
+          "predicate_span": {
+            "start_char": 825,
+            "end_char": 833,
+            "surface": "obtained"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 812,
+            "end_char": 927
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-8b8e0584360c",
+              "start_char": 812,
+              "end_char": 820,
+              "surface": "DS diode"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1,
+              "unit": "",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 834,
+              "end_char": 839,
+              "surface": "η \u003c 1"
+            },
+            {
+              "value": 0.8,
+              "unit": "",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 924,
+              "end_char": 927,
+              "surface": "0.8"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-c0298a6c87cb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:410bcbfadcc1d4a33a25cbefc392fd7dee8271fadd15eaf8d641bbe7dc240ca3",
+            "end_char": 927,
+            "exact_quote": "In this study, we have realised a DS diode based on graphene/MoS2/graphite van der Waals heterostructures, which exhibits a steep-slope characteristic curve, by exploiting the linear density of states (DOSs) of graphene. For the developed DS diode, we obtained η \u003c 1 for more than four decades of drain current (ηave_4dec \u003c 1) with a minimum value of 0.8",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b8bebb0de840",
+            "start_char": 573
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:10Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, for the developed DS diode (Dirac-source diode) based on graphene/MoS2/graphite van der Waals heterostructures, an ideality factor η \u003c 1 was obtained for more than four decades of drain current with a minimum value of 0.8.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-8b8e0584360c",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.007565866365769133,
+          "nli_entailment_score": 0.9711402822080688,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:10Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-450d701de96e",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:12Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving a responsivity",
+          "predicate_span": {
+            "start_char": 1131,
+            "end_char": 1155,
+            "surface": "achieving a responsivity"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1075,
+            "end_char": 1171
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0d53a3f36976",
+              "start_char": 1075,
+              "end_char": 1092,
+              "surface": "optimized PEC‐PDs"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 33.75,
+              "unit": "mA W−1",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1159,
+              "end_char": 1171,
+              "surface": "33.75 mA W−1"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-450d701de96e",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:47277686cad1eef126d3d2953c9ca52b4326b960fc43e079027eb319b10ab7d0",
+            "end_char": 1171,
+            "exact_quote": "the optimized PEC‐PDs demonstrated exceptional performance, achieving a responsivity of 33.75 mA W−1",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-2b77c22c1405",
+            "start_char": 1071
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:12Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, under ultraviolet light, the optimized PEC‐PDs (self‐powered photoelectrochemical photodetectors based on oxygen‐vacancy‐tuned amorphous gallium oxide thin films) demonstrated performance achieving a responsivity of 33.75 mA W−1.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0d53a3f36976",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 96
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.01447701664603175,
+          "nli_entailment_score": 0.03763691872617392,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:12Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a4cf7c39ddbb",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:14Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is enhanced by 3.15%",
+          "predicate_span": {
+            "start_char": 1499,
+            "end_char": 1519,
+            "surface": "is enhanced by 3.15%"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1485,
+            "end_char": 1536
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-cf645fc8a209",
+              "start_char": 1485,
+              "end_char": 1498,
+              "surface": "flexible HEMT"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 3.15,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1514,
+              "end_char": 1519,
+              "surface": "3.15%"
+            },
+            {
+              "value": 0.547,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1530,
+              "end_char": 1536,
+              "surface": "0.547%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a4cf7c39ddbb",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5b94f06d7d9be86f2fd80ef83659da52b6807a31939ae3ff5542fe9f936a26b8",
+            "end_char": 1554,
+            "exact_quote": "The piezotronic effect was then induced to optimize the electron transport performance by modulating/tuning the physical properties of two-dimensional electron gas (2DEG) and phonons. The saturation current of the flexible HEMT is enhanced by 3.15% under the 0.547% tensile condition",
+            "role": "evidence",
+            "section_locator": "sec-004: Abstract",
+            "source_id": "DIP-SRC-8dda93e597ac",
+            "start_char": 1271
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:14Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the saturation current of the flexible HEMT, an AlGaN/AlN/GaN heterostructure-based device on polyethylene terephthalate, is enhanced by 3.15% under the 0.547% tensile condition.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-cf645fc8a209",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 6
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002373696474241066,
+          "nli_entailment_score": 0.9410093164374403,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:14Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-e2c032482913",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:15Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieved pattern resolutions",
+          "predicate_span": {
+            "start_char": 786,
+            "end_char": 814,
+            "surface": "achieved pattern resolutions"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 767,
+            "end_char": 822
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-c28639956190",
+              "start_char": 767,
+              "end_char": 776,
+              "surface": "technique"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 9,
+              "unit": "nm",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 818,
+              "end_char": 822,
+              "surface": "9 nm"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-e2c032482913",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:814b74a5d854b4f1dffddd8af973a907ad80bb73caa031b277e67b51db0e58ee",
+            "end_char": 837,
+            "exact_quote": "The desired pattern is drawn in the metal layer by etching the metal with a conducting scanning probe assisted by liquid electromigration. The pattern drawn on the metal layer is transferred to the polymer layer by etching the polymer with an appropriate solvent. Subsequently, the pattern is transferred to the desired material layer using a film deposition technique followed by conventional lift-off process. Using this simple technique, we have achieved pattern resolutions of 9 nm on the polymer",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-f9e636d1dd1e",
+            "start_char": 337
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:15Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, using the electromigration-based lithography technique called electrolithography, researchers achieved pattern resolutions of 9 nm on the polymer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-c28639956190",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0059970992979497765,
+          "nli_entailment_score": 0.9607741472788395,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:15Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-d86472387362",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:19Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "exhibits broadband deep-level emission",
+          "predicate_span": {
+            "start_char": 940,
+            "end_char": 978,
+            "surface": "exhibits broadband deep-level emission"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 902,
+            "end_char": 978
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-dcd5bc057378",
+              "start_char": 902,
+              "end_char": 935,
+              "surface": "small fraction of pure screw-type"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-d86472387362",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:db22d74658e0195021b01766c800a2abd614b4128bf74e0cc605078db27b57a5",
+            "end_char": 978,
+            "exact_quote": "Statistical one-to-one structural–electronic correlation reveals that only a small fraction of pure screw-type TDs exhibits broadband deep-level emission",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e0646fb85f94",
+            "start_char": 825
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:19Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "Statistical one-to-one structural–electronic correlation reveals that only a small fraction of pure screw-type threading dislocations (TDs) in high-purity semi-insulating silicon carbide exhibits broadband deep-level emission.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-dcd5bc057378",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 94
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.004569847568097095,
+          "nli_entailment_score": 0.06262296457376153,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:19Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cddd37d72b9d",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:21Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "demonstrate",
+          "predicate_span": {
+            "start_char": 1181,
+            "end_char": 1192,
+            "surface": "demonstrate"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1121,
+            "end_char": 1322
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-99bd509df835",
+              "start_char": 1121,
+              "end_char": 1148,
+              "surface": "Phase change memory devices"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5,
+              "unit": "%",
+              "comparator": "lt",
+              "applies_to_role": "agent",
+              "start_char": 1317,
+              "end_char": 1322,
+              "surface": "\u003c 5 %"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cddd37d72b9d",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:15a6c6c720290d8b379e109b7ec4b1fe66ddce6f560580cf58c4d71738d0f69b",
+            "end_char": 1323,
+            "exact_quote": "Phase change memory devices using 5‐nm‐thick s‐ALD Sb films demonstrate ultrafast switching with femtosecond laser pulses (≈220 fs) with high device‐to‐device uniformity (coefficient of variation \u003c 5 %)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-6d77c7612bbf",
+            "start_char": 1121
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:21Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, Phase change memory devices using 5‐nm‐thick s‐ALD Sb films demonstrate high device‐to‐device uniformity (coefficient of variation \u003c 5 %) in switching with femtosecond laser pulses.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-99bd509df835",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0022194048292638277,
+          "nli_entailment_score": 0.9658879449988691,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:21Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-dad4cfc6b745",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:24Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showed low voltage driving",
+          "predicate_span": {
+            "start_char": 912,
+            "end_char": 938,
+            "surface": "showed low voltage driving"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 871,
+            "end_char": 1014
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-6a29160cc12a",
+              "start_char": 871,
+              "end_char": 878,
+              "surface": "ZTO TFT"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 2,
+              "unit": "V",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1008,
+              "end_char": 1014,
+              "surface": "2.00 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-dad4cfc6b745",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:71b22b3ee36b6c1a0125792b360fd51ac30d1ce8948d40be378bfc3bbaf867a5",
+            "end_char": 1014,
+            "exact_quote": "The electrical properties of the ZTO TFT with a ZAO (1:2) gate dielectric showed low voltage driving with a field effect mobility of 37.01 cm2/Vs, a threshold voltage of 2.00 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-4d8f03022dc6",
+            "start_char": 838
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:24Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the electrical properties of the ZTO TFT (zinc-tin oxide thin-film transistor) with a ZAO (1:2) gate dielectric showed low voltage driving with a threshold voltage of 2.00 V.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-6a29160cc12a",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004890940733549104,
+          "nli_entailment_score": 0.9346022092093659,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:24Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-f2d8570b27cd",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:25Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "decreased by up to 0.7 V",
+          "predicate_span": {
+            "start_char": 714,
+            "end_char": 738,
+            "surface": "decreased by up to 0.7 V"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 711,
+            "end_char": 738
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-0597914ef062",
+              "start_char": 711,
+              "end_char": 713,
+              "surface": "VT"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 0.7,
+              "unit": "V",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 733,
+              "end_char": 738,
+              "surface": "0.7 V"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-f2d8570b27cd",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:779e1016a8e89f955c1e1f3feece60229eb7fbe24da332b3562b486dec07f115",
+            "end_char": 738,
+            "exact_quote": "This reduction was attributed to the change in the oxygen concentration in IGZO due to the variation in Ga composition. In addition, as the channel length decreased from 10 μm to 0.5 μm, VT decreased by up to 0.7 V",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ed0a68e10ef3",
+            "start_char": 524
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, as the channel length decreased from 10 μm to 0.5 μm, the threshold voltage VT decreased by up to 0.7 V, depending on composition, in amorphous indium-gallium-zinc-oxide (a-IGZO) field-effect transistors.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-0597914ef062",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0030758650801182338,
+          "nli_entailment_score": 0.9589487043247602,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-941b8fe46747",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:20:28Z",
+      "task_id": "DIP-TSK-20261225-0016",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "shows the maximum saturated output power",
+          "predicate_span": {
+            "start_char": 901,
+            "end_char": 941,
+            "surface": "shows the maximum saturated output power"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 839,
+            "end_char": 955
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2ec030c88f4b",
+              "start_char": 839,
+              "end_char": 900,
+              "surface": "pulsed measurement of a 330 μs pulse period and 6% duty cycle"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 57,
+              "unit": "W",
+              "comparator": "range",
+              "applies_to_role": "agent",
+              "start_char": 945,
+              "end_char": 955,
+              "surface": "57 to 66 W"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-941b8fe46747",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:5b1dda910cc54b45c8f7bf4bd752e633a5a80ac2760b4cc5cf31e220bb83d629",
+            "end_char": 1066,
+            "exact_quote": "The pulsed measurement of a 330 μs pulse period and 6% duty cycle shows the maximum saturated output power of 57 to 66 W, drain efficiency of 40.3 to 46.7%, and power gain of 5.3 to 6.0 dB at power saturation from 16.2 to 16.8 GHz.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c67ad06f006d",
+            "start_char": 835
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:20:28Z",
+        "object_entity_ids": [
+          "DIP-ENT-52b3720edec7"
+        ],
+        "statement_en": "In a study, the pulsed measurement of a 330 μs pulse period and 6% duty cycle shows the maximum saturated output power of 57 to 66 W for a Ku-band internally-matched GaN HEMT power amplifier from 16.2 to 16.8 GHz.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2ec030c88f4b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 77
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.004367633350253177,
+          "nli_entailment_score": 0.22984576859681632,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:20:28Z"
+        }
+      }
     }
   ]
 }
