@@ -4085,6 +4085,1184 @@
           "verified_at": "2026-12-25T08:18:15Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-2edefa8099b9",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:23Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "approaches 250",
+          "predicate_span": {
+            "start_char": 2020,
+            "end_char": 2034,
+            "surface": "approaches 250"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1979,
+            "end_char": 2065
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-2b7f9a2e78da",
+              "start_char": 1979,
+              "end_char": 2019,
+              "surface": "noise bias of the detuned Kerr-cat qubit"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 250,
+              "unit": "noise bias",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 2031,
+              "end_char": 2034,
+              "surface": "250"
+            },
+            {
+              "value": 4,
+              "unit": "μs",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 2061,
+              "end_char": 2065,
+              "surface": "4 μs"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2edefa8099b9",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:a49f97e99d46b37fca28a66c06f13dd776b2936f9ce0a71ab4924bfdf8c6f138",
+            "end_char": 2065,
+            "exact_quote": "Notably, the noise bias of the detuned Kerr-cat qubit approaches 250 with a phase-flip time of 4 μs",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-a0c1300102c9",
+            "start_char": 1966
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:23Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, the noise bias of the detuned Kerr-cat qubit approaches 250 with a phase-flip time of 4 μs.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-2b7f9a2e78da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002239468240520691,
+          "nli_entailment_score": 0.971699607336896,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:23Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-324efc53b006",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:25Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieving phase memory times",
+          "predicate_span": {
+            "start_char": 840,
+            "end_char": 868,
+            "surface": "achieving phase memory times"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 792,
+            "end_char": 895
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-5b28bb5366fe",
+              "start_char": 792,
+              "end_char": 809,
+              "surface": "quantum coherence"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 5.4,
+              "unit": "µs",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 881,
+              "end_char": 887,
+              "surface": "5.4 µs"
+            },
+            {
+              "value": 10,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 891,
+              "end_char": 895,
+              "surface": "10 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-324efc53b006",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9f0d5191dafcd4fbc9ced62240f3a5c7ffdb675c841d93790a42a2a3a46ada18",
+            "end_char": 895,
+            "exact_quote": "In this study, we prepared a Zn(II)‐based MOF, [CH6N3][Zn(HCOO)3], doped with trace amounts of Mn(II) ions (S = 5/2, 0.2, and 0.02 mol%). Magnetic measurements under static fields revealed slow relaxation phenomena dominated by direct and Raman‐like processes. Importantly, Q‐band pulsed ESR confirmed quantum coherence between M S = ±1/2 sublevels, achieving phase memory times (T 2) up to 5.4 µs at 10 K",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3e2ee798dc45",
+            "start_char": 490
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:25Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, Q‐band pulsed ESR confirmed quantum coherence in a Zn(II)‐based MOF doped with trace amounts of Mn(II) ions, achieving phase memory times up to 5.4 µs at 10 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-5b28bb5366fe",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0019336716251804414,
+          "nli_entailment_score": 0.993291055334264,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:25Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a58e6aa40cf3",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:30Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "is recorded in 4 : 1 CS2/CCl4",
+          "predicate_span": {
+            "start_char": 1410,
+            "end_char": 1439,
+            "surface": "is recorded in 4 : 1 CS2/CCl4"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1378,
+            "end_char": 1447
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-02ab54b38097",
+              "start_char": 1378,
+              "end_char": 1400,
+              "surface": "phase memory time (TM)"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 21,
+              "unit": "μs",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1404,
+              "end_char": 1409,
+              "surface": "21 μs"
+            },
+            {
+              "value": 10,
+              "unit": "K",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1443,
+              "end_char": 1447,
+              "surface": "10 K"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-a58e6aa40cf3",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:4bb04cfb222528ce7dc52722d59588cece004f3fc8a094beb40face1cc39bb97",
+            "end_char": 1447,
+            "exact_quote": "One-electron oxidation of diamagnetic [AuIII(adt)2]1– (1) produces an S = 1/2 charge-neutral complex, [AuIII(adt23–˙)] (2) which is spectroscopically and theoretically characterized with a near negligible Au contribution to the ground state. A phase memory time (TM) of 21 μs is recorded in 4 : 1 CS2/CCl4 at 10 K",
+            "role": "evidence",
+            "section_locator": "sec-003: Abstract",
+            "source_id": "DIP-SRC-2065ab6026ea",
+            "start_char": 1134
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:30Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, for a charge-neutral bis(dithiolene)gold complex, a phase memory time (TM) of 21 μs is recorded in 4 : 1 CS2/CCl4 at 10 K.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-02ab54b38097",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0025066529533112605,
+          "nli_entailment_score": 0.9722051816988347,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:30Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-030cd6fcd3bf",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:32Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "nli_entailment_below_0.88"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "obtaining all electronic excited states with chemical accuracy",
+          "predicate_span": {
+            "start_char": 1593,
+            "end_char": 1655,
+            "surface": "obtaining all electronic excited states with chemical accuracy"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1549,
+            "end_char": 1655
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-bb08bc1fb77d",
+              "start_char": 1549,
+              "end_char": 1562,
+              "surface": "FS-VQE method"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-030cd6fcd3bf",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:73f2b900b06b3325b800c866b544f1d643f56c372d114ad46d465b3d1e38fc4b",
+            "end_char": 1684,
+            "exact_quote": "We applied the FS-VQE method to small molecules (H2, LiH), obtaining all electronic excited states with chemical accuracy on ideal quantum simulators.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-3184a7f5a4db",
+            "start_char": 1534
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:32Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "The FS-VQE method was applied to small molecules described with minimal basis sets (molecular hydrogen, LiH), obtaining all electronic excited states with chemical accuracy on ideal quantum simulators.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-bb08bc1fb77d",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 82
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.011162112726790411,
+          "nli_entailment_score": 0.18340904957062976,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:32Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-61f69b5f272c",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:35Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "reaches statistically comparable overall performance",
+          "predicate_span": {
+            "start_char": 1740,
+            "end_char": 1792,
+            "surface": "reaches statistically comparable overall performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1692,
+            "end_char": 1792
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-949b4ca667da",
+              "start_char": 1692,
+              "end_char": 1696,
+              "surface": "QGAN"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 110,
+              "unit": "trainable generator parameters",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1704,
+              "end_char": 1707,
+              "surface": "110"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-61f69b5f272c",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:53ffb3a5dda53dde87bf6b41ebe150d2376935f530627e671081a4837ad50e36",
+            "end_char": 2049,
+            "exact_quote": "Our default QGAN, using 110 trainable generator parameters, reaches statistically comparable overall performance and statistically significant gains on selected drug-relevant metrics relative to both the MOSES classical latent GAN baseline, which contains about 700,000 trainable parameters for the generator, and a classical latent GAN with matched generator capacity.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-9eb824a19595",
+            "start_char": 1680
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:35Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in noiseless simulations, a latent style-based quantum Wasserstein GAN (QGAN) using 110 trainable generator parameters reaches statistically comparable overall performance relative to the MOSES classical latent GAN baseline.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-949b4ca667da",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.005789739524766345,
+          "nli_entailment_score": 0.9569488878015645,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:35Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-ab15b469362b",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:40Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "elevates the surface-code threshold",
+          "predicate_span": {
+            "start_char": 592,
+            "end_char": 627,
+            "surface": "elevates the surface-code threshold"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 574,
+            "end_char": 670
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-925049925a1e",
+              "start_char": 574,
+              "end_char": 591,
+              "surface": "three-copy scheme"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 1.1,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 633,
+              "end_char": 637,
+              "surface": "1.1%"
+            },
+            {
+              "value": 2,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 643,
+              "end_char": 647,
+              "surface": "2.0%"
+            },
+            {
+              "value": 1.6,
+              "unit": "%",
+              "comparator": "approx",
+              "applies_to_role": "agent",
+              "start_char": 666,
+              "end_char": 670,
+              "surface": "1.6%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-ab15b469362b",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3096843c43825070a25c6378a01b775fa31ad5d0a9613ca06553c47fda740208",
+            "end_char": 689,
+            "exact_quote": "To overcome this, we introduce a purification-assisted quantum error-correction (QEC) framework that embeds a symmetric subspace projection module between the encoding and physical layers. Acting as an information-theoretic noise-entropy filter, it compresses von Neumann entropy before encoding. Under depolarizing noise, a three-copy scheme elevates the surface-code threshold from 1.1% to a 2.0% noiseless bound (~1.6% at circuit level).",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-bd1963bc0c1c",
+            "start_char": 249
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:40Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in calculations under depolarizing noise, a three-copy scheme elevates the surface-code threshold from 1.1% to a 2.0% noiseless bound (~1.6% at circuit level).",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-925049925a1e",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 2
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002058692376850503,
+          "nli_entailment_score": 0.9768692004944156,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:40Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-cb9629487aa6",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:42Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_36_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "showing genuine 4-partite entanglement",
+          "predicate_span": {
+            "start_char": 875,
+            "end_char": 913,
+            "surface": "showing genuine 4-partite entanglement"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 840,
+            "end_char": 913
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-f0b715da8073",
+              "start_char": 840,
+              "end_char": 873,
+              "surface": "Greenberger-Horne-Zeilinger state"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 4,
+              "unit": "parties",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 891,
+              "end_char": 900,
+              "surface": "4-partite"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-cb9629487aa6",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:9528738ff580443381071b6013d5ed8360751032878336a9ea5a4da4e7c64d11",
+            "end_char": 935,
+            "exact_quote": "Here, we demonstrate an unconditional Controlled-NOT quantum gate between remote diamond-based qubit devices. The control and target qubits are Carbon-13 nuclear spins, while NV electron spins enable local logic, readout, and remote entanglement generation. We benchmark the system by creating a Greenberger-Horne-Zeilinger state, showing genuine 4-partite entanglement shared between nodes.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-55271901e8e1",
+            "start_char": 544
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:42Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, remote diamond-based qubit devices were benchmarked by creating a Greenberger-Horne-Zeilinger state, showing genuine 4-partite entanglement shared between nodes.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-f0b715da8073",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 36,
+          "uncertainty_weight": 1
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0008891813898454191,
+          "nli_entailment_score": 0.9925071813712564,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:42Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-829c48fd0848",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-25T08:18:46Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "make it broadband",
+          "predicate_span": {
+            "start_char": 477,
+            "end_char": 494,
+            "surface": "make it broadband"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 443,
+            "end_char": 494
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-399da258220b",
+              "start_char": 443,
+              "end_char": 476,
+              "surface": "zero-point fluctuations of charge"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-829c48fd0848",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d25ad9ef2145f313c445ec0b32f76e8197e5555e8c6163e83474d1f5a61d98d4",
+            "end_char": 495,
+            "exact_quote": "A transmon qubit embedded in a high-impedance environment acts in a way dual to a conventional Josephson junction. In analogy to the AC Josephson effect, biasing of the transmon by a direct current leads to the oscillations of voltage across it. These oscillations are known as the Bloch oscillations. We find the Bloch oscillations spectrum, and show that the zero-point fluctuations of charge make it broadband.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-ca5ab0c2028d",
+            "start_char": 82
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:46Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "A quantum theory of the Bloch oscillations spectrum of a resistively shunted transmon shows that the zero-point fluctuations of charge make it broadband.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-399da258220b",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 17,
+          "uncertainty_weight": 3
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.002924231196668895,
+          "nli_entailment_score": 0.9694368783842705,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:46Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-de35c4c514a4",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:50Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "plays a computational role",
+          "predicate_span": {
+            "start_char": 516,
+            "end_char": 542,
+            "surface": "plays a computational role"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 497,
+            "end_char": 542
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7358fe43a4cc",
+              "start_char": 497,
+              "end_char": 515,
+              "surface": "8-qubit tunnelling"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 8,
+              "unit": "qubits",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 497,
+              "end_char": 504,
+              "surface": "8-qubit"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-de35c4c514a4",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d816015c69d8db6b89c15cdfbc985e8c0fdf2ee45122f30a19d33eda60fecf1c",
+            "end_char": 598,
+            "exact_quote": "8-qubit tunnelling plays a computational role in a currently available programmable quantum annealer.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5e9dc902d5bc",
+            "start_char": 497
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:50Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, 8-qubit tunnelling plays a computational role in a programmable quantum annealer.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7358fe43a4cc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.002048012063002619,
+          "nli_entailment_score": 0.9331220703947042,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:50Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-4a4f5f5bc392",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:51Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_40_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "outperforms thermal hopping along classical paths",
+          "predicate_span": {
+            "start_char": 1042,
+            "end_char": 1091,
+            "surface": "outperforms thermal hopping along classical paths"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1023,
+            "end_char": 1126
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-7358fe43a4cc",
+              "start_char": 1023,
+              "end_char": 1041,
+              "surface": "quantum tunnelling"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 200,
+              "unit": "qubits",
+              "comparator": "lte",
+              "applies_to_role": "agent",
+              "start_char": 1116,
+              "end_char": 1126,
+              "surface": "200 qubits"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-4a4f5f5bc392",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:d816015c69d8db6b89c15cdfbc985e8c0fdf2ee45122f30a19d33eda60fecf1c",
+            "end_char": 1166,
+            "exact_quote": "In support of the design of quantum annealers we develop a nonperturbative theory of open quantum dynamics under realistic noise characteristics. This theory accurately predicts the rate of many-body dissipative quantum tunnelling subject to the polaron effect. Furthermore, we experimentally demonstrate that quantum tunnelling outperforms thermal hopping along classical paths for problems with up to 200 qubits containing the computational primitive.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-5e9dc902d5bc",
+            "start_char": 713
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:51Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study that compared a quantum annealer with a computer model of thermal hopping, quantum tunnelling outperforms thermal hopping along classical paths for problems with up to 200 qubits containing the computational primitive, a probe where classical paths are trapped in a false minimum.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-7358fe43a4cc",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 40,
+          "uncertainty_weight": 11
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.009666163941503781,
+          "nli_entailment_score": 0.891315285398638,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:51Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-17d04ddcaaef",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:18:54Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_37_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "was visualized more often with the QC option",
+          "predicate_span": {
+            "start_char": 1269,
+            "end_char": 1313,
+            "surface": "was visualized more often with the QC option"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 1215,
+            "end_char": 1355
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-ed281f9e8697",
+              "start_char": 1215,
+              "end_char": 1268,
+              "surface": "Grad-CAM++ heatmap with a hot zone covering the heart"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 94,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1344,
+              "end_char": 1347,
+              "surface": "94%"
+            },
+            {
+              "value": 61,
+              "unit": "%",
+              "comparator": "eq",
+              "applies_to_role": "agent",
+              "start_char": 1352,
+              "end_char": 1355,
+              "surface": "61%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-17d04ddcaaef",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:90e3bf456293e13cde969ee2c7fbe7667e804acd0227972bd22e496fe9943911",
+            "end_char": 1367,
+            "exact_quote": "For prediction, ROC AUC scores up to 0.93 and accuracies up to 0.87 were achieved for several CQ models, rivaling the classical–classical (CC) model used as a reference. A trustworthy Grad-CAM++ heatmap with a hot zone covering the heart was visualized more often with the QC option than that with the CC option (94% vs. 61%, p \u003c 0.001)",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-e74064b9e5c0",
+            "start_char": 1031
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:18:54Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, in cardiomegaly detection in chest X-rays, a trustworthy Grad-CAM++ heatmap with a hot zone covering the heart was visualized more often with the QC option (a simulated hybrid classical–quantum model) than with the CC option (the classical–classical model), 94% vs. 61%.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-ed281f9e8697",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 37,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0024588906010927333,
+          "nli_entailment_score": 0.9627424016831335,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:18:54Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-a3badb32488b",
+      "kind": "audit_sample",
+      "queued_at": "2026-12-25T08:19:02Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "deterministic_12_percent_audit_sample"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves up to an order of magnitude lower logical error rates",
+          "predicate_span": {
+            "start_char": 866,
+            "end_char": 928,
+            "surface": "achieves up to an order of magnitude lower logical error rates"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 851,
+            "end_char": 928
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-a5220a150210",
+              "start_char": 851,
+              "end_char": 865,
+              "surface": "non-local CNOT"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-a3badb32488b",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:3f7e94d1545aec5b272febbea4cd4fa7ad7bf1423636499088294509a3762b09",
+            "end_char": 991,
+            "exact_quote": "The results, enabled by our scalable library Transversal Multiple Code Block Simulator, demonstrate that on appropriate devices distributed qLDPC transversal operations can outperform surface code lattice surgery and enable efficient parallel computation with lower Bell pair consumption. Notably, we find that the non-local CNOT achieves up to an order of magnitude lower logical error rates than teleportation at the same code distance and noise levels.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-c157c2f3d00f",
+            "start_char": 536
+          }
+        ],
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:02Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In circuit-level simulations of distributed quantum computing, the transversal non-local CNOT achieves up to an order of magnitude lower logical error rates than logical teleportation at the same code distance and noise levels.",
+        "status": "verified_auto",
+        "subject_entity_id": "DIP-ENT-a5220a150210",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "GREEN_AUTO",
+          "risk_score": 18,
+          "uncertainty_weight": 5
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0076867761330692945,
+          "nli_entailment_score": 0.9534861170780154,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:02Z"
+        }
+      }
+    },
+    {
+      "id": "DIP-CLM-2c6d3db9a8a8",
+      "kind": "claim",
+      "queued_at": "2026-12-25T08:19:04Z",
+      "task_id": "DIP-TSK-20261225-0014",
+      "reasons": [
+        "risk_score_38_at_or_above_threshold"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "achieves improved classification performance",
+          "predicate_span": {
+            "start_char": 819,
+            "end_char": 863,
+            "surface": "achieves improved classification performance"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 813,
+            "end_char": 922
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-428ea1fb8cc7",
+              "start_char": 813,
+              "end_char": 818,
+              "surface": "model"
+            }
+          ],
+          "numerics": [
+            {
+              "value": 50,
+              "unit": "%",
+              "comparator": "gt",
+              "applies_to_role": "agent",
+              "start_char": 919,
+              "end_char": 922,
+              "surface": "50%"
+            }
+          ]
+        },
+        "claim_category": "numeric_benchmark",
+        "claim_id": "DIP-CLM-2c6d3db9a8a8",
+        "contains_numeric_or_historical_fact": true,
+        "domains": [
+          "DIP-DOM-QUANTUM"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:6ffd140a90dd565b5d7e154a335d6da8296811df233751ce56fdbf429954c7a8",
+            "end_char": 957,
+            "exact_quote": "Experimental evaluations on three benchmark datasets IEMOCAP, RECOLA, and MSP-IMPROV–demonstrate that our hybrid model achieves improved classification performance relative to a purely classical CNN baseline, with over 50% reduction in trainable parameters.",
+            "role": "evidence",
+            "section_locator": "sec-002: Abstract",
+            "source_id": "DIP-SRC-b0028b9ef0b0",
+            "start_char": 700
+          }
+        ],
+        "evidence_scope": "single_study",
+        "importance_score": 80,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T08:19:04Z",
+        "object_entity_ids": [
+          "DIP-ENT-1cf2d265aba5"
+        ],
+        "statement_en": "In a study, with quantum circuits simulated classically, a hybrid quantum-classical model for speech emotion recognition achieves improved classification performance relative to a purely classical CNN baseline on three benchmark datasets, with over 50% reduction in trainable parameters.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-428ea1fb8cc7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 80,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 38,
+          "uncertainty_weight": 7
+        },
+        "ttl_days": 90,
+        "verification": {
+          "nli_contradiction_score": 0.0042245297009719275,
+          "nli_entailment_score": 0.9267175371022681,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T08:19:04Z"
+        }
+      }
     }
   ]
 }
