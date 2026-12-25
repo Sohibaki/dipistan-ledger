@@ -104,12 +104,12 @@ Two new shards per build (compiled by `dipistan compile-shards`, signed by the s
     "parent_ids": ["DIP-ENT-..."], "child_ids": ["..."],
     "relations": [{ "type": "SPLIT_FROM", "target": "DIP-ENT-...", "valid_from": "1977", "valid_to": null, "role": "origin", "claim_ids": ["DIP-CLM-..."] }],
     "status": "active", "claim_count": 12, "source_count": 9,
-    "definition_claim_ids": ["DIP-CLM-..."], "black_swan_ids": ["DIP-SWN-..."], "valid_from": "1977", "valid_to": null
+    "definition_claim_ids": ["DIP-CLM-..."], "definition_claim_id": "DIP-CLM-...", "black_swan_ids": ["DIP-SWN-..."], "valid_from": "1977", "valid_to": null
   }]
 }
 ```
 
-`definition_claim_ids` is the list of published claims that name the field as subject or object; the field page opens with the first of them (BUILD-033). `parent_ids`/`child_ids` keep every `SUBFIELD_OF` parent (DAG, D3); `relations` holds the split, emerge and merge events with their role from this field's side. `valid_from` is the earliest `SPLIT_FROM`/`EMERGED_FROM` year, `valid_to` the merge year. `black_swan_ids` lists every Black Swan whose `field_ids` names the field (sorted and deduplicated; `[]` when none exist, `BUILD-035`).
+`definition_claim_ids` is the list of published claims that name the field as subject or object (BUILD-033). `definition_claim_id` is the one claim a human reviewer approved as saying what the field is, or `null`; the field page opens with it, and with no definition when it is `null` (ADR-0070). `parent_ids`/`child_ids` keep every `SUBFIELD_OF` parent (DAG, D3); `relations` holds the split, emerge and merge events with their role from this field's side. `valid_from` is the earliest `SPLIT_FROM`/`EMERGED_FROM` year, `valid_to` the merge year. `black_swan_ids` lists every Black Swan whose `field_ids` names the field (sorted and deduplicated; `[]` when none exist, `BUILD-035`).
 
 ```json
 // compiled-shards/taxonomy/taxonomy.json  (the whole tree, nodes + edges, for the SVG/WebGL view)

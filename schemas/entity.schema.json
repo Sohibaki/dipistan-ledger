@@ -118,6 +118,11 @@
         "contested",
         "retired"
       ]
+    },
+    "definition_claim_id": {
+      "description": "Fields only: the human-approved claim that says what the field is.",
+      "type": "string",
+      "pattern": "^DIP-CLM-[0-9a-f]{12}$"
     }
   }
 }
