@@ -50,6 +50,18 @@
       "minLength": 5,
       "maxLength": 200
     },
+    "event": {
+      "description": "Only for a scenario that happened: the year of the event and the sentence of one of tier1_source_ids that states it. Absent for a scenario that has not happened.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["year", "source_id", "exact_quote", "document_hash"],
+      "properties": {
+        "year": { "type": "integer", "minimum": 1500, "maximum": 2100 },
+        "source_id": { "type": "string", "pattern": "^DIP-SRC-[0-9a-f]{12}$" },
+        "exact_quote": { "type": "string", "minLength": 20, "maxLength": 500 },
+        "document_hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+      }
+    },
     "criteria": {
       "type": "object",
       "additionalProperties": false,
