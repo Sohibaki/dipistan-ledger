@@ -76,6 +76,82 @@
           "verified_at": "2026-12-25T05:07:04Z"
         }
       }
+    },
+    {
+      "id": "DIP-CLM-6a7573bdee14",
+      "kind": "claim",
+      "queued_at": "2026-12-25T05:07:35Z",
+      "task_id": "DIP-TSK-20261225-0011",
+      "reasons": [
+        "reverse_entailment_below_0.10"
+      ],
+      "record": {
+        "assertion": {
+          "predicate": "are a class of materials",
+          "predicate_span": {
+            "start_char": 39324,
+            "end_char": 39348,
+            "surface": "are a class of materials"
+          },
+          "polarity": "affirmative",
+          "modality": "asserted",
+          "binding": {
+            "anchor_index": 0,
+            "start_char": 39309,
+            "end_char": 39348
+          },
+          "modality_marker": null,
+          "arguments": [
+            {
+              "role": "agent",
+              "entity_id": "DIP-ENT-52b3720edec7",
+              "start_char": 39309,
+              "end_char": 39323,
+              "surface": "Semiconductors"
+            }
+          ],
+          "numerics": []
+        },
+        "claim_category": "scientific_mechanism",
+        "claim_id": "DIP-CLM-6a7573bdee14",
+        "contains_numeric_or_historical_fact": false,
+        "domains": [
+          "DIP-DOM-SEMICON"
+        ],
+        "evidence_anchors": [
+          {
+            "char_match_verified": true,
+            "document_hash": "sha256:f5a8c91782a2fd9939135baa2f6b7fd47ef2f0f40c4c1cc39cc301fe5b2fbbfb",
+            "end_char": 39564,
+            "exact_quote": "Semiconductors are a class of materials with certain energy band structures and exhibiting electrical conductivity between conductors and insulators, and they play a crucial role in the electronics industry as essential components and integrated circuits.",
+            "role": "evidence",
+            "section_locator": "sec-020: Semiconductor properties",
+            "source_id": "DIP-SRC-54a6f75078af",
+            "start_char": 39309
+          }
+        ],
+        "importance_score": 90,
+        "is_future_claim": false,
+        "last_reviewed_at": "2026-12-25T05:07:35Z",
+        "object_entity_ids": [],
+        "statement_en": "Semiconductors are a class of materials with certain energy band structures and exhibiting electrical conductivity between conductors and insulators.",
+        "status": "draft",
+        "subject_entity_id": "DIP-ENT-52b3720edec7",
+        "triage": {
+          "contradiction_flag": false,
+          "impact_weight": 35,
+          "lane": "RED_HUMAN_GATE2",
+          "risk_score": 100,
+          "uncertainty_weight": 4
+        },
+        "ttl_days": null,
+        "verification": {
+          "nli_contradiction_score": 0.0036946039468756554,
+          "nli_entailment_score": 0.9582306430278803,
+          "nli_model_id": "local-onnx/deberta-v3-large-mnli@sha256:2eb57451c9d94a86",
+          "verified_at": "2026-12-25T05:07:35Z"
+        }
+      }
     }
   ]
 }
